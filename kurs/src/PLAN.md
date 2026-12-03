@@ -29,3 +29,4 @@ SÖZLÜK ONAYLANDI ("Devam"). İlerleme: A1 694 kelime (lex/a1*.txt) yayında 17
 - İlerleme 2026-11-30: b1r+b1s (seyahat ek, hobi/spor ek) eklendi, toplam 6574 kelime, yayın 1796019766-6d21. Sıradaki: b2q, c1q, ek sıfat/fiil setleri.
 - İlerleme 2026-12-03: b2q (hukuk), b2r (eğitim) eklendi, toplam 6609, yayın 1796326434-c130. GitHub oldzone/schritt kurs/ klasörüne yüklendi (3d8327b).
 - İlerleme 2026-12-03: c1q-c1s (doğa, edebiyat, davranış, ileri zarf, kalıp), b1t-b1u (bitki/hayvan, vücut/bakım), a2m-a2o (ev eşyası/alet, yiyecek, meslek). Toplam 7068. Tekrar kontrolü: /tmp/cand.py.
+- 2026-12-04: Yedekleme eklendi (Kurs > Yedekleme: Yedekle = paylaş menüsü/iCloud Drive JSON, Geri yükle = dosya seç; storage.persist).

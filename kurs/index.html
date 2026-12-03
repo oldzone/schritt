@@ -6070,12 +6070,15 @@ no:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20
 text:'<svg viewBox="0 0 20 20" fill="currentColor"><path d="M3 4h14v2.2H11.1V17H8.9V6.2H3Z"/></svg>',
 chart:'<svg viewBox="0 0 20 20" fill="currentColor"><rect x="3" y="10" width="3.2" height="7" rx="1"/><rect x="8.4" y="6" width="3.2" height="11" rx="1"/><rect x="13.8" y="3" width="3.2" height="14" rx="1"/></svg>',
 check:'<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 10.5 3.5 3.5 7.5-8"/></svg>',
+cup:'<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15.5H5a3.5 3.5 0 0 1-.4-7A5 5 0 0 1 14.3 7 3.5 3.5 0 0 1 15 15.5h-1"/><path d="M10 17.5v-7m-2.5 2.5L10 10.5l2.5 2.5"/></svg>',
+cdown:'<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15.5H5a3.5 3.5 0 0 1-.4-7A5 5 0 0 1 14.3 7 3.5 3.5 0 0 1 15 15.5h-1"/><path d="M10 10.5v7m-2.5-2.5L10 17.5l2.5-2.5"/></svg>',
 speed:'<svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 3a7 7 0 0 0-7 7c0 1.6.5 3 1.4 4.2l1.4-1A5.3 5.3 0 0 1 10 4.7a5.3 5.3 0 0 1 4.2 8.5l1.4 1A7 7 0 0 0 10 3Zm3.2 3.6-4 3.5a1.3 1.3 0 1 0 1.6 1.7l2.4-5.2Z"/></svg>'
 };
 const TABS=[["home","Kurs","book"],["pat","Kalıplar","grid"],["prac","Pratik","pencil"],["lex","Sözlük","list"],["search","Ara","search"]];
 /* ---- depolama ---- */
 let ST={};try{ST=JSON.parse(localStorage.getItem("dk1")||"{}")}catch(e){}
 ST.ok=ST.ok||{};ST.read=ST.read||{};ST.rate=ST.rate||0.9;
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
 function save(){try{localStorage.setItem("dk1",JSON.stringify(ST))}catch(e){}}
 /* ---- veri ---- */
 TOPICS.sort((a,b)=>a.p-b.p||(a.o||0)-(b.o||0));TOPICS.forEach((t,i)=>{t.idx=i;t.X=(t.x||"").trim().split("\n").filter(l=>l.includes("|")).map((l,j)=>{const a=l.split("|").map(s=>s.trim());return{de:a[0],tr:a[1],n:a[2]||"",id:t.id+"."+j,t}});});
@@ -6151,9 +6154,24 @@ function vHome(){const total=ALLX.length,done=Object.keys(ST.ok).length,doneT=TO
   </div><div class="sf">Bir konuyu, cümlelerinin en az yüzde 70'ini doğru kurduğunda tamamlanmış sayılır.</div></div>`;
   let p=0;TOPICS.forEach(t=>{if(t.p!==p){if(p)h+=`</div></div>`;p=t.p;h+=`<div class="sec"><div class="sh">Bölüm ${p}: ${esc(PARTS[p])}</div><div class="grp">`}
     h+=`<button class="cell" data-topic="${t.id}" style="--inset:64px">${ring(tprog(t),t.idx+1)}<div class="mn"><div class="t1 trunc">${esc(t.t)}</div><div class="t2 trunc">${esc(t.s||"")}</div></div>${IC.chev}</button>`});
-  h+=`</div></div><div class="sec"><div class="sh">Ayarlar</div><div class="grp"><div class="cell"><span class="ic" style="background:var(--orange)">${IC.speed}</span><div class="mn"><div class="t1">Okuma hızı</div><input type="range" min="0.5" max="1.2" step="0.05" value="${ST.rate}" id="rate"></div><span class="val" id="rv">${ST.rate.toFixed(2)}</span></div></div></div>`;
+  h+=`</div></div><div class="sec"><div class="sh">Ayarlar</div><div class="grp"><div class="cell"><span class="ic" style="background:var(--orange)">${IC.speed}</span><div class="mn"><div class="t1">Okuma hızı</div><input type="range" min="0.5" max="1.2" step="0.05" value="${ST.rate}" id="rate"></div><span class="val" id="rv">${ST.rate.toFixed(2)}</span></div></div></div>
+  <div class="sec"><div class="sh">Yedekleme</div><div class="grp">
+   <button class="cell" id="bk"><span class="ic" style="background:var(--blue)">${IC.cup}</span><div class="mn"><div class="t1">Yedekle</div><div class="t2">iCloud Drive'a kaydet</div></div><span class="val"${bkOld()?' style="color:var(--orange)"':''}>${bkAgo()}</span></button>
+   <button class="cell" id="rs" style="--inset:57px"><span class="ic" style="background:var(--teal)">${IC.cdown}</span><div class="mn"><div class="t1">Yedekten geri yükle</div><div class="t2">Kayıtlı dosyayı seç</div></div>${IC.chev}</button>
+  </div><div class="sf">İlerlemen bu cihazda otomatik saklanır. Yedekle'ye dokununca açılan menüden Dosyalar'a Kaydet'i seç ve iCloud Drive'ı göster. Telefon değişirse ya da tarayıcı verisi silinirse bu dosyayla her şey geri gelir.</div></div>
+  <input type="file" id="rsf" accept=".json,application/json" hidden>`;
   return h}
-POST.home=()=>{const r=$("#rate");if(r)r.oninput=()=>{ST.rate=+r.value;$("#rv").textContent=(+r.value).toFixed(2);save()}};
+function bkAgo(){if(!ST.bk)return "Hiç";const d=Math.floor((Date.now()-ST.bk)/864e5);return d<1?"Bugün":d===1?"Dün":d+" gün önce"}
+function bkOld(){return !ST.bk||Date.now()-ST.bk>7*864e5}
+async function doBackup(){const d=new Date(),n=`almanca-kursu-${d.toISOString().slice(0,10)}.json`;
+  const blob=new Blob([JSON.stringify({app:"almanca-kursu",v:1,at:d.toISOString(),data:ST})],{type:"application/json"});
+  const f=new File([blob],n,{type:"application/json"});
+  try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:n});ST.bk=Date.now();save();render();return}}catch(e){if(e&&e.name==="AbortError")return}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=n;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);ST.bk=Date.now();save();render()}
+function doRestore(file){const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);const d=j&&j.app==="almanca-kursu"?j.data:null;if(!d||typeof d!=="object")throw 0;
+  if(!confirm("Bu cihazdaki ilerleme, yedekteki ilerlemeyle değiştirilecek. Devam edilsin mi?"))return;
+  const bk=ST.bk;ST=d;ST.ok=ST.ok||{};ST.read=ST.read||{};ST.rate=ST.rate||0.9;ST.bk=ST.bk||bk;save();alert("Yedek geri yüklendi.");render()}catch(e){alert("Bu dosya bir Almanca Kursu yedeği değil.")}};r.readAsText(file)}
+POST.home=()=>{const r=$("#rate");if(r)r.oninput=()=>{ST.rate=+r.value;$("#rv").textContent=(+r.value).toFixed(2);save()};const b=$("#bk");if(b)b.onclick=doBackup;const rs=$("#rs"),rf=$("#rsf");if(rs&&rf){rs.onclick=()=>rf.click();rf.onchange=()=>{if(rf.files[0])doRestore(rf.files[0]);rf.value=""}}};
 /* ---- konu ---- */
 function vTopic(){const t=TOPICS.find(x=>x.id===R.id);ST.last=t.id;ST.read[t.id]=1;save();const tab=R.tab||"a";
   const tabs=[["a","Anlatım"],["d","Dönüşüm"],["x","Örnekler"],["p","Alıştırma"],["n","Defter"]];

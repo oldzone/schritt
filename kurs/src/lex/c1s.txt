@@ -1,0 +1,36 @@
+C1|İleri zarflar|allenfalls|(zarf)|olsa olsa, en fazla|Das dauert allenfalls eine Stunde.|Olsa olsa bir saat sürer.
+C1|İleri zarflar|andernfalls|(zarf)|aksi takdirde|Zahlen Sie bis Freitag, andernfalls droht eine Mahnung.|Cumaya kadar ödeyin, aksi takdirde ihtar gelir.
+C1|İleri zarflar|beizeiten|(zarf)|vaktinde, erkenden|Man sollte sich beizeiten um die Rente kümmern.|Emekliliği vaktinde düşünmek gerekir.
+C1|İleri zarflar|beileibe nicht|(zarf)|asla, hiç de değil|Das ist beileibe nicht das erste Mal.|Bu hiç de ilk sefer değil.
+C1|İleri zarflar|dergestalt|(zarf)|öyle ki, o şekilde|Der Raum wurde dergestalt umgebaut, dass mehr Licht hereinkommt.|Oda daha çok ışık alacak şekilde yeniden düzenlendi.
+C1|İleri zarflar|erstmals|(zarf)|ilk kez|Erstmals gewann eine Frau den Preis.|Ödülü ilk kez bir kadın kazandı.
+C1|İleri zarflar|hierzulande|(zarf)|bu ülkede, bizde|Hierzulande trinkt man viel Tee.|Bizde çok çay içilir.
+C1|İleri zarflar|vorab|(zarf)|önceden, baştan|Vorab vielen Dank für Ihre Hilfe.|Yardımınız için şimdiden teşekkürler.
+C1|İleri zarflar|vornehmlich|(zarf)|özellikle, başlıca|Die Kunden sind vornehmlich Studenten.|Müşteriler başlıca öğrenciler.
+C1|İleri zarflar|zeitlebens|(zarf)|ömür boyu|Er blieb zeitlebens in seinem Dorf.|Ömür boyu köyünde kaldı.
+C1|İleri zarflar|zuweilen|(zarf)|zaman zaman|Zuweilen ist er etwas zerstreut.|Zaman zaman biraz dalgın.
+C1|Akademik dil|der Abstrich|die Abstriche|kesinti, taviz; sürüntü (tıp)|Wir müssen beim Budget Abstriche machen.|Bütçeden kısıntı yapmamız gerekiyor.
+C1|Akademik dil|der Anhaltspunkt|die Anhaltspunkte|ipucu, dayanak|Es gibt keine Anhaltspunkte für einen Betrug.|Dolandırıcılığa dair hiçbir dayanak yok.
+C1|Akademik dil|die Begleiterscheinung|die Begleiterscheinungen|yan etki, eşlik eden durum|Müdigkeit ist eine Begleiterscheinung der Grippe.|Yorgunluk gribin eşlik eden belirtisidir.
+C1|Akademik dil|der Eckpunkt|die Eckpunkte|ana hat, temel nokta|Die Eckpunkte der Reform stehen fest.|Reformun ana hatları belli.
+C1|Akademik dil|das Fazit|die Fazits|sonuç, özet|Mein Fazit: Es hat sich gelohnt.|Sonucum: Değdi.
+C1|Akademik dil|die Kehrtwende|die Kehrtwenden|U dönüşü, keskin değişiklik|Die Regierung vollzog eine Kehrtwende.|Hükümet U dönüşü yaptı.
+C1|Akademik dil|der Leitfaden|die Leitfäden|kılavuz|Der Leitfaden erklärt alle Schritte.|Kılavuz tüm adımları açıklıyor.
+C1|Akademik dil|die Quintessenz|(çoğulu nadir)|öz, esas|Die Quintessenz des Buches ist einfach.|Kitabın özü basit.
+C1|Akademik dil|die Randerscheinung|die Randerscheinungen|marjinal olgu|Das Problem ist keine Randerscheinung mehr.|Sorun artık marjinal bir olgu değil.
+C1|Akademik dil|die Schlüsselrolle|die Schlüsselrollen|kilit rol|Bildung spielt eine Schlüsselrolle.|Eğitim kilit rol oynuyor.
+C1|Akademik dil|der Stolperstein|die Stolpersteine|engel, tökezleten taş|Die Bürokratie ist ein großer Stolperstein.|Bürokrasi büyük bir engel.
+C1|Akademik dil|der Trugschluss|die Trugschlüsse|yanılgı, yanlış çıkarım|Es ist ein Trugschluss, dass Geld glücklich macht.|Paranın mutlu ettiğini sanmak bir yanılgıdır.
+C1|Akademik dil|der Unterton|die Untertöne|ima, alttan alta ton|In seiner Stimme lag ein ironischer Unterton.|Sesinde ironik bir ima vardı.
+C1|Akademik dil|der Verfechter|die Verfechter|savunucu|Er ist ein Verfechter der Pressefreiheit.|Basın özgürlüğünün savunucusu.
+C1|Akademik dil|der Vorreiter|die Vorreiter|öncü|Dänemark ist Vorreiter bei der Windenergie.|Danimarka rüzgâr enerjisinde öncü.
+C1|Akademik dil|die Zerreißprobe|die Zerreißproben|çetin sınav|Die Krise ist eine Zerreißprobe für die Koalition.|Kriz koalisyon için çetin bir sınav.
+C1|Akademik dil|die Zäsur|die Zäsuren|kırılma noktası|Die Pandemie war eine Zäsur.|Pandemi bir kırılma noktasıydı.
+C1|İsim-fiil kalıpları (C1)|Rechenschaft ablegen|(kalıp)|hesap vermek|Der Vorstand muss Rechenschaft ablegen.|Yönetim kurulu hesap vermeli.
+C1|İsim-fiil kalıpları (C1)|in Erwägung ziehen|(kalıp)|göz önünde bulundurmak, düşünmek|Wir ziehen einen Umzug in Erwägung.|Taşınmayı düşünüyoruz.
+C1|İsim-fiil kalıpları (C1)|zur Geltung kommen|(kalıp)|ön plana çıkmak, iyi görünmek|Im neuen Rahmen kommt das Bild besser zur Geltung.|Resim yeni çerçevede daha iyi görünüyor.
+C1|İsim-fiil kalıpları (C1)|zum Tragen kommen|(kalıp)|etkisini göstermek|Die Maßnahmen kommen erst nächstes Jahr zum Tragen.|Önlemler ancak gelecek yıl etkisini gösterecek.
+C1|İsim-fiil kalıpları (C1)|Abhilfe schaffen|(kalıp)|çare bulmak|Eine neue Buslinie soll Abhilfe schaffen.|Yeni bir otobüs hattı çare olacak.
+C1|İsim-fiil kalıpları (C1)|Vorschub leisten|(kalıp)|kolaylaştırmak (olumsuz şeyi)|Das Gesetz leistet dem Missbrauch Vorschub.|Kanun kötüye kullanıma zemin hazırlıyor.
+C1|İsim-fiil kalıpları (C1)|Gehör finden|(kalıp)|dinlenmek, kulak verilmek|Seine Warnungen fanden kein Gehör.|Uyarılarına kulak verilmedi.
+C1|İsim-fiil kalıpları (C1)|Anklang finden|(kalıp)|rağbet görmek|Die Idee fand großen Anklang.|Fikir büyük rağbet gördü.

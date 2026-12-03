@@ -7,7 +7,6 @@ B1|Toplum ve politika|die Freiheit|die Freiheiten|özgürlük|Die Meinungsfreihe
 B1|Toplum ve politika|die Gleichberechtigung|(çoğulu yok)|eşit haklar|Gleichberechtigung von Mann und Frau ist im Gesetz verankert.|Kadın erkek eşitliği yasada güvence altında.
 B1|Toplum ve politika|die Partei|die Parteien|parti (siyasi)|Welche Partei hat die Wahl gewonnen?|Seçimi hangi parti kazandı?
 B1|Toplum ve politika|der Politiker|die Politiker|politikacı|Viele Politiker versprechen viel.|Birçok politikacı çok şey vaat eder.
-B1|Toplum ve politika|der Bundeskanzler|die Bundeskanzler|federal şansölye|Der Bundeskanzler hält eine Rede.|Federal şansölye bir konuşma yapıyor.
 B1|Toplum ve politika|der Präsident|die Präsidenten|cumhurbaşkanı, başkan|Der Präsident besucht Berlin.|Cumhurbaşkanı Berlin'i ziyaret ediyor.
 B1|Toplum ve politika|der Minister|die Minister|bakan|Die Ministerin hat ein neues Gesetz vorgestellt.|Bakan yeni bir yasa tanıttı.
 B1|Toplum ve politika|das Parlament|die Parlamente|parlamento, meclis|Das Parlament stimmt über das Gesetz ab.|Meclis yasa hakkında oylama yapıyor.

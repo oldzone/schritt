@@ -27,3 +27,5 @@ SÖZLÜK ONAYLANDI ("Devam"). İlerleme: A1 694 kelime (lex/a1*.txt) yayında 17
 İlerleme: toplam 6175 (c1o,c1p), yayında 1796019394-4c13. miss_dict bitti sayılır. Kalan ~3800: yeni konular gerekli. Plan: a2k..(günlük: yiyecek/meyve-sebze ek, vücut, giyim, ev, şehir yerleri, meslekler, ulaşım, hobi), b1q..(iş/teknoloji/sağlık/çevre ek), b2q.., c1q.. ve ek fiil/sıfat setleri. Her dosya ~110.
 İlerleme: toplam 6422 (a2k yiyecek ek, a2l şehir/vücut/giyim, b1q teknoloji). NOT: placeholder (-) satır yazma, token israfı.
 - İlerleme 2026-11-30: b1r+b1s (seyahat ek, hobi/spor ek) eklendi, toplam 6574 kelime, yayın 1796019766-6d21. Sıradaki: b2q, c1q, ek sıfat/fiil setleri.
+- İlerleme 2026-12-03: b2q (hukuk), b2r (eğitim) eklendi, toplam 6609, yayın 1796326434-c130. GitHub oldzone/schritt kurs/ klasörüne yüklendi (3d8327b).
+- İlerleme 2026-12-03: c1q-c1s (doğa, edebiyat, davranış, ileri zarf, kalıp), b1t-b1u (bitki/hayvan, vücut/bakım), a2m-a2o (ev eşyası/alet, yiyecek, meslek). Toplam 7068. Tekrar kontrolü: /tmp/cand.py.

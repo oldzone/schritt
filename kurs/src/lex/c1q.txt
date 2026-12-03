@@ -1,0 +1,49 @@
+C1|Doğa ve coğrafya (C1)|die Bodenerosion|(çoğulu nadir)|toprak erozyonu|Abholzung führt zu Bodenerosion.|Ormansızlaşma toprak erozyonuna yol açar.
+C1|Doğa ve coğrafya (C1)|die Dürreperiode|die Dürreperioden|kuraklık dönemi|Die Dürreperiode hat die Ernte vernichtet.|Kuraklık dönemi hasadı yok etti.
+C1|Doğa ve coğrafya (C1)|der Grundwasserspiegel|die Grundwasserspiegel|yeraltı su seviyesi|Der Grundwasserspiegel sinkt jedes Jahr.|Yeraltı su seviyesi her yıl düşüyor.
+C1|Doğa ve coğrafya (C1)|das Einzugsgebiet|die Einzugsgebiete|havza; etki alanı|Das Einzugsgebiet des Flusses ist riesig.|Nehrin havzası devasa.
+C1|Doğa ve coğrafya (C1)|die Mündung|die Mündungen|nehir ağzı|Hamburg liegt nahe der Elbmündung.|Hamburg Elbe'nin ağzına yakın.
+C1|Doğa ve coğrafya (C1)|das Delta|die Deltas|delta|Das Nildelta ist sehr fruchtbar.|Nil deltası çok verimli.
+C1|Doğa ve coğrafya (C1)|die Hochebene|die Hochebenen|yayla, plato|Zentralanatolien ist eine Hochebene.|İç Anadolu bir platodur.
+C1|Doğa ve coğrafya (C1)|die Lawine|die Lawinen|çığ|Wegen Lawinengefahr ist der Pass gesperrt.|Çığ tehlikesi nedeniyle geçit kapalı.
+C1|Doğa ve coğrafya (C1)|der Erdrutsch|die Erdrutsche|toprak kayması, heyelan|Nach dem Regen gab es einen Erdrutsch.|Yağmurdan sonra heyelan oldu.
+C1|Doğa ve coğrafya (C1)|die Flutwelle|die Flutwellen|sel dalgası; tsunami|Die Flutwelle zerstörte das Dorf.|Sel dalgası köyü yıktı.
+C1|Doğa ve coğrafya (C1)|der Vulkanausbruch|die Vulkanausbrüche|yanardağ patlaması|Der Vulkanausbruch legte den Flugverkehr lahm.|Yanardağ patlaması hava trafiğini felç etti.
+C1|Doğa ve coğrafya (C1)|das Nachbeben|die Nachbeben|artçı sarsıntı|Nach dem Erdbeben folgten zahlreiche Nachbeben.|Depremin ardından çok sayıda artçı geldi.
+C1|Doğa ve coğrafya (C1)|die Verwerfung|die Verwerfungen|fay hattı; altüst olma|Istanbul liegt nahe einer aktiven Verwerfung.|İstanbul aktif bir fay hattına yakın.
+C1|Doğa ve coğrafya (C1)|vom Aussterben bedroht|(kalıp)|nesli tükenmekte|Der Luchs ist vom Aussterben bedroht.|Vaşağın nesli tükenmekte.
+C1|Doğa ve coğrafya (C1)|heimisch|(sıfat)|yerli (tür)|Der Igel ist hier heimisch.|Kirpi burada yerli bir tür.
+C1|Doğa ve coğrafya (C1)|invasiv|(sıfat)|istilacı|Invasive Arten verdrängen heimische Pflanzen.|İstilacı türler yerli bitkileri ortadan kaldırıyor.
+C1|Doğa ve coğrafya (C1)|die Wildnis|(çoğulu nadir)|vahşi doğa|Er verbrachte einen Monat in der Wildnis.|Bir ayı vahşi doğada geçirdi.
+C1|Doğa ve coğrafya (C1)|das Gestein|die Gesteine|kayaç|Das Gestein ist Millionen Jahre alt.|Kayaç milyonlarca yaşında.
+C1|Doğa ve coğrafya (C1)|die Ablagerung|die Ablagerungen|tortu, birikinti|Kalkablagerungen verstopfen die Rohre.|Kireç birikintileri boruları tıkıyor.
+C1|Doğa ve coğrafya (C1)|das Tiefdruckgebiet|die Tiefdruckgebiete|alçak basınç alanı|Ein Tiefdruckgebiet bringt Regen.|Alçak basınç yağmur getiriyor.
+C1|Doğa ve coğrafya (C1)|die Gezeiten|(çoğul)|gelgit|Die Gezeiten bestimmen das Leben an der Nordsee.|Gelgit Kuzey Denizi'ndeki hayatı belirler.
+C1|Doğa ve coğrafya (C1)|die Ebbe|die Ebben|cezir, alçalma|Bei Ebbe kann man im Watt wandern.|Cezirde gelgit düzlüğünde yürünebilir.
+C1|Doğa ve coğrafya (C1)|die Flut|die Fluten|met, kabarma; sel|Die Flut kommt in zwei Stunden.|Met iki saat sonra geliyor.
+C1|Doğa ve coğrafya (C1)|das Wattenmeer|(çoğulu yok)|gelgit düzlüğü denizi|Das Wattenmeer ist Weltnaturerbe.|Wattenmeer dünya doğal mirası.
+C1|Doğa ve coğrafya (C1)|die Meerenge|die Meerengen|boğaz (deniz)|Der Bosporus ist eine Meerenge.|İstanbul Boğazı bir deniz boğazıdır.
+C1|Doğa ve coğrafya (C1)|die Steppe|die Steppen|bozkır|Die Steppe erstreckt sich bis zum Horizont.|Bozkır ufka kadar uzanıyor.
+C1|Doğa ve coğrafya (C1)|sich erstrecken|erstreckt sich, erstreckte sich, hat sich erstreckt|uzanmak, yayılmak|Der Wald erstreckt sich über drei Länder.|Orman üç ülkeye yayılıyor.
+C1|Doğa ve coğrafya (C1)|karg|(sıfat)|çorak, kıt|Die Landschaft ist karg und steinig.|Arazi çorak ve taşlık.
+C1|Doğa ve coğrafya (C1)|üppig|(sıfat)|bereketli, gür|Nach dem Regen ist die Vegetation üppig.|Yağmurdan sonra bitki örtüsü gür.
+C1|Doğa ve coğrafya (C1)|zerklüftet|(sıfat)|sarp, girintili çıkıntılı|Die Küste ist stark zerklüftet.|Kıyı çok girintili çıkıntılı.
+C1|Doğa ve coğrafya (C1)|unberührt|(sıfat)|el değmemiş|Hier ist die Natur noch unberührt.|Burada doğa hâlâ el değmemiş.
+C1|Edebiyat ve sanat (C1)|der Ich-Erzähler|die Ich-Erzähler|birinci tekil anlatıcı|Der Ich-Erzähler ist unzuverlässig.|Birinci tekil anlatıcı güvenilmez.
+C1|Edebiyat ve sanat (C1)|der Handlungsstrang|die Handlungsstränge|olay örgüsü kolu|Der Roman hat drei Handlungsstränge.|Romanın üç olay kolu var.
+C1|Edebiyat ve sanat (C1)|ironisch|(sıfat)|ironik|Das war ironisch gemeint.|O ironik söylendi.
+C1|Edebiyat ve sanat (C1)|das Gesamtwerk|(çoğulu nadir)|tüm eserleri|Das Gesamtwerk erscheint in zehn Bänden.|Tüm eserleri on cilt halinde çıkıyor.
+C1|Edebiyat ve sanat (C1)|der Band|die Bände|cilt|Der zweite Band erscheint im Herbst.|İkinci cilt sonbaharda çıkıyor.
+C1|Edebiyat ve sanat (C1)|das Manuskript|die Manuskripte|el yazması, taslak|Sie schickt ihr Manuskript an Verlage.|Taslağını yayınevlerine gönderiyor.
+C1|Edebiyat ve sanat (C1)|der Lektor|die Lektoren|editör (yayınevi)|Der Lektor hat viel gestrichen.|Editör çok şey çıkardı.
+C1|Edebiyat ve sanat (C1)|der Expressionismus|(çoğulu yok)|dışavurumculuk|Der Expressionismus prägte die Malerei um 1910.|Dışavurumculuk 1910 civarı resmi biçimlendirdi.
+C1|Edebiyat ve sanat (C1)|die Inszenierung|die Inszenierungen|sahneleme|Die neue Inszenierung ist sehr modern.|Yeni sahneleme çok modern.
+C1|Edebiyat ve sanat (C1)|inszenieren|inszeniert, inszenierte, hat inszeniert|sahnelemek|Sie inszeniert Brecht am Burgtheater.|Burgtheater'de Brecht sahneliyor.
+C1|Edebiyat ve sanat (C1)|das Bühnenbild|die Bühnenbilder|sahne tasarımı|Das Bühnenbild war minimalistisch.|Sahne tasarımı minimalistti.
+C1|Edebiyat ve sanat (C1)|die Leinwand|die Leinwände|tuval; beyaz perde|Der Film kommt bald auf die Leinwand.|Film yakında beyaz perdeye geliyor.
+C1|Edebiyat ve sanat (C1)|die Bildhauerei|(çoğulu yok)|heykeltıraşlık|Sie studiert Bildhauerei.|Heykel okuyor.
+C1|Edebiyat ve sanat (C1)|die Vernissage|die Vernissagen|sergi açılışı|Zur Vernissage kamen viele Gäste.|Sergi açılışına çok konuk geldi.
+C1|Edebiyat ve sanat (C1)|abstrakt|(sıfat)|soyut|Ich verstehe abstrakte Kunst nicht.|Soyut sanatı anlamıyorum.
+C1|Edebiyat ve sanat (C1)|gegenständlich|(sıfat)|figüratif|Seine frühen Bilder sind gegenständlich.|İlk resimleri figüratif.
+C1|Edebiyat ve sanat (C1)|die Vertonung|die Vertonungen|bestelenmiş hali|Schuberts Vertonung des Gedichts ist berühmt.|Schubert'in şiiri bestelemesi ünlüdür.
+C1|Edebiyat ve sanat (C1)|die Komposition|die Kompositionen|beste; kompozisyon|Die Komposition des Bildes ist harmonisch.|Resmin kompozisyonu uyumlu.

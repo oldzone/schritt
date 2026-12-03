@@ -1,0 +1,55 @@
+A2|Meslekler (ek)|der Fleischer|die Fleischer|kasap|Der Fleischer schneidet das Fleisch klein.|Kasap eti doğruyor.
+A2|Meslekler (ek)|der Schneider|die Schneider|terzi|Der Schneider kürzt meine Hose.|Terzi pantolonumu kısaltıyor.
+A2|Meslekler (ek)|der Schuster|die Schuster|ayakkabı tamircisi|Der Schuster repariert die Absätze.|Ayakkabıcı topukları tamir ediyor.
+A2|Meslekler (ek)|der Installateur|die Installateure|tesisatçı|Der Installateur kommt wegen der Heizung.|Tesisatçı kalorifer için geliyor.
+A2|Meslekler (ek)|der Schreiner|die Schreiner|marangoz|Der Schreiner baut uns einen Schrank.|Marangoz bize dolap yapıyor.
+A2|Meslekler (ek)|der Maurer|die Maurer|duvarcı|Die Maurer bauen die Wand.|Duvarcılar duvarı örüyor.
+A2|Meslekler (ek)|der Dachdecker|die Dachdecker|çatı ustası|Der Dachdecker repariert das Dach.|Çatı ustası çatıyı onarıyor.
+A2|Meslekler (ek)|der Gärtner|die Gärtner|bahçıvan|Der Gärtner mäht den Rasen.|Bahçıvan çimi biçiyor.
+A2|Meslekler (ek)|der Landwirt|die Landwirte|çiftçi|Der Landwirt erntet das Getreide.|Çiftçi tahılı hasat ediyor.
+A2|Meslekler (ek)|der Fischer|die Fischer|balıkçı|Die Fischer fahren früh aufs Meer.|Balıkçılar erkenden denize açılır.
+A2|Meslekler (ek)|der Förster|die Förster|ormancı|Der Förster kennt jeden Baum.|Ormancı her ağacı tanır.
+A2|Meslekler (ek)|der Hirte|die Hirten|çoban|Der Hirte wacht über die Schafe.|Çoban koyunları bekler.
+A2|Meslekler (ek)|der Imker|die Imker|arıcı|Der Imker verkauft Honig.|Arıcı bal satıyor.
+A2|Meslekler (ek)|der Winzer|die Winzer|bağcı|Der Winzer liest die Trauben.|Bağcı üzümleri topluyor.
+A2|Meslekler (ek)|der Barkeeper|die Barkeeper|barmen|Der Barkeeper mixt einen Cocktail.|Barmen bir kokteyl hazırlıyor.
+A2|Meslekler (ek)|der Hotelfachmann|die Hotelfachleute|otel işletmecisi|Sie macht eine Ausbildung zur Hotelfachfrau.|Otelcilik eğitimi alıyor.
+A2|Meslekler (ek)|der Rezeptionist|die Rezeptionisten|resepsiyon görevlisi|Der Rezeptionist gibt uns den Schlüssel.|Resepsiyon görevlisi anahtarı veriyor.
+A2|Meslekler (ek)|der Kassierer|die Kassierer|kasiyer|Die Kassiererin fragt nach der Kundenkarte.|Kasiyer müşteri kartını soruyor.
+A2|Meslekler (ek)|der Buchhalter|die Buchhalter|muhasebeci|Der Buchhalter prüft die Rechnungen.|Muhasebeci faturaları kontrol ediyor.
+A2|Meslekler (ek)|der Bankkaufmann|die Bankkaufleute|bankacı|Er ist Bankkaufmann bei einer Sparkasse.|Bir tasarruf bankasında bankacı.
+A2|Meslekler (ek)|der Versicherungsvertreter|die Versicherungsvertreter|sigorta acentesi|Der Versicherungsvertreter hat mich angerufen.|Sigortacı beni aradı.
+A2|Meslekler (ek)|der Bauingenieur|die Bauingenieure|inşaat mühendisi|Sie arbeitet als Bauingenieurin.|İnşaat mühendisi olarak çalışıyor.
+A2|Meslekler (ek)|der Informatiker|die Informatiker|bilgisayar mühendisi, bilişimci|Informatiker werden überall gesucht.|Bilişimciler her yerde aranıyor.
+A2|Meslekler (ek)|der Webdesigner|die Webdesigner|web tasarımcısı|Der Webdesigner baut unsere Seite.|Web tasarımcısı sitemizi yapıyor.
+A2|Meslekler (ek)|der Grafiker|die Grafiker|grafiker|Die Grafikerin hat das Logo entworfen.|Grafiker logoyu tasarladı.
+A2|Meslekler (ek)|der Bibliothekar|die Bibliothekare|kütüphaneci|Der Bibliothekar hilft bei der Suche.|Kütüphaneci aramada yardım ediyor.
+A2|Meslekler (ek)|der Archivar|die Archivare|arşivci|Der Archivar findet alte Dokumente.|Arşivci eski belgeleri buluyor.
+A2|Meslekler (ek)|der Krankenpfleger|die Krankenpfleger|hemşire (erkek), hasta bakıcı|Der Krankenpfleger misst das Fieber.|Hemşire ateşi ölçüyor.
+A2|Meslekler (ek)|der Altenpfleger|die Altenpfleger|yaşlı bakıcısı|Altenpfleger werden dringend gesucht.|Yaşlı bakıcılarına acilen ihtiyaç var.
+A2|Meslekler (ek)|der Psychologe|die Psychologen|psikolog|Sie spricht regelmäßig mit einer Psychologin.|Düzenli olarak bir psikologla görüşüyor.
+A2|Meslekler (ek)|der Physiotherapeut|die Physiotherapeuten|fizyoterapist|Der Physiotherapeut zeigt mir Übungen.|Fizyoterapist bana egzersizler gösteriyor.
+A2|Meslekler (ek)|der Sanitäter|die Sanitäter|sağlık görevlisi (ambulans)|Die Sanitäter waren schnell da.|Sağlık görevlileri hemen geldi.
+A2|Meslekler (ek)|der Feuerwehrmann|die Feuerwehrleute|itfaiyeci|Der Feuerwehrmann rettet die Katze.|İtfaiyeci kediyi kurtarıyor.
+A2|Meslekler (ek)|die Flugbegleiterin|die Flugbegleiterinnen|hostes|Die Flugbegleiterin bringt Getränke.|Hostes içecek getiriyor.
+A2|Meslekler (ek)|der Lokführer|die Lokführer|makinist|Die Lokführer streiken heute.|Makinistler bugün grevde.
+A2|Meslekler (ek)|der Busfahrer|die Busfahrer|otobüs şoförü|Der Busfahrer wartet auf uns.|Otobüs şoförü bizi bekliyor.
+A2|Meslekler (ek)|der Lkw-Fahrer|die Lkw-Fahrer|tır şoförü|Mein Cousin ist Lkw-Fahrer.|Kuzenim tır şoförü.
+A2|Meslekler (ek)|der Kurier|die Kuriere|kurye|Der Kurier bringt das Paket.|Kurye paketi getiriyor.
+A2|Meslekler (ek)|der Müllmann|die Müllmänner|çöpçü|Die Müllmänner kommen dienstags.|Çöpçüler salı günleri geliyor.
+A2|Meslekler (ek)|die Reinigungskraft|die Reinigungskräfte|temizlik görevlisi|Die Reinigungskraft kommt abends ins Büro.|Temizlik görevlisi akşam ofise geliyor.
+A2|Meslekler (ek)|der Bauarbeiter|die Bauarbeiter|inşaat işçisi|Die Bauarbeiter beginnen um sieben.|İnşaat işçileri yedide başlıyor.
+A2|Meslekler (ek)|der Schlosser|die Schlosser|tesviyeci, çilingir|Der Schlosser hat die Tür geöffnet.|Çilingir kapıyı açtı.
+A2|Meslekler (ek)|der Florist|die Floristen|çiçekçi|Die Floristin bindet einen Strauß.|Çiçekçi bir buket hazırlıyor.
+A2|Meslekler (ek)|der Konditor|die Konditoren|pastacı|Der Konditor macht eine Hochzeitstorte.|Pastacı düğün pastası yapıyor.
+A2|Meslekler (ek)|der Bestatter|die Bestatter|cenaze işleri görevlisi|Der Bestatter organisiert die Beerdigung.|Cenaze görevlisi defni organize ediyor.
+A2|Meslekler (ek)|der Pfarrer|die Pfarrer|papaz|Der Pfarrer hält die Predigt.|Papaz vaaz veriyor.
+A2|Meslekler (ek)|der Imam|die Imame|imam|Der Imam leitet das Gebet.|İmam namazı kıldırıyor.
+A2|Meslekler (ek)|der Rabbiner|die Rabbiner|haham|Der Rabbiner liest aus der Thora.|Haham Tevrat'tan okuyor.
+A2|Meslekler (ek)|der Mönch|die Mönche|keşiş|Die Mönche leben im Kloster.|Keşişler manastırda yaşar.
+A2|Meslekler (ek)|die Nonne|die Nonnen|rahibe|Die Nonne betet in der Kapelle.|Rahibe şapelde dua ediyor.
+A2|Meslekler (ek)|der Diplomat|die Diplomaten|diplomat|Der Diplomat spricht fünf Sprachen.|Diplomat beş dil konuşuyor.
+A2|Meslekler (ek)|der Abgeordnete|die Abgeordneten|milletvekili|Die Abgeordneten stimmen über das Gesetz ab.|Milletvekilleri kanunu oyluyor.
+A2|Meslekler (ek)|der Bundeskanzler|die Bundeskanzler|federal şansölye|Der Bundeskanzler hält eine Rede.|Şansölye bir konuşma yapıyor.
+A2|Meslekler (ek)|der Selbstständige|die Selbstständigen|serbest çalışan|Als Selbstständiger zahlt er seine Versicherung selbst.|Serbest çalışan olarak sigortasını kendisi ödüyor.
+A2|Meslekler (ek)|der Arbeitslose|die Arbeitslosen|işsiz|Die Zahl der Arbeitslosen ist gesunken.|İşsiz sayısı düştü.

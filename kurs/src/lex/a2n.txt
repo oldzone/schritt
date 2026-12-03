@@ -1,0 +1,41 @@
+A2|Yiyecekler (ek)|der Rosenkohl|(çoğulu yok)|Brüksel lahanası|Kinder mögen selten Rosenkohl.|Çocuklar nadiren Brüksel lahanası sever.
+A2|Yiyecekler (ek)|das Radieschen|die Radieschen|kırmızı turp|Radieschen schmecken scharf.|Kırmızı turpun tadı acıdır.
+A2|Yiyecekler (ek)|die Rübe|die Rüben|şalgam; pancar|Die Rote Rübe färbt alles rot.|Kırmızı pancar her şeyi kırmızıya boyar.
+A2|Yiyecekler (ek)|der Spargel|die Spargel|kuşkonmaz|Im Mai essen die Deutschen viel Spargel.|Mayısta Almanlar çok kuşkonmaz yer.
+A2|Yiyecekler (ek)|die Kichererbse|die Kichererbsen|nohut|Aus Kichererbsen macht man Hummus.|Nohuttan humus yapılır.
+A2|Yiyecekler (ek)|die Peperoni|die Peperoni|acı biber|Die Peperoni ist sehr scharf.|Acı biber çok acı.
+A2|Yiyecekler (ek)|das Basilikum|(çoğulu yok)|fesleğen|Auf die Pizza kommt frisches Basilikum.|Pizzanın üstüne taze fesleğen konur.
+A2|Yiyecekler (ek)|der Thymian|(çoğulu yok)|kekik|Thymian passt gut zu Lamm.|Kekik kuzu etine çok yakışır.
+A2|Yiyecekler (ek)|der Oregano|(çoğulu yok)|keklikotu, Akdeniz kekiği|Ein bisschen Oregano in die Soße.|Sosa biraz kekik.
+A2|Yiyecekler (ek)|der Kreuzkümmel|(çoğulu yok)|kimyon|Köfte ohne Kreuzkümmel? Niemals!|Kimyonsuz köfte mi? Asla!
+A2|Yiyecekler (ek)|die Muskatnuss|die Muskatnüsse|muskat|Ins Püree kommt etwas Muskatnuss.|Püreye biraz muskat konur.
+A2|Yiyecekler (ek)|der Safran|(çoğulu yok)|safran|Safran ist das teuerste Gewürz.|Safran en pahalı baharattır.
+A2|Yiyecekler (ek)|die Quitte|die Quitten|ayva|Aus Quitten macht man Marmelade.|Ayvadan reçel yapılır.
+A2|Yiyecekler (ek)|die Mango|die Mangos|mango|Die Mango ist schön reif.|Mango iyice olgunlaşmış.
+A2|Yiyecekler (ek)|die Brombeere|die Brombeeren|böğürtlen|Am Wegrand wachsen Brombeeren.|Yol kenarında böğürtlen yetişiyor.
+A2|Yiyecekler (ek)|die Johannisbeere|die Johannisbeeren|frenk üzümü|Johannisbeeren sind sauer.|Frenk üzümü ekşidir.
+A2|Yiyecekler (ek)|die Stachelbeere|die Stachelbeeren|bektaşi üzümü|Oma hat Stachelbeeren im Garten.|Büyükannenin bahçesinde bektaşi üzümü var.
+A2|Yiyecekler (ek)|die Walnuss|die Walnüsse|ceviz|In den Kuchen kommen Walnüsse.|Keke ceviz konur.
+A2|Yiyecekler (ek)|die Haselnuss|die Haselnüsse|fındık|Die Türkei produziert die meisten Haselnüsse.|Fındığın çoğunu Türkiye üretir.
+A2|Yiyecekler (ek)|die Pistazie|die Pistazien|antep fıstığı|Baklava mit Pistazien ist mein Lieblingsdessert.|Fıstıklı baklava en sevdiğim tatlı.
+A2|Yiyecekler (ek)|die Erdnuss|die Erdnüsse|yer fıstığı|Er ist allergisch gegen Erdnüsse.|Yer fıstığına alerjisi var.
+A2|Yiyecekler (ek)|die Rosine|die Rosinen|kuru üzüm|Ich mag keine Rosinen im Kuchen.|Kekte kuru üzüm sevmem.
+A2|Yiyecekler (ek)|die Dattel|die Datteln|hurma|Im Ramadan bricht man das Fasten mit Datteln.|Ramazanda oruç hurmayla açılır.
+A2|Yiyecekler (ek)|das Kalbfleisch|(çoğulu yok)|dana eti|Wiener Schnitzel macht man aus Kalbfleisch.|Viyana şnitzeli dana etinden yapılır.
+A2|Yiyecekler (ek)|die Hähnchenbrust|die Hähnchenbrüste|tavuk göğsü|Ich brate die Hähnchenbrust in der Pfanne.|Tavuk göğsünü tavada kızartıyorum.
+A2|Yiyecekler (ek)|das Kotelett|die Koteletts|pirzola|Zum Abendessen gibt es Kotelett.|Akşam yemeğinde pirzola var.
+A2|Yiyecekler (ek)|der Leberkäse|(çoğulu yok)|Leberkäse (fırın et somunu)|In Bayern isst man Leberkäse im Brötchen.|Bavyera'da ekmek arası Leberkäse yenir.
+A2|Yiyecekler (ek)|die Salami|die Salamis|salam|Ein Brot mit Salami, bitte.|Salamlı bir sandviç lütfen.
+A2|Yiyecekler (ek)|die Sardine|die Sardinen|sardalya|Gegrillte Sardinen schmecken toll.|Izgara sardalya harika.
+A2|Yiyecekler (ek)|der Tintenfisch|die Tintenfische|kalamar, mürekkep balığı|Als Vorspeise nehmen wir Tintenfisch.|Başlangıç olarak kalamar alıyoruz.
+A2|Yiyecekler (ek)|der Schmand|(çoğulu yok)|ekşi krema|Auf die Suppe kommt ein Löffel Schmand.|Çorbanın üstüne bir kaşık ekşi krema.
+A2|Yiyecekler (ek)|der Frischkäse|(çoğulu nadir)|krem peynir|Ich esse Brot mit Frischkäse.|Krem peynirli ekmek yiyorum.
+A2|Yiyecekler (ek)|die Margarine|die Margarinen|margarin|Nimmst du Butter oder Margarine?|Tereyağı mı margarin mi?
+A2|Yiyecekler (ek)|die Hefe|(çoğulu nadir)|maya|Für den Teig brauche ich Hefe.|Hamur için maya lazım.
+A2|Yiyecekler (ek)|der Grieß|(çoğulu nadir)|irmik|Oma macht Grießhalva.|Büyükanne irmik helvası yapıyor.
+A2|Yiyecekler (ek)|der Knödel|die Knödel|köfte (hamur, Güney Almanya)|In Österreich isst man Knödel zum Braten.|Avusturya'da kızartmanın yanında Knödel yenir.
+A2|Yiyecekler (ek)|die Spätzle|(çoğul)|Spätzle (Şvaben eriştesi)|Käsespätzle sind typisch schwäbisch.|Peynirli Spätzle tipik Şvaben yemeği.
+A2|Yiyecekler (ek)|der Strudel|die Strudel|strudel|Der Apfelstrudel kommt aus Österreich.|Elmalı strudel Avusturya'dan gelir.
+A2|Yiyecekler (ek)|der Krapfen|die Krapfen|tatlı pişi (dolgulu)|Im Fasching isst man Krapfen.|Karnavalda dolgulu pişi yenir.
+A2|Yiyecekler (ek)|der Lebkuchen|die Lebkuchen|baharatlı kurabiye (Noel)|Zu Weihnachten backen wir Lebkuchen.|Noelde baharatlı kurabiye yapıyoruz.
+A2|Yiyecekler (ek)|die Praline|die Pralinen|pralin, dolgulu çikolata|Ich schenke ihr eine Schachtel Pralinen.|Ona bir kutu pralin hediye ediyorum.

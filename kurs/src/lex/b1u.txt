@@ -1,0 +1,45 @@
+B1|Vücut (ek)|das Augenlid|die Augenlider|göz kapağı|Mein Augenlid zuckt.|Göz kapağım seğiriyor.
+B1|Vücut (ek)|der Gaumen|die Gaumen|damak|Ich habe mir am heißen Tee den Gaumen verbrannt.|Sıcak çayla damağımı yaktım.
+B1|Vücut (ek)|die Kehle|die Kehlen|gırtlak, boğaz|Er hat eine trockene Kehle.|Boğazı kurumuş.
+B1|Vücut (ek)|das Schulterblatt|die Schulterblätter|kürek kemiği|Ich habe Schmerzen zwischen den Schulterblättern.|Kürek kemiklerimin arası ağrıyor.
+B1|Vücut (ek)|die Handfläche|die Handflächen|avuç içi|Sie liest aus der Handfläche.|Avuç içinden fal bakıyor.
+B1|Vücut (ek)|der Zeigefinger|die Zeigefinger|işaret parmağı|Er zeigt mit dem Zeigefinger auf mich.|İşaret parmağıyla beni gösteriyor.
+B1|Vücut (ek)|der Brustkorb|die Brustkörbe|göğüs kafesi|Der Arzt hört den Brustkorb ab.|Doktor göğsü dinliyor.
+B1|Vücut (ek)|die Rippe|die Rippen|kaburga|Er hat sich eine Rippe gebrochen.|Bir kaburgasını kırdı.
+B1|Vücut (ek)|die Wirbelsäule|die Wirbelsäulen|omurga|Sitz gerade, das ist gut für die Wirbelsäule.|Dik otur, omurgan için iyi.
+B1|Vücut (ek)|die Fußsohle|die Fußsohlen|ayak tabanı|Meine Fußsohlen tun vom Laufen weh.|Yürümekten ayak tabanlarım ağrıyor.
+B1|Vücut (ek)|der Darm|die Därme|bağırsak|Ballaststoffe sind gut für den Darm.|Lifler bağırsak için iyidir.
+B1|Vücut (ek)|die Blase|die Blasen|mesane; su toplaması (deri)|Von den neuen Schuhen habe ich Blasen.|Yeni ayakkabılardan ayağım su topladı.
+B1|Vücut (ek)|der Nerv|die Nerven|sinir|Du gehst mir auf die Nerven!|Sinirime dokunuyorsun!
+B1|Vücut (ek)|die Sehne|die Sehnen|tendon, kiriş|Beim Sport hat er sich die Sehne gerissen.|Sporda tendonu koptu.
+B1|Vücut (ek)|die Pore|die Poren|gözenek|Die Maske reinigt die Poren.|Maske gözenekleri temizliyor.
+B1|Vücut (ek)|die Sommersprosse|die Sommersprossen|çil|Im Sommer bekommt sie Sommersprossen.|Yazın çillenir.
+B1|Vücut (ek)|die Locke|die Locken|bukle|Das Mädchen hat blonde Locken.|Kızın sarı bukleleri var.
+B1|Vücut (ek)|der Pony|die Ponys|kâkül (saç)|Sie hat sich einen Pony schneiden lassen.|Kâkül kestirdi.
+B1|Vücut (ek)|der Zopf|die Zöpfe|örgü (saç)|Die Großmutter flicht mir einen Zopf.|Büyükannem saçımı örüyor.
+B1|Vücut (ek)|der Schnurrbart|die Schnurrbärte|bıyık|Mein Onkel trägt einen Schnurrbart.|Amcamın bıyığı var.
+B1|Giyim ve bakım (ek)|die Strickjacke|die Strickjacken|hırka|Zieh eine Strickjacke an, es ist kühl.|Hırka giy, hava serin.
+B1|Giyim ve bakım (ek)|der Rollkragenpullover|die Rollkragenpullover|balıkçı yaka kazak|Im Winter trage ich gern Rollkragenpullover.|Kışın balıkçı yaka kazak giymeyi severim.
+B1|Giyim ve bakım (ek)|das Unterhemd|die Unterhemden|atlet, iç fanilası|Unter dem Hemd trägt er ein Unterhemd.|Gömleğin altına atlet giyiyor.
+B1|Giyim ve bakım (ek)|die Unterhose|die Unterhosen|külot, don|Pack genug Unterhosen ein.|Yeterince iç çamaşırı koy.
+B1|Giyim ve bakım (ek)|der Hausschuh|die Hausschuhe|terlik (ev)|Bei uns zieht man Hausschuhe an.|Bizde ev terliği giyilir.
+B1|Giyim ve bakım (ek)|der Gummistiefel|die Gummistiefel|lastik çizme|Bei Regen trägt das Kind Gummistiefel.|Yağmurda çocuk lastik çizme giyer.
+B1|Giyim ve bakım (ek)|der Schnürsenkel|die Schnürsenkel|ayakkabı bağı|Dein Schnürsenkel ist offen.|Ayakkabı bağın çözülmüş.
+B1|Giyim ve bakım (ek)|der Saum|die Säume|etek kenarı, paça|Der Saum der Hose ist zu lang.|Pantolonun paçası çok uzun.
+B1|Giyim ve bakım (ek)|der Hosenträger|die Hosenträger|pantolon askısı|Opa trägt immer Hosenträger.|Dede hep pantolon askısı takar.
+B1|Giyim ve bakım (ek)|das Armband|die Armbänder|bilezik|Sie trägt ein goldenes Armband.|Altın bir bilezik takıyor.
+B1|Giyim ve bakım (ek)|die Halskette|die Halsketten|kolye|Die Halskette war ein Geschenk.|Kolye bir hediyeydi.
+B1|Giyim ve bakım (ek)|die Brosche|die Broschen|broş|Am Mantel trägt sie eine Brosche.|Mantosunda bir broş var.
+B1|Giyim ve bakım (ek)|der Lippenstift|die Lippenstifte|ruj|Sie trägt roten Lippenstift.|Kırmızı ruj sürüyor.
+B1|Giyim ve bakım (ek)|die Wimperntusche|die Wimperntuschen|rimel|Die Wimperntusche ist verschmiert.|Rimel akmış.
+B1|Giyim ve bakım (ek)|der Nagellack|die Nagellacke|oje|Welche Farbe hat dein Nagellack?|Ojen ne renk?
+B1|Giyim ve bakım (ek)|das Parfüm|die Parfüms|parfüm|Das Parfüm riecht nach Rosen.|Parfüm gül kokuyor.
+B1|Giyim ve bakım (ek)|der Rasierer|die Rasierer|tıraş makinesi|Mein Rasierer ist kaputt.|Tıraş makinem bozuldu.
+B1|Giyim ve bakım (ek)|der Kamm|die Kämme|tarak|Hast du einen Kamm dabei?|Yanında tarak var mı?
+B1|Giyim ve bakım (ek)|die Haarbürste|die Haarbürsten|saç fırçası|Die Haarbürste liegt im Bad.|Saç fırçası banyoda.
+B1|Giyim ve bakım (ek)|der Föhn|die Föhne|saç kurutma makinesi; föhn rüzgârı|Im Hotel gibt es einen Föhn.|Otelde saç kurutma makinesi var.
+B1|Giyim ve bakım (ek)|das Haargummi|die Haargummis|saç lastiği, toka|Leihst du mir ein Haargummi?|Bana bir saç lastiği verir misin?
+B1|Giyim ve bakım (ek)|die Pinzette|die Pinzetten|cımbız|Ich ziehe den Splitter mit der Pinzette heraus.|Kıymığı cımbızla çıkarıyorum.
+B1|Giyim ve bakım (ek)|das Wattestäbchen|die Wattestäbchen|kulak çubuğu|Wattestäbchen gehören nicht ins Ohr.|Kulak çubuğu kulağın içine sokulmaz.
+B1|Giyim ve bakım (ek)|die Zahnseide|(çoğulu nadir)|diş ipi|Benutz jeden Abend Zahnseide.|Her akşam diş ipi kullan.
+B1|Giyim ve bakım (ek)|das Deo|die Deos|deodorant|Ich habe mein Deo vergessen.|Deodorantımı unuttum.

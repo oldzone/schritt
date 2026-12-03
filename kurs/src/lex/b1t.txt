@@ -1,0 +1,102 @@
+B1|Ağaçlar ve bitkiler|der Ahorn|die Ahorne|akçaağaç|Im Herbst wird der Ahorn rot.|Sonbaharda akçaağaç kızarır.
+B1|Ağaçlar ve bitkiler|die Eiche|die Eichen|meşe|Die alte Eiche ist dreihundert Jahre alt.|Yaşlı meşe üç yüz yaşında.
+B1|Ağaçlar ve bitkiler|die Buche|die Buchen|kayın|Im Buchenwald ist es kühl.|Kayın ormanında hava serin.
+B1|Ağaçlar ve bitkiler|die Birke|die Birken|huş ağacı|Die Birke hat eine weiße Rinde.|Huş ağacının kabuğu beyazdır.
+B1|Ağaçlar ve bitkiler|die Tanne|die Tannen|köknar|Zu Weihnachten kaufen wir eine Tanne.|Noelde bir köknar alıyoruz.
+B1|Ağaçlar ve bitkiler|die Fichte|die Fichten|ladin|Im Gebirge wachsen viele Fichten.|Dağlarda çok ladin yetişir.
+B1|Ağaçlar ve bitkiler|die Linde|die Linden|ıhlamur|Unter der Linde steht eine Bank.|Ihlamurun altında bir bank var.
+B1|Ağaçlar ve bitkiler|die Weide|die Weiden|söğüt; mera|Am Fluss stehen Weiden.|Nehir kenarında söğütler var.
+B1|Ağaçlar ve bitkiler|die Pappel|die Pappeln|kavak|Die Allee ist mit Pappeln gesäumt.|Yolun iki yanı kavaklarla çevrili.
+B1|Ağaçlar ve bitkiler|die Kastanie|die Kastanien|kestane|Im Winter essen wir heiße Kastanien.|Kışın sıcak kestane yiyoruz.
+B1|Ağaçlar ve bitkiler|der Efeu|(çoğulu yok)|sarmaşık|Efeu wächst an der Hauswand.|Sarmaşık evin duvarında büyüyor.
+B1|Ağaçlar ve bitkiler|das Moos|die Moose|yosun|Der Stein ist mit Moos bedeckt.|Taş yosunla kaplı.
+B1|Ağaçlar ve bitkiler|der Farn|die Farne|eğrelti otu|Im Wald wachsen Farne.|Ormanda eğrelti otları yetişiyor.
+B1|Ağaçlar ve bitkiler|die Brennnessel|die Brennnesseln|ısırgan otu|Pass auf, das sind Brennnesseln!|Dikkat et, onlar ısırgan!
+B1|Ağaçlar ve bitkiler|der Löwenzahn|(çoğulu nadir)|karahindiba|Die Wiese ist gelb vom Löwenzahn.|Çayır karahindibadan sapsarı.
+B1|Ağaçlar ve bitkiler|das Gänseblümchen|die Gänseblümchen|papatya (çayır)|Das Kind pflückt Gänseblümchen.|Çocuk papatya topluyor.
+B1|Ağaçlar ve bitkiler|die Tulpe|die Tulpen|lale|Im April blühen die Tulpen in Istanbul.|Nisanda İstanbul'da laleler açar.
+B1|Ağaçlar ve bitkiler|die Nelke|die Nelken|karanfil|Sie schenkt ihrer Mutter rote Nelken.|Annesine kırmızı karanfil hediye ediyor.
+B1|Ağaçlar ve bitkiler|die Lilie|die Lilien|zambak|Die Lilie duftet stark.|Zambak çok kokuyor.
+B1|Ağaçlar ve bitkiler|das Veilchen|die Veilchen|menekşe|Im Frühling blühen die Veilchen.|İlkbaharda menekşeler açar.
+B1|Ağaçlar ve bitkiler|die Sonnenblume|die Sonnenblumen|ayçiçeği|Das Feld ist voller Sonnenblumen.|Tarla ayçiçeği dolu.
+B1|Ağaçlar ve bitkiler|der Mohn|(çoğulu nadir)|gelincik; haşhaş|Am Feldrand blüht roter Mohn.|Tarla kenarında kırmızı gelincik açıyor.
+B1|Ağaçlar ve bitkiler|der Lavendel|(çoğulu nadir)|lavanta|Lavendel riecht beruhigend.|Lavanta sakinleştirici kokar.
+B1|Ağaçlar ve bitkiler|der Kaktus|die Kakteen|kaktüs|Ein Kaktus braucht wenig Wasser.|Kaktüs az su ister.
+B1|Ağaçlar ve bitkiler|der Dorn|die Dornen|diken|Keine Rose ohne Dornen.|Dikensiz gül olmaz.
+B1|Ağaçlar ve bitkiler|der Stängel|die Stängel|sap (bitki)|Schneide die Stängel schräg ab.|Sapları çapraz kes.
+B1|Ağaçlar ve bitkiler|die Knospe|die Knospen|tomurcuk|Die ersten Knospen sind schon da.|İlk tomurcuklar çıktı bile.
+B1|Ağaçlar ve bitkiler|die Blüte|die Blüten|çiçek (açmış); çiçeklenme|Die Kirschbäume stehen in voller Blüte.|Kiraz ağaçları tam çiçekte.
+B1|Ağaçlar ve bitkiler|der Zweig|die Zweige|dal (ince)|Der Vogel sitzt auf einem Zweig.|Kuş bir dalın üstünde oturuyor.
+B1|Ağaçlar ve bitkiler|die Rinde|die Rinden|ağaç kabuğu; kabuk|Die Rinde ist rau.|Kabuk pürüzlü.
+B1|Ağaçlar ve bitkiler|das Laub|(çoğulu yok)|yapraklar (dökülen)|Im Herbst kehren wir das Laub.|Sonbaharda yaprakları süpürüyoruz.
+B1|Ağaçlar ve bitkiler|der Samen|die Samen|tohum|Ich säe die Samen im März.|Tohumları martta ekiyorum.
+B1|Ağaçlar ve bitkiler|die Hecke|die Hecken|çit (bitkisel)|Der Nachbar schneidet die Hecke.|Komşu çiti buduyor.
+B1|Ağaçlar ve bitkiler|der Strauch|die Sträucher|çalı|Hinter dem Haus wachsen Sträucher.|Evin arkasında çalılar var.
+B1|Ağaçlar ve bitkiler|das Unkraut|(çoğulu nadir)|yabani ot|Ich muss im Garten Unkraut jäten.|Bahçede yabani ot ayıklamam lazım.
+B1|Hayvanlar (ek)|der Falke|die Falken|şahin|Der Falke kreist über dem Feld.|Şahin tarlanın üstünde süzülüyor.
+B1|Hayvanlar (ek)|die Eule|die Eulen|baykuş|Die Eule jagt in der Nacht.|Baykuş geceleri avlanır.
+B1|Hayvanlar (ek)|der Spatz|die Spatzen|serçe|Die Spatzen picken Brotkrümel.|Serçeler ekmek kırıntısı gagalıyor.
+B1|Hayvanlar (ek)|die Möwe|die Möwen|martı|In Istanbul gibt es überall Möwen.|İstanbul'da her yerde martı var.
+B1|Hayvanlar (ek)|der Storch|die Störche|leylek|Der Storch baut sein Nest auf dem Dach.|Leylek yuvasını çatıya yapıyor.
+B1|Hayvanlar (ek)|der Schwan|die Schwäne|kuğu|Auf dem See schwimmen Schwäne.|Gölde kuğular yüzüyor.
+B1|Hayvanlar (ek)|die Krähe|die Krähen|karga|Die Krähen sind sehr klug.|Kargalar çok zekidir.
+B1|Hayvanlar (ek)|der Rabe|die Raben|kuzgun|Der Rabe ist schwarz und groß.|Kuzgun siyah ve büyük.
+B1|Hayvanlar (ek)|die Amsel|die Amseln|karatavuk|Morgens singt die Amsel.|Sabahları karatavuk öter.
+B1|Hayvanlar (ek)|der Specht|die Spechte|ağaçkakan|Man hört den Specht im Wald.|Ormanda ağaçkakan duyuluyor.
+B1|Hayvanlar (ek)|der Papagei|die Papageien|papağan|Unser Papagei kann sprechen.|Papağanımız konuşabiliyor.
+B1|Hayvanlar (ek)|der Hahn|die Hähne|horoz; musluk|Der Hahn kräht um fünf Uhr.|Horoz saat beşte ötüyor.
+B1|Hayvanlar (ek)|der Truthahn|die Truthähne|hindi|In den USA isst man Truthahn zu Thanksgiving.|ABD'de Şükran Günü'nde hindi yenir.
+B1|Hayvanlar (ek)|der Igel|die Igel|kirpi|Ein Igel wohnt in unserem Garten.|Bahçemizde bir kirpi yaşıyor.
+B1|Hayvanlar (ek)|der Maulwurf|die Maulwürfe|köstebek|Der Maulwurf gräbt Gänge unter der Erde.|Köstebek toprak altında tüneller kazar.
+B1|Hayvanlar (ek)|das Wildschwein|die Wildschweine|yaban domuzu|Nachts kommen Wildschweine bis in die Stadt.|Geceleri yaban domuzları şehre kadar geliyor.
+B1|Hayvanlar (ek)|der Dachs|die Dachse|porsuk|Der Dachs schläft am Tag.|Porsuk gündüz uyur.
+B1|Hayvanlar (ek)|der Biber|die Biber|kunduz|Der Biber baut einen Damm.|Kunduz bir baraj yapıyor.
+B1|Hayvanlar (ek)|der Otter|die Otter|su samuru|Der Otter spielt im Wasser.|Su samuru suda oynuyor.
+B1|Hayvanlar (ek)|die Fledermaus|die Fledermäuse|yarasa|Fledermäuse fliegen in der Dämmerung.|Yarasalar alacakaranlıkta uçar.
+B1|Hayvanlar (ek)|das Lamm|die Lämmer|kuzu|Im Frühling kommen die Lämmer zur Welt.|İlkbaharda kuzular doğar.
+B1|Hayvanlar (ek)|das Kalb|die Kälber|buzağı|Das Kalb trinkt Milch.|Buzağı süt içiyor.
+B1|Hayvanlar (ek)|der Stier|die Stiere|boğa|Der Stier ist gefährlich.|Boğa tehlikelidir.
+B1|Hayvanlar (ek)|der Ochse|die Ochsen|öküz|Früher zogen Ochsen den Pflug.|Eskiden sabanı öküzler çekerdi.
+B1|Hayvanlar (ek)|das Fohlen|die Fohlen|tay|Das Fohlen steht schon auf.|Tay şimdiden ayağa kalkıyor.
+B1|Hayvanlar (ek)|das Ferkel|die Ferkel|domuz yavrusu|Die Sau hat zehn Ferkel.|Dişi domuzun on yavrusu var.
+B1|Hayvanlar (ek)|das Kamel|die Kamele|deve|In Kappadokien kann man auf Kamelen reiten.|Kapadokya'da deveye binilebilir.
+B1|Hayvanlar (ek)|die Giraffe|die Giraffen|zürafa|Die Giraffe hat einen langen Hals.|Zürafanın boynu uzundur.
+B1|Hayvanlar (ek)|der Tiger|die Tiger|kaplan|Der Tiger ist die größte Katze.|Kaplan en büyük kedigildir.
+B1|Hayvanlar (ek)|das Zebra|die Zebras|zebra|Zebras haben schwarze und weiße Streifen.|Zebraların siyah beyaz çizgileri var.
+B1|Hayvanlar (ek)|das Nashorn|die Nashörner|gergedan|Das Nashorn ist vom Aussterben bedroht.|Gergedanın nesli tükenmekte.
+B1|Hayvanlar (ek)|das Nilpferd|die Nilpferde|su aygırı|Das Nilpferd verbringt den Tag im Wasser.|Su aygırı günü suda geçirir.
+B1|Hayvanlar (ek)|das Krokodil|die Krokodile|timsah|Das Krokodil liegt am Ufer.|Timsah kıyıda yatıyor.
+B1|Hayvanlar (ek)|die Eidechse|die Eidechsen|kertenkele|Eine Eidechse sonnt sich auf dem Stein.|Bir kertenkele taşın üstünde güneşleniyor.
+B1|Hayvanlar (ek)|die Kröte|die Kröten|kara kurbağası|Im Frühling wandern die Kröten.|İlkbaharda kara kurbağaları göç eder.
+B1|Hayvanlar (ek)|der Wal|die Wale|balina|Wale sind Säugetiere.|Balinalar memelidir.
+B1|Hayvanlar (ek)|der Delfin|die Delfine|yunus|Vor Bodrum sieht man manchmal Delfine.|Bodrum açıklarında bazen yunus görülür.
+B1|Hayvanlar (ek)|der Hai|die Haie|köpekbalığı|Nicht alle Haie sind gefährlich.|Her köpekbalığı tehlikeli değil.
+B1|Hayvanlar (ek)|die Robbe|die Robben|fok|Die Robben liegen auf der Sandbank.|Foklar kumsalda yatıyor.
+B1|Hayvanlar (ek)|die Qualle|die Quallen|denizanası|Heute sind viele Quallen im Meer.|Bugün denizde çok denizanası var.
+B1|Hayvanlar (ek)|die Muschel|die Muscheln|midye; deniz kabuğu|Die Kinder sammeln Muscheln am Strand.|Çocuklar plajda deniz kabuğu topluyor.
+B1|Hayvanlar (ek)|die Schnecke|die Schnecken|salyangoz|Die Schnecken fressen meinen Salat.|Salyangozlar marulumu yiyor.
+B1|Hayvanlar (ek)|der Wurm|die Würmer|solucan|Nach dem Regen kommen die Würmer heraus.|Yağmurdan sonra solucanlar çıkar.
+B1|Hayvanlar (ek)|die Raupe|die Raupen|tırtıl|Aus der Raupe wird ein Schmetterling.|Tırtıl kelebeğe dönüşür.
+B1|Hayvanlar (ek)|die Wespe|die Wespen|eşek arısı|Eine Wespe hat mich gestochen.|Beni bir eşek arısı soktu.
+B1|Hayvanlar (ek)|die Hummel|die Hummeln|bombus arısı|Die Hummel summt laut.|Bombus arısı yüksek sesle vızıldıyor.
+B1|Hayvanlar (ek)|der Käfer|die Käfer|böcek (kınkanatlı)|Auf dem Blatt sitzt ein Käfer.|Yaprağın üstünde bir böcek var.
+B1|Hayvanlar (ek)|der Marienkäfer|die Marienkäfer|uğur böceği|Ein Marienkäfer bringt Glück.|Uğur böceği şans getirir.
+B1|Hayvanlar (ek)|die Heuschrecke|die Heuschrecken|çekirge|Im Gras springen Heuschrecken.|Çimlerde çekirgeler zıplıyor.
+B1|Hayvanlar (ek)|die Libelle|die Libellen|yusufçuk|Über dem Teich fliegt eine Libelle.|Gölcüğün üstünde bir yusufçuk uçuyor.
+B1|Hayvanlar (ek)|der Floh|die Flöhe|pire|Der Hund hat Flöhe.|Köpekte pire var.
+B1|Hayvanlar (ek)|die Zecke|die Zecken|kene|Nach dem Wandern suche ich nach Zecken.|Yürüyüşten sonra kene kontrolü yapıyorum.
+B1|Hayvanlar (ek)|die Laus|die Läuse|bit|Im Kindergarten gibt es Läuse.|Anaokulunda bit var.
+B1|Hayvanlar (ek)|die Feder|die Federn|tüy; yay (metal)|Das Kissen ist mit Federn gefüllt.|Yastık kuş tüyüyle dolu.
+B1|Hayvanlar (ek)|der Flügel|die Flügel|kanat; kuyruklu piyano|Der Vogel hat einen verletzten Flügel.|Kuşun kanadı yaralı.
+B1|Hayvanlar (ek)|der Schnabel|die Schnäbel|gaga|Der Storch hat einen roten Schnabel.|Leyleğin gagası kırmızı.
+B1|Hayvanlar (ek)|die Pfote|die Pfoten|pati|Der Hund gibt mir die Pfote.|Köpek bana patisini veriyor.
+B1|Hayvanlar (ek)|die Kralle|die Krallen|pençe, tırnak|Die Katze zeigt ihre Krallen.|Kedi pençelerini gösteriyor.
+B1|Hayvanlar (ek)|der Schwanz|die Schwänze|kuyruk|Der Hund wedelt mit dem Schwanz.|Köpek kuyruğunu sallıyor.
+B1|Hayvanlar (ek)|das Fell|die Felle|post, kürk|Die Katze hat ein weiches Fell.|Kedinin tüyleri yumuşak.
+B1|Hayvanlar (ek)|die Mähne|die Mähnen|yele|Der Löwe hat eine prächtige Mähne.|Aslanın görkemli bir yelesi var.
+B1|Hayvanlar (ek)|das Horn|die Hörner|boynuz; korna (müzik)|Die Ziege hat zwei Hörner.|Keçinin iki boynuzu var.
+B1|Hayvanlar (ek)|das Geweih|die Geweihe|geyik boynuzu|Der Hirsch verliert sein Geweih.|Geyik boynuzunu döküyor.
+B1|Hayvanlar (ek)|der Stall|die Ställe|ahır|Die Kühe stehen im Stall.|İnekler ahırda.
+B1|Hayvanlar (ek)|die Herde|die Herden|sürü|Der Hirte treibt die Herde.|Çoban sürüyü güdüyor.
+B1|Hayvanlar (ek)|das Rudel|die Rudel|sürü (kurt vb.)|Wölfe leben im Rudel.|Kurtlar sürü halinde yaşar.
+B1|Hayvanlar (ek)|der Schwarm|die Schwärme|sürü (kuş, balık, arı)|Ein Schwarm Vögel fliegt nach Süden.|Bir kuş sürüsü güneye uçuyor.

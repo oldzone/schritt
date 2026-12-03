@@ -28,7 +28,6 @@ B2|Toplum ve siyaset|der Wahlkampf|die Wahlkämpfe|seçim kampanyası|Im Wahlkam
 B2|Toplum ve siyaset|das Wahlprogramm|die Wahlprogramme|seçim programı|Die Partei stellt ihr Wahlprogramm vor.|Parti seçim programını tanıtıyor.
 B2|Toplum ve siyaset|die Koalition|die Koalitionen|koalisyon|Die Parteien bilden eine Koalition.|Partiler koalisyon kuruyor.
 B2|Toplum ve siyaset|die Regierungspartei|die Regierungsparteien|iktidar partisi|Die Regierungspartei hat Stimmen verloren.|İktidar partisi oy kaybetti.
-B2|Toplum ve siyaset|der Abgeordnete|die Abgeordneten|milletvekili|Die Abgeordneten debattieren im Parlament.|Milletvekilleri mecliste tartışıyor.
 B2|Toplum ve siyaset|die Debatte|die Debatten|tartışma (resmi)|Die Debatte über die Reform war heftig.|Reform tartışması sert geçti.
 B2|Toplum ve siyaset|die Reform|die Reformen|reform|Die Regierung plant eine Rentenreform.|Hükümet bir emeklilik reformu planlıyor.
 B2|Toplum ve siyaset|der Gesetzentwurf|die Gesetzentwürfe|yasa tasarısı|Der Gesetzentwurf wird diskutiert.|Yasa tasarısı tartışılıyor.

@@ -1,0 +1,47 @@
+A2|Ev eşyaları (ek)|der Hocker|die Hocker|tabure|Setz dich auf den Hocker.|Tabureye otur.
+A2|Ev eşyaları (ek)|die Jalousie|die Jalousien|jaluzi, stor|Mach bitte die Jalousie runter.|Lütfen jaluziyi indir.
+A2|Ev eşyaları (ek)|der Rollladen|die Rollläden|panjur|Nachts lassen wir die Rollläden herunter.|Geceleri panjurları indiriyoruz.
+A2|Ev eşyaları (ek)|die Bettdecke|die Bettdecken|yorgan|Im Winter brauche ich eine dicke Bettdecke.|Kışın kalın bir yorgana ihtiyacım var.
+A2|Ev eşyaları (ek)|das Laken|die Laken|çarşaf|Ich wechsle jede Woche das Laken.|Her hafta çarşafı değiştiriyorum.
+A2|Ev eşyaları (ek)|der Kleiderbügel|die Kleiderbügel|elbise askısı|Häng das Hemd auf einen Kleiderbügel.|Gömleği bir askıya as.
+A2|Ev eşyaları (ek)|der Abfluss|die Abflüsse|gider (lavabo)|Der Abfluss ist verstopft.|Gider tıkandı.
+A2|Ev eşyaları (ek)|die Fliese|die Fliesen|fayans|Im Bad sind die Fliesen weiß.|Banyodaki fayanslar beyaz.
+A2|Ev eşyaları (ek)|der Lichtschalter|die Lichtschalter|ışık düğmesi|Der Lichtschalter ist neben der Tür.|Işık düğmesi kapının yanında.
+A2|Ev eşyaları (ek)|der Heizkörper|die Heizkörper|kalorifer peteği|Der Heizkörper wird nicht warm.|Petek ısınmıyor.
+A2|Ev eşyaları (ek)|das Thermostat|die Thermostate|termostat|Stell das Thermostat auf 21 Grad.|Termostatı 21 dereceye ayarla.
+A2|Ev eşyaları (ek)|der Wäscheständer|die Wäscheständer|çamaşır kurutmalığı|Die Wäsche hängt auf dem Wäscheständer.|Çamaşırlar kurutmalıkta asılı.
+A2|Ev eşyaları (ek)|die Kehrschaufel|die Kehrschaufeln|faraş|Hol mal Besen und Kehrschaufel.|Süpürgeyle faraşı getir.
+A2|Ev eşyaları (ek)|der Wischmopp|die Wischmopps|paspas (sap)|Ich putze den Boden mit dem Wischmopp.|Yeri paspasla siliyorum.
+A2|Ev eşyaları (ek)|der Lappen|die Lappen|bez|Wisch den Tisch mit einem feuchten Lappen ab.|Masayı nemli bir bezle sil.
+A2|Ev eşyaları (ek)|das Spülmittel|die Spülmittel|bulaşık deterjanı|Das Spülmittel ist alle.|Bulaşık deterjanı bitti.
+A2|Ev eşyaları (ek)|der Müllbeutel|die Müllbeutel|çöp torbası|Wir brauchen neue Müllbeutel.|Yeni çöp torbalarına ihtiyacımız var.
+A2|Ev eşyaları (ek)|der Kochtopf|die Kochtöpfe|tencere|Das Wasser kocht im Kochtopf.|Su tencerede kaynıyor.
+A2|Ev eşyaları (ek)|die Kelle|die Kellen|kepçe; mala|Gib mir bitte die Kelle für die Suppe.|Çorba için kepçeyi verir misin?
+A2|Ev eşyaları (ek)|der Schneebesen|die Schneebesen|çırpma teli|Schlag die Eier mit dem Schneebesen.|Yumurtaları çırpma teliyle çırp.
+A2|Ev eşyaları (ek)|das Nudelholz|die Nudelhölzer|oklava|Mit dem Nudelholz rolle ich den Teig aus.|Hamuru oklavayla açıyorum.
+A2|Ev eşyaları (ek)|der Flaschenöffner|die Flaschenöffner|şişe açacağı|Hast du einen Flaschenöffner?|Şişe açacağın var mı?
+A2|Ev eşyaları (ek)|die Thermoskanne|die Thermoskannen|termos|Ich nehme Tee in der Thermoskanne mit.|Termosta çay götürüyorum.
+A2|Ev eşyaları (ek)|das Gefrierfach|die Gefrierfächer|dondurucu bölmesi|Das Eis ist im Gefrierfach.|Dondurma dondurucuda.
+A2|Ev eşyaları (ek)|die Alufolie|die Alufolien|alüminyum folyo|Wickle den Fisch in Alufolie.|Balığı alüminyum folyoya sar.
+A2|Ev eşyaları (ek)|die Frischhaltefolie|die Frischhaltefolien|streç film|Deck die Schüssel mit Frischhaltefolie ab.|Kâsenin üstünü streç filmle ört.
+A2|Ev eşyaları (ek)|das Backpapier|(çoğulu nadir)|pişirme kâğıdı|Leg Backpapier auf das Blech.|Tepsiye pişirme kâğıdı ser.
+A2|Ev eşyaları (ek)|die Tischdecke|die Tischdecken|masa örtüsü|Die Tischdecke ist schmutzig.|Masa örtüsü kirli.
+A2|Ev eşyaları (ek)|der Untersetzer|die Untersetzer|bardak altlığı; nihale|Stell das Glas auf einen Untersetzer.|Bardağı altlığın üstüne koy.
+A2|Ev eşyaları (ek)|der Zahnstocher|die Zahnstocher|kürdan|Auf dem Tisch stehen Zahnstocher.|Masada kürdan var.
+A2|Ev eşyaları (ek)|der Strohhalm|die Strohhalme|pipet|Das Kind trinkt mit einem Strohhalm.|Çocuk pipetle içiyor.
+A2|Alet ve kırtasiye|die Zange|die Zangen|pense|Mit der Zange ziehe ich den Nagel heraus.|Çiviyi penseyle çekiyorum.
+A2|Alet ve kırtasiye|die Säge|die Sägen|testere|Die Säge ist stumpf.|Testere kör.
+A2|Alet ve kırtasiye|der Bohrer|die Bohrer|matkap; matkap ucu|Leihst du mir deinen Bohrer?|Matkabını ödünç verir misin?
+A2|Alet ve kırtasiye|der Dübel|die Dübel|dübel|Für das Regal brauche ich Dübel.|Raf için dübele ihtiyacım var.
+A2|Alet ve kırtasiye|der Werkzeugkasten|die Werkzeugkästen|alet çantası|Der Hammer liegt im Werkzeugkasten.|Çekiç alet çantasında.
+A2|Alet ve kırtasiye|der Tesafilm|(çoğulu nadir)|seloteyp|Kleb das mit Tesafilm fest.|Onu seloteyple yapıştır.
+A2|Alet ve kırtasiye|die Heftklammer|die Heftklammern|zımba teli|Der Hefter hat keine Heftklammern mehr.|Zımbada tel kalmadı.
+A2|Alet ve kırtasiye|der Locher|die Locher|delgeç|Mit dem Locher mache ich Löcher ins Papier.|Delgeçle kâğıdı deliyorum.
+A2|Alet ve kırtasiye|der Radiergummi|die Radiergummis|silgi|Kann ich deinen Radiergummi haben?|Silgini alabilir miyim?
+A2|Alet ve kırtasiye|der Spitzer|die Spitzer|kalemtıraş|Der Bleistift ist stumpf, wo ist der Spitzer?|Kurşun kalem köreldi, kalemtıraş nerede?
+A2|Alet ve kırtasiye|das Lineal|die Lineale|cetvel|Zieh die Linie mit dem Lineal.|Çizgiyi cetvelle çiz.
+A2|Alet ve kırtasiye|der Textmarker|die Textmarker|fosforlu kalem|Ich markiere wichtige Sätze mit dem Textmarker.|Önemli cümleleri fosforlu kalemle işaretliyorum.
+A2|Alet ve kırtasiye|der Briefumschlag|die Briefumschläge|zarf|Schreib die Adresse auf den Briefumschlag.|Adresi zarfın üstüne yaz.
+A2|Alet ve kırtasiye|der Notizblock|die Notizblöcke|not defteri (bloknot)|Neben dem Telefon liegt ein Notizblock.|Telefonun yanında bir bloknot var.
+A2|Alet ve kırtasiye|der Zollstock|die Zollstöcke|katlanır metre|Miss die Wand mit dem Zollstock.|Duvarı metreyle ölç.
+A2|Alet ve kırtasiye|das Verlängerungskabel|die Verlängerungskabel|uzatma kablosu|Das Kabel ist zu kurz, wir brauchen ein Verlängerungskabel.|Kablo kısa, uzatma kablosu lazım.

@@ -1,0 +1,86 @@
+C1|İnsan ve davranış (C1)|das Ansehen|(çoğulu yok)|itibar, saygınlık|Der Skandal schadete seinem Ansehen.|Skandal itibarına zarar verdi.
+C1|İnsan ve davranış (C1)|der Abgrund|die Abgründe|uçurum|Sie stand am Rand des Abgrunds.|Uçurumun kenarındaydı.
+C1|İnsan ve davranış (C1)|der Argwohn|(çoğulu yok)|kuşku, güvensizlik|Sein Verhalten weckte Argwohn.|Davranışı kuşku uyandırdı.
+C1|İnsan ve davranış (C1)|der Aufruhr|die Aufruhre|kargaşa, ayaklanma|Die Nachricht versetzte die Stadt in Aufruhr.|Haber şehri ayağa kaldırdı.
+C1|İnsan ve davranış (C1)|die Bestechlichkeit|(çoğulu yok)|rüşvete açıklık|Man warf dem Beamten Bestechlichkeit vor.|Memur rüşvet almakla suçlandı.
+C1|İnsan ve davranış (C1)|die Blamage|die Blamagen|rezalet, mahcubiyet|Das Spiel war eine echte Blamage.|Maç tam bir rezaletti.
+C1|İnsan ve davranış (C1)|die Bürde|die Bürden|yük (manevi)|Die Pflege der Mutter ist eine schwere Bürde.|Annesine bakmak ağır bir yük.
+C1|İnsan ve davranış (C1)|das Debakel|die Debakel|fiyasko, bozgun|Die Wahl endete in einem Debakel.|Seçim bir bozgunla bitti.
+C1|İnsan ve davranış (C1)|der Dünkel|(çoğulu yok)|kibir, büyüklenme|Sein akademischer Dünkel nervt alle.|Akademik kibri herkesi bunaltıyor.
+C1|İnsan ve davranış (C1)|der Eigenbrötler|die Eigenbrötler|kendi halinde tuhaf kişi|Er ist ein Eigenbrötler und lebt allein.|Kendi halinde biri, yalnız yaşıyor.
+C1|İnsan ve davranış (C1)|die Entrüstung|(çoğulu nadir)|öfke, infial|Die Entscheidung löste Entrüstung aus.|Karar infiale yol açtı.
+C1|İnsan ve davranış (C1)|die Erbitterung|(çoğulu yok)|hınç, şiddetli öfke|Sie kämpften mit großer Erbitterung.|Büyük bir hınçla savaştılar.
+C1|İnsan ve davranış (C1)|der Fauxpas|die Fauxpas|görgüsüzlük, gaf|Zu spät zu kommen war ein Fauxpas.|Geç kalmak bir gaftı.
+C1|İnsan ve davranış (C1)|der Fehltritt|die Fehltritte|hatalı adım, sürçme|Ein einziger Fehltritt kostete ihn die Karriere.|Tek bir hata ona kariyerini kaybettirdi.
+C1|İnsan ve davranış (C1)|das Gebaren|(çoğulu yok)|tavır, davranış biçimi|Sein Gebaren war unprofessionell.|Tavrı profesyonelce değildi.
+C1|İnsan ve davranış (C1)|das Gemüt|die Gemüter|mizaç, ruh hali|Sie hat ein sonniges Gemüt.|Güler yüzlü bir mizacı var.
+C1|İnsan ve davranış (C1)|die Habgier|(çoğulu yok)|açgözlülük|Die Habgier ruinierte die Firma.|Açgözlülük şirketi batırdı.
+C1|İnsan ve davranış (C1)|die Heuchelei|die Heucheleien|ikiyüzlülük|Das ist doch pure Heuchelei!|Bu düpedüz ikiyüzlülük!
+C1|İnsan ve davranış (C1)|der Hochmut|(çoğulu yok)|kibir|Hochmut kommt vor dem Fall.|Kibir düşüşten önce gelir.
+C1|İnsan ve davranış (C1)|das Kalkül|die Kalküle|hesap, plan|Hinter seiner Freundlichkeit steckt Kalkül.|Nezaketinin ardında hesap var.
+C1|İnsan ve davranış (C1)|die Lästerei|die Lästereien|dedikodu, laf sokma|Ich habe genug von der Lästerei im Büro.|Ofisteki dedikodudan bıktım.
+C1|İnsan ve davranış (C1)|der Leichtsinn|(çoğulu yok)|düşüncesizlik, pervasızlık|Der Unfall war reiner Leichtsinn.|Kaza tamamen pervasızlıktı.
+C1|İnsan ve davranış (C1)|der Missmut|(çoğulu yok)|keyifsizlik, hoşnutsuzluk|Er reagierte mit Missmut auf die Kritik.|Eleştiriye hoşnutsuzlukla tepki verdi.
+C1|İnsan ve davranış (C1)|die Muße|(çoğulu yok)|boş vakit, huzurlu dinlenme|Im Urlaub finde ich endlich Muße zum Lesen.|Tatilde nihayet okumaya vakit buluyorum.
+C1|İnsan ve davranış (C1)|die Nachsicht|(çoğulu yok)|hoşgörü, müsamaha|Ich bitte um Nachsicht für die Verspätung.|Gecikme için hoşgörünüzü rica ederim.
+C1|İnsan ve davranış (C1)|das Pflichtgefühl|(çoğulu yok)|görev bilinci|Aus Pflichtgefühl blieb er bis zum Schluss.|Görev bilinciyle sonuna kadar kaldı.
+C1|İnsan ve davranış (C1)|der Querulant|die Querulanten|sürekli şikâyet eden kişi|Der Nachbar ist ein echter Querulant.|Komşu tam bir şikâyetçi.
+C1|İnsan ve davranış (C1)|die Rachsucht|(çoğulu yok)|intikam hırsı|Rachsucht ist ein schlechter Ratgeber.|İntikam hırsı kötü bir danışmandır.
+C1|İnsan ve davranış (C1)|die Redlichkeit|(çoğulu yok)|dürüstlük|Niemand zweifelt an seiner Redlichkeit.|Kimse dürüstlüğünden şüphe etmiyor.
+C1|İnsan ve davranış (C1)|der Scharfsinn|(çoğulu yok)|keskin zekâ|Mit Scharfsinn löste sie den Fall.|Keskin zekâsıyla vakayı çözdü.
+C1|İnsan ve davranış (C1)|die Schikane|die Schikanen|eziyet, kasıtlı zorluk|Die neuen Regeln sind reine Schikane.|Yeni kurallar düpedüz eziyet.
+C1|İnsan ve davranış (C1)|die Selbstgefälligkeit|(çoğulu yok)|kendini beğenmişlik|Seine Selbstgefälligkeit ist unerträglich.|Kendini beğenmişliği dayanılmaz.
+C1|İnsan ve davranış (C1)|die Sorgfalt|(çoğulu yok)|özen|Sie arbeitet mit großer Sorgfalt.|Büyük bir özenle çalışıyor.
+C1|İnsan ve davranış (C1)|der Starrsinn|(çoğulu yok)|inatçılık|Sein Starrsinn verhindert jeden Kompromiss.|İnatçılığı her uzlaşmayı engelliyor.
+C1|İnsan ve davranış (C1)|die Strebsamkeit|(çoğulu yok)|çalışkanlık, gayret|Ihre Strebsamkeit wurde belohnt.|Gayreti ödüllendirildi.
+C1|İnsan ve davranış (C1)|das Taktgefühl|(çoğulu yok)|incelik, nezaket duygusu|Mit viel Taktgefühl überbrachte er die Nachricht.|Haberi büyük bir incelikle iletti.
+C1|İnsan ve davranış (C1)|die Tücke|die Tücken|sinsilik; püf, aksilik|Die Software hat ihre Tücken.|Yazılımın kendine göre aksilikleri var.
+C1|İnsan ve davranış (C1)|der Übermut|(çoğulu yok)|aşırı coşku, şımarıklık|Aus Übermut sprang er ins kalte Wasser.|Coşkuyla soğuk suya atladı.
+C1|İnsan ve davranış (C1)|der Unmut|(çoğulu yok)|hoşnutsuzluk|In der Belegschaft wächst der Unmut.|Çalışanlar arasında hoşnutsuzluk artıyor.
+C1|İnsan ve davranış (C1)|der Verdruss|(çoğulu nadir)|can sıkıntısı, bıkkınlık|Zu meinem Verdruss regnete es wieder.|Canımı sıkacak şekilde yine yağmur yağdı.
+C1|İnsan ve davranış (C1)|der Wagemut|(çoğulu yok)|cüret, gözü peklik|Die Gründung erforderte Wagemut.|Şirket kurmak cüret gerektiriyordu.
+C1|İnsan ve davranış (C1)|die Wehleidigkeit|(çoğulu yok)|mızmızlık, nazlanma|Seine Wehleidigkeit geht mir auf die Nerven.|Mızmızlığı sinirime dokunuyor.
+C1|İnsan ve davranış (C1)|die Willkür|(çoğulu yok)|keyfîlik|Die Bürger litten unter der Willkür der Behörden.|Vatandaşlar makamların keyfîliğinden çekti.
+C1|İnsan ve davranış (C1)|die Zwietracht|(çoğulu yok)|ayrılık, nifak|Der Streit ums Erbe säte Zwietracht.|Miras kavgası nifak tohumları ekti.
+C1|İnsan ve davranış (C1)|anecken|eckt an, eckte an, ist angeeckt|ters düşmek, sürtüşmek|Mit seiner Direktheit eckt er oft an.|Dobralığıyla sık sık insanlara ters düşüyor.
+C1|İnsan ve davranış (C1)|anhimmeln|himmelt an, himmelte an, hat angehimmelt|tapınırcasına hayran olmak|Die Fans himmeln den Sänger an.|Hayranlar şarkıcıya tapıyor.
+C1|İnsan ve davranış (C1)|aufbauschen|bauscht auf, bauschte auf, hat aufgebauscht|abartmak, şişirmek|Die Medien haben die Sache aufgebauscht.|Medya meseleyi şişirdi.
+C1|İnsan ve davranış (C1)|betören|betört, betörte, hat betört|büyülemek, baştan çıkarmak|Ihr Lächeln betörte ihn.|Gülümsemesi onu büyüledi.
+C1|İnsan ve davranış (C1)|brüten über|brütet, brütete, hat gebrütet|kafa yormak; kuluçkaya yatmak|Er brütet seit Stunden über der Aufgabe.|Saatlerdir soruya kafa yoruyor.
+C1|İnsan ve davranış (C1)|dahinvegetieren|vegetiert dahin, vegetierte dahin, hat dahinvegetiert|sürünerek yaşamak|Ohne Arbeit vegetierte er nur noch dahin.|İşsiz kalınca sadece sürünür oldu.
+C1|İnsan ve davranış (C1)|erdulden|erduldet, erduldete, hat erduldet|katlanmak, çekmek|Sie musste viele Demütigungen erdulden.|Birçok aşağılanmaya katlanmak zorunda kaldı.
+C1|İnsan ve davranış (C1)|sich etwas erschleichen|erschleicht, erschlich, hat erschlichen|hileyle elde etmek|Er hat sich das Vertrauen erschlichen.|Güveni hileyle kazandı.
+C1|İnsan ve davranış (C1)|flunkern|flunkert, flunkerte, hat geflunkert|ufak yalan söylemek|Ich habe ein bisschen geflunkert.|Biraz uydurdum.
+C1|İnsan ve davranış (C1)|frohlocken|frohlockt, frohlockte, hat frohlockt|sevinçle coşmak (zafer)|Die Opposition frohlockte über den Fehler.|Muhalefet hataya bayram etti.
+C1|İnsan ve davranış (C1)|grübeln|grübelt, grübelte, hat gegrübelt|derin derin düşünmek, kara kara düşünmek|Grübel nicht so viel!|Bu kadar kafana takma!
+C1|İnsan ve davranış (C1)|hadern mit|hadert, haderte, hat gehadert|isyan etmek, barışamamak (kaderle)|Er hadert mit seinem Schicksal.|Kaderine isyan ediyor.
+C1|İnsan ve davranış (C1)|heucheln|heuchelt, heuchelte, hat geheuchelt|rol yapmak, yalandan göstermek|Sie heuchelte Interesse.|Yalandan ilgileniyormuş gibi yaptı.
+C1|İnsan ve davranış (C1)|kokettieren mit|kokettiert, kokettierte, hat kokettiert|naz yapmak; flört etmek (bir fikirle)|Er kokettiert mit dem Gedanken, auszuwandern.|Göç etme fikriyle flört ediyor.
+C1|İnsan ve davranış (C1)|lästern über|lästert, lästerte, hat gelästert|arkasından konuşmak|Sie lästern ständig über den Chef.|Sürekli şefin arkasından konuşuyorlar.
+C1|İnsan ve davranış (C1)|liebäugeln mit|liebäugelt, liebäugelte, hat geliebäugelt|göz koymak, aklından geçirmek|Ich liebäugele mit einem neuen Auto.|Yeni bir arabaya göz koydum.
+C1|İnsan ve davranış (C1)|nörgeln|nörgelt, nörgelte, hat genörgelt|söylenmek, dırdır etmek|Hör auf zu nörgeln!|Dırdır etmeyi bırak!
+C1|İnsan ve davranış (C1)|prahlen mit|prahlt, prahlte, hat geprahlt|böbürlenmek|Er prahlt mit seinem Geld.|Parasıyla böbürleniyor.
+C1|İnsan ve davranış (C1)|quengeln|quengelt, quengelte, hat gequengelt|mızmızlanmak (çocuk)|Das Kind quengelt, weil es müde ist.|Çocuk yorgun olduğu için mızmızlanıyor.
+C1|İnsan ve davranış (C1)|schmeicheln|schmeichelt, schmeichelte, hat geschmeichelt|iltifat etmek, yaranmak|Du willst mir nur schmeicheln.|Bana sadece yaranmaya çalışıyorsun.
+C1|İnsan ve davranış (C1)|schmollen|schmollt, schmollte, hat geschmollt|surat asmak, küsmek|Sie schmollt seit gestern.|Dünden beri küs.
+C1|İnsan ve davranış (C1)|schwelgen in|schwelgt, schwelgte, hat geschwelgt|dalmak, kendini kaptırmak|Wir schwelgten in Erinnerungen.|Anılara daldık.
+C1|İnsan ve davranış (C1)|sticheln|stichelt, stichelte, hat gestichelt|iğnelemek, laf sokmak|Er stichelt immer gegen seinen Bruder.|Hep kardeşine laf sokuyor.
+C1|İnsan ve davranış (C1)|trödeln|trödelt, trödelte, hat getrödelt|oyalanmak, ağır davranmak|Trödel nicht, wir kommen zu spät!|Oyalanma, geç kalıyoruz!
+C1|İnsan ve davranış (C1)|verhätscheln|verhätschelt, verhätschelte, hat verhätschelt|şımartmak|Die Großeltern verhätscheln die Enkel.|Büyükanne ve büyükbaba torunları şımartıyor.
+C1|İnsan ve davranış (C1)|vertrödeln|vertrödelt, vertrödelte, hat vertrödelt|boşa harcamak (zaman)|Ich habe den ganzen Tag vertrödelt.|Bütün günü boşa geçirdim.
+C1|İnsan ve davranış (C1)|wettern gegen|wettert, wetterte, hat gewettert|veryansın etmek|Er wettert gegen die Regierung.|Hükümete veryansın ediyor.
+C1|İnsan ve davranış (C1)|zaudern|zaudert, zauderte, hat gezaudert|tereddüt etmek, duraksamak|Ohne zu zaudern griff sie ein.|Tereddüt etmeden müdahale etti.
+C1|İnsan ve davranış (C1)|zetern|zetert, zeterte, hat gezetert|bağırıp çağırmak|Die Nachbarin zetert über den Lärm.|Komşu kadın gürültü yüzünden bağırıp çağırıyor.
+C1|İnsan ve davranış (C1)|anmutig|(sıfat)|zarif|Die Tänzerin bewegt sich anmutig.|Dansçı zarifçe hareket ediyor.
+C1|İnsan ve davranış (C1)|arglos|(sıfat)|saf, kötü niyetsiz|Arglos öffnete sie dem Fremden die Tür.|Hiç kuşkulanmadan yabancıya kapıyı açtı.
+C1|İnsan ve davranış (C1)|kleinlaut|(sıfat)|mahcup, sesi kısılmış|Nach dem Fehler war er ganz kleinlaut.|Hatadan sonra iyice mahcup oldu.
+C1|İnsan ve davranış (C1)|larmoyant|(sıfat)|ağlamaklı, acındırıcı|Der Film ist mir zu larmoyant.|Film bana fazla acındırıcı.
+C1|İnsan ve davranış (C1)|missmutig|(sıfat)|keyifsiz, somurtkan|Missmutig saß er in der Ecke.|Somurtkan bir halde köşede oturuyordu.
+C1|İnsan ve davranış (C1)|raffiniert|(sıfat)|kurnaz; incelikli|Das ist ein raffinierter Plan.|Bu kurnaz bir plan.
+C1|İnsan ve davranış (C1)|scheinheilig|(sıfat)|ikiyüzlü, yalancı masum|Tu nicht so scheinheilig!|Masum rolü yapma!
+C1|İnsan ve davranış (C1)|süffisant|(sıfat)|alaycı, kendini beğenmiş|Er lächelte süffisant.|Alaycı bir şekilde gülümsedi.
+C1|İnsan ve davranış (C1)|tollpatschig|(sıfat)|sakar|Ich bin heute so tollpatschig.|Bugün çok sakarım.
+C1|İnsan ve davranış (C1)|unverfroren|(sıfat)|yüzsüz, arsız|Das ist eine unverfrorene Lüge.|Bu yüzsüzce bir yalan.
+C1|İnsan ve davranış (C1)|verschmitzt|(sıfat)|muzip|Sie lächelte verschmitzt.|Muzipçe gülümsedi.
+C1|İnsan ve davranış (C1)|wortkarg|(sıfat)|az konuşan, ketum|Mein Großvater war wortkarg.|Dedem az konuşan biriydi.
+C1|İnsan ve davranış (C1)|zimperlich|(sıfat)|aşırı hassas, nazlı|Sei nicht so zimperlich!|Bu kadar nazlanma!

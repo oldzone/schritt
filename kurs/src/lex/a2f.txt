@@ -1,0 +1,101 @@
+A2|Günlük fiiller|ändern|ändert, änderte, hat geändert|değiştirmek|Ich habe meine Meinung geändert.|Fikrimi değiştirdim.
+A2|Günlük fiiller|sich ändern|ändert sich, änderte sich, hat sich geändert|değişmek|Das Wetter ändert sich schnell.|Hava çabuk değişiyor.
+A2|Günlük fiiller|wechseln|wechselt, wechselte, hat gewechselt|değiştirmek (bozdurmak)|Kannst du mir 50 Euro wechseln?|50 avroyu bozabilir misin?
+A2|Günlük fiiller|entscheiden|entscheidet, entschied, hat entschieden|karar vermek|Du musst dich entscheiden.|Karar vermen lazım.
+A2|Günlük fiiller|die Entscheidung|die Entscheidungen|karar|Das war eine schwere Entscheidung.|Zor bir karardı.
+A2|Günlük fiiller|planen|plant, plante, hat geplant|planlamak|Wir planen eine Reise nach Italien.|İtalya'ya bir seyahat planlıyoruz.
+A2|Günlük fiiller|der Plan|die Pläne|plan|Hast du schon Pläne für das Wochenende?|Hafta sonu için planın var mı?
+A2|Günlük fiiller|versuchen|versucht, versuchte, hat versucht|denemek, çalışmak|Ich versuche, pünktlich zu sein.|Dakik olmaya çalışıyorum.
+A2|Günlük fiiller|schaffen|schafft, schaffte, hat geschafft|başarmak, yetiştirmek|Wir haben es geschafft!|Başardık!
+A2|Günlük fiiller|passieren|passiert, passierte, ist passiert|olmak, meydana gelmek|Was ist passiert?|Ne oldu?
+A2|Günlük fiiller|geschehen|geschieht, geschah, ist geschehen|olmak (yazı dili)|Das Unglück geschah in der Nacht.|Kaza gece meydana geldi.
+A2|Günlük fiiller|fallen|fällt, fiel, ist gefallen|düşmek|Das Glas ist auf den Boden gefallen.|Bardak yere düştü.
+A2|Günlük fiiller|hinfallen|fällt hin, fiel hin, ist hingefallen|yere düşmek|Das Kind ist hingefallen.|Çocuk düştü.
+A2|Günlük fiiller|stehlen|stiehlt, stahl, hat gestohlen|çalmak (hırsızlık)|Man hat mir das Fahrrad gestohlen.|Bisikletimi çaldılar.
+A2|Günlük fiiller|leihen|leiht, lieh, hat geliehen|ödünç vermek/almak|Kannst du mir dein Auto leihen?|Arabanı bana ödünç verebilir misin?
+A2|Günlük fiiller|ziehen|zieht, zog, hat gezogen|çekmek|Bitte ziehen!|Lütfen çekiniz!
+A2|Günlük fiiller|drücken|drückt, drückte, hat gedrückt|itmek, bastırmak|Drücken Sie auf den Knopf.|Düğmeye basın.
+A2|Günlük fiiller|der Knopf|die Knöpfe|düğme|Am Hemd fehlt ein Knopf.|Gömlekte bir düğme eksik.
+A2|Günlük fiiller|füllen|füllt, füllte, hat gefüllt|doldurmak|Füll bitte die Flasche mit Wasser.|Şişeyi suyla doldur lütfen.
+A2|Günlük fiiller|leeren|leert, leerte, hat geleert|boşaltmak|Der Briefkasten wird um 17 Uhr geleert.|Posta kutusu saat 17'de boşaltılıyor.
+A2|Günlük fiiller|merken|merkt, merkte, hat gemerkt|fark etmek|Ich habe nichts gemerkt.|Hiçbir şey fark etmedim.
+A2|Günlük fiiller|sich merken|merkt sich, merkte sich, hat sich gemerkt|aklında tutmak|Ich kann mir keine Namen merken.|İsimleri aklımda tutamıyorum.
+A2|Günlük fiiller|sich erinnern|erinnert sich, erinnerte sich, hat sich erinnert|hatırlamak|Erinnerst du dich an mich?|Beni hatırlıyor musun?
+A2|Günlük fiiller|erinnern|erinnert, erinnerte, hat erinnert|hatırlatmak|Erinnere mich bitte an den Termin.|Lütfen bana randevuyu hatırlat.
+A2|Günlük fiiller|sich beeilen|beeilt sich, beeilte sich, hat sich beeilt|acele etmek|Beeil dich, der Zug fährt gleich!|Acele et, tren birazdan kalkıyor!
+A2|Günlük fiiller|sich kümmern|kümmert sich, kümmerte sich, hat sich gekümmert|ilgilenmek, bakmak|Ich kümmere mich um die Kinder.|Çocuklarla ben ilgileniyorum.
+A2|Günlük fiiller|sich interessieren|interessiert sich, interessierte sich, hat sich interessiert|ilgilenmek|Ich interessiere mich für Kunst.|Sanatla ilgileniyorum.
+A2|Günlük fiiller|sich vorstellen|stellt sich vor, stellte sich vor, hat sich vorgestellt|kendini tanıtmak; hayal etmek|Darf ich mich vorstellen?|Kendimi tanıtabilir miyim?
+A2|Günlük fiiller|sich setzen|setzt sich, setzte sich, hat sich gesetzt|oturmak (hareket)|Setz dich bitte!|Otur lütfen!
+A2|Günlük fiiller|sich hinlegen|legt sich hin, legte sich hin, hat sich hingelegt|uzanmak|Ich lege mich kurz hin.|Biraz uzanıyorum.
+A2|Günlük fiiller|sich waschen|wäscht sich, wusch sich, hat sich gewaschen|yıkanmak|Das Kind wäscht sich allein.|Çocuk kendi kendine yıkanıyor.
+A2|Günlük fiiller|sich anziehen|zieht sich an, zog sich an, hat sich angezogen|giyinmek|Zieh dich warm an!|Sıkı giyin!
+A2|Günlük fiiller|sich treffen|trifft sich, traf sich, hat sich getroffen|buluşmak|Wir treffen uns um acht.|Sekizde buluşuyoruz.
+A2|Günlük fiiller|sich langweilen|langweilt sich, langweilte sich, hat sich gelangweilt|sıkılmak|Ich langweile mich zu Hause.|Evde sıkılıyorum.
+A2|Günlük fiiller|sich entschuldigen|entschuldigt sich, entschuldigte sich, hat sich entschuldigt|özür dilemek|Ich möchte mich entschuldigen.|Özür dilemek istiyorum.
+A2|Günlük fiiller|sich bedanken|bedankt sich, bedankte sich, hat sich bedankt|teşekkür etmek|Ich bedanke mich für die Einladung.|Davet için teşekkür ederim.
+A2|Günlük fiiller|sich gewöhnen|gewöhnt sich, gewöhnte sich, hat sich gewöhnt|alışmak|Ich habe mich an das Wetter gewöhnt.|Havaya alıştım.
+A2|Günlük fiiller|sich konzentrieren|konzentriert sich, konzentrierte sich, hat sich konzentriert|konsantre olmak|Ich kann mich nicht konzentrieren.|Konsantre olamıyorum.
+A2|Günlük fiiller|aufpassen|passt auf, passte auf, hat aufgepasst|dikkat etmek; göz kulak olmak|Pass auf, das Auto!|Dikkat et, araba!
+A2|Günlük fiiller|achten|achtet, achtete, hat geachtet|dikkat etmek; saygı göstermek|Achte auf deine Gesundheit!|Sağlığına dikkat et!
+A2|Günlük fiiller|beachten|beachtet, beachtete, hat beachtet|dikkate almak|Bitte beachten Sie die Regeln.|Lütfen kurallara uyun.
+A2|Günlük fiiller|bemerken|bemerkt, bemerkte, hat bemerkt|fark etmek|Hast du bemerkt, dass sie traurig ist?|Üzgün olduğunu fark ettin mi?
+A2|Günlük fiiller|beschreiben|beschreibt, beschrieb, hat beschrieben|tarif etmek, betimlemek|Beschreiben Sie das Bild.|Resmi betimleyin.
+A2|Günlük fiiller|vergleichen|vergleicht, verglich, hat verglichen|karşılaştırmak|Vergleichen Sie die Preise.|Fiyatları karşılaştırın.
+A2|Günlük fiiller|wählen|wählt, wählte, hat gewählt|seçmek; tuşlamak|Wählen Sie die richtige Antwort.|Doğru cevabı seçin.
+A2|Günlük fiiller|aussuchen|sucht aus, suchte aus, hat ausgesucht|seçmek|Such dir etwas aus!|Kendine bir şey seç!
+A2|Günlük fiiller|empfehlen|empfiehlt, empfahl, hat empfohlen|tavsiye etmek|Was können Sie empfehlen?|Ne tavsiye edersiniz?
+A2|Günlük fiiller|die Empfehlung|die Empfehlungen|tavsiye|Danke für die Empfehlung!|Tavsiye için teşekkürler!
+A2|Günlük fiiller|raten|rät, riet, hat geraten|tavsiye etmek; tahmin etmek|Ich rate dir, mehr zu schlafen.|Daha çok uyumanı tavsiye ederim.
+A2|Günlük fiiller|der Rat|(çoğulu nadir)|tavsiye, öğüt|Ich brauche deinen Rat.|Tavsiyene ihtiyacım var.
+A2|Günlük fiiller|erlauben|erlaubt, erlaubte, hat erlaubt|izin vermek|Rauchen ist hier nicht erlaubt.|Burada sigara içmek yasak.
+A2|Günlük fiiller|verbieten|verbietet, verbot, hat verboten|yasaklamak|Parken ist hier verboten.|Burada park yasak.
+A2|Günlük fiiller|verboten|(sıfat)|yasak|Fotografieren verboten!|Fotoğraf çekmek yasak!
+A2|Günlük fiiller|fehlen|fehlt, fehlte, hat gefehlt|eksik olmak|Mir fehlt noch ein Euro.|Bir avrom eksik.
+A2|Günlük fiiller|reichen|reicht, reichte, hat gereicht|yetmek; uzatmak|Das Geld reicht nicht.|Para yetmiyor.
+A2|Günlük fiiller|klappen|klappt, klappte, hat geklappt|yolunda gitmek|Hat alles geklappt?|Her şey yolunda gitti mi?
+A2|Günlük fiiller|gelten|gilt, galt, hat gegolten|geçerli olmak|Das Angebot gilt bis Freitag.|Teklif cumaya kadar geçerli.
+A2|Günlük fiiller|enthalten|enthält, enthielt, hat enthalten|içermek|Der Preis enthält das Frühstück.|Fiyata kahvaltı dahil.
+A2|Günlük fiiller|bestehen aus|besteht aus, bestand aus, hat aus … bestanden|-den oluşmak|Das Team besteht aus fünf Personen.|Ekip beş kişiden oluşuyor.
+A2|Günlük fiiller|gehen um|geht um, ging um, ist um … gegangen|söz konusu olmak|Worum geht es?|Konu ne?
+A2|Günlük fiiller|aussehen|sieht aus, sah aus, hat ausgesehen|görünmek|Du siehst müde aus.|Yorgun görünüyorsun.
+A2|Günlük fiiller|riechen|riecht, roch, hat gerochen|kokmak; koklamak|Hier riecht es nach Kaffee.|Burada kahve kokuyor.
+A2|Günlük fiiller|fühlen|fühlt, fühlte, hat gefühlt|hissetmek, dokunarak hissetmek|Fühl mal, wie weich das ist!|Ne kadar yumuşak olduğunu bir dokun!
+A2|Günlük fiiller|berühren|berührt, berührte, hat berührt|dokunmak|Bitte nicht berühren!|Lütfen dokunmayın!
+A2|Günlük fiiller|bauen|baut, baute, hat gebaut|inşa etmek|Sie bauen ein neues Haus.|Yeni bir ev inşa ediyorlar.
+A2|Günlük fiiller|zeichnen|zeichnet, zeichnete, hat gezeichnet|çizmek|Kannst du mir den Weg zeichnen?|Bana yolu çizebilir misin?
+A2|Günlük fiiller|sammeln|sammelt, sammelte, hat gesammelt|toplamak, biriktirmek|Mein Sohn sammelt Briefmarken.|Oğlum pul biriktiriyor.
+A2|Günlük fiiller|verteilen|verteilt, verteilte, hat verteilt|dağıtmak|Der Lehrer verteilt die Tests.|Öğretmen sınav kâğıtlarını dağıtıyor.
+A2|Günlük fiiller|teilen|teilt, teilte, hat geteilt|paylaşmak; bölmek|Wir teilen uns die Pizza.|Pizzayı paylaşıyoruz.
+A2|Günlük fiiller|schieben|schiebt, schob, hat geschoben|itmek|Er schiebt das Fahrrad.|Bisikleti itiyor.
+A2|Günlük fiiller|wegwerfen|wirft weg, warf weg, hat weggeworfen|atmak (çöpe)|Wirf das nicht weg!|Bunu atma!
+A2|Günlük fiiller|kaputtmachen|macht kaputt, machte kaputt, hat kaputtgemacht|bozmak, kırmak|Wer hat das Spielzeug kaputtgemacht?|Oyuncağı kim bozdu?
+A2|Günlük fiiller|brechen|bricht, brach, hat gebrochen|kırmak|Er hat sich das Bein gebrochen.|Bacağını kırdı.
+A2|Günlük fiiller|wecken|weckt, weckte, hat geweckt|uyandırmak|Weck mich bitte um sechs.|Beni altıda uyandır lütfen.
+A2|Günlük fiiller|aufwachen|wacht auf, wachte auf, ist aufgewacht|uyanmak|Ich bin heute früh aufgewacht.|Bugün erken uyandım.
+A2|Günlük fiiller|einschlafen|schläft ein, schlief ein, ist eingeschlafen|uykuya dalmak|Ich bin vor dem Fernseher eingeschlafen.|Televizyonun karşısında uyuyakaldım.
+A2|Günlük fiiller|sich verabschieden|verabschiedet sich, verabschiedete sich, hat sich verabschiedet|vedalaşmak|Wir haben uns am Bahnhof verabschiedet.|İstasyonda vedalaştık.
+A2|Günlük fiiller|zurückkommen|kommt zurück, kam zurück, ist zurückgekommen|geri gelmek|Wann kommst du zurück?|Ne zaman dönüyorsun?
+A2|Günlük fiiller|weggehen|geht weg, ging weg, ist weggegangen|gitmek, ayrılmak|Geh nicht weg!|Gitme!
+A2|Günlük fiiller|vorbeikommen|kommt vorbei, kam vorbei, ist vorbeigekommen|uğramak|Komm doch mal vorbei!|Bir uğrasana!
+A2|Günlük fiiller|hereinkommen|kommt herein, kam herein, ist hereingekommen|içeri girmek|Kommen Sie bitte herein!|Buyurun içeri!
+A2|Günlük fiiller|rausgehen|geht raus, ging raus, ist rausgegangen|dışarı çıkmak|Ich gehe kurz raus.|Biraz dışarı çıkıyorum.
+A2|Günlük fiiller|mitbringen|bringt mit, brachte mit, hat mitgebracht|yanında getirmek|Soll ich etwas mitbringen?|Bir şey getireyim mi?
+A2|Günlük fiiller|ausgehen|geht aus, ging aus, ist ausgegangen|dışarı çıkmak (eğlence); bitmek|Am Freitag gehen wir aus.|Cuma dışarı çıkıyoruz.
+A2|Günlük fiiller|zuhören|hört zu, hörte zu, hat zugehört|dinlemek (dikkatle)|Hör mir bitte zu!|Beni dinle lütfen!
+A2|Günlük fiiller|zusehen|sieht zu, sah zu, hat zugesehen|seyretmek|Ich sehe den Kindern beim Spielen zu.|Çocukların oynamasını seyrediyorum.
+A2|Günlük fiiller|nachdenken|denkt nach, dachte nach, hat nachgedacht|düşünüp taşınmak|Ich muss darüber nachdenken.|Bunu düşünmem lazım.
+A2|Günlük fiiller|weitermachen|macht weiter, machte weiter, hat weitergemacht|devam etmek|Mach weiter so!|Böyle devam et!
+A2|Günlük fiiller|fortsetzen|setzt fort, setzte fort, hat fortgesetzt|sürdürmek|Wir setzen das Gespräch morgen fort.|Konuşmaya yarın devam ediyoruz.
+A2|Günlük fiiller|beenden|beendet, beendete, hat beendet|bitirmek|Ich habe mein Studium beendet.|Üniversiteyi bitirdim.
+A2|Günlük fiiller|gewöhnlich|(sıfat/zarf)|alışılmış; genelde|Gewöhnlich stehe ich um sieben auf.|Genelde yedide kalkarım.
+A2|Günlük fiiller|lassen|lässt, ließ, hat gelassen|bırakmak; yaptırmak|Lass mich in Ruhe!|Beni rahat bırak!
+A2|Günlük fiiller|lügen|lügt, log, hat gelogen|yalan söylemek|Du lügst!|Yalan söylüyorsun!
+A2|Günlük fiiller|rufen|ruft, rief, hat gerufen|seslenmek, çağırmak|Ruf bitte ein Taxi.|Lütfen bir taksi çağır.
+A2|Günlük fiiller|schreien|schreit, schrie, hat geschrien|bağırmak|Warum schreist du so?|Neden böyle bağırıyorsun?
+A2|Günlük fiiller|benötigen|benötigt, benötigte, hat benötigt|ihtiyaç duymak (resmi)|Wir benötigen Ihre Unterschrift.|İmzanıza ihtiyacımız var.
+A2|Günlük fiiller|besitzen|besitzt, besaß, hat besessen|sahip olmak|Er besitzt zwei Häuser.|İki evi var.
+A2|Günlük fiiller|bieten|bietet, bot, hat geboten|sunmak|Das Hotel bietet einen schönen Blick.|Otel güzel bir manzara sunuyor.
+A2|Günlük fiiller|anbieten|bietet an, bot an, hat angeboten|ikram etmek, teklif etmek|Darf ich Ihnen etwas anbieten?|Size bir şey ikram edebilir miyim?
+A2|Günlük fiiller|annehmen|nimmt an, nahm an, hat angenommen|kabul etmek; varsaymak|Ich nehme das Angebot an.|Teklifi kabul ediyorum.
+A2|Günlük fiiller|ablehnen|lehnt ab, lehnte ab, hat abgelehnt|reddetmek|Er hat die Einladung abgelehnt.|Daveti reddetti.

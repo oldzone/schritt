@@ -1,0 +1,68 @@
+B1|Teknoloji ve bilgisayar|das Betriebssystem|die Betriebssysteme|işletim sistemi|Welches Betriebssystem benutzt du?|Hangi işletim sistemini kullanıyorsun?
+B1|Teknoloji ve bilgisayar|das Computerprogramm|die Computerprogramme|program (yazılım)|Das Computerprogramm startet nicht.|Program açılmıyor.
+B1|Teknoloji ve bilgisayar|der Dateiordner|die Dateiordner|klasör (dijital)|Speichere die Datei im Ordner „Dokumente“.|Dosyayı "Belgeler" klasörüne kaydet.
+B1|Teknoloji ve bilgisayar|der Browser|die Browser|tarayıcı|Öffne den Link im Browser.|Bağlantıyı tarayıcıda aç.
+B1|Teknoloji ve bilgisayar|das Programmfenster|die Programmfenster|program penceresi|Schließ bitte das Programmfenster.|Lütfen pencereyi kapat.
+B1|Teknoloji ve bilgisayar|der Mauszeiger|die Mauszeiger|fare imleci|Bewege den Mauszeiger auf das Symbol.|Fare imlecini simgeye götür.
+B1|Teknoloji ve bilgisayar|das Symbol|die Symbole|simge|Klicken Sie auf das Symbol oben rechts.|Sağ üstteki simgeye tıklayın.
+B1|Teknoloji ve bilgisayar|die Geräteeinstellung|die Geräteeinstellungen|cihaz ayarı|Ändern Sie die Geräteeinstellungen.|Ayarları değiştirin.
+B1|Teknoloji ve bilgisayar|das Programmmenü|die Programmmenüs|menü (program)|Im Menü finden Sie die Funktion.|İşlevi menüde bulabilirsiniz.
+B1|Teknoloji ve bilgisayar|der Benutzername|die Benutzernamen|kullanıcı adı|Geben Sie Ihren Benutzernamen ein.|Kullanıcı adınızı girin.
+B1|Teknoloji ve bilgisayar|eingeben|gibt ein, gab ein, hat eingegeben|girmek (veri)|Bitte geben Sie Ihr Passwort ein.|Lütfen şifrenizi girin.
+B1|Teknoloji ve bilgisayar|ausloggen|loggt aus, loggte aus, hat ausgeloggt|çıkış yapmak|Vergessen Sie nicht, sich auszuloggen.|Çıkış yapmayı unutmayın.
+B1|Teknoloji ve bilgisayar|registrieren|registriert, registrierte, hat registriert|kayıt olmak|Ich habe mich auf der Webseite registriert.|Web sitesine kaydoldum.
+B1|Teknoloji ve bilgisayar|tippen|tippt, tippte, hat getippt|yazmak (klavye); tahmin etmek|Er tippt sehr schnell.|Çok hızlı yazıyor.
+B1|Teknoloji ve bilgisayar|die Taste|die Tasten|tuş|Drücken Sie die Enter-Taste.|Enter tuşuna basın.
+B1|Teknoloji ve bilgisayar|einfügen|fügt ein, fügte ein, hat eingefügt|yapıştırmak, eklemek|Kopieren und einfügen.|Kopyala ve yapıştır.
+B1|Teknoloji ve bilgisayar|ausschneiden|schneidet aus, schnitt aus, hat ausgeschnitten|kesmek|Schneide den Text aus und füge ihn unten ein.|Metni kes ve aşağıya yapıştır.
+B1|Teknoloji ve bilgisayar|rückgängig machen|macht rückgängig, machte rückgängig, hat rückgängig gemacht|geri almak|Kann man das rückgängig machen?|Bu geri alınabilir mi?
+B1|Teknoloji ve bilgisayar|der Bildschirmschoner|die Bildschirmschoner|ekran koruyucu|Der Bildschirmschoner zeigt Fotos.|Ekran koruyucu fotoğraf gösteriyor.
+B1|Teknoloji ve bilgisayar|neu starten|startet neu, startete neu, hat neu gestartet|yeniden başlatmak|Starten Sie den Computer neu.|Bilgisayarı yeniden başlatın.
+B1|Teknoloji ve bilgisayar|hochfahren|fährt hoch, fuhr hoch, hat hochgefahren|açmak (bilgisayar)|Der Computer fährt langsam hoch.|Bilgisayar yavaş açılıyor.
+B1|Teknoloji ve bilgisayar|herunterfahren|fährt herunter, fuhr herunter, hat heruntergefahren|kapatmak (bilgisayar)|Fahr den Laptop vor dem Update herunter.|Güncellemeden önce dizüstünü kapat.
+B1|Teknoloji ve bilgisayar|der Computervirus|die Computerviren|virüs (bilgisayar)|Der Computer hat einen Virus.|Bilgisayara virüs bulaşmış.
+B1|Teknoloji ve bilgisayar|das Antivirenprogramm|die Antivirenprogramme|antivirüs programı|Installieren Sie ein Antivirenprogramm.|Bir antivirüs programı kurun.
+B1|Teknoloji ve bilgisayar|der Spam|(çoğulu yok)|istenmeyen e-posta|Die E-Mail ist im Spam gelandet.|E-posta spama düştü.
+B1|Teknoloji ve bilgisayar|der Posteingang|die Posteingänge|gelen kutusu|Ich habe 200 Mails im Posteingang.|Gelen kutumda 200 e-posta var.
+B1|Teknoloji ve bilgisayar|das Tablet|die Tablets|tablet|Die Kinder spielen am Tablet.|Çocuklar tablette oynuyor.
+B1|Teknoloji ve bilgisayar|das Video|die Videos|video|Ich schicke dir ein Video.|Sana bir video gönderiyorum.
+B1|Teknoloji ve bilgisayar|der Empfang|die Empfänge|çekim (sinyal); resepsiyon; karşılama|Hier habe ich keinen Empfang.|Burada çekmiyor.
+B1|Teknoloji ve bilgisayar|das Ladekabel|die Ladekabel|şarj kablosu|Hast du ein Ladekabel für mich?|Bana bir şarj kablon var mı?
+B1|Teknoloji ve bilgisayar|die Powerbank|die Powerbanks|taşınabilir şarj cihazı|Auf Reisen habe ich immer eine Powerbank dabei.|Seyahatlerde yanımda hep taşınabilir şarj var.
+B1|Teknoloji ve bilgisayar|der USB-Stick|die USB-Sticks|USB bellek|Speichere die Datei auf dem USB-Stick.|Dosyayı USB belleğe kaydet.
+B1|Teknoloji ve bilgisayar|entsperren|entsperrt, entsperrte, hat entsperrt|kilidini açmak|Ich entsperre das Handy mit dem Fingerabdruck.|Telefonun kilidini parmak iziyle açıyorum.
+B1|Teknoloji ve bilgisayar|der Fingerabdruck|die Fingerabdrücke|parmak izi|Für den Pass braucht man Fingerabdrücke.|Pasaport için parmak izi gerekiyor.
+B1|Teknoloji ve bilgisayar|die Gesichtserkennung|(çoğulu nadir)|yüz tanıma|Das Handy hat Gesichtserkennung.|Telefonda yüz tanıma var.
+B1|Teknoloji ve bilgisayar|der Sprachassistent|die Sprachassistenten|sesli asistan|Der Sprachassistent spielt Musik.|Sesli asistan müzik çalıyor.
+B1|Teknoloji ve bilgisayar|die Smartwatch|die Smartwatches|akıllı saat|Die Smartwatch zählt meine Schritte.|Akıllı saat adımlarımı sayıyor.
+B1|Teknoloji ve bilgisayar|die Druckerpatrone|die Druckerpatronen|yazıcı kartuşu|Die Druckerpatrone ist leer.|Yazıcı kartuşu bitti.
+B1|Teknoloji ve bilgisayar|der Scanner|die Scanner|tarayıcı (cihaz)|Mit dem Scanner digitalisiere ich Fotos.|Tarayıcıyla fotoğrafları dijitalleştiriyorum.
+B1|Teknoloji ve bilgisayar|digitalisieren|digitalisiert, digitalisierte, hat digitalisiert|dijitalleştirmek|Die Behörde digitalisiert alle Akten.|Kurum tüm dosyaları dijitalleştiriyor.
+B1|Teknoloji ve bilgisayar|kabellos|(sıfat)|kablosuz|Ich habe kabellose Kopfhörer.|Kablosuz kulaklığım var.
+B1|Teknoloji ve bilgisayar|die Auflösung|die Auflösungen|çözünürlük; çözülme|Der Bildschirm hat eine hohe Auflösung.|Ekranın çözünürlüğü yüksek.
+B1|Teknoloji ve bilgisayar|der Router|die Router|modem, yönlendirici|Starte den Router neu!|Modemi yeniden başlat!
+B1|Teknoloji ve bilgisayar|der Internetanschluss|die Internetanschlüsse|internet bağlantısı|Wir haben einen schnellen Internetanschluss.|Hızlı bir internet bağlantımız var.
+B1|Teknoloji ve bilgisayar|das Datenvolumen|die Datenvolumen|veri paketi (GB)|Mein Datenvolumen ist aufgebraucht.|Veri paketim bitti.
+B1|Teknoloji ve bilgisayar|aufbrauchen|braucht auf, brauchte auf, hat aufgebraucht|tüketmek, bitirmek|Wir haben alle Vorräte aufgebraucht.|Tüm erzakları tükettik.
+B1|Teknoloji ve bilgisayar|das Roaming|(çoğulu yok)|dolaşım (roaming)|In der EU gibt es kein Roaming mehr.|AB'de artık dolaşım ücreti yok.
+B1|Teknoloji ve bilgisayar|die SIM-Karte|die SIM-Karten|SIM kart|Ich brauche eine österreichische SIM-Karte.|Avusturya SIM kartına ihtiyacım var.
+B1|Teknoloji ve bilgisayar|die Prepaidkarte|die Prepaidkarten|ön ödemeli hat|Touristen kaufen oft eine Prepaidkarte.|Turistler genellikle ön ödemeli hat alır.
+B1|Teknoloji ve bilgisayar|der Handyvertrag|die Handyverträge|faturalı hat sözleşmesi|Mein Handyvertrag läuft noch ein Jahr.|Hat sözleşmem bir yıl daha sürüyor.
+B1|Teknoloji ve bilgisayar|die Videokamera|die Videokameras|video kamera|Die Videokamera filmt den Eingang.|Video kamera girişi kaydediyor.
+B1|Teknoloji ve bilgisayar|filmen|filmt, filmte, hat gefilmt|filme almak|Darf ich das filmen?|Bunu filme alabilir miyim?
+B1|Teknoloji ve bilgisayar|die Sprachnachricht|die Sprachnachrichten|sesli mesaj|Ich schicke dir eine Sprachnachricht.|Sana sesli mesaj gönderiyorum.
+B1|Teknoloji ve bilgisayar|der Gruppenchat|die Gruppenchats|grup sohbeti|Im Gruppenchat der Familie gibt es viele Fotos.|Ailenin grup sohbetinde çok fotoğraf var.
+B1|Teknoloji ve bilgisayar|der Emoji|die Emojis|emoji|Sie schreibt nur mit Emojis.|Sadece emojilerle yazıyor.
+B1|Teknoloji ve bilgisayar|der Screenshot|die Screenshots|ekran görüntüsü|Schick mir einen Screenshot vom Fehler.|Bana hatanın ekran görüntüsünü gönder.
+B1|Teknoloji ve bilgisayar|die Bildschirmaufnahme|die Bildschirmaufnahmen|ekran kaydı|Ich mache eine Bildschirmaufnahme.|Ekran kaydı yapıyorum.
+B1|Teknoloji ve bilgisayar|der Absturz|die Abstürze|çökme|Nach dem Absturz waren alle Daten weg.|Çökmeden sonra tüm veriler gitti.
+B1|Teknoloji ve bilgisayar|hängen bleiben|bleibt hängen, blieb hängen, ist hängen geblieben|takılıp kalmak|Der Computer bleibt immer wieder hängen.|Bilgisayar sürekli takılıyor.
+B1|Teknoloji ve bilgisayar|laden|lädt, lud, hat geladen|yüklemek (sayfa); doldurmak|Die Seite lädt sehr langsam.|Sayfa çok yavaş yükleniyor.
+B1|Teknoloji ve bilgisayar|die Zwei-Faktor-Authentifizierung|(çoğulu nadir)|iki adımlı doğrulama|Aktivieren Sie die Zwei-Faktor-Authentifizierung.|İki adımlı doğrulamayı etkinleştirin.
+B1|Teknoloji ve bilgisayar|aktivieren|aktiviert, aktivierte, hat aktiviert|etkinleştirmek|Bitte aktivieren Sie Ihr Konto.|Lütfen hesabınızı etkinleştirin.
+B1|Teknoloji ve bilgisayar|deaktivieren|deaktiviert, deaktivierte, hat deaktiviert|devre dışı bırakmak|Ich habe die Funktion deaktiviert.|İşlevi devre dışı bıraktım.
+B1|Teknoloji ve bilgisayar|benutzerfreundlich|(sıfat)|kullanıcı dostu|Die App ist sehr benutzerfreundlich.|Uygulama çok kullanıcı dostu.
+B1|Teknoloji ve bilgisayar|intuitiv|(sıfat)|sezgisel|Die Bedienung ist intuitiv.|Kullanım sezgisel.
+B1|Teknoloji ve bilgisayar|kostenpflichtig|(sıfat)|ücretli|Die Premium-Version ist kostenpflichtig.|Premium sürüm ücretli.
+B1|Teknoloji ve bilgisayar|die Testversion|die Testversionen|deneme sürümü|Die Testversion läuft 30 Tage.|Deneme sürümü 30 gün çalışıyor.
+B1|Teknoloji ve bilgisayar|die Lizenz|die Lizenzen|lisans|Wir brauchen eine Lizenz für jeden Nutzer.|Her kullanıcı için bir lisansa ihtiyacımız var.

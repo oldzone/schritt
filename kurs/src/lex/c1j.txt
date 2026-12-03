@@ -1,0 +1,105 @@
+C1|İleri fiiller|anprangern|prangert an, prangerte an, hat angeprangert|teşhir etmek, kınamak|Die Zeitung prangert die Missstände an.|Gazete aksaklıkları teşhir ediyor.
+C1|İleri fiiller|aufwerten|wertet auf, wertete auf, hat aufgewertet|değerini artırmak|Der Park wertet das Viertel auf.|Park semtin değerini artırıyor.
+C1|İleri fiiller|abwerten|wertet ab, wertete ab, hat abgewertet|değersizleştirmek|Man sollte andere Kulturen nicht abwerten.|Başka kültürler küçümsenmemeli.
+C1|İleri fiiller|beipflichten|pflichtet bei, pflichtete bei, hat beigepflichtet|katılmak (görüşe)|Ich kann Ihnen nur beipflichten.|Size ancak katılabilirim.
+C1|İleri fiiller|bekräftigen|bekräftigt, bekräftigte, hat bekräftigt|teyit etmek|Der Minister bekräftigte seine Haltung.|Bakan tutumunu teyit etti.
+C1|İleri fiiller|erzwingen|erzwingt, erzwang, hat erzwungen|zorla elde etmek|Liebe kann man nicht erzwingen.|Aşk zorla olmaz.
+C1|İleri fiiller|gutheißen|heißt gut, hieß gut, hat gutgeheißen|onaylamak, uygun bulmak|Ich kann das nicht gutheißen.|Bunu uygun bulamam.
+C1|İleri fiiller|missbilligen|missbilligt, missbilligte, hat missbilligt|tasvip etmemek|Die Eltern missbilligen die Beziehung.|Ebeveynler ilişkiyi tasvip etmiyor.
+C1|İleri fiiller|nachkommen|kommt nach, kam nach, ist nachgekommen|yerine getirmek (talep)|Er ist seiner Pflicht nicht nachgekommen.|Görevini yerine getirmedi.
+C1|İleri fiiller|überbewerten|überbewertet, überbewertete, hat überbewertet|gereğinden fazla önemsemek|Man sollte die Noten nicht überbewerten.|Notları fazla önemsememeli.
+C1|İleri fiiller|untergraben|untergräbt, untergrub, hat untergraben|baltalamak|Korruption untergräbt das Vertrauen.|Yolsuzluk güveni baltalar.
+C1|İleri fiiller|vertuschen|vertuscht, vertuschte, hat vertuscht|örtbas etmek|Die Firma wollte den Skandal vertuschen.|Firma skandalı örtbas etmek istedi.
+C1|İleri fiiller|vorenthalten|enthält vor, enthielt vor, hat vorenthalten|esirgemek, saklamak|Man hat uns wichtige Informationen vorenthalten.|Bizden önemli bilgiler saklandı.
+C1|İleri fiiller|widerstreben|widerstrebt, widerstrebte, hat widerstrebt|ters gelmek|Es widerstrebt mir, darüber zu reden.|Bunun hakkında konuşmak bana ters geliyor.
+C1|İleri fiiller|abbilden|bildet ab, bildete ab, hat abgebildet|tasvir etmek, yansıtmak|Die Statistik bildet die Realität nicht ab.|İstatistik gerçeği yansıtmıyor.
+C1|İleri fiiller|sich abfinden mit|findet sich ab, fand sich ab, hat sich abgefunden|-e razı olmak, kabullenmek|Ich habe mich damit abgefunden.|Bunu kabullendim.
+C1|İleri fiiller|abschrecken|schreckt ab, schreckte ab, hat abgeschreckt|caydırmak|Die hohen Preise schrecken Kunden ab.|Yüksek fiyatlar müşterileri caydırıyor.
+C1|İleri fiiller|anfechten|ficht an, focht an, hat angefochten|itiraz etmek (hukuken)|Er ficht das Urteil an.|Karara itiraz ediyor.
+C1|İleri fiiller|anhäufen|häuft an, häufte an, hat angehäuft|biriktirmek, yığmak|Er hat Schulden angehäuft.|Borç biriktirdi.
+C1|İleri fiiller|anzweifeln|zweifelt an, zweifelte an, hat angezweifelt|şüphe duymak|Niemand zweifelt seine Kompetenz an.|Kimse yetkinliğinden şüphe etmiyor.
+C1|İleri fiiller|aufbegehren|begehrt auf, begehrte auf, hat aufbegehrt|baş kaldırmak|Die Jugend begehrt gegen die Regeln auf.|Gençlik kurallara baş kaldırıyor.
+C1|İleri fiiller|aufbereiten|bereitet auf, bereitete auf, hat aufbereitet|işlemek, hazırlamak (veri)|Die Daten werden grafisch aufbereitet.|Veriler grafik olarak hazırlanıyor.
+C1|İleri fiiller|auferlegen|erlegt auf, erlegte auf, hat auferlegt|yüklemek (yükümlülük)|Das Gericht hat ihm eine Strafe auferlegt.|Mahkeme ona bir ceza verdi.
+C1|İleri fiiller|aufrufen|ruft auf, rief auf, hat aufgerufen|çağrıda bulunmak; açmak (sayfa)|Die Gewerkschaft ruft zum Streik auf.|Sendika greve çağırıyor.
+C1|İleri fiiller|ausharren|harrt aus, harrte aus, hat ausgeharrt|direnmek, beklemek|Sie harrten stundenlang in der Kälte aus.|Saatlerce soğukta beklediler.
+C1|İleri fiiller|beschwichtigen|beschwichtigt, beschwichtigte, hat beschwichtigt|yatıştırmak|Er versuchte, die Kunden zu beschwichtigen.|Müşterileri yatıştırmaya çalıştı.
+C1|İleri fiiller|besiegeln|besiegelt, besiegelte, hat besiegelt|mühürlemek, kesinleştirmek|Mit dem Handschlag war der Vertrag besiegelt.|El sıkışmayla anlaşma kesinleşti.
+C1|İleri fiiller|bezichtigen|bezichtigt, bezichtigte, hat bezichtigt|suçlamak|Man bezichtigte ihn des Diebstahls.|Onu hırsızlıkla suçladılar.
+C1|İleri fiiller|brüskieren|brüskiert, brüskierte, hat brüskiert|kırmak, terslemek|Er hat seine Gastgeber brüskiert.|Ev sahiplerini kırdı.
+C1|İleri fiiller|dulden|duldet, duldete, hat geduldet|katlanmak, hoş görmek|Wir dulden keine Gewalt.|Şiddete göz yummayız.
+C1|İleri fiiller|einwilligen|willigt ein, willigte ein, hat eingewilligt|razı olmak|Sie hat in die Operation eingewilligt.|Ameliyata razı oldu.
+C1|İleri fiiller|entfachen|entfacht, entfachte, hat entfacht|alevlendirmek|Die Aussage entfachte eine Debatte.|Açıklama bir tartışmayı alevlendirdi.
+C1|İleri fiiller|entgleisen|entgleist, entgleiste, ist entgleist|raydan çıkmak|Der Zug ist entgleist.|Tren raydan çıktı.
+C1|İleri fiiller|entlarven|entlarvt, entlarvte, hat entlarvt|maskesini düşürmek|Die Journalisten entlarvten den Betrüger.|Gazeteciler dolandırıcının maskesini düşürdü.
+C1|İleri fiiller|entschärfen|entschärft, entschärfte, hat entschärft|yumuşatmak; etkisiz hale getirmek|Der Kompromiss hat den Konflikt entschärft.|Uzlaşma çatışmayı yumuşattı.
+C1|İleri fiiller|erahnen|erahnt, erahnte, hat erahnt|sezmek|Man kann die Folgen nur erahnen.|Sonuçlar ancak sezilebilir.
+C1|İleri fiiller|ergründen|ergründet, ergründete, hat ergründet|derinlemesine araştırmak|Wir wollen die Ursachen ergründen.|Nedenleri derinlemesine araştırmak istiyoruz.
+C1|İleri fiiller|erliegen|erliegt, erlag, ist erlegen|yenik düşmek; -den ölmek|Er erlag seinen Verletzungen.|Yaralarına yenik düştü.
+C1|İleri fiiller|erschweren|erschwert, erschwerte, hat erschwert|zorlaştırmak|Der Regen erschwert die Arbeit.|Yağmur işi zorlaştırıyor.
+C1|İleri fiiller|festigen|festigt, festigte, hat gefestigt|pekiştirmek|Übung festigt das Wissen.|Pratik bilgiyi pekiştirir.
+C1|İleri fiiller|gedeihen|gedeiht, gedieh, ist gediehen|gelişmek, serpilmek|Die Pflanzen gedeihen gut.|Bitkiler iyi gelişiyor.
+C1|İleri fiiller|herabsetzen|setzt herab, setzte herab, hat herabgesetzt|indirmek; küçük düşürmek|Die Preise wurden herabgesetzt.|Fiyatlar indirildi.
+C1|İleri fiiller|sich hinwegsetzen über|setzt sich hinweg, setzte sich hinweg, hat sich hinweggesetzt|-i hiçe saymak|Er setzt sich über alle Regeln hinweg.|Tüm kuralları hiçe sayıyor.
+C1|İleri fiiller|irreführen|führt irre, führte irre, hat irregeführt|yanıltmak|Die Werbung führt die Kunden irre.|Reklam müşterileri yanıltıyor.
+C1|İleri fiiller|kapitulieren|kapituliert, kapitulierte, hat kapituliert|teslim olmak|Vor dieser Aufgabe habe ich kapituliert.|Bu görev karşısında pes ettim.
+C1|İleri fiiller|kompensieren|kompensiert, kompensierte, hat kompensiert|telafi etmek|Wir kompensieren die Verluste.|Kayıpları telafi ediyoruz.
+C1|İleri fiiller|kursieren|kursiert, kursierte, hat kursiert|dolaşmak (söylenti)|Im Büro kursieren Gerüchte.|Ofiste söylentiler dolaşıyor.
+C1|İleri fiiller|mildern|mildert, milderte, hat gemildert|hafifletmek|Das Medikament mildert die Schmerzen.|İlaç ağrıyı hafifletiyor.
+C1|İleri fiiller|mutmaßen|mutmaßt, mutmaßte, hat gemutmaßt|tahmin yürütmek|Man kann nur mutmaßen, was passiert ist.|Ne olduğu hakkında ancak tahmin yürütülebilir.
+C1|İleri fiiller|nachahmen|ahmt nach, ahmte nach, hat nachgeahmt|taklit etmek|Kinder ahmen ihre Eltern nach.|Çocuklar ebeveynlerini taklit eder.
+C1|İleri fiiller|nachempfinden|empfindet nach, empfand nach, hat nachempfunden|duygusunu anlamak|Ich kann deine Wut nachempfinden.|Öfkeni anlayabiliyorum.
+C1|İleri fiiller|nötigen|nötigt, nötigte, hat genötigt|zorlamak|Niemand hat dich genötigt.|Kimse seni zorlamadı.
+C1|İleri fiiller|offenlegen|legt offen, legte offen, hat offengelegt|açıklamak, ifşa etmek|Die Firma muss ihre Zahlen offenlegen.|Firma rakamlarını açıklamak zorunda.
+C1|İleri fiiller|preisgeben|gibt preis, gab preis, hat preisgegeben|açığa vurmak|Er wollte seinen Namen nicht preisgeben.|Adını açıklamak istemedi.
+C1|İleri fiiller|rechtfertigen|rechtfertigt, rechtfertigte, hat gerechtfertigt|haklı çıkarmak|Nichts rechtfertigt Gewalt.|Hiçbir şey şiddeti haklı çıkarmaz.
+C1|İleri fiiller|schmälern|schmälert, schmälerte, hat geschmälert|azaltmak, gölgelemek|Das schmälert seinen Erfolg nicht.|Bu başarısını gölgelemez.
+C1|İleri fiiller|schüren|schürt, schürte, hat geschürt|körüklemek|Die Partei schürt Ängste.|Parti korkuları körüklüyor.
+C1|İleri fiiller|sondieren|sondiert, sondierte, hat sondiert|yoklamak|Die Parteien sondieren eine Koalition.|Partiler koalisyon ihtimalini yokluyor.
+C1|İleri fiiller|spekulieren|spekuliert, spekulierte, hat spekuliert|spekülasyon yapmak|Man spekuliert über einen Rücktritt.|İstifa üzerine spekülasyon yapılıyor.
+C1|İleri fiiller|tolerieren|toleriert, tolerierte, hat toleriert|hoş görmek|Wir tolerieren keine Verspätungen.|Gecikmelere tolerans göstermiyoruz.
+C1|İleri fiiller|überwinden|überwindet, überwand, hat überwunden|aşmak, üstesinden gelmek|Sie hat ihre Angst überwunden.|Korkusunu yendi.
+C1|İleri fiiller|ein Gesetz umgehen|umgeht, umging, hat umgangen|yasayı dolanmak|Die Firma versucht, das Gesetz zu umgehen.|Firma yasayı dolanmaya çalışıyor.
+C1|İleri fiiller|vereiteln|vereitelt, vereitelte, hat vereitelt|boşa çıkarmak, engellemek|Die Polizei vereitelte den Anschlag.|Polis saldırıyı engelledi.
+C1|İleri fiiller|verfechten|verficht, verfocht, hat verfochten|savunmak (görüş)|Er verficht seine Meinung leidenschaftlich.|Görüşünü tutkuyla savunuyor.
+C1|İleri fiiller|vergeuden|vergeudet, vergeudete, hat vergeudet|boşa harcamak|Vergeude keine Zeit!|Vakit kaybetme!
+C1|İleri fiiller|verhehlen|verhehlt, verhehlte, hat verhehlt|gizlemek|Er konnte seine Freude nicht verhehlen.|Sevincini gizleyemedi.
+C1|İleri fiiller|verleiten zu|verleitet, verleitete, hat verleitet|-e ayartmak|Die Werbung verleitet zum Kauf.|Reklam satın almaya ayartıyor.
+C1|İleri fiiller|verpönt|(sıfat)|hoş karşılanmayan|Rauchen ist heute verpönt.|Sigara içmek bugün hoş karşılanmıyor.
+C1|İleri fiiller|versiegen|versiegt, versiegte, ist versiegt|kurumak, tükenmek|Die Quelle ist versiegt.|Kaynak kurudu.
+C1|İleri fiiller|sich verstricken in|verstrickt sich, verstrickte sich, hat sich verstrickt|-e bulaşmak|Er hat sich in Widersprüche verstrickt.|Çelişkilere düştü.
+C1|İleri fiiller|verwehren|verwehrt, verwehrte, hat verwehrt|esirgemek, engellemek|Man verwehrte ihm den Zutritt.|İçeri girmesine izin verilmedi.
+C1|İleri fiiller|sich vorbehalten|behält sich vor, behielt sich vor, hat sich vorbehalten|saklı tutmak|Wir behalten uns Änderungen vor.|Değişiklik hakkımızı saklı tutarız.
+C1|İleri fiiller|vorgaukeln|gaukelt vor, gaukelte vor, hat vorgegaukelt|yanıltıcı biçimde göstermek|Die Werbung gaukelt uns eine heile Welt vor.|Reklam bize kusursuz bir dünya gösteriyor.
+C1|İleri fiiller|widerfahren|widerfährt, widerfuhr, ist widerfahren|başına gelmek|Ihm ist großes Unrecht widerfahren.|Başına büyük bir haksızlık geldi.
+C1|İleri fiiller|zerschlagen|zerschlägt, zerschlug, hat zerschlagen|parçalamak; (sich) suya düşmek|Die Hoffnungen haben sich zerschlagen.|Umutlar suya düştü.
+C1|İleri fiiller|zugestehen|gesteht zu, gestand zu, hat zugestanden|kabul etmek, tanımak (hak)|Man muss ihm zugestehen, dass er fleißig ist.|Çalışkan olduğunu kabul etmek gerek.
+C1|İleri fiiller|zumuten|mutet zu, mutete zu, hat zugemutet|-den beklemek (fazlasını)|Das kann man niemandem zumuten.|Bunu kimseden beklemek olmaz.
+C1|İleri fiiller|zuwiderhandeln|handelt zuwider, handelte zuwider, hat zuwidergehandelt|aykırı davranmak|Wer dem Verbot zuwiderhandelt, wird bestraft.|Yasağa aykırı davranan cezalandırılır.
+C1|Dil ve iletişim (C1)|die Rhetorik|(çoğulu nadir)|retorik, hitabet|Seine Rhetorik ist beeindruckend.|Hitabeti etkileyici.
+C1|Dil ve iletişim (C1)|die Wortwahl|(çoğulu nadir)|kelime seçimi|Achten Sie auf Ihre Wortwahl!|Kelime seçiminize dikkat edin!
+C1|Dil ve iletişim (C1)|die Redewendung|die Redewendungen|deyim|Diese Redewendung kenne ich nicht.|Bu deyimi bilmiyorum.
+C1|Dil ve iletişim (C1)|die Metapher|die Metaphern|metafor|Der Autor benutzt viele Metaphern.|Yazar çok metafor kullanıyor.
+C1|Dil ve iletişim (C1)|die Pointe|die Pointen|nükte, espri noktası|Die Pointe des Witzes habe ich nicht verstanden.|Fıkranın esprisini anlamadım.
+C1|Dil ve iletişim (C1)|die Polemik|die Polemiken|polemik|Die Debatte endete in Polemik.|Tartışma polemikle sona erdi.
+C1|Dil ve iletişim (C1)|die Propaganda|(çoğulu yok)|propaganda|Das ist reine Propaganda.|Bu tamamen propaganda.
+C1|Dil ve iletişim (C1)|die Hetze|(çoğulu nadir)|kışkırtma, nefret söylemi|Hetze im Internet ist strafbar.|İnternette nefret söylemi suçtur.
+C1|Dil ve iletişim (C1)|die Verleumdung|die Verleumdungen|iftira|Er klagt wegen Verleumdung.|İftira nedeniyle dava açıyor.
+C1|Dil ve iletişim (C1)|die Floskel|die Floskeln|klişe söz|Die Rede bestand nur aus Floskeln.|Konuşma sadece klişe sözlerden ibaretti.
+C1|Dil ve iletişim (C1)|der Euphemismus|die Euphemismen|örtmece|„Freisetzen“ ist ein Euphemismus für „entlassen“.|"Serbest bırakmak" işten çıkarmanın örtmecesi.
+C1|Dil ve iletişim (C1)|die Mehrdeutigkeit|die Mehrdeutigkeiten|çok anlamlılık|Die Mehrdeutigkeit des Satzes führt zu Missverständnissen.|Cümlenin çok anlamlılığı yanlış anlamalara yol açıyor.
+C1|Dil ve iletişim (C1)|der Sprachgebrauch|(çoğulu nadir)|dil kullanımı|Im allgemeinen Sprachgebrauch sagt man das anders.|Genel dil kullanımında bu başka söylenir.
+C1|Dil ve iletişim (C1)|die Hochsprache|die Hochsprachen|standart dil|In der Schule spricht man Hochsprache.|Okulda standart dil konuşulur.
+C1|Dil ve iletişim (C1)|der Fachjargon|die Fachjargons|meslek jargonu|Ohne Fachjargon verstehe ich das besser.|Jargon olmadan daha iyi anlıyorum.
+C1|Dil ve iletişim (C1)|die Verständigung|(çoğulu nadir)|anlaşma, iletişim|Die Verständigung auf Englisch klappt gut.|İngilizce iletişim iyi gidiyor.
+C1|Dil ve iletişim (C1)|die Schlagfertigkeit|(çoğulu yok)|hazırcevaplık|Ihre Schlagfertigkeit ist bewundernswert.|Hazırcevaplığı hayranlık verici.
+C1|Dil ve iletişim (C1)|die Unterstellung|die Unterstellungen|haksız isnat|Das ist eine böse Unterstellung!|Bu kötü bir isnat!
+C1|Dil ve iletişim (C1)|die Richtigstellung|die Richtigstellungen|düzeltme (açıklama)|Die Zeitung druckte eine Richtigstellung.|Gazete bir düzeltme yayımladı.
+C1|Dil ve iletişim (C1)|das Dementi|die Dementis|yalanlama|Das Ministerium veröffentlichte ein Dementi.|Bakanlık bir yalanlama yayımladı.
+C1|Dil ve iletişim (C1)|dementieren|dementiert, dementierte, hat dementiert|yalanlamak|Der Sprecher dementierte die Gerüchte.|Sözcü söylentileri yalanladı.
+C1|Dil ve iletişim (C1)|die Enthüllung|die Enthüllungen|ifşa|Die Enthüllungen erschütterten das Land.|İfşaatlar ülkeyi sarstı.
+C1|Dil ve iletişim (C1)|der Informant|die Informanten|muhbir|Der Informant bleibt anonym.|Muhbir anonim kalıyor.
+C1|Dil ve iletişim (C1)|die Indiskretion|die Indiskretionen|sır vermek, boşboğazlık|Durch eine Indiskretion wurde der Plan bekannt.|Bir boşboğazlık nedeniyle plan duyuldu.
+C1|Dil ve iletişim (C1)|die Boulevardpresse|(çoğulu nadir)|magazin basını|Die Boulevardpresse liebt Skandale.|Magazin basını skandallara bayılır.
+C1|Dil ve iletişim (C1)|die Meinungsmache|(çoğulu yok)|algı yönetimi|Das ist reine Meinungsmache.|Bu tamamen algı yönetimi.
+C1|Dil ve iletişim (C1)|die Deutungshoheit|(çoğulu nadir)|yorumlama üstünlüğü|Es geht um die Deutungshoheit in der Debatte.|Mesele tartışmada yorum üstünlüğü.

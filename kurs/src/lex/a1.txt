@@ -1,0 +1,50 @@
+A1|Ev ve eşyalar|das Haus|die Häuser|ev|Das Haus hat einen Garten.|Evin bir bahçesi var.
+A1|Ev ve eşyalar|die Wohnung|die Wohnungen|daire, ev|Unsere Wohnung ist im dritten Stock.|Dairemiz üçüncü katta.
+A1|Ev ve eşyalar|das Zimmer|die Zimmer|oda|Mein Zimmer ist klein, aber hell.|Odam küçük ama aydınlık.
+A1|Ev ve eşyalar|die Küche|die Küchen|mutfak|Wir essen in der Küche.|Mutfakta yemek yiyoruz.
+A1|Ev ve eşyalar|das Bad|die Bäder|banyo|Das Bad ist neben dem Schlafzimmer.|Banyo yatak odasının yanında.
+A1|Ev ve eşyalar|das Schlafzimmer|die Schlafzimmer|yatak odası|Im Schlafzimmer steht ein großes Bett.|Yatak odasında büyük bir yatak var.
+A1|Ev ve eşyalar|das Wohnzimmer|die Wohnzimmer|oturma odası|Abends sitzen wir im Wohnzimmer.|Akşamları oturma odasında otururuz.
+A1|Ev ve eşyalar|der Tisch|die Tische|masa|Der Tisch ist aus Holz.|Masa ahşaptan.
+A1|Ev ve eşyalar|der Stuhl|die Stühle|sandalye|Nimm dir einen Stuhl!|Kendine bir sandalye al!
+A1|Ev ve eşyalar|das Bett|die Betten|yatak|Ich gehe um elf ins Bett.|Saat on birde yatarım.
+A1|Ev ve eşyalar|der Schrank|die Schränke|dolap|Die Teller sind im Schrank.|Tabaklar dolapta.
+A1|Ev ve eşyalar|das Sofa|die Sofas|kanepe|Die Katze schläft auf dem Sofa.|Kedi kanepede uyuyor.
+A1|Ev ve eşyalar|die Lampe|die Lampen|lamba|Die Lampe ist kaputt.|Lamba bozuk.
+A1|Ev ve eşyalar|das Fenster|die Fenster|pencere|Kannst du bitte das Fenster aufmachen?|Pencereyi açabilir misin lütfen?
+A1|Ev ve eşyalar|die Tür|die Türen|kapı|Mach bitte die Tür zu!|Kapıyı kapat lütfen!
+A1|Ev ve eşyalar|der Schlüssel|die Schlüssel|anahtar|Ich finde meinen Schlüssel nicht.|Anahtarımı bulamıyorum.
+A1|Ev ve eşyalar|der Kühlschrank|die Kühlschränke|buzdolabı|Die Milch steht im Kühlschrank.|Süt buzdolabında.
+A1|Ev ve eşyalar|der Herd|die Herde|ocak|Der Topf steht auf dem Herd.|Tencere ocağın üstünde.
+A1|Ev ve eşyalar|die Waschmaschine|die Waschmaschinen|çamaşır makinesi|Die Waschmaschine läuft gerade.|Çamaşır makinesi şu an çalışıyor.
+A1|Ev ve eşyalar|der Boden|die Böden|zemin, yer|Die Tasche liegt auf dem Boden.|Çanta yerde duruyor.
+A1|Ev ve eşyalar|die Wand|die Wände|duvar|An der Wand hängt ein Bild.|Duvarda bir resim asılı.
+A1|Ev ve eşyalar|wohnen|wohnt, wohnte, hat gewohnt|oturmak, ikamet etmek|Ich wohne seit zwei Jahren in Istanbul.|İki yıldır İstanbul'da oturuyorum.
+A1|Ev ve eşyalar|putzen|putzt, putzte, hat geputzt|temizlemek|Am Samstag putzen wir die Wohnung.|Cumartesi evi temizleriz.
+A1|Ev ve eşyalar|aufräumen|räumt auf, räumte auf, hat aufgeräumt|toplamak, düzenlemek|Räum bitte dein Zimmer auf!|Lütfen odanı topla!
+A1|Ev ve eşyalar|gemütlich|gemütlicher, am gemütlichsten|rahat, sıcak (ortam)|Das Café ist sehr gemütlich.|Kafe çok rahat ve sıcak.
+A1|Yiyecek ve içecek|das Brot|die Brote|ekmek|Ich kaufe jeden Morgen frisches Brot.|Her sabah taze ekmek alırım.
+A1|Yiyecek ve içecek|das Brötchen|die Brötchen|küçük ekmek, poğaça|Zum Frühstück esse ich zwei Brötchen.|Kahvaltıda iki küçük ekmek yerim.
+A1|Yiyecek ve içecek|die Butter|(çoğulu yok)|tereyağı|Kannst du mir die Butter geben?|Bana tereyağını verebilir misin?
+A1|Yiyecek ve içecek|der Käse|die Käse|peynir|Der Käse kommt aus der Schweiz.|Peynir İsviçre'den geliyor.
+A1|Yiyecek ve içecek|das Ei|die Eier|yumurta|Ich esse morgens ein gekochtes Ei.|Sabahları haşlanmış yumurta yerim.
+A1|Yiyecek ve içecek|die Milch|(çoğulu yok)|süt|Die Milch ist leider sauer.|Süt maalesef ekşimiş.
+A1|Yiyecek ve içecek|das Wasser|(çoğulu yok)|su|Ein Glas Wasser, bitte.|Bir bardak su lütfen.
+A1|Yiyecek ve içecek|der Kaffee|die Kaffees|kahve|Trinkst du deinen Kaffee mit Zucker?|Kahveni şekerli mi içersin?
+A1|Yiyecek ve içecek|der Tee|die Tees|çay|In der Türkei trinkt man viel Tee.|Türkiye'de çok çay içilir.
+A1|Yiyecek ve içecek|der Saft|die Säfte|meyve suyu|Ich nehme einen Orangensaft.|Bir portakal suyu alıyorum.
+A1|Yiyecek ve içecek|das Fleisch|(çoğulu yok)|et|Ich esse kein Fleisch.|Et yemiyorum.
+A1|Yiyecek ve içecek|der Fisch|die Fische|balık|Freitags gibt es Fisch.|Cumaları balık var.
+A1|Yiyecek ve içecek|das Hähnchen|die Hähnchen|tavuk (yemek)|Das Hähnchen ist sehr lecker.|Tavuk çok lezzetli.
+A1|Yiyecek ve içecek|das Gemüse|(çoğulu yok)|sebze|Kinder sollen viel Gemüse essen.|Çocuklar çok sebze yemeli.
+A1|Yiyecek ve içecek|das Obst|(çoğulu yok)|meyve|Obst ist gesund.|Meyve sağlıklıdır.
+A1|Yiyecek ve içecek|der Apfel|die Äpfel|elma|Ein Kilo Äpfel kostet zwei Euro.|Bir kilo elma iki euro.
+A1|Yiyecek ve içecek|die Kartoffel|die Kartoffeln|patates|Die Kartoffeln müssen zwanzig Minuten kochen.|Patatesler yirmi dakika pişmeli.
+A1|Yiyecek ve içecek|der Reis|(çoğulu yok)|pirinç, pilav|Zum Fleisch gibt es Reis.|Etin yanında pilav var.
+A1|Yiyecek ve içecek|die Suppe|die Suppen|çorba|Die Suppe ist zu heiß.|Çorba çok sıcak.
+A1|Yiyecek ve içecek|der Zucker|(çoğulu yok)|şeker|Ohne Zucker, bitte.|Şekersiz lütfen.
+A1|Yiyecek ve içecek|das Salz|(çoğulu yok)|tuz|Gib mir bitte das Salz.|Tuzu verir misin lütfen.
+A1|Yiyecek ve içecek|essen|isst, aß, hat gegessen|yemek yemek|Was isst du gern?|Ne yemeyi seversin?
+A1|Yiyecek ve içecek|trinken|trinkt, trank, hat getrunken|içmek|Ich trinke morgens Kaffee.|Sabahları kahve içerim.
+A1|Yiyecek ve içecek|kochen|kocht, kochte, hat gekocht|pişirmek, yemek yapmak|Heute koche ich für dich.|Bugün senin için yemek yapıyorum.
+A1|Yiyecek ve içecek|lecker|leckerer, am leckersten|lezzetli|Das Essen war sehr lecker.|Yemek çok lezzetliydi.

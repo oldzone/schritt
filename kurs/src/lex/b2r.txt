@@ -1,0 +1,31 @@
+B2|Eğitim ve üniversite|die Fakultät|die Fakultäten|fakülte|Die medizinische Fakultät ist sehr groß.|Tıp fakültesi çok büyük.
+B2|Eğitim ve üniversite|die Abschlussarbeit|die Abschlussarbeiten|bitirme tezi|Ich schreibe gerade meine Abschlussarbeit.|Şu an bitirme tezimi yazıyorum.
+B2|Eğitim ve üniversite|die Masterarbeit|die Masterarbeiten|yüksek lisans tezi|Die Masterarbeit muss bis März fertig sein.|Yüksek lisans tezi marta kadar bitmeli.
+B2|Eğitim ve üniversite|promovieren|promoviert, promovierte, hat promoviert|doktora yapmak|Sie hat in Physik promoviert.|Fizikte doktora yaptı.
+B2|Eğitim ve üniversite|die Matura|(çoğulu nadir)|lise bitirme sınavı (AT, CH)|In Österreich heißt das Abitur Matura.|Avusturya'da Abitur'a Matura denir.
+B2|Eğitim ve üniversite|die Einschreibung|die Einschreibungen|kayıt|Für die Einschreibung braucht man das Zeugnis.|Kayıt için diploma gerekir.
+B2|Eğitim ve üniversite|das BAföG|(çoğulu yok)|devlet öğrenim kredisi (DE)|Viele Studenten bekommen BAföG.|Birçok öğrenci devlet kredisi alıyor.
+B2|Eğitim ve üniversite|der Studienplatz|die Studienplätze|üniversite kontenjanı|Medizinstudienplätze sind sehr begehrt.|Tıp kontenjanları çok rağbet görüyor.
+B2|Eğitim ve üniversite|der Numerus clausus|(çoğulu yok)|giriş not barajı|Für Medizin gibt es einen strengen Numerus clausus.|Tıp için sıkı bir not barajı var.
+B2|Eğitim ve üniversite|der Kommilitone|die Kommilitonen|sınıf arkadaşı (üniversite)|Meine Kommilitonen helfen mir.|Sınıf arkadaşlarım bana yardım ediyor.
+B2|Eğitim ve üniversite|eine Prüfung bestehen|besteht, bestand, hat bestanden|geçmek (sınavı)|Ich habe die Prüfung bestanden.|Sınavı geçtim.
+B2|Eğitim ve üniversite|eine Prüfung wiederholen|wiederholt, wiederholte, hat wiederholt|tekrarlamak (sınavı)|Ich muss die Klausur wiederholen.|Sınavı tekrar girmem lazım.
+B2|Eğitim ve üniversite|der Notendurchschnitt|die Notendurchschnitte|not ortalaması|Mein Notendurchschnitt ist 1,8.|Not ortalamam 1,8.
+B2|Eğitim ve üniversite|der Leistungspunkt|die Leistungspunkte|kredi (AKTS)|Für das Modul gibt es sechs Leistungspunkte.|Modül altı kredi.
+B2|Eğitim ve üniversite|das Modul|die Module|modül, ders birimi|Dieses Modul ist Pflicht.|Bu modül zorunlu.
+B2|Eğitim ve üniversite|das Pflichtfach|die Pflichtfächer|zorunlu ders|Mathe ist ein Pflichtfach.|Matematik zorunlu ders.
+B2|Eğitim ve üniversite|das Wahlfach|die Wahlfächer|seçmeli ders|Als Wahlfach nehme ich Spanisch.|Seçmeli olarak İspanyolca alıyorum.
+B2|Eğitim ve üniversite|das Auslandssemester|die Auslandssemester|yurt dışı dönemi|Ich mache ein Auslandssemester in Italien.|İtalya'da bir dönem okuyorum.
+B2|Eğitim ve üniversite|der Austausch|(çoğulu nadir)|değişim|Über Erasmus macht sie einen Austausch.|Erasmus ile değişime gidiyor.
+B2|Eğitim ve üniversite|das duale System|(çoğulu yok)|ikili eğitim sistemi|Das duale System verbindet Schule und Betrieb.|İkili sistem okulu ve işletmeyi birleştirir.
+B2|Eğitim ve üniversite|die Realschule|die Realschulen|ortaokul türü (DE)|Die Realschule endet nach der zehnten Klasse.|Realschule onuncu sınıftan sonra biter.
+B2|Eğitim ve üniversite|die Gesamtschule|die Gesamtschulen|karma okul (DE)|Die Gesamtschule vereint alle Schulformen.|Karma okul tüm okul türlerini birleştirir.
+B2|Eğitim ve üniversite|das Lehrbuch|die Lehrbücher|ders kitabı|Das Lehrbuch ist veraltet.|Ders kitabı eskimiş.
+B2|Eğitim ve üniversite|die Fachliteratur|(çoğulu yok)|alan yazını|Ich lese viel Fachliteratur.|Çok alan yazını okuyorum.
+B2|Eğitim ve üniversite|das Plagiat|die Plagiate|intihal|Plagiate werden streng bestraft.|İntihal sıkı cezalandırılır.
+B2|Eğitim ve üniversite|die Bibliographie|die Bibliographien|kaynakça|Die Bibliographie kommt am Ende.|Kaynakça sonda yer alır.
+B2|Eğitim ve üniversite|die Gliederung|die Gliederungen|ana hatlar, plan|Zuerst mache ich eine Gliederung.|Önce bir ana hat planı çıkarıyorum.
+B2|Eğitim ve üniversite|die Fragestellung|die Fragestellungen|araştırma sorusu|Die Fragestellung ist noch zu breit.|Araştırma sorusu hâlâ çok geniş.
+B2|Eğitim ve üniversite|der Absolvent|die Absolventen|mezun|Viele Absolventen finden schnell Arbeit.|Birçok mezun hızlıca iş buluyor.
+B2|Eğitim ve üniversite|lebenslanges Lernen|(kalıp)|yaşam boyu öğrenme|Lebenslanges Lernen ist heute wichtig.|Yaşam boyu öğrenme bugün önemli.
+B2|Eğitim ve üniversite|der Bildungsweg|die Bildungswege|eğitim yolu|Es gibt viele Bildungswege.|Pek çok eğitim yolu var.

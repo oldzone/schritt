@@ -1,0 +1,79 @@
+B2|Sağlık ve tıp|das Gesundheitswesen|(çoğulu yok)|sağlık sistemi|Das Gesundheitswesen ist überlastet.|Sağlık sistemi aşırı yüklenmiş.
+B2|Sağlık ve tıp|überlastet|(sıfat)|aşırı yüklenmiş|Die Krankenhäuser sind überlastet.|Hastaneler aşırı yüklenmiş.
+B2|Sağlık ve tıp|die Versorgung|(çoğulu nadir)|hizmet sağlama, bakım|Die medizinische Versorgung auf dem Land ist schlecht.|Kırsalda tıbbi hizmet kötü.
+B2|Sağlık ve tıp|versorgen|versorgt, versorgte, hat versorgt|bakmak, tedarik etmek|Die Ärzte versorgen die Verletzten.|Doktorlar yaralılarla ilgileniyor.
+B2|Sağlık ve tıp|der Pflegeberuf|die Pflegeberufe|hemşirelik mesleği|Im Pflegeberuf fehlen viele Fachkräfte.|Hemşirelik mesleğinde çok eleman eksik.
+B2|Sağlık ve tıp|die Pflegekraft|die Pflegekräfte|bakım personeli|Pflegekräfte arbeiten oft im Schichtdienst.|Bakım personeli çoğu zaman vardiyalı çalışıyor.
+B2|Sağlık ve tıp|der Schichtdienst|die Schichtdienste|vardiyalı çalışma|Der Schichtdienst ist anstrengend.|Vardiyalı çalışma yorucu.
+B2|Sağlık ve tıp|die Intensivstation|die Intensivstationen|yoğun bakım|Der Patient liegt auf der Intensivstation.|Hasta yoğun bakımda yatıyor.
+B2|Sağlık ve tıp|die Chirurgie|die Chirurgien|cerrahi|Er arbeitet in der Chirurgie.|Cerrahide çalışıyor.
+B2|Sağlık ve tıp|der Chirurg|die Chirurgen|cerrah|Der Chirurg operiert seit acht Stunden.|Cerrah sekiz saattir ameliyatta.
+B2|Sağlık ve tıp|die Narkose|die Narkosen|narkoz|Die Operation findet unter Narkose statt.|Ameliyat narkozla yapılıyor.
+B2|Sağlık ve tıp|der Eingriff|die Eingriffe|müdahale|Es ist nur ein kleiner Eingriff.|Sadece küçük bir müdahale.
+B2|Sağlık ve tıp|die Genesung|(çoğulu nadir)|iyileşme|Wir wünschen Ihnen eine schnelle Genesung.|Size acil şifalar dileriz.
+B2|Sağlık ve tıp|die Reha|die Rehas|rehabilitasyon|Nach dem Unfall macht er eine Reha.|Kazadan sonra rehabilitasyon görüyor.
+B2|Sağlık ve tıp|chronisch|(sıfat)|kronik|Sie hat chronische Schmerzen.|Kronik ağrıları var.
+B2|Sağlık ve tıp|akut|(sıfat)|akut|Es handelt sich um eine akute Entzündung.|Akut bir iltihap söz konusu.
+B2|Sağlık ve tıp|der Befund|die Befunde|tetkik sonucu|Der Befund ist unauffällig.|Tetkik sonucu normal.
+B2|Sağlık ve tıp|unauffällig|(sıfat)|göze çarpmayan; normal|Die Werte sind unauffällig.|Değerler normal.
+B2|Sağlık ve tıp|die Blutuntersuchung|die Blutuntersuchungen|kan tahlili|Morgen habe ich eine Blutuntersuchung.|Yarın kan tahlilim var.
+B2|Sağlık ve tıp|nüchtern|(sıfat)|aç karnına; ayık|Kommen Sie nüchtern zur Blutabnahme.|Kan alımına aç karnına gelin.
+B2|Sağlık ve tıp|der Ultraschall|(çoğulu nadir)|ultrason|Die Ärztin macht einen Ultraschall.|Doktor ultrason yapıyor.
+B2|Sağlık ve tıp|die Krankheitserreger|(çoğul)|hastalık etkenleri|Krankheitserreger werden durch die Luft übertragen.|Hastalık etkenleri havayla bulaşır.
+B2|Sağlık ve tıp|die Epidemie|die Epidemien|salgın|Die Epidemie breitet sich aus.|Salgın yayılıyor.
+B2|Sağlık ve tıp|die Pandemie|die Pandemien|pandemi|Die Pandemie hat die Welt verändert.|Pandemi dünyayı değiştirdi.
+B2|Sağlık ve tıp|sich ausbreiten|breitet sich aus, breitete sich aus, hat sich ausgebreitet|yayılmak|Das Feuer hat sich schnell ausgebreitet.|Yangın hızla yayıldı.
+B2|Sağlık ve tıp|das Immunsystem|die Immunsysteme|bağışıklık sistemi|Schlaf stärkt das Immunsystem.|Uyku bağışıklık sistemini güçlendirir.
+B2|Sağlık ve tıp|die Abwehrkräfte|(çoğul)|savunma gücü (vücut)|Vitamin C stärkt die Abwehrkräfte.|C vitamini vücudun direncini artırır.
+B2|Sağlık ve tıp|der Herzinfarkt|die Herzinfarkte|kalp krizi|Er hatte einen Herzinfarkt.|Kalp krizi geçirdi.
+B2|Sağlık ve tıp|der Schlaganfall|die Schlaganfälle|felç, inme|Nach dem Schlaganfall kann sie nicht sprechen.|İnmeden sonra konuşamıyor.
+B2|Sağlık ve tıp|der Krebs|(çoğulu nadir)|kanser; yengeç|Krebs ist heute oft heilbar.|Kanser bugün çoğu zaman tedavi edilebiliyor.
+B2|Sağlık ve tıp|heilbar|(sıfat)|tedavi edilebilir|Die Krankheit ist heilbar.|Hastalık tedavi edilebilir.
+B2|Sağlık ve tıp|der Diabetes|(çoğulu yok)|şeker hastalığı|Diabetes muss regelmäßig kontrolliert werden.|Şeker hastalığı düzenli kontrol edilmeli.
+B2|Sağlık ve tıp|die Unverträglichkeit|die Unverträglichkeiten|intolerans|Sie hat eine Laktoseunverträglichkeit.|Laktoz intoleransı var.
+B2|Sağlık ve tıp|verträglich|(sıfat)|iyi tolere edilen|Das Medikament ist gut verträglich.|İlaç iyi tolere ediliyor.
+B2|Sağlık ve tıp|die Dosis|die Dosen|doz|Nehmen Sie nicht mehr als die empfohlene Dosis.|Önerilen dozdan fazla almayın.
+B2|Sağlık ve tıp|einnehmen|nimmt ein, nahm ein, hat eingenommen|almak (ilaç); kazanmak|Nehmen Sie die Tabletten nach dem Essen ein.|Hapları yemekten sonra alın.
+B2|Sağlık ve tıp|rezeptpflichtig|(sıfat)|reçeteli|Das Medikament ist rezeptpflichtig.|İlaç reçeteli.
+B2|Sağlık ve tıp|der Notdienst|die Notdienste|nöbet hizmeti|Am Wochenende gibt es einen ärztlichen Notdienst.|Hafta sonu nöbetçi doktor hizmeti var.
+B2|Sağlık ve tıp|die Krankschreibung|die Krankschreibungen|hastalık raporu|Der Arzt stellt eine Krankschreibung aus.|Doktor hastalık raporu yazıyor.
+B2|Sağlık ve tıp|arbeitsunfähig|(sıfat)|çalışamaz durumda|Er ist zwei Wochen arbeitsunfähig.|İki hafta çalışamaz durumda.
+B2|Sağlık ve tıp|die Lebensweise|die Lebensweisen|yaşam tarzı|Eine gesunde Lebensweise beugt Krankheiten vor.|Sağlıklı yaşam tarzı hastalıkları önler.
+B2|Sağlık ve tıp|der Bewegungsmangel|(çoğulu yok)|hareketsizlik|Bewegungsmangel ist ein großes Problem.|Hareketsizlik büyük bir sorun.
+B2|Sağlık ve tıp|die Fettleibigkeit|(çoğulu yok)|obezite|Fettleibigkeit nimmt bei Kindern zu.|Çocuklarda obezite artıyor.
+B2|Sağlık ve tıp|ausgewogen|(sıfat)|dengeli|Achten Sie auf eine ausgewogene Ernährung.|Dengeli beslenmeye dikkat edin.
+B2|Sağlık ve tıp|der Ballaststoff|die Ballaststoffe|lif (besin)|Vollkornbrot enthält viele Ballaststoffe.|Tam tahıllı ekmek çok lif içerir.
+B2|Sağlık ve tıp|das Eiweiß|die Eiweiße|protein; yumurta akı|Für den Muskelaufbau braucht man Eiweiß.|Kas yapımı için protein gerekir.
+B2|Sağlık ve tıp|die Kohlenhydrate|(çoğul)|karbonhidratlar|Nudeln enthalten viele Kohlenhydrate.|Makarna çok karbonhidrat içerir.
+B2|Sağlık ve tıp|das Fett|die Fette|yağ (besin)|Das Essen enthält zu viel Fett.|Yemek çok yağlı.
+B2|Sağlık ve tıp|der Muskelaufbau|(çoğulu yok)|kas yapımı|Krafttraining dient dem Muskelaufbau.|Kuvvet antrenmanı kas yapımına hizmet eder.
+B2|Sağlık ve tıp|das Krafttraining|(çoğulu nadir)|kuvvet antrenmanı|Dreimal pro Woche mache ich Krafttraining.|Haftada üç kez kuvvet antrenmanı yapıyorum.
+B2|Sağlık ve tıp|die Ausdauer|(çoğulu yok)|dayanıklılık|Joggen verbessert die Ausdauer.|Koşu dayanıklılığı artırır.
+B2|Sağlık ve tıp|sich dehnen|dehnt sich, dehnte sich, hat sich gedehnt|esnemek (germe)|Nach dem Sport sollte man sich dehnen.|Spordan sonra germe hareketleri yapılmalı.
+B2|Sağlık ve tıp|die Verspannung|die Verspannungen|kas gerginliği|Ich habe Verspannungen im Nacken.|Ensemde gerginlik var.
+B2|Sağlık ve tıp|die Prävention|die Präventionen|önleme|Prävention ist besser als Heilung.|Önlemek tedaviden iyidir.
+B2|Sağlık ve tıp|die Vorsorgeuntersuchung|die Vorsorgeuntersuchungen|check-up muayenesi|Ab 40 sollte man regelmäßig zur Vorsorgeuntersuchung.|40 yaşından sonra düzenli check-up yaptırmalı.
+B2|Sağlık ve tıp|der Organspender|die Organspender|organ bağışçısı|Er ist Organspender.|Organ bağışçısı.
+B2|Sağlık ve tıp|die Lebensqualität|(çoğulu nadir)|yaşam kalitesi|Die Therapie verbessert die Lebensqualität.|Tedavi yaşam kalitesini artırıyor.
+B2|Sağlık ve tıp|die Wechselwirkung|die Wechselwirkungen|etkileşim|Achten Sie auf Wechselwirkungen mit anderen Medikamenten.|Diğer ilaçlarla etkileşime dikkat edin.
+B2|Sağlık ve tıp|die Beschwerden|(çoğul)|şikâyetler (sağlık)|Haben Sie noch Beschwerden?|Hâlâ şikâyetiniz var mı?
+B2|Sağlık ve tıp|abklingen|klingt ab, klang ab, ist abgeklungen|geçmek, azalmak|Die Schmerzen klingen langsam ab.|Ağrılar yavaş yavaş geçiyor.
+B2|Sağlık ve tıp|sich auskurieren|kuriert sich aus, kurierte sich aus, hat sich auskuriert|tamamen iyileşmek|Du musst dich erst richtig auskurieren.|Önce tamamen iyileşmen lazım.
+B2|Sağlık ve tıp|die Erschöpfung|(çoğulu nadir)|bitkinlik|Er wurde wegen Erschöpfung ins Krankenhaus gebracht.|Bitkinlik nedeniyle hastaneye kaldırıldı.
+B2|Sağlık ve tıp|das Gleichgewicht|(çoğulu nadir)|denge|Ich habe das Gleichgewicht verloren.|Dengemi kaybettim.
+B2|Sağlık ve tıp|die Wechseljahre|(çoğul)|menopoz|In den Wechseljahren verändert sich der Körper.|Menopozda vücut değişir.
+B2|Sağlık ve tıp|die Schwangerschaft|die Schwangerschaften|hamilelik|Während der Schwangerschaft sollte man nicht rauchen.|Hamilelik sırasında sigara içilmemeli.
+B2|Sağlık ve tıp|die Hebamme|die Hebammen|ebe|Die Hebamme hilft bei der Geburt.|Ebe doğuma yardım ediyor.
+B2|Sağlık ve tıp|der Kinderarzt|die Kinderärzte|çocuk doktoru|Wir gehen mit dem Baby zum Kinderarzt.|Bebekle çocuk doktoruna gidiyoruz.
+B2|Sağlık ve tıp|der Augenarzt|die Augenärzte|göz doktoru|Der Augenarzt hat mir eine Brille verschrieben.|Göz doktoru bana gözlük yazdı.
+B2|Sağlık ve tıp|der Hautarzt|die Hautärzte|cildiye doktoru|Wegen des Ausschlags gehe ich zum Hautarzt.|Döküntü yüzünden cildiyeciye gidiyorum.
+B2|Sağlık ve tıp|der Ausschlag|die Ausschläge|döküntü|Das Kind hat einen Ausschlag.|Çocukta döküntü var.
+B2|Sağlık ve tıp|jucken|juckt, juckte, hat gejuckt|kaşınmak|Mein Arm juckt.|Kolum kaşınıyor.
+B2|Sağlık ve tıp|geschwollen|(sıfat)|şişmiş|Mein Knöchel ist geschwollen.|Ayak bileğim şişmiş.
+B2|Sağlık ve tıp|verstauchen|verstaucht, verstauchte, hat verstaucht|burkmak|Ich habe mir den Fuß verstaucht.|Ayağımı burktum.
+B2|Sağlık ve tıp|die Prellung|die Prellungen|ezik, çürük|Er hat nur eine Prellung.|Sadece bir ezik var.
+B2|Sağlık ve tıp|der Gips|die Gipse|alçı|Der Arm ist sechs Wochen im Gips.|Kol altı hafta alçıda.
+B2|Sağlık ve tıp|die Krücke|die Krücken|koltuk değneği|Er geht an Krücken.|Koltuk değnekleriyle yürüyor.
+B2|Sağlık ve tıp|der Rollstuhl|die Rollstühle|tekerlekli sandalye|Das Gebäude ist für Rollstühle zugänglich.|Bina tekerlekli sandalyeye uygun.
+B2|Sağlık ve tıp|barrierefrei|(sıfat)|engelsiz|Der Bahnhof ist barrierefrei.|İstasyon engelsiz.
+B2|Sağlık ve tıp|zugänglich|(sıfat)|erişilebilir|Das Museum ist für alle zugänglich.|Müze herkes için erişilebilir.

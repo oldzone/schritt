@@ -1,0 +1,81 @@
+B2|Bilim ve teknoloji|die Innovation|die Innovationen|yenilik|Innovationen sichern die Zukunft der Firma.|Yenilikler firmanın geleceğini güvenceye alır.
+B2|Bilim ve teknoloji|innovativ|innovativer, am innovativsten|yenilikçi|Das ist eine innovative Lösung.|Bu yenilikçi bir çözüm.
+B2|Bilim ve teknoloji|die Errungenschaft|die Errungenschaften|kazanım|Das Internet ist eine große Errungenschaft.|İnternet büyük bir kazanım.
+B2|Bilim ve teknoloji|die Anwendung|die Anwendungen|uygulama; kullanım|Die Anwendung ist einfach.|Kullanımı kolay.
+B2|Bilim ve teknoloji|anwenden|wendet an, wandte an, hat angewandt|uygulamak|Wir wenden die neue Methode an.|Yeni yöntemi uyguluyoruz.
+B2|Bilim ve teknoloji|die Schnittstelle|die Schnittstellen|arayüz|Die Schnittstelle zum SAP-System funktioniert.|SAP sistemine olan arayüz çalışıyor.
+B2|Bilim ve teknoloji|die Datenbank|die Datenbanken|veritabanı|Die Datenbank ist zu groß geworden.|Veritabanı çok büyüdü.
+B2|Bilim ve teknoloji|der Server|die Server|sunucu|Der Server ist abgestürzt.|Sunucu çöktü.
+B2|Bilim ve teknoloji|abstürzen|stürzt ab, stürzte ab, ist abgestürzt|çökmek; düşmek|Mein Computer ist abgestürzt.|Bilgisayarım çöktü.
+B2|Bilim ve teknoloji|die Wartung|die Wartungen|bakım|Am Wochenende gibt es eine Wartung.|Hafta sonu bakım var.
+B2|Bilim ve teknoloji|eine Anlage warten|wartet, wartete, hat gewartet|bakım yapmak|Die Anlage wird jährlich gewartet.|Tesisin yıllık bakımı yapılıyor.
+B2|Bilim ve teknoloji|die Sicherung|die Sicherungen|yedek; sigorta (elektrik)|Wir machen jede Nacht eine Sicherung.|Her gece yedek alıyoruz.
+B2|Bilim ve teknoloji|das Backup|die Backups|yedekleme|Das Backup ist fehlgeschlagen.|Yedekleme başarısız oldu.
+B2|Bilim ve teknoloji|fehlschlagen|schlägt fehl, schlug fehl, ist fehlgeschlagen|başarısız olmak|Der Versuch ist fehlgeschlagen.|Deneme başarısız oldu.
+B2|Bilim ve teknoloji|die Fehlermeldung|die Fehlermeldungen|hata mesajı|Ich bekomme immer eine Fehlermeldung.|Hep bir hata mesajı alıyorum.
+B2|Bilim ve teknoloji|beheben|behebt, behob, hat behoben|gidermek (hata)|Der Fehler wurde behoben.|Hata giderildi.
+B2|Bilim ve teknoloji|die Störung|die Störungen|arıza, aksaklık|Wegen einer Störung fährt die U-Bahn nicht.|Arıza nedeniyle metro çalışmıyor.
+B2|Bilim ve teknoloji|der Ausfall|die Ausfälle|kesinti, arıza|Der Ausfall dauerte zwei Stunden.|Kesinti iki saat sürdü.
+B2|Bilim ve teknoloji|die Leistungsfähigkeit|(çoğulu yok)|performans kapasitesi|Die Leistungsfähigkeit des Systems ist begrenzt.|Sistemin performans kapasitesi sınırlı.
+B2|Bilim ve teknoloji|die Auslastung|die Auslastungen|kullanım oranı, doluluk|Die CPU-Auslastung liegt bei 90 Prozent.|CPU kullanımı yüzde 90 civarında.
+B2|Bilim ve teknoloji|die Überwachung|die Überwachungen|izleme, gözetim|Die Überwachung meldet einen Fehler.|İzleme sistemi bir hata bildiriyor.
+B2|Bilim ve teknoloji|überwachen|überwacht, überwachte, hat überwacht|izlemek, denetlemek|Wir überwachen die Systeme rund um die Uhr.|Sistemleri günün her saati izliyoruz.
+B2|Bilim ve teknoloji|die Umstellung|die Umstellungen|geçiş, dönüşüm|Die Umstellung auf das neue System dauert ein Jahr.|Yeni sisteme geçiş bir yıl sürüyor.
+B2|Bilim ve teknoloji|umstellen|stellt um, stellte um, hat umgestellt|geçmek, değiştirmek|Wir stellen auf Cloud um.|Buluta geçiyoruz.
+B2|Bilim ve teknoloji|die Migration|die Migrationen|taşıma (sistem); göç|Die Migration der Daten war erfolgreich.|Veri taşıma başarılı oldu.
+B2|Bilim ve teknoloji|die Aktualisierung|die Aktualisierungen|güncelleme|Die Aktualisierung dauert eine Stunde.|Güncelleme bir saat sürüyor.
+B2|Bilim ve teknoloji|die Version|die Versionen|sürüm|Wir nutzen noch die alte Version.|Hâlâ eski sürümü kullanıyoruz.
+B2|Bilim ve teknoloji|kompatibel|(sıfat)|uyumlu|Die Software ist nicht kompatibel.|Yazılım uyumlu değil.
+B2|Bilim ve teknoloji|die Berechtigung|die Berechtigungen|yetki|Sie haben keine Berechtigung für diese Datei.|Bu dosya için yetkiniz yok.
+B2|Bilim ve teknoloji|der Zugriff|die Zugriffe|erişim|Der Zugriff wurde verweigert.|Erişim reddedildi.
+B2|Bilim ve teknoloji|zugreifen|greift zu, griff zu, hat zugegriffen|erişmek|Von zu Hause kann ich nicht auf den Server zugreifen.|Evden sunucuya erişemiyorum.
+B2|Bilim ve teknoloji|verweigern|verweigert, verweigerte, hat verweigert|reddetmek|Er hat die Aussage verweigert.|İfade vermeyi reddetti.
+B2|Bilim ve teknoloji|die Verschlüsselung|die Verschlüsselungen|şifreleme|Die Daten werden mit Verschlüsselung übertragen.|Veriler şifrelenerek aktarılıyor.
+B2|Bilim ve teknoloji|verschlüsseln|verschlüsselt, verschlüsselte, hat verschlüsselt|şifrelemek|Alle E-Mails werden verschlüsselt.|Tüm e-postalar şifreleniyor.
+B2|Bilim ve teknoloji|die Authentifizierung|die Authentifizierungen|kimlik doğrulama|Die Zwei-Faktor-Authentifizierung ist Pflicht.|İki faktörlü kimlik doğrulama zorunlu.
+B2|Bilim ve teknoloji|der Algorithmus|die Algorithmen|algoritma|Der Algorithmus entscheidet, was wir sehen.|Ne göreceğimize algoritma karar veriyor.
+B2|Bilim ve teknoloji|programmieren|programmiert, programmierte, hat programmiert|programlamak|Ich programmiere in Python.|Python'da program yazıyorum.
+B2|Bilim ve teknoloji|die Programmiersprache|die Programmiersprachen|programlama dili|Welche Programmiersprache lernst du?|Hangi programlama dilini öğreniyorsun?
+B2|Bilim ve teknoloji|der Quellcode|die Quellcodes|kaynak kodu|Der Quellcode ist öffentlich.|Kaynak kodu açık.
+B2|Bilim ve teknoloji|die Cloud|die Clouds|bulut|Die Daten liegen in der Cloud.|Veriler bulutta.
+B2|Bilim ve teknoloji|das Rechenzentrum|die Rechenzentren|veri merkezi|Das Rechenzentrum steht in Frankfurt.|Veri merkezi Frankfurt'ta.
+B2|Bilim ve teknoloji|die Automatisierung|die Automatisierungen|otomasyon|Automatisierung spart Zeit und Geld.|Otomasyon zamandan ve paradan tasarruf sağlar.
+B2|Bilim ve teknoloji|automatisch|(sıfat)|otomatik|Die Tür öffnet sich automatisch.|Kapı otomatik açılıyor.
+B2|Bilim ve teknoloji|die Raumfahrt|(çoğulu yok)|uzay yolculuğu|Die Raumfahrt kostet viel Geld.|Uzay yolculuğu çok pahalı.
+B2|Bilim ve teknoloji|der Satellit|die Satelliten|uydu|Der Satellit sendet Daten zur Erde.|Uydu dünyaya veri gönderiyor.
+B2|Bilim ve teknoloji|das Weltall|(çoğulu yok)|uzay|Gibt es Leben im Weltall?|Uzayda hayat var mı?
+B2|Bilim ve teknoloji|der Planet|die Planeten|gezegen|Der Mars ist ein roter Planet.|Mars kırmızı bir gezegen.
+B2|Bilim ve teknoloji|die Gentechnik|(çoğulu yok)|genetik mühendisliği|Die Gentechnik ist umstritten.|Genetik mühendisliği tartışmalı.
+B2|Bilim ve teknoloji|umstritten|(sıfat)|tartışmalı|Das Thema ist sehr umstritten.|Konu çok tartışmalı.
+B2|Bilim ve teknoloji|das Gen|die Gene|gen|Die Augenfarbe wird durch Gene bestimmt.|Göz rengi genler tarafından belirlenir.
+B2|Bilim ve teknoloji|die Zelle|die Zellen|hücre|Der Körper besteht aus Milliarden Zellen.|Vücut milyarlarca hücreden oluşur.
+B2|Bilim ve teknoloji|der Impfstoff|die Impfstoffe|aşı (madde)|Der Impfstoff wurde schnell entwickelt.|Aşı hızlı geliştirildi.
+B2|Bilim ve teknoloji|die Hypothese|die Hypothesen|hipotez|Die Hypothese wurde bestätigt.|Hipotez doğrulandı.
+B2|Bilim ve teknoloji|die These|die Thesen|tez, sav|Er vertritt die These, dass …|… savını savunuyor.
+B2|Bilim ve teknoloji|die Analyse|die Analysen|analiz|Die Analyse der Daten dauert eine Woche.|Verilerin analizi bir hafta sürüyor.
+B2|Bilim ve teknoloji|analysieren|analysiert, analysierte, hat analysiert|analiz etmek|Wir analysieren die Ursache des Problems.|Sorunun nedenini analiz ediyoruz.
+B2|Bilim ve teknoloji|die Messung|die Messungen|ölçüm|Die Messungen sind genau.|Ölçümler hassas.
+B2|Bilim ve teknoloji|die Erkenntnis|die Erkenntnisse|bulgu, bilgi|Neue Erkenntnisse zeigen, dass …|Yeni bulgular gösteriyor ki …
+B2|Bilim ve teknoloji|der Forscher|die Forscher|araştırmacı|Die Forscher haben ein neues Medikament entdeckt.|Araştırmacılar yeni bir ilaç keşfetti.
+B2|Bilim ve teknoloji|das Labor|die Labore|laboratuvar|Die Proben werden im Labor untersucht.|Numuneler laboratuvarda inceleniyor.
+B2|Bilim ve teknoloji|die Probe|die Proben|numune; prova; deneme|Wir nehmen eine Blutprobe.|Kan numunesi alıyoruz.
+B2|Bilim ve teknoloji|der Stoff|die Stoffe|madde; kumaş; konu|Dieser Stoff ist giftig.|Bu madde zehirli.
+B2|Bilim ve teknoloji|die Substanz|die Substanzen|madde|Die Substanz wird im Labor getestet.|Madde laboratuvarda test ediliyor.
+B2|Bilim ve teknoloji|die Strahlung|die Strahlungen|radyasyon, ışınım|Die Strahlung ist ungefährlich.|Radyasyon tehlikesiz.
+B2|Bilim ve teknoloji|die Kernkraft|(çoğulu yok)|nükleer enerji|Österreich lehnt Kernkraft ab.|Avusturya nükleer enerjiye karşı.
+B2|Bilim ve teknoloji|der Wasserstoff|(çoğulu yok)|hidrojen|Wasserstoff gilt als Energie der Zukunft.|Hidrojen geleceğin enerjisi olarak görülüyor.
+B2|Bilim ve teknoloji|der Sauerstoff|(çoğulu yok)|oksijen|Pflanzen produzieren Sauerstoff.|Bitkiler oksijen üretir.
+B2|Bilim ve teknoloji|die Elektrizität|(çoğulu yok)|elektrik|Die Elektrizität fiel für eine Stunde aus.|Elektrik bir saat kesildi.
+B2|Bilim ve teknoloji|die Spannung|die Spannungen|gerilim (elektrik); heyecan|Die Spannung beträgt 230 Volt.|Gerilim 230 volt.
+B2|Bilim ve teknoloji|der Schaltkreis|die Schaltkreise|devre|Der Schaltkreis ist unterbrochen.|Devre kesik.
+B2|Bilim ve teknoloji|der Sensor|die Sensoren|sensör|Der Sensor misst die Temperatur.|Sensör sıcaklığı ölçüyor.
+B2|Bilim ve teknoloji|die Bedienungsanleitung|die Bedienungsanleitungen|kullanım kılavuzu|Lies zuerst die Bedienungsanleitung.|Önce kullanım kılavuzunu oku.
+B2|Bilim ve teknoloji|die Anleitung|die Anleitungen|talimat|Folgen Sie der Anleitung Schritt für Schritt.|Talimatı adım adım takip edin.
+B2|Bilim ve teknoloji|der Schritt|die Schritte|adım|Schritt für Schritt lernt man Deutsch.|Almanca adım adım öğrenilir.
+B2|Bilim ve teknoloji|die Voraussage|die Voraussagen|öngörü|Die Voraussagen der Experten waren falsch.|Uzmanların öngörüleri yanlıştı.
+B2|Bilim ve teknoloji|der Experte|die Experten|uzman|Experten warnen vor den Folgen.|Uzmanlar sonuçlara karşı uyarıyor.
+B2|Bilim ve teknoloji|der Fachmann|die Fachleute|uzman, ehil kişi|Fragen Sie besser einen Fachmann.|En iyisi bir uzmana sorun.
+B2|Bilim ve teknoloji|das Fachgebiet|die Fachgebiete|uzmanlık alanı|Mein Fachgebiet ist SAP Basis.|Uzmanlık alanım SAP Basis.
+B2|Bilim ve teknoloji|fachlich|(sıfat)|mesleki, teknik|Er ist fachlich sehr kompetent.|Mesleki olarak çok yetkin.
+B2|Bilim ve teknoloji|kompetent|kompetenter, am kompetentesten|yetkin|Die Beratung war sehr kompetent.|Danışmanlık çok yetkindi.
+B2|Bilim ve teknoloji|die Kompetenz|die Kompetenzen|yetkinlik|Soziale Kompetenz ist wichtig.|Sosyal yetkinlik önemli.

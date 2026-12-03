@@ -1,0 +1,71 @@
+C1|Deyimsel ifadeler|etwas auf die lange Bank schieben|schiebt, schob, hat geschoben|bir işi sürüncemede bırakmak|Wir sollten das Problem nicht auf die lange Bank schieben.|Sorunu sürüncemede bırakmamalıyız.
+C1|Deyimsel ifadeler|den Nagel auf den Kopf treffen|trifft, traf, hat getroffen|tam üstüne basmak|Mit dieser Bemerkung hast du den Nagel auf den Kopf getroffen.|Bu sözle tam üstüne bastın.
+C1|Deyimsel ifadeler|ins Fettnäpfchen treten|tritt, trat, ist getreten|pot kırmak|Mit der Frage bin ich ins Fettnäpfchen getreten.|O soruyla pot kırdım.
+C1|Deyimsel ifadeler|um den heißen Brei herumreden|redet herum, redete herum, hat herumgeredet|lafı dolandırmak|Red nicht um den heißen Brei herum!|Lafı dolandırma!
+C1|Deyimsel ifadeler|die Katze im Sack kaufen|kauft, kaufte, hat gekauft|görmeden almak|Ich kaufe nicht die Katze im Sack.|Görmeden almam.
+C1|Deyimsel ifadeler|jemandem einen Bären aufbinden|bindet auf, band auf, hat aufgebunden|birini kandırmak, palavra sıkmak|Du willst mir einen Bären aufbinden!|Beni kandırmaya çalışıyorsun!
+C1|Deyimsel ifadeler|Tomaten auf den Augen haben|hat, hatte, hat gehabt|gözü görmemek (bariz şeyi)|Hast du Tomaten auf den Augen?|Gözün görmüyor mu?
+C1|Deyimsel ifadeler|ein Auge zudrücken|drückt zu, drückte zu, hat zugedrückt|göz yummak|Diesmal drücke ich noch ein Auge zu.|Bu sefer göz yumuyorum.
+C1|Deyimsel ifadeler|unter vier Augen|(kalıp)|baş başa|Können wir unter vier Augen sprechen?|Baş başa konuşabilir miyiz?
+C1|Deyimsel ifadeler|ins Gras beißen|beißt, biss, hat gebissen|nalları dikmek|Im Film beißt der Held am Ende ins Gras.|Filmde kahraman sonunda ölüyor.
+C1|Deyimsel ifadeler|auf dem Holzweg sein|ist, war, ist gewesen|yanlış yolda olmak|Mit dieser Annahme bist du auf dem Holzweg.|Bu varsayımla yanlış yoldasın.
+C1|Deyimsel ifadeler|jemandem auf die Nerven gehen|geht, ging, ist gegangen|birinin sinirine dokunmak|Der Lärm geht mir auf die Nerven.|Gürültü sinirime dokunuyor.
+C1|Deyimsel ifadeler|jemandem den Rücken stärken|stärkt, stärkte, hat gestärkt|birine arka çıkmak|Meine Familie stärkt mir den Rücken.|Ailem bana arka çıkıyor.
+C1|Deyimsel ifadeler|jemandem unter die Arme greifen|greift, griff, hat gegriffen|birine yardım etmek|Freunde haben mir finanziell unter die Arme gegriffen.|Arkadaşlarım bana maddi yardım etti.
+C1|Deyimsel ifadeler|die Daumen drücken|drückt, drückte, hat gedrückt|şans dilemek|Ich drücke dir die Daumen für die Prüfung!|Sınav için sana şans diliyorum!
+C1|Deyimsel ifadeler|Hals- und Beinbruch|(kalıp)|bol şans (şaka)|Hals- und Beinbruch für morgen!|Yarın için bol şans!
+C1|Deyimsel ifadeler|ins kalte Wasser springen|springt, sprang, ist gesprungen|hazırlıksız işe girişmek|Beim neuen Job musste ich ins kalte Wasser springen.|Yeni işte hazırlıksız başlamak zorunda kaldım.
+C1|Deyimsel ifadeler|etwas auf den Punkt bringen|bringt, brachte, hat gebracht|bir şeyi özüne indirgemek|Kannst du es auf den Punkt bringen?|Kısaca özünü söyler misin?
+C1|Deyimsel ifadeler|aus allen Wolken fallen|fällt, fiel, ist gefallen|şoke olmak|Als ich das hörte, fiel ich aus allen Wolken.|Bunu duyunca şok oldum.
+C1|Deyimsel ifadeler|auf Wolke sieben schweben|schwebt, schwebte, hat geschwebt|bulutların üstünde olmak (âşık)|Seit der Hochzeit schwebt sie auf Wolke sieben.|Düğünden beri bulutların üstünde.
+C1|Deyimsel ifadeler|die Nase voll haben|hat, hatte, hat gehabt|bıkmak|Ich habe die Nase voll von dem Regen.|Yağmurdan bıktım.
+C1|Deyimsel ifadeler|jemandem reinen Wein einschenken|schenkt ein, schenkte ein, hat eingeschenkt|birine açık açık gerçeği söylemek|Ich muss dir reinen Wein einschenken.|Sana gerçeği açıkça söylemem lazım.
+C1|Deyimsel ifadeler|Schwein haben|hat, hatte, hat gehabt|çok şanslı olmak|Da hast du aber Schwein gehabt!|Çok şanslıymışsın!
+C1|Deyimsel ifadeler|Das ist nicht mein Bier.|(kalıp)|Bu beni ilgilendirmez.|Das ist nicht mein Bier, frag den Chef.|Bu beni ilgilendirmez, şefe sor.
+C1|Deyimsel ifadeler|Ich verstehe nur Bahnhof.|(kalıp)|Hiçbir şey anlamıyorum.|Bei dem Vortrag habe ich nur Bahnhof verstanden.|Sunumda hiçbir şey anlamadım.
+C1|Deyimsel ifadeler|Alles in Butter.|(kalıp)|Her şey yolunda.|Keine Sorge, alles in Butter!|Merak etme, her şey yolunda!
+C1|Deyimsel ifadeler|Da liegt der Hund begraben.|(kalıp)|İşin püf noktası bu.|Da liegt also der Hund begraben!|Demek işin aslı bu!
+C1|Deyimsel ifadeler|Es ist mir Wurst.|(kalıp)|Umurumda değil.|Ob wir gehen oder bleiben, ist mir Wurst.|Gitsek de kalsak da umurumda değil.
+C1|Deyimsel ifadeler|seinen Senf dazugeben|gibt dazu, gab dazu, hat dazugegeben|her şeye maydanoz olmak|Er muss immer seinen Senf dazugeben.|Her şeye maydanoz olmak zorunda.
+C1|Deyimsel ifadeler|jemandem die Leviten lesen|liest, las, hat gelesen|birini azarlamak|Der Chef hat ihm die Leviten gelesen.|Şef onu azarladı.
+C1|Deyimsel ifadeler|jemandem den Kopf waschen|wäscht, wusch, hat gewaschen|birine ağzının payını vermek|Ich werde ihm mal den Kopf waschen.|Ona ağzının payını vereceğim.
+C1|Deyimsel ifadeler|aus der Haut fahren|fährt, fuhr, ist gefahren|tepesi atmak|Bei so viel Dummheit könnte ich aus der Haut fahren!|Bu kadar aptallıkta tepem atıyor!
+C1|Deyimsel ifadeler|kein Blatt vor den Mund nehmen|nimmt, nahm, hat genommen|lafını esirgememek|Sie nimmt kein Blatt vor den Mund.|Lafını esirgemiyor.
+C1|Deyimsel ifadeler|sich kein Bein ausreißen|reißt aus, riss aus, hat ausgerissen|kendini paralamamak|Er reißt sich bei der Arbeit kein Bein aus.|İşte kendini paralamıyor.
+C1|Deyimsel ifadeler|wie ein Fisch auf dem Trockenen|(kalıp)|sudan çıkmış balık gibi|In der neuen Stadt fühlte ich mich wie ein Fisch auf dem Trockenen.|Yeni şehirde sudan çıkmış balık gibiydim.
+C1|Deyimsel ifadeler|zwei Fliegen mit einer Klappe schlagen|schlägt, schlug, hat geschlagen|bir taşla iki kuş vurmak|Damit schlagen wir zwei Fliegen mit einer Klappe.|Böylece bir taşla iki kuş vuruyoruz.
+C1|Deyimsel ifadeler|den Faden verlieren|verliert, verlor, hat verloren|konunun ipini kaçırmak|Ich habe beim Vortrag den Faden verloren.|Sunumda konunun ipini kaçırdım.
+C1|Deyimsel ifadeler|auf der Hand liegen|liegt, lag, hat gelegen|apaçık olmak|Die Lösung liegt auf der Hand.|Çözüm apaçık ortada.
+C1|Deyimsel ifadeler|etwas in den Griff bekommen|bekommt, bekam, hat bekommen|kontrol altına almak|Wir haben das Problem in den Griff bekommen.|Sorunu kontrol altına aldık.
+C1|Deyimsel ifadeler|aus dem Ruder laufen|läuft, lief, ist gelaufen|kontrolden çıkmak|Die Kosten sind aus dem Ruder gelaufen.|Masraflar kontrolden çıktı.
+C1|Deyimsel ifadeler|in den sauren Apfel beißen|beißt, biss, hat gebissen|acı ilacı içmek, katlanmak|Wir müssen in den sauren Apfel beißen und zahlen.|Katlanıp ödemek zorundayız.
+C1|Deyimsel ifadeler|jemandem einen Strich durch die Rechnung machen|macht, machte, hat gemacht|birinin planını bozmak|Der Regen hat uns einen Strich durch die Rechnung gemacht.|Yağmur planımızı bozdu.
+C1|Deyimsel ifadeler|unter den Teppich kehren|kehrt, kehrte, hat gekehrt|halının altına süpürmek|Man darf Probleme nicht unter den Teppich kehren.|Sorunlar halının altına süpürülmemeli.
+C1|Deyimsel ifadeler|das Handtuch werfen|wirft, warf, hat geworfen|pes etmek|Nach drei Jahren hat er das Handtuch geworfen.|Üç yıl sonra pes etti.
+C1|Deyimsel ifadeler|am Ball bleiben|bleibt, blieb, ist geblieben|takipte kalmak, devam etmek|Beim Deutschlernen muss man am Ball bleiben.|Almanca öğrenirken devam etmek gerekir.
+C1|Deyimsel ifadeler|den Kopf in den Sand stecken|steckt, steckte, hat gesteckt|devekuşu gibi başını kuma gömmek|Steck nicht den Kopf in den Sand!|Başını kuma gömme!
+C1|Deyimsel ifadeler|eine Extrawurst bekommen|bekommt, bekam, hat bekommen|ayrıcalık görmek|Warum bekommt er immer eine Extrawurst?|O neden hep ayrıcalık görüyor?
+C1|Deyimsel ifadeler|auf dem Laufenden halten|hält, hielt, hat gehalten|haberdar etmek|Halte mich bitte auf dem Laufenden!|Lütfen beni haberdar et!
+C1|Deyimsel ifadeler|ins Auge fallen|fällt, fiel, ist gefallen|göze çarpmak|Mir ist sofort der Fehler ins Auge gefallen.|Hata hemen gözüme çarptı.
+C1|Deyimsel ifadeler|etwas unter die Lupe nehmen|nimmt, nahm, hat genommen|mercek altına almak|Wir nehmen das Angebot genau unter die Lupe.|Teklifi ayrıntılı inceliyoruz.
+C1|Deyimsel ifadeler|aus dem Stegreif|(kalıp)|hazırlıksız, doğaçlama|Er hielt die Rede aus dem Stegreif.|Konuşmayı hazırlıksız yaptı.
+C1|Deyimsel ifadeler|zur Sache kommen|kommt, kam, ist gekommen|asıl konuya gelmek|Kommen wir zur Sache!|Asıl konuya gelelim!
+C1|Deyimsel ifadeler|Öl ins Feuer gießen|gießt, goss, hat gegossen|yangına körükle gitmek|Mit dem Kommentar hat er Öl ins Feuer gegossen.|O yorumla yangına körükle gitti.
+C1|Deyimsel ifadeler|Lunte riechen|riecht, roch, hat gerochen|kokusunu almak (tehlike)|Der Dieb hat Lunte gerochen und ist geflohen.|Hırsız işi sezip kaçtı.
+C1|Deyimsel ifadeler|jemanden auf den Arm nehmen|nimmt, nahm, hat genommen|biriyle dalga geçmek|Du nimmst mich doch auf den Arm!|Benimle dalga geçiyorsun!
+C1|Deyimsel ifadeler|auf großem Fuß leben|lebt, lebte, hat gelebt|lüks yaşamak|Er lebt auf großem Fuß.|Lüks içinde yaşıyor.
+C1|Deyimsel ifadeler|über seinen Schatten springen|springt, sprang, ist gesprungen|kendini aşmak|Er musste über seinen Schatten springen und sich entschuldigen.|Kendini aşıp özür dilemek zorunda kaldı.
+C1|Deyimsel ifadeler|etwas aus dem Ärmel schütteln|schüttelt, schüttelte, hat geschüttelt|çantada keklik gibi yapmak|So eine Lösung kann man nicht aus dem Ärmel schütteln.|Böyle bir çözüm kolayca bulunmaz.
+C1|Deyimsel ifadeler|Haare spalten|spaltet, spaltete, hat gespalten|kılı kırk yarmak|Hör auf, Haare zu spalten!|Kılı kırk yarmayı bırak!
+C1|Deyimsel ifadeler|in Teufels Küche kommen|kommt, kam, ist gekommen|başı belaya girmek|Damit kommst du in Teufels Küche.|Bununla başın belaya girer.
+C1|Deyimsel ifadeler|mit offenen Karten spielen|spielt, spielte, hat gespielt|açık oynamak|Lass uns mit offenen Karten spielen.|Açık oynayalım.
+C1|Deyimsel ifadeler|jemandem Honig um den Bart schmieren|schmiert, schmierte, hat geschmiert|birine yağ çekmek|Er schmiert dem Chef Honig um den Bart.|Şefe yağ çekiyor.
+C1|Deyimsel ifadeler|die Ohren spitzen|spitzt, spitzte, hat gespitzt|kulak kesilmek|Bei dem Thema spitzten alle die Ohren.|Bu konuda herkes kulak kesildi.
+C1|Deyimsel ifadeler|etwas im Schilde führen|führt, führte, hat geführt|bir şeyler çevirmek|Was führst du im Schilde?|Ne çeviriyorsun?
+C1|Deyimsel ifadeler|aus der Reihe tanzen|tanzt, tanzte, hat getanzt|uymamak, ayrıksı davranmak|Er tanzt immer aus der Reihe.|Hep ayrıksı davranıyor.
+C1|Deyimsel ifadeler|grünes Licht geben|gibt, gab, hat gegeben|yeşil ışık yakmak|Der Chef hat grünes Licht für das Projekt gegeben.|Şef projeye yeşil ışık yaktı.
+C1|Deyimsel ifadeler|etwas schwarz auf weiß haben|hat, hatte, hat gehabt|yazılı olarak elinde olmak|Ich möchte das schwarz auf weiß haben.|Bunu yazılı olarak istiyorum.
+C1|Deyimsel ifadeler|in die Röhre gucken|guckt, guckte, hat geguckt|eli boş kalmak|Wer zu spät kommt, guckt in die Röhre.|Geç kalan eli boş kalır.
+C1|Deyimsel ifadeler|wie auf glühenden Kohlen sitzen|sitzt, saß, hat gesessen|diken üstünde oturmak|Ich saß wie auf glühenden Kohlen.|Diken üstünde oturuyordum.
+C1|Deyimsel ifadeler|sich die Zähne ausbeißen an|beißt aus, biss aus, hat ausgebissen|-de dişini kırmak|An dem Problem beißen sich alle die Zähne aus.|Bu sorunda herkes dişini kırıyor.
+C1|Deyimsel ifadeler|den Teufel an die Wand malen|malt, malte, hat gemalt|kara kara düşünmek, kötüyü çağırmak|Mal nicht den Teufel an die Wand!|Kötüyü çağırma!

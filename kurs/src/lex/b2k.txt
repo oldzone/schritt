@@ -1,0 +1,83 @@
+B2|Soyut kavramlar|der Ablauf|die Abläufe|süreç, akış|Der Ablauf der Veranstaltung ist genau geplant.|Etkinliğin akışı ayrıntılı planlandı.
+B2|Soyut kavramlar|die Abweichung|die Abweichungen|sapma|Es gibt kleine Abweichungen.|Küçük sapmalar var.
+B2|Soyut kavramlar|die Annahme|die Annahmen|varsayım; kabul|Meine Annahme war falsch.|Varsayımım yanlıştı.
+B2|Soyut kavramlar|der Anlass|die Anlässe|vesile, neden|Aus diesem Anlass feiern wir.|Bu vesileyle kutluyoruz.
+B2|Soyut kavramlar|der Ansatz|die Ansätze|yaklaşım|Das ist ein interessanter Ansatz.|Bu ilginç bir yaklaşım.
+B2|Soyut kavramlar|der Anstieg|die Anstiege|artış|Der Anstieg der Preise ist besorgniserregend.|Fiyat artışı endişe verici.
+B2|Soyut kavramlar|der Rückgang|die Rückgänge|azalma, düşüş|Es gibt einen Rückgang der Arbeitslosigkeit.|İşsizlikte bir düşüş var.
+B2|Soyut kavramlar|die Auffassung|die Auffassungen|görüş, kanı|Ich bin der Auffassung, dass …|… kanısındayım.
+B2|Soyut kavramlar|der Aufwand|(çoğulu nadir)|emek, masraf|Der Aufwand hat sich gelohnt.|Harcanan emek buna değdi.
+B2|Soyut kavramlar|die Auswirkung|die Auswirkungen|etki, sonuç|Die Auswirkungen der Krise sind spürbar.|Krizin etkileri hissediliyor.
+B2|Soyut kavramlar|die Beeinträchtigung|die Beeinträchtigungen|olumsuz etki, engel|Es kann zu Beeinträchtigungen kommen.|Aksaklıklar olabilir.
+B2|Soyut kavramlar|die Bereitschaft|(çoğulu nadir)|isteklilik|Die Bereitschaft zur Hilfe ist groß.|Yardım etme isteği büyük.
+B2|Soyut kavramlar|die Beschränkung|die Beschränkungen|kısıtlama|Es gibt keine Beschränkungen.|Hiçbir kısıtlama yok.
+B2|Soyut kavramlar|der Bestandteil|die Bestandteile|bileşen, parça|Sport ist ein wichtiger Bestandteil meines Lebens.|Spor hayatımın önemli bir parçası.
+B2|Soyut kavramlar|die Betonung|die Betonungen|vurgu|Die Betonung liegt auf der ersten Silbe.|Vurgu ilk hecede.
+B2|Soyut kavramlar|der Bezug|die Bezüge|ilgi, bağlantı|In Bezug auf Ihre Frage …|Sorunuzla ilgili olarak …
+B2|Soyut kavramlar|die Durchführung|die Durchführungen|uygulama, gerçekleştirme|Die Durchführung des Projekts kostet Zeit.|Projenin uygulanması zaman alıyor.
+B2|Soyut kavramlar|die Einschränkung|die Einschränkungen|kısıtlama|Ohne Einschränkung kann ich das empfehlen.|Bunu çekincesiz tavsiye edebilirim.
+B2|Soyut kavramlar|das Engagement|die Engagements|bağlılık, angajman|Ihr Engagement ist bewundernswert.|Bağlılığı takdire şayan.
+B2|Soyut kavramlar|die Entlastung|die Entlastungen|yükü hafifletme|Die neue Kollegin ist eine große Entlastung.|Yeni iş arkadaşı büyük bir rahatlama.
+B2|Soyut kavramlar|die Erhöhung|die Erhöhungen|artış, yükseltme|Die Erhöhung der Steuern wurde beschlossen.|Vergi artışı kararlaştırıldı.
+B2|Soyut kavramlar|die Erweiterung|die Erweiterungen|genişleme|Die Erweiterung des Büros ist geplant.|Ofisin genişletilmesi planlanıyor.
+B2|Soyut kavramlar|die Feststellung|die Feststellungen|tespit|Das ist eine wichtige Feststellung.|Bu önemli bir tespit.
+B2|Soyut kavramlar|die Gegebenheit|die Gegebenheiten|koşul, mevcut durum|Wir müssen uns an die Gegebenheiten anpassen.|Mevcut koşullara uyum sağlamalıyız.
+B2|Soyut kavramlar|der Gegensatz|die Gegensätze|karşıtlık|Im Gegensatz zu dir mag ich Kälte.|Senin aksine soğuğu severim.
+B2|Soyut kavramlar|der Gesichtspunkt|die Gesichtspunkte|bakış açısı|Unter diesem Gesichtspunkt ist das sinnvoll.|Bu açıdan bakınca mantıklı.
+B2|Soyut kavramlar|der Hintergrund|die Hintergründe|arka plan|Die Hintergründe sind noch unklar.|Arka plan hâlâ belirsiz.
+B2|Soyut kavramlar|die Hürde|die Hürden|engel|Die Sprache ist die größte Hürde.|Dil en büyük engel.
+B2|Soyut kavramlar|das Hindernis|die Hindernisse|engel|Es gibt viele Hindernisse.|Birçok engel var.
+B2|Soyut kavramlar|die Kenntnisnahme|(çoğulu nadir)|bilgi edinme|Zur Kenntnisnahme.|Bilginize.
+B2|Soyut kavramlar|die Konsequenz|die Konsequenzen|sonuç; tutarlılık|Das hat Konsequenzen!|Bunun sonuçları olacak!
+B2|Soyut kavramlar|das Kriterium|die Kriterien|kriter|Welche Kriterien sind wichtig?|Hangi kriterler önemli?
+B2|Soyut kavramlar|die Lebenslage|die Lebenslagen|hayat durumu|In jeder Lebenslage hilft sie mir.|Her durumda bana yardım eder.
+B2|Soyut kavramlar|der Maßstab|die Maßstäbe|ölçüt|Er setzt hohe Maßstäbe.|Yüksek ölçütler koyuyor.
+B2|Soyut kavramlar|das Merkmal|die Merkmale|özellik, işaret|Was sind die typischen Merkmale?|Tipik özellikler neler?
+B2|Soyut kavramlar|die Notwendigkeit|die Notwendigkeiten|gereklilik|Ich sehe keine Notwendigkeit dafür.|Buna gerek görmüyorum.
+B2|Soyut kavramlar|der Rahmen|die Rahmen|çerçeve|Im Rahmen des Projekts arbeiten wir mit Wien zusammen.|Proje çerçevesinde Viyana ile çalışıyoruz.
+B2|Soyut kavramlar|der Schwerpunkt|die Schwerpunkte|ağırlık noktası, odak|Der Schwerpunkt liegt auf der Praxis.|Odak uygulamada.
+B2|Soyut kavramlar|die Stellung|die Stellungen|konum, mevki|Er hat eine hohe Stellung in der Firma.|Firmada yüksek bir mevkii var.
+B2|Soyut kavramlar|die Tendenz|die Tendenzen|eğilim|Die Tendenz ist steigend.|Eğilim artış yönünde.
+B2|Soyut kavramlar|der Trend|die Trends|trend, eğilim|Das ist ein neuer Trend.|Bu yeni bir trend.
+B2|Soyut kavramlar|die Überlegung|die Überlegungen|düşünce, değerlendirme|Nach langer Überlegung habe ich zugesagt.|Uzun düşündükten sonra kabul ettim.
+B2|Soyut kavramlar|die Überzeugung|die Überzeugungen|inanç, kanaat|Das ist meine feste Überzeugung.|Bu benim kesin kanaatim.
+B2|Soyut kavramlar|der Umgang|(çoğulu nadir)|davranış, ilişki, kullanım|Der Umgang mit Kunden ist wichtig.|Müşterilerle iletişim önemli.
+B2|Soyut kavramlar|die Unterscheidung|die Unterscheidungen|ayrım|Die Unterscheidung ist nicht leicht.|Ayrım yapmak kolay değil.
+B2|Soyut kavramlar|die Veranlassung|(çoğulu nadir)|gerekçe, sebep|Es gibt keine Veranlassung zur Sorge.|Endişe için sebep yok.
+B2|Soyut kavramlar|die Verbesserung|die Verbesserungen|iyileştirme|Das ist eine deutliche Verbesserung.|Bu belirgin bir iyileşme.
+B2|Soyut kavramlar|die Verpflichtung|die Verpflichtungen|yükümlülük|Ich habe viele Verpflichtungen.|Birçok yükümlülüğüm var.
+B2|Soyut kavramlar|verpflichtet|(sıfat)|yükümlü|Sie sind verpflichtet, die Miete pünktlich zu zahlen.|Kirayı zamanında ödemekle yükümlüsünüz.
+B2|Soyut kavramlar|die Voraussicht|(çoğulu yok)|öngörü|Aller Voraussicht nach wird es regnen.|Büyük ihtimalle yağmur yağacak.
+B2|Soyut kavramlar|der Vorbehalt|die Vorbehalte|çekince|Ich habe Vorbehalte gegen den Plan.|Plana karşı çekincelerim var.
+B2|Soyut kavramlar|die Vorgehensweise|die Vorgehensweisen|izlenecek yol, yöntem|Die Vorgehensweise ist klar definiert.|İzlenecek yol açıkça tanımlanmış.
+B2|Soyut kavramlar|der Widerstand|die Widerstände|direniş, karşı koyma|Der Plan stößt auf Widerstand.|Plan dirençle karşılaşıyor.
+B2|Soyut kavramlar|die Wirklichkeit|die Wirklichkeiten|gerçeklik|In Wirklichkeit ist alles ganz anders.|Gerçekte her şey bambaşka.
+B2|Soyut kavramlar|die Zielsetzung|die Zielsetzungen|hedef belirleme|Die Zielsetzung ist klar.|Hedef net.
+B2|Soyut kavramlar|die Zunahme|die Zunahmen|artış|Es gibt eine Zunahme an Verkehr.|Trafikte bir artış var.
+B2|Soyut kavramlar|die Abnahme|die Abnahmen|azalma; teslim alma|Die Abnahme der Arbeiten ist am Freitag.|İşlerin teslim alınması cuma günü.
+B2|Soyut kavramlar|der Zugang|die Zugänge|erişim; giriş|Alle Kinder sollen Zugang zu Bildung haben.|Tüm çocukların eğitime erişimi olmalı.
+B2|Soyut kavramlar|die Zuständigkeit|die Zuständigkeiten|yetki alanı|Das fällt nicht in meine Zuständigkeit.|Bu benim yetki alanıma girmiyor.
+B2|Soyut kavramlar|die Zuversicht|(çoğulu yok)|güven, iyimserlik|Wir blicken mit Zuversicht in die Zukunft.|Geleceğe güvenle bakıyoruz.
+B2|Soyut kavramlar|die Zwischenzeit|(çoğulu nadir)|ara süre|In der Zwischenzeit kannst du einen Kaffee trinken.|Bu arada bir kahve içebilirsin.
+B2|Soyut kavramlar|die Verantwortlichkeit|die Verantwortlichkeiten|sorumluluk alanı|Die Verantwortlichkeiten sind klar verteilt.|Sorumluluklar net biçimde dağıtılmış.
+B2|Soyut kavramlar|die Transparenz|(çoğulu yok)|şeffaflık|Wir fordern mehr Transparenz.|Daha fazla şeffaflık talep ediyoruz.
+B2|Soyut kavramlar|die Akzeptanz|(çoğulu nadir)|kabul görme|Die Akzeptanz der neuen Regel ist gering.|Yeni kuralın kabul görmesi düşük.
+B2|Soyut kavramlar|akzeptieren|akzeptiert, akzeptierte, hat akzeptiert|kabul etmek|Ich akzeptiere deine Entscheidung.|Kararını kabul ediyorum.
+B2|Soyut kavramlar|die Identität|die Identitäten|kimlik|Sprache ist Teil der Identität.|Dil kimliğin bir parçası.
+B2|Soyut kavramlar|die Zugehörigkeit|(çoğulu nadir)|aidiyet|Das Gefühl der Zugehörigkeit ist wichtig.|Aidiyet hissi önemli.
+B2|Soyut kavramlar|die Wertschätzung|(çoğulu nadir)|takdir|Mitarbeiter brauchen Wertschätzung.|Çalışanların takdire ihtiyacı var.
+B2|Soyut kavramlar|die Selbstständigkeit|(çoğulu nadir)|bağımsızlık; serbest meslek|Kinder lernen Selbstständigkeit.|Çocuklar bağımsızlığı öğreniyor.
+B2|Soyut kavramlar|die Verlässlichkeit|(çoğulu yok)|güvenilirlik|Verlässlichkeit ist im Team wichtig.|Ekipte güvenilirlik önemlidir.
+B2|Soyut kavramlar|die Flexibilität|(çoğulu nadir)|esneklik|Der Job verlangt viel Flexibilität.|İş çok esneklik gerektiriyor.
+B2|Soyut kavramlar|die Effektivität|(çoğulu nadir)|etkinlik|Die Effektivität der Maßnahme ist umstritten.|Önlemin etkinliği tartışmalı.
+B2|Soyut kavramlar|die Sinnhaftigkeit|(çoğulu nadir)|anlamlılık|Ich zweifle an der Sinnhaftigkeit des Projekts.|Projenin anlamlılığından şüpheliyim.
+B2|Soyut kavramlar|die Wahrscheinlichkeit|die Wahrscheinlichkeiten|olasılık|Die Wahrscheinlichkeit ist gering.|Olasılık düşük.
+B2|Soyut kavramlar|das Ausmaß|die Ausmaße|boyut, ölçek|Das Ausmaß der Schäden ist enorm.|Hasarların boyutu muazzam.
+B2|Soyut kavramlar|die Größenordnung|die Größenordnungen|büyüklük ölçeği|Die Kosten liegen in dieser Größenordnung.|Masraflar bu büyüklükte.
+B2|Soyut kavramlar|der Anteil|die Anteile|pay|Der Anteil der Frauen ist gestiegen.|Kadınların payı arttı.
+B2|Soyut kavramlar|die Mehrzahl|(çoğulu nadir)|çoğunluk; çoğul|Die Mehrzahl der Teilnehmer war zufrieden.|Katılımcıların çoğunluğu memnundu.
+B2|Soyut kavramlar|das Drittel|die Drittel|üçte bir|Ein Drittel der Bevölkerung lebt in Städten.|Nüfusun üçte biri şehirlerde yaşıyor.
+B2|Soyut kavramlar|der Durchschnitt|die Durchschnitte|ortalama|Im Durchschnitt arbeiten wir 40 Stunden.|Ortalama 40 saat çalışıyoruz.
+B2|Soyut kavramlar|die Vorgabe|die Vorgaben|direktif, ön şart|Wir halten uns an die Vorgaben.|Direktiflere uyuyoruz.
+B2|Soyut kavramlar|die Richtlinie|die Richtlinien|yönerge|Die EU hat eine neue Richtlinie erlassen.|AB yeni bir yönerge çıkardı.
+B2|Soyut kavramlar|die Norm|die Normen|norm, standart|Das Produkt entspricht der Norm.|Ürün standarda uygun.

@@ -1,0 +1,101 @@
+A2|Görünüş ve giyim|der Anzug|die Anzüge|takım elbise|Zur Hochzeit trägt er einen Anzug.|Düğüne takım elbise giyiyor.
+A2|Görünüş ve giyim|die Krawatte|die Krawatten|kravat|Muss ich eine Krawatte tragen?|Kravat takmam gerekiyor mu?
+A2|Görünüş ve giyim|der Gürtel|die Gürtel|kemer|Der Gürtel ist zu kurz.|Kemer çok kısa.
+A2|Görünüş ve giyim|die Brille|die Brillen|gözlük|Ohne Brille sehe ich nichts.|Gözlüksüz hiçbir şey görmüyorum.
+A2|Görünüş ve giyim|die Sonnenbrille|die Sonnenbrillen|güneş gözlüğü|Vergiss deine Sonnenbrille nicht!|Güneş gözlüğünü unutma!
+A2|Görünüş ve giyim|der Handschuh|die Handschuhe|eldiven|Im Winter brauche ich Handschuhe.|Kışın eldivene ihtiyacım var.
+A2|Görünüş ve giyim|der Regenschirm|die Regenschirme|şemsiye|Nimm einen Regenschirm mit.|Yanına şemsiye al.
+A2|Görünüş ve giyim|die Unterwäsche|(çoğulu yok)|iç çamaşırı|Pack genug Unterwäsche ein.|Yeterince iç çamaşırı koy.
+A2|Görünüş ve giyim|der Schlafanzug|die Schlafanzüge|pijama|Das Kind zieht den Schlafanzug an.|Çocuk pijamasını giyiyor.
+A2|Görünüş ve giyim|der Badeanzug|die Badeanzüge|mayo (kadın)|Ich habe meinen Badeanzug vergessen.|Mayomu unuttum.
+A2|Görünüş ve giyim|die Jeans|die Jeans|kot pantolon|Am Wochenende trage ich Jeans.|Hafta sonu kot giyerim.
+A2|Görünüş ve giyim|der Turnschuh|die Turnschuhe|spor ayakkabı|Ich brauche neue Turnschuhe zum Laufen.|Koşmak için yeni spor ayakkabıya ihtiyacım var.
+A2|Görünüş ve giyim|die Kette|die Ketten|kolye; zincir|Sie trägt eine goldene Kette.|Altın bir kolye takıyor.
+A2|Görünüş ve giyim|der Ring|die Ringe|yüzük|Er trägt einen Ehering.|Alyans takıyor.
+A2|Görünüş ve giyim|der Schmuck|(çoğulu yok)|mücevher, takı|Sie trägt nicht gern Schmuck.|Takı takmayı sevmiyor.
+A2|Görünüş ve giyim|die Mode|die Moden|moda|Sie interessiert sich sehr für Mode.|Modayla çok ilgileniyor.
+A2|Görünüş ve giyim|modisch|modischer, am modischsten|modaya uygun|Die Jacke ist sehr modisch.|Ceket çok moda.
+A2|Görünüş ve giyim|das Aussehen|(çoğulu yok)|görünüş|Das Aussehen ist nicht so wichtig.|Görünüş o kadar önemli değil.
+A2|Görünüş ve giyim|der Bart|die Bärte|sakal|Mein Vater hat einen Bart.|Babamın sakalı var.
+A2|Görünüş ve giyim|blond|(sıfat)|sarışın|Sie hat blonde Haare.|Sarı saçları var.
+A2|Görünüş ve giyim|lockig|(sıfat)|kıvırcık|Er hat lockige Haare.|Kıvırcık saçları var.
+A2|Görünüş ve giyim|glatt|glatter, am glattesten|düz; kaygan|Die Straße ist glatt.|Yol kaygan.
+A2|Görünüş ve giyim|schlank|schlanker, am schlanksten|ince, zayıf|Sie ist groß und schlank.|Uzun ve ince.
+A2|Görünüş ve giyim|sich schminken|schminkt sich, schminkte sich, hat sich geschminkt|makyaj yapmak|Sie schminkt sich vor dem Spiegel.|Aynanın önünde makyaj yapıyor.
+A2|Görünüş ve giyim|sich rasieren|rasiert sich, rasierte sich, hat sich rasiert|tıraş olmak|Ich rasiere mich jeden Morgen.|Her sabah tıraş olurum.
+A2|Görünüş ve giyim|sich kämmen|kämmt sich, kämmte sich, hat sich gekämmt|saçını taramak|Kämm dich bitte!|Saçını tara lütfen!
+A2|Görünüş ve giyim|jemandem stehen|steht, stand, hat gestanden|yakışmak|Die Farbe steht dir gut.|Bu renk sana yakışıyor.
+A2|Ölçü ve miktar|der Meter|die Meter|metre|Das Zimmer ist vier Meter lang.|Oda dört metre uzunluğunda.
+A2|Ölçü ve miktar|der Zentimeter|die Zentimeter|santimetre|Ich bin 180 Zentimeter groß.|Boyum 180 santimetre.
+A2|Ölçü ve miktar|der Kilometer|die Kilometer|kilometre|Bis Graz sind es 200 Kilometer.|Graz'a 200 kilometre var.
+A2|Ölçü ve miktar|das Prozent|die Prozente|yüzde|Die Preise sind um fünf Prozent gestiegen.|Fiyatlar yüzde beş arttı.
+A2|Ölçü ve miktar|die Menge|die Mengen|miktar; kalabalık|Eine große Menge Leute wartet vor dem Kino.|Sinemanın önünde büyük bir kalabalık bekliyor.
+A2|Ölçü ve miktar|der Teil|die Teile|parça, kısım|Ein Teil der Gruppe bleibt hier.|Grubun bir kısmı burada kalıyor.
+A2|Ölçü ve miktar|das Paar|die Paare|çift|Ich habe ein Paar Schuhe gekauft.|Bir çift ayakkabı aldım.
+A2|Ölçü ve miktar|das Dutzend|die Dutzende|düzine|Ein Dutzend Eier, bitte.|Bir düzine yumurta lütfen.
+A2|Ölçü ve miktar|die Scheibe|die Scheiben|dilim; cam|Ich esse zwei Scheiben Brot.|İki dilim ekmek yerim.
+A2|Ölçü ve miktar|der Becher|die Becher|kap, bardak (plastik)|Ein Becher Joghurt hat 150 Gramm.|Bir kap yoğurt 150 gram.
+A2|Ölçü ve miktar|die Schachtel|die Schachteln|kutu (karton)|Eine Schachtel Pralinen als Geschenk.|Hediye olarak bir kutu çikolata.
+A2|Ölçü ve miktar|der Esslöffel|die Esslöffel|yemek kaşığı|Gib zwei Esslöffel Zucker dazu.|İki yemek kaşığı şeker ekle.
+A2|Ölçü ve miktar|der Teelöffel|die Teelöffel|çay kaşığı|Ein Teelöffel Salz reicht.|Bir çay kaşığı tuz yeter.
+A2|Ölçü ve miktar|die Prise|die Prisen|tutam|Eine Prise Salz, bitte.|Bir tutam tuz lütfen.
+A2|Ölçü ve miktar|wiegen|wiegt, wog, hat gewogen|tartmak; ağırlığında olmak|Der Koffer wiegt 23 Kilo.|Bavul 23 kilo geliyor.
+A2|Ölçü ve miktar|messen|misst, maß, hat gemessen|ölçmek|Die Ärztin misst das Fieber.|Doktor ateşi ölçüyor.
+A2|Ölçü ve miktar|die Summe|die Summen|toplam|Die Summe beträgt 120 Euro.|Toplam 120 avro.
+A2|Ölçü ve miktar|betragen|beträgt, betrug, hat betragen|tutmak (miktar)|Die Miete beträgt 900 Euro.|Kira 900 avro tutuyor.
+A2|Ölçü ve miktar|insgesamt|(zarf)|toplamda|Das macht insgesamt 45 Euro.|Toplamda 45 avro ediyor.
+A2|Ölçü ve miktar|mindestens|(zarf)|en az|Du musst mindestens 18 Jahre alt sein.|En az 18 yaşında olmalısın.
+A2|Ölçü ve miktar|höchstens|(zarf)|en fazla|Das dauert höchstens zehn Minuten.|Bu en fazla on dakika sürer.
+A2|Zaman ifadeleri|der Augenblick|die Augenblicke|an|Einen Augenblick, bitte.|Bir saniye lütfen.
+A2|Zaman ifadeleri|die Zukunft|(çoğulu nadir)|gelecek|In Zukunft möchte ich in Wien leben.|Gelecekte Viyana'da yaşamak istiyorum.
+A2|Zaman ifadeleri|die Vergangenheit|(çoğulu nadir)|geçmiş|Das ist Vergangenheit.|Bu geçmişte kaldı.
+A2|Zaman ifadeleri|die Gegenwart|(çoğulu yok)|şimdiki zaman|Wir leben in der Gegenwart.|Şimdiki zamanda yaşıyoruz.
+A2|Zaman ifadeleri|das Jahrhundert|die Jahrhunderte|yüzyıl|Das Haus ist aus dem 18. Jahrhundert.|Ev 18. yüzyıldan.
+A2|Zaman ifadeleri|das Jahrzehnt|die Jahrzehnte|on yıl|Seit Jahrzehnten wohnt er hier.|On yıllardır burada oturuyor.
+A2|Zaman ifadeleri|die Jahreszeit|die Jahreszeiten|mevsim|Welche Jahreszeit magst du am liebsten?|En çok hangi mevsimi seversin?
+A2|Zaman ifadeleri|der Werktag|die Werktage|iş günü|Die Lieferung dauert drei Werktage.|Teslimat üç iş günü sürüyor.
+A2|Zaman ifadeleri|vorgestern|(zarf)|evvelsi gün|Vorgestern war ich beim Arzt.|Evvelsi gün doktordaydım.
+A2|Zaman ifadeleri|übermorgen|(zarf)|öbür gün|Übermorgen fliegen wir.|Öbür gün uçuyoruz.
+A2|Zaman ifadeleri|morgens|(zarf)|sabahları|Morgens trinke ich Kaffee.|Sabahları kahve içerim.
+A2|Zaman ifadeleri|mittags|(zarf)|öğlenleri|Mittags esse ich wenig.|Öğlenleri az yerim.
+A2|Zaman ifadeleri|abends|(zarf)|akşamları|Abends lese ich.|Akşamları kitap okurum.
+A2|Zaman ifadeleri|nachts|(zarf)|geceleri|Nachts ist es hier sehr ruhig.|Geceleri burası çok sakin.
+A2|Zaman ifadeleri|werktags|(zarf)|iş günlerinde|Werktags fährt der Bus alle zehn Minuten.|İş günlerinde otobüs on dakikada bir geliyor.
+A2|Zaman ifadeleri|rechtzeitig|(sıfat/zarf)|zamanında, vaktinde|Bitte kommen Sie rechtzeitig.|Lütfen zamanında gelin.
+A2|Zaman ifadeleri|sich verspäten|verspätet sich, verspätete sich, hat sich verspätet|gecikmek|Entschuldigung, ich habe mich verspätet.|Affedersiniz, geciktim.
+A2|Zaman ifadeleri|die Dauer|(çoğulu nadir)|süre|Die Dauer des Kurses beträgt sechs Wochen.|Kursun süresi altı hafta.
+A2|Zaman ifadeleri|lange|(zarf)|uzun süre|Ich habe lange gewartet.|Uzun süre bekledim.
+A2|Zaman ifadeleri|die Weile|(çoğulu yok)|süre, bir müddet|Das dauert eine Weile.|Bu biraz sürer.
+A2|Zaman ifadeleri|der Zeitpunkt|die Zeitpunkte|an, zaman noktası|Zu diesem Zeitpunkt war ich nicht zu Hause.|O sırada evde değildim.
+A2|Mutfak ve market|die Zitrone|die Zitronen|limon|Tee mit Zitrone, bitte.|Limonlu çay lütfen.
+A2|Mutfak ve market|die Birne|die Birnen|armut; ampul|Die Birnen sind süß.|Armutlar tatlı.
+A2|Mutfak ve market|die Kirsche|die Kirschen|kiraz|Im Juni gibt es Kirschen.|Haziranda kiraz olur.
+A2|Mutfak ve market|die Traube|die Trauben|üzüm|Die Trauben kommen aus Italien.|Üzümler İtalya'dan geliyor.
+A2|Mutfak ve market|die Pflaume|die Pflaumen|erik|Oma backt einen Pflaumenkuchen.|Büyükanne erikli kek yapıyor.
+A2|Mutfak ve market|der Pfirsich|die Pfirsiche|şeftali|Die Pfirsiche sind reif.|Şeftaliler olgun.
+A2|Mutfak ve market|die Melone|die Melonen|kavun|Im Sommer essen wir viel Melone.|Yazın çok kavun yeriz.
+A2|Mutfak ve market|der Kohl|die Kohle|lahana|Kohl ist im Winter billig.|Lahana kışın ucuz.
+A2|Mutfak ve market|der Spinat|(çoğulu yok)|ıspanak|Kinder mögen oft keinen Spinat.|Çocuklar çoğu zaman ıspanak sevmez.
+A2|Mutfak ve market|der Pilz|die Pilze|mantar|Ich mache eine Soße mit Pilzen.|Mantarlı bir sos yapıyorum.
+A2|Mutfak ve market|die Aubergine|die Auberginen|patlıcan|Auberginen sind in der türkischen Küche sehr beliebt.|Patlıcan Türk mutfağında çok sevilir.
+A2|Mutfak ve market|die Zucchini|die Zucchini|kabak|Ich brate die Zucchini in Olivenöl.|Kabakları zeytinyağında kızartıyorum.
+A2|Mutfak ve market|die Olive|die Oliven|zeytin|Zum Frühstück gibt es Oliven und Käse.|Kahvaltıda zeytin ve peynir var.
+A2|Mutfak ve market|der Thunfisch|die Thunfische|ton balığı|Ich mache einen Salat mit Thunfisch.|Ton balıklı salata yapıyorum.
+A2|Mutfak ve market|der Schinken|die Schinken|jambon|Ein Brötchen mit Schinken, bitte.|Jambonlu bir sandviç lütfen.
+A2|Mutfak ve market|das Würstchen|die Würstchen|sosis|Die Kinder essen gern Würstchen.|Çocuklar sosis yemeyi sever.
+A2|Mutfak ve market|die Pommes|(çoğul)|patates kızartması|Einmal Pommes mit Ketchup.|Bir porsiyon ketçaplı patates kızartması.
+A2|Mutfak ve market|die Pizza|die Pizzen|pizza|Wir bestellen heute Pizza.|Bugün pizza sipariş ediyoruz.
+A2|Mutfak ve market|der Keks|die Kekse|bisküvi|Zum Tee gibt es Kekse.|Çayın yanında bisküvi var.
+A2|Mutfak ve market|die Süßigkeit|die Süßigkeiten|şekerleme, tatlı|Zu viele Süßigkeiten sind ungesund.|Fazla tatlı sağlıksız.
+A2|Mutfak ve market|der Sprudel|die Sprudel|maden suyu (gazlı)|Ein Glas Sprudel, bitte.|Bir bardak maden suyu lütfen.
+A2|Mutfak ve market|das Mineralwasser|die Mineralwässer|maden suyu|Ich trinke lieber Mineralwasser ohne Kohlensäure.|Gazsız maden suyunu tercih ederim.
+A2|Mutfak ve market|die Limonade|die Limonaden|limonata|Die Kinder trinken Limonade.|Çocuklar limonata içiyor.
+A2|Mutfak ve market|der Kakao|(çoğulu nadir)|kakao|Zum Frühstück trinkt sie Kakao.|Kahvaltıda kakao içiyor.
+A2|Mutfak ve market|die Portion|die Portionen|porsiyon|Die Portionen sind sehr groß.|Porsiyonlar çok büyük.
+A2|Mutfak ve market|haltbar|(sıfat)|dayanıklı (bozulmayan)|Die Milch ist bis Freitag haltbar.|Süt cumaya kadar dayanır.
+A2|Mutfak ve market|abgelaufen|(sıfat)|tarihi geçmiş|Der Joghurt ist abgelaufen.|Yoğurdun tarihi geçmiş.
+A2|Mutfak ve market|tiefgekühlt|(sıfat)|dondurulmuş|Ich kaufe tiefgekühltes Gemüse.|Dondurulmuş sebze alıyorum.
+A2|Mutfak ve market|biologisch|(sıfat)|organik|Wir kaufen nur biologisches Obst.|Sadece organik meyve alıyoruz.
+A2|Mutfak ve market|der Einkaufswagen|die Einkaufswagen|alışveriş arabası|Für den Einkaufswagen brauchst du einen Euro.|Alışveriş arabası için bir avro lazım.
+A2|Mutfak ve market|der Einkaufszettel|die Einkaufszettel|alışveriş listesi|Hast du den Einkaufszettel?|Alışveriş listesi sende mi?
+A2|Mutfak ve market|das Pfand|die Pfänder|depozito (şişe)|Auf der Flasche sind 25 Cent Pfand.|Şişede 25 sent depozito var.

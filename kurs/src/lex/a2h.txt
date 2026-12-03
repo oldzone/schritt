@@ -1,0 +1,117 @@
+A2|Meslekler|der Bäcker|die Bäcker|fırıncı|Der Bäcker steht um vier Uhr auf.|Fırıncı saat dörtte kalkıyor.
+A2|Meslekler|der Metzger|die Metzger|kasap|Der Metzger schneidet das Fleisch.|Kasap eti kesiyor.
+A2|Meslekler|der Mechaniker|die Mechaniker|tamirci|Der Mechaniker repariert das Auto.|Tamirci arabayı tamir ediyor.
+A2|Meslekler|der Elektriker|die Elektriker|elektrikçi|Wir brauchen einen Elektriker.|Bir elektrikçiye ihtiyacımız var.
+A2|Meslekler|der Handwerker|die Handwerker|zanaatkâr, usta|Die Handwerker kommen morgen.|Ustalar yarın geliyor.
+A2|Meslekler|der Maler|die Maler|boyacı; ressam|Der Maler streicht die Wände.|Boyacı duvarları boyuyor.
+A2|Meslekler|der Tischler|die Tischler|marangoz|Der Tischler baut einen Schrank.|Marangoz bir dolap yapıyor.
+A2|Meslekler|der Bauer|die Bauern|çiftçi|Der Bauer hat viele Kühe.|Çiftçinin çok ineği var.
+A2|Meslekler|der Architekt|die Architekten|mimar|Die Architektin plant das neue Haus.|Mimar yeni evi planlıyor.
+A2|Meslekler|der Rechtsanwalt|die Rechtsanwälte|avukat|Ich brauche einen Rechtsanwalt.|Bir avukata ihtiyacım var.
+A2|Meslekler|der Richter|die Richter|hâkim|Der Richter hat entschieden.|Hâkim karar verdi.
+A2|Meslekler|der Apotheker|die Apotheker|eczacı|Fragen Sie Ihren Apotheker.|Eczacınıza danışın.
+A2|Meslekler|der Pfleger|die Pfleger|bakıcı, hemşire (erkek)|Der Pfleger bringt das Essen.|Bakıcı yemeği getiriyor.
+A2|Meslekler|der Journalist|die Journalisten|gazeteci|Sie arbeitet als Journalistin.|Gazeteci olarak çalışıyor.
+A2|Meslekler|der Schauspieler|die Schauspieler|oyuncu (aktör)|Der Schauspieler ist sehr bekannt.|Oyuncu çok tanınmış.
+A2|Meslekler|der Sänger|die Sänger|şarkıcı|Die Sängerin hat eine schöne Stimme.|Şarkıcının güzel bir sesi var.
+A2|Meslekler|der Musiker|die Musiker|müzisyen|Mein Bruder ist Musiker.|Kardeşim müzisyen.
+A2|Meslekler|der Künstler|die Künstler|sanatçı|Der Künstler stellt seine Bilder aus.|Sanatçı resimlerini sergiliyor.
+A2|Meslekler|der Fotograf|die Fotografen|fotoğrafçı|Der Fotograf macht Fotos von der Hochzeit.|Fotoğrafçı düğünün fotoğraflarını çekiyor.
+A2|Meslekler|der Programmierer|die Programmierer|programcı|Programmierer verdienen gut.|Programcılar iyi kazanıyor.
+A2|Meslekler|der Berater|die Berater|danışman|Er arbeitet als SAP-Berater.|SAP danışmanı olarak çalışıyor.
+A2|Meslekler|der Manager|die Manager|yönetici|Der Manager leitet das Team.|Yönetici ekibi yönetiyor.
+A2|Meslekler|der Sekretär|die Sekretäre|sekreter|Die Sekretärin vereinbart die Termine.|Sekreter randevuları ayarlıyor.
+A2|Meslekler|der Angestellte|die Angestellten|çalışan (memur)|Er ist Angestellter bei einer Bank.|Bir bankada çalışan.
+A2|Meslekler|der Beamte|die Beamten|devlet memuru|Der Beamte prüft meinen Antrag.|Memur başvurumu inceliyor.
+A2|Meslekler|der Arbeiter|die Arbeiter|işçi|Die Arbeiter bauen eine Brücke.|İşçiler bir köprü inşa ediyor.
+A2|Meslekler|der Briefträger|die Briefträger|postacı|Der Briefträger kommt um zehn.|Postacı onda geliyor.
+A2|Meslekler|der Taxifahrer|die Taxifahrer|taksi şoförü|Der Taxifahrer kennt den Weg.|Taksi şoförü yolu biliyor.
+A2|Meslekler|der Pilot|die Piloten|pilot|Der Pilot begrüßt die Passagiere.|Pilot yolcuları selamlıyor.
+A2|Meslekler|der Soldat|die Soldaten|asker|Mein Cousin ist Soldat.|Kuzenim asker.
+A2|Meslekler|der Rentner|die Rentner|emekli|Mein Vater ist seit zwei Jahren Rentner.|Babam iki yıldır emekli.
+A2|Meslekler|die Rente|die Renten|emekli maaşı, emeklilik|Mit 65 geht man in Rente.|65 yaşında emekli olunur.
+A2|Meslekler|der Hausmann|die Hausmänner|ev erkeği|Er ist Hausmann und kümmert sich um die Kinder.|Ev erkeği, çocuklarla ilgileniyor.
+A2|Meslekler|die Hausfrau|die Hausfrauen|ev hanımı|Meine Mutter ist Hausfrau.|Annem ev hanımı.
+A2|Meslekler|der Kaufmann|die Kaufleute|tüccar|Er ist Kaufmann im Einzelhandel.|Perakende ticarette tüccar.
+A2|Meslekler|der Unternehmer|die Unternehmer|girişimci, işadamı|Sie ist eine erfolgreiche Unternehmerin.|Başarılı bir girişimci.
+A2|Meslekler|der Wissenschaftler|die Wissenschaftler|bilim insanı|Die Wissenschaftler forschen an einem Impfstoff.|Bilim insanları bir aşı üzerinde araştırma yapıyor.
+A2|Meslekler|der Tierarzt|die Tierärzte|veteriner|Wir bringen den Hund zum Tierarzt.|Köpeği veterinere götürüyoruz.
+A2|Meslekler|der Erzieher|die Erzieher|anaokulu öğretmeni, eğitmen|Die Erzieherin spielt mit den Kindern.|Öğretmen çocuklarla oynuyor.
+A2|Meslekler|der Dolmetscher|die Dolmetscher|tercüman (sözlü)|Beim Arzt hilft mir ein Dolmetscher.|Doktorda bana bir tercüman yardım ediyor.
+A2|Meslekler|der Reiseleiter|die Reiseleiter|tur rehberi|Der Reiseleiter spricht fünf Sprachen.|Tur rehberi beş dil konuşuyor.
+A2|Meslekler|die Kellnerin|die Kellnerinnen|garson (kadın)|Die Kellnerin bringt die Rechnung.|Garson hesabı getiriyor.
+A2|Meslekler|einpacken|packt ein, packte ein, hat eingepackt|paketlemek|Soll ich das als Geschenk einpacken?|Bunu hediye paketi yapayım mı?
+A2|Meslekler|leiten|leitet, leitete, hat geleitet|yönetmek|Sie leitet die Abteilung.|Bölümü yönetiyor.
+A2|Meslekler|der Arbeitsplatz|die Arbeitsplätze|iş yeri; iş|Mein Arbeitsplatz ist in der Stadtmitte.|İş yerim şehir merkezinde.
+A2|Meslekler|die Arbeitsagentur|die Arbeitsagenturen|iş ve işçi bulma kurumu|Ich bin bei der Arbeitsagentur gemeldet.|İş kurumuna kayıtlıyım.
+A2|Aile ve yaşam|das Leben|die Leben|hayat|Das Leben in Wien ist schön.|Viyana'da hayat güzel.
+A2|Aile ve yaşam|die Geburt|die Geburten|doğum|Herzlichen Glückwunsch zur Geburt eures Sohnes!|Oğlunuzun doğumu kutlu olsun!
+A2|Aile ve yaşam|geboren|(sıfat)|doğmuş|Ich bin 1992 in Bursa geboren.|1992'de Bursa'da doğdum.
+A2|Aile ve yaşam|sterben|stirbt, starb, ist gestorben|ölmek|Sein Großvater ist letztes Jahr gestorben.|Dedesi geçen yıl öldü.
+A2|Aile ve yaşam|der Tod|die Tode|ölüm|Der Tod seiner Mutter war schwer für ihn.|Annesinin ölümü onun için zordu.
+A2|Aile ve yaşam|tot|(sıfat)|ölü|Die Pflanze ist tot.|Bitki ölmüş.
+A2|Aile ve yaşam|die Kindheit|(çoğulu nadir)|çocukluk|In meiner Kindheit habe ich viel gespielt.|Çocukluğumda çok oyun oynadım.
+A2|Aile ve yaşam|die Jugend|(çoğulu yok)|gençlik|In meiner Jugend habe ich Fußball gespielt.|Gençliğimde futbol oynadım.
+A2|Aile ve yaşam|der Erwachsene|die Erwachsenen|yetişkin|Erwachsene zahlen zehn Euro.|Yetişkinler on avro ödüyor.
+A2|Aile ve yaşam|der Jugendliche|die Jugendlichen|genç|Viele Jugendliche spielen Computerspiele.|Birçok genç bilgisayar oyunu oynuyor.
+A2|Aile ve yaşam|der Enkel|die Enkel|torun|Die Oma spielt mit ihren Enkeln.|Büyükanne torunlarıyla oynuyor.
+A2|Aile ve yaşam|der Neffe|die Neffen|erkek yeğen|Mein Neffe ist zehn Jahre alt.|Yeğenim on yaşında.
+A2|Aile ve yaşam|die Nichte|die Nichten|kız yeğen|Meine Nichte studiert in Graz.|Kız yeğenim Graz'da okuyor.
+A2|Aile ve yaşam|der Schwiegervater|die Schwiegerväter|kayınpeder|Mein Schwiegervater kocht sehr gut.|Kayınpederim çok iyi yemek yapar.
+A2|Aile ve yaşam|die Schwiegermutter|die Schwiegermütter|kayınvalide|Meine Schwiegermutter besucht uns oft.|Kayınvalidem bizi sık ziyaret eder.
+A2|Aile ve yaşam|der Schwager|die Schwäger|kayınbirader, enişte|Mein Schwager hilft beim Umzug.|Kayınbiraderim taşınmaya yardım ediyor.
+A2|Aile ve yaşam|die Schwägerin|die Schwägerinnen|yenge, baldız, görümce|Meine Schwägerin ist Lehrerin.|Yengem öğretmen.
+A2|Aile ve yaşam|der Verwandte|die Verwandten|akraba|Zur Hochzeit kommen alle Verwandten.|Düğüne bütün akrabalar geliyor.
+A2|Aile ve yaşam|der Bekannte|die Bekannten|tanıdık|Ein Bekannter hat mir die Wohnung empfohlen.|Bir tanıdık bana daireyi tavsiye etti.
+A2|Aile ve yaşam|die Freundschaft|die Freundschaften|arkadaşlık|Unsere Freundschaft ist mir wichtig.|Arkadaşlığımız benim için önemli.
+A2|Aile ve yaşam|erziehen|erzieht, erzog, hat erzogen|yetiştirmek, terbiye etmek|Sie erziehen ihre Kinder zweisprachig.|Çocuklarını iki dilli yetiştiriyorlar.
+A2|Aile ve yaşam|die Erziehung|(çoğulu yok)|eğitim, terbiye|Erziehung ist nicht einfach.|Çocuk yetiştirmek kolay değil.
+A2|Aile ve yaşam|aufwachsen|wächst auf, wuchs auf, ist aufgewachsen|büyümek (yetişmek)|Ich bin in Istanbul aufgewachsen.|İstanbul'da büyüdüm.
+A2|Aile ve yaşam|der Alltag|(çoğulu nadir)|gündelik hayat|Mein Alltag ist sehr stressig.|Gündelik hayatım çok stresli.
+A2|Aile ve yaşam|der Stress|(çoğulu yok)|stres|Ich habe viel Stress bei der Arbeit.|İşte çok stresim var.
+A2|Aile ve yaşam|der Haushalt|die Haushalte|ev işleri; hane|Wir teilen uns die Arbeit im Haushalt.|Ev işlerini paylaşıyoruz.
+A2|Aile ve yaşam|die Wäsche|(çoğulu nadir)|çamaşır|Die Wäsche ist noch nass.|Çamaşırlar hâlâ ıslak.
+A2|Aile ve yaşam|das Geschirr|(çoğulu yok)|bulaşık; tabak çanak|Wer spült das Geschirr?|Bulaşığı kim yıkıyor?
+A2|Aile ve yaşam|die Ordnung|die Ordnungen|düzen|Ordnung ist das halbe Leben.|Düzen hayatın yarısıdır.
+A2|Aile ve yaşam|das Haustier|die Haustiere|evcil hayvan|Wir haben keine Haustiere.|Evcil hayvanımız yok.
+A2|Aile ve yaşam|füttern|füttert, fütterte, hat gefüttert|beslemek (hayvan)|Kannst du die Katze füttern?|Kediyi besleyebilir misin?
+A2|Aile ve yaşam|der Babysitter|die Babysitter|çocuk bakıcısı|Heute Abend kommt der Babysitter.|Bu akşam çocuk bakıcısı geliyor.
+A2|Aile ve yaşam|der Kinderwagen|die Kinderwagen|bebek arabası|Der Kinderwagen passt nicht in den Aufzug.|Bebek arabası asansöre sığmıyor.
+A2|Aile ve yaşam|das Spielzeug|die Spielzeuge|oyuncak|Räum dein Spielzeug auf!|Oyuncaklarını topla!
+A2|Aile ve yaşam|die Puppe|die Puppen|oyuncak bebek|Das Mädchen spielt mit der Puppe.|Kız oyuncak bebekle oynuyor.
+A2|Aile ve yaşam|die Geschichte|die Geschichten|hikâye; tarih|Erzähl mir eine Geschichte!|Bana bir hikâye anlat!
+A2|Aile ve yaşam|das Märchen|die Märchen|masal|Oma liest den Kindern ein Märchen vor.|Büyükanne çocuklara masal okuyor.
+A2|Aile ve yaşam|vorlesen|liest vor, las vor, hat vorgelesen|sesli okumak|Ich lese meinem Sohn jeden Abend vor.|Oğluma her akşam kitap okurum.
+A2|Aile ve yaşam|die Erinnerung|die Erinnerungen|anı, hatıra|Ich habe schöne Erinnerungen an die Zeit.|O zamana dair güzel anılarım var.
+A2|Aile ve yaşam|das Ziel|die Ziele|hedef|Mein Ziel ist es, C1 zu erreichen.|Hedefim C1'e ulaşmak.
+A2|Aile ve yaşam|der Traum|die Träume|rüya; hayal|Mein Traum ist ein Haus am Meer.|Hayalim deniz kenarında bir ev.
+A2|Aile ve yaşam|träumen|träumt, träumte, hat geträumt|rüya görmek; hayal etmek|Ich träume von einer Reise nach Japan.|Japonya'ya bir seyahat hayal ediyorum.
+A2|Aile ve yaşam|der Wunsch|die Wünsche|dilek, istek|Hast du einen Wunsch zum Geburtstag?|Doğum günün için bir dileğin var mı?
+A2|Aile ve yaşam|wünschen|wünscht, wünschte, hat gewünscht|dilemek|Ich wünsche dir viel Erfolg!|Sana bol başarı dilerim!
+A2|Aile ve yaşam|der Erfolg|die Erfolge|başarı|Viel Erfolg bei der neuen Arbeit!|Yeni işinde bol başarılar!
+A2|Aile ve yaşam|erfolgreich|erfolgreicher, am erfolgreichsten|başarılı|Das Projekt war sehr erfolgreich.|Proje çok başarılıydı.
+A2|Aile ve yaşam|die Chance|die Chancen|şans, fırsat|Das ist eine große Chance für dich.|Bu senin için büyük bir fırsat.
+A2|Aile ve yaşam|die Möglichkeit|die Möglichkeiten|imkân, olanak|Es gibt viele Möglichkeiten.|Birçok olanak var.
+A2|Aile ve yaşam|die Gelegenheit|die Gelegenheiten|fırsat|Bei der Gelegenheit kann ich dich besuchen.|Bu fırsatla seni ziyaret edebilirim.
+A2|Aile ve yaşam|der Unterschied|die Unterschiede|fark|Was ist der Unterschied?|Fark nedir?
+A2|Aile ve yaşam|der Grund|die Gründe|sebep|Aus welchem Grund?|Hangi sebeple?
+A2|Aile ve yaşam|die Lösung|die Lösungen|çözüm|Wir finden eine Lösung.|Bir çözüm buluruz.
+A2|Aile ve yaşam|lösen|löst, löste, hat gelöst|çözmek|Ich kann das Problem lösen.|Sorunu çözebilirim.
+A2|Aile ve yaşam|die Regel|die Regeln|kural|Das ist gegen die Regeln.|Bu kurallara aykırı.
+A2|Aile ve yaşam|die Ruhe|(çoğulu yok)|sessizlik, huzur|Ich brauche Ruhe.|Huzura ihtiyacım var.
+A2|Aile ve yaşam|der Moment|die Momente|an|Einen Moment, bitte!|Bir dakika lütfen!
+A2|Aile ve yaşam|die Situation|die Situationen|durum|Die Situation ist schwierig.|Durum zor.
+A2|Aile ve yaşam|schwierig|schwieriger, am schwierigsten|zor|Die Aufgabe ist schwierig.|Görev zor.
+A2|Aile ve yaşam|die Gefahr|die Gefahren|tehlike|Achtung, Gefahr!|Dikkat, tehlike!
+A2|Aile ve yaşam|die Sicherheit|die Sicherheiten|güvenlik|Sicherheit geht vor.|Önce güvenlik.
+A2|Aile ve yaşam|die Gesellschaft|die Gesellschaften|toplum; şirket|Wir leben in einer modernen Gesellschaft.|Modern bir toplumda yaşıyoruz.
+A2|Aile ve yaşam|die Kultur|die Kulturen|kültür|Ich interessiere mich für die deutsche Kultur.|Alman kültürüyle ilgileniyorum.
+A2|Aile ve yaşam|die Religion|die Religionen|din|In Wien leben Menschen vieler Religionen.|Viyana'da birçok dinden insan yaşıyor.
+A2|Aile ve yaşam|die Tradition|die Traditionen|gelenek|Das ist eine alte Tradition.|Bu eski bir gelenek.
+A2|Aile ve yaşam|die Politik|(çoğulu nadir)|politika, siyaset|Ich interessiere mich nicht für Politik.|Politikayla ilgilenmiyorum.
+A2|Aile ve yaşam|die Wahl|die Wahlen|seçim; tercih|Du hast die Wahl.|Seçim senin.
+A2|Aile ve yaşam|der Staat|die Staaten|devlet|Der Staat bezahlt die Schule.|Okulu devlet ödüyor.
+A2|Aile ve yaşam|die Regierung|die Regierungen|hükümet|Die Regierung plant neue Gesetze.|Hükümet yeni yasalar planlıyor.
+A2|Aile ve yaşam|das Gesetz|die Gesetze|yasa|Das ist gegen das Gesetz.|Bu yasaya aykırı.
+A2|Aile ve yaşam|der Krieg|die Kriege|savaş|Der Krieg dauerte sechs Jahre.|Savaş altı yıl sürdü.
+A2|Aile ve yaşam|der Frieden|(çoğulu yok)|barış|Alle wünschen sich Frieden.|Herkes barış istiyor.

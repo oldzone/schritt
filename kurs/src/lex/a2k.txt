@@ -1,0 +1,86 @@
+A2|Yiyecek ve içecek (ek)|die Ananas|die Ananas|ananas|Die Ananas ist sehr süß.|Ananas çok tatlı.
+A2|Yiyecek ve içecek (ek)|die Aprikose|die Aprikosen|kayısı|Aprikosen aus Malatya sind berühmt.|Malatya kayısısı ünlüdür.
+A2|Yiyecek ve içecek (ek)|die Feige|die Feigen|incir|Im Sommer esse ich gern frische Feigen.|Yazın taze incir yemeyi severim.
+A2|Yiyecek ve içecek (ek)|die Wassermelone|die Wassermelonen|karpuz|Die Wassermelone ist kalt und süß.|Karpuz soğuk ve tatlı.
+A2|Yiyecek ve içecek (ek)|die Himbeere|die Himbeeren|ahududu|Der Kuchen ist mit Himbeeren.|Kek ahududulu.
+A2|Yiyecek ve içecek (ek)|die Heidelbeere|die Heidelbeeren|yaban mersini|Heidelbeeren sind sehr gesund.|Yaban mersini çok sağlıklı.
+A2|Yiyecek ve içecek (ek)|die Mandarine|die Mandarinen|mandalina|Im Winter essen wir viele Mandarinen.|Kışın çok mandalina yeriz.
+A2|Yiyecek ve içecek (ek)|der Granatapfel|die Granatäpfel|nar|Der Granatapfel kommt aus der Türkei.|Nar Türkiye'den geliyor.
+A2|Yiyecek ve içecek (ek)|die Kiwi|die Kiwis|kivi|Eine Kiwi hat viel Vitamin C.|Kivide çok C vitamini var.
+A2|Yiyecek ve içecek (ek)|die Avocado|die Avocados|avokado|Ich esse Toast mit Avocado.|Avokadolu tost yiyorum.
+A2|Yiyecek ve içecek (ek)|der Brokkoli|die Brokkoli|brokoli|Brokkoli ist gesund.|Brokoli sağlıklı.
+A2|Yiyecek ve içecek (ek)|der Blumenkohl|die Blumenkohle|karnabahar|Ich mache eine Suppe aus Blumenkohl.|Karnabahar çorbası yapıyorum.
+A2|Yiyecek ve içecek (ek)|der Lauch|die Lauche|pırasa|Lauch schmeckt gut in der Suppe.|Pırasa çorbada güzel olur.
+A2|Yiyecek ve içecek (ek)|der Sellerie|die Sellerie|kereviz|Sellerie gehört in die Gemüsebrühe.|Kereviz sebze suyuna konur.
+A2|Yiyecek ve içecek (ek)|der Kürbis|die Kürbisse|balkabağı|Im Herbst gibt es Kürbissuppe.|Sonbaharda balkabağı çorbası var.
+A2|Yiyecek ve içecek (ek)|der Mais|(çoğulu yok)|mısır|Die Kinder essen gern Mais.|Çocuklar mısır yemeyi sever.
+A2|Yiyecek ve içecek (ek)|die Petersilie|(çoğulu yok)|maydanoz|Streu etwas Petersilie darüber.|Üstüne biraz maydanoz serp.
+A2|Yiyecek ve içecek (ek)|die Minze|(çoğulu nadir)|nane|Tee mit frischer Minze, bitte.|Taze naneli çay lütfen.
+A2|Yiyecek ve içecek (ek)|der Dill|(çoğulu yok)|dereotu|Zum Fisch passt Dill.|Balığa dereotu yakışır.
+A2|Yiyecek ve içecek (ek)|der Zimt|(çoğulu yok)|tarçın|Ich trinke Milch mit Zimt.|Tarçınlı süt içiyorum.
+A2|Yiyecek ve içecek (ek)|der Ingwer|(çoğulu yok)|zencefil|Ingwertee hilft bei Erkältung.|Zencefil çayı soğuk algınlığına iyi gelir.
+A2|Yiyecek ve içecek (ek)|der Kümmel|(çoğulu yok)|kimyon (çörek otu da denir)|Im Brot ist Kümmel.|Ekmekte kimyon var.
+A2|Yiyecek ve içecek (ek)|die Linsensuppe|die Linsensuppen|mercimek çorbası|Meine Mutter macht die beste Linsensuppe.|Annem en iyi mercimek çorbasını yapar.
+A2|Yiyecek ve içecek (ek)|das Gebäck|(çoğulu nadir)|hamur işi|Zum Kaffee gibt es Gebäck.|Kahvenin yanında hamur işi var.
+A2|Yiyecek ve içecek (ek)|die Torte|die Torten|pasta (yaş)|Zum Geburtstag backe ich eine Torte.|Doğum günü için pasta yapıyorum.
+A2|Yiyecek ve içecek (ek)|der Pudding|die Puddings|puding|Die Kinder lieben Schokoladenpudding.|Çocuklar çikolatalı pudinge bayılır.
+A2|Yiyecek ve içecek (ek)|die Sahnetorte|die Sahnetorten|kremalı pasta|Die Sahnetorte ist sehr süß.|Kremalı pasta çok tatlı.
+A2|Yiyecek ve içecek (ek)|das Müsli|die Müslis|müsli|Zum Frühstück esse ich Müsli mit Joghurt.|Kahvaltıda yoğurtlu müsli yerim.
+A2|Yiyecek ve içecek (ek)|die Haferflocken|(çoğul)|yulaf ezmesi|Haferflocken sind gut für das Frühstück.|Yulaf ezmesi kahvaltı için iyidir.
+A2|Yiyecek ve içecek (ek)|das Vollkornbrot|die Vollkornbrote|tam buğday ekmeği|Vollkornbrot ist gesünder als Weißbrot.|Tam buğday ekmeği beyaz ekmekten sağlıklı.
+A2|Yiyecek ve içecek (ek)|das Weißbrot|die Weißbrote|beyaz ekmek|In der Türkei isst man viel Weißbrot.|Türkiye'de çok beyaz ekmek yenir.
+A2|Yiyecek ve içecek (ek)|die Brezel|die Brezeln|simit benzeri tuzlu çörek|Eine Brezel mit Butter, bitte.|Tereyağlı bir brezel lütfen.
+A2|Yiyecek ve içecek (ek)|der Aufschnitt|(çoğulu yok)|dilimlenmiş et ve peynir|Zum Abendbrot gibt es Aufschnitt.|Akşam yemeğinde dilimlenmiş şarküteri var.
+A2|Yiyecek ve içecek (ek)|der Speck|(çoğulu nadir)|pastırma, domuz yağlı et|In der Suppe ist Speck.|Çorbada domuz pastırması var.
+A2|Yiyecek ve içecek (ek)|das Rührei|die Rühreier|yumurta (çırpılmış)|Zum Frühstück mache ich Rührei.|Kahvaltıda çırpılmış yumurta yapıyorum.
+A2|Yiyecek ve içecek (ek)|das Spiegelei|die Spiegeleier|sahanda yumurta|Ich esse gern Spiegelei mit Brot.|Ekmekle sahanda yumurta yemeyi severim.
+A2|Yiyecek ve içecek (ek)|die Mayonnaise|(çoğulu nadir)|mayonez|Pommes mit Mayonnaise, bitte.|Mayonezli patates kızartması lütfen.
+A2|Yiyecek ve içecek (ek)|der Ketchup|(çoğulu nadir)|ketçap|Die Kinder wollen Ketchup.|Çocuklar ketçap istiyor.
+A2|Yiyecek ve içecek (ek)|die Brühe|die Brühen|et suyu, sebze suyu|Ich koche Reis in Gemüsebrühe.|Pirinci sebze suyunda pişiriyorum.
+A2|Yiyecek ve içecek (ek)|der Eintopf|die Eintöpfe|türlü, güveç yemeği|Im Winter koche ich gern Eintopf.|Kışın güveç yemeği yapmayı severim.
+A2|Yiyecek ve içecek (ek)|das Schnitzel|die Schnitzel|şnitzel|Das Wiener Schnitzel ist aus Kalbfleisch.|Viyana şnitzeli dana etinden yapılır.
+A2|Yiyecek ve içecek (ek)|der Braten|die Braten|kızartma et|Sonntags gibt es Braten.|Pazar günleri fırında et var.
+A2|Yiyecek ve içecek (ek)|das Steak|die Steaks|biftek|Wie möchten Sie Ihr Steak?|Bifteğinizi nasıl istersiniz?
+A2|Yiyecek ve içecek (ek)|die Garnele|die Garnelen|karides|Ich esse gern Garnelen.|Karides yemeyi severim.
+A2|Yiyecek ve içecek (ek)|der Lachs|die Lachse|somon|Der Lachs kommt aus Norwegen.|Somon Norveç'ten geliyor.
+A2|Yiyecek ve içecek (ek)|die Forelle|die Forellen|alabalık|Im Restaurant gibt es frische Forelle.|Restoranda taze alabalık var.
+A2|Yiyecek ve içecek (ek)|die Kohlensäure|(çoğulu yok)|gaz (içecekte)|Wasser ohne Kohlensäure, bitte.|Gazsız su lütfen.
+A2|Yiyecek ve içecek (ek)|der Apfelsaft|die Apfelsäfte|elma suyu|Die Kinder trinken Apfelsaft.|Çocuklar elma suyu içiyor.
+A2|Yiyecek ve içecek (ek)|der Orangensaft|die Orangensäfte|portakal suyu|Ein Glas Orangensaft, bitte.|Bir bardak portakal suyu lütfen.
+A2|Yiyecek ve içecek (ek)|die Cola|die Colas|kola|Ich trinke keine Cola.|Kola içmem.
+A2|Yiyecek ve içecek (ek)|der Schnaps|die Schnäpse|sert içki|Nach dem Essen gibt es einen Schnaps.|Yemekten sonra sert bir içki var.
+A2|Yiyecek ve içecek (ek)|der Kräutertee|die Kräutertees|bitki çayı|Abends trinke ich Kräutertee.|Akşamları bitki çayı içerim.
+A2|Yiyecek ve içecek (ek)|der Espresso|die Espressos|espresso|Einen Espresso, bitte.|Bir espresso lütfen.
+A2|Yiyecek ve içecek (ek)|der Cappuccino|die Cappuccinos|kapuçino|Zum Frühstück trinke ich einen Cappuccino.|Kahvaltıda bir kapuçino içerim.
+A2|Yiyecek ve içecek (ek)|der Zuckerersatz|(çoğulu nadir)|tatlandırıcı|Ich nehme Zuckerersatz statt Zucker.|Şeker yerine tatlandırıcı kullanıyorum.
+A2|Yiyecek ve içecek (ek)|das Menü|die Menüs|menü (tabldot)|Das Mittagsmenü kostet zwölf Euro.|Öğle menüsü on iki avro.
+A2|Yiyecek ve içecek (ek)|die Beilage|die Beilagen|garnitür|Als Beilage gibt es Reis oder Pommes.|Garnitür olarak pilav ya da patates var.
+A2|Yiyecek ve içecek (ek)|das Tagesgericht|die Tagesgerichte|günün yemeği|Was ist das Tagesgericht?|Günün yemeği ne?
+A2|Yiyecek ve içecek (ek)|die Reservierung|die Reservierungen|rezervasyon|Haben Sie eine Reservierung?|Rezervasyonunuz var mı?
+A2|Yiyecek ve içecek (ek)|Guten Appetit|(kalıp)|afiyet olsun|Guten Appetit! – Danke, gleichfalls!|Afiyet olsun! – Teşekkürler, size de!
+A2|Yiyecek ve içecek (ek)|gleichfalls|(zarf)|size de, aynı şekilde|Schönes Wochenende! – Danke, gleichfalls!|İyi hafta sonları! – Teşekkürler, size de!
+A2|Yiyecek ve içecek (ek)|knusprig|(sıfat)|çıtır|Das Brot ist schön knusprig.|Ekmek güzel çıtır.
+A2|Yiyecek ve içecek (ek)|zart|zarter, am zartesten|yumuşak, narin|Das Fleisch ist sehr zart.|Et çok yumuşak.
+A2|Yiyecek ve içecek (ek)|saftig|(sıfat)|sulu|Die Birne ist schön saftig.|Armut güzel sulu.
+A2|Yiyecek ve içecek (ek)|fettig|(sıfat)|yağlı|Das Essen ist zu fettig.|Yemek çok yağlı.
+A2|Yiyecek ve içecek (ek)|nicht scharf|(kalıp)|acısız|Das Essen bitte nicht scharf.|Yemek acısız olsun lütfen.
+A2|Yiyecek ve içecek (ek)|reif|reifer, am reifsten|olgun|Die Bananen sind noch nicht reif.|Muzlar henüz olgun değil.
+A2|Yiyecek ve içecek (ek)|verdorben|(sıfat)|bozulmuş|Das Fleisch ist verdorben.|Et bozulmuş.
+A2|Yiyecek ve içecek (ek)|einkochen|kocht ein, kochte ein, hat eingekocht|konserve yapmak|Meine Oma kocht Marmelade ein.|Büyükannem reçel yapıyor.
+A2|Yiyecek ve içecek (ek)|einfrieren|friert ein, fror ein, hat eingefroren|dondurmak|Ich friere die Reste ein.|Artanları donduruyorum.
+A2|Yiyecek ve içecek (ek)|auftauen|taut auf, taute auf, hat aufgetaut|buzunu çözmek|Das Fleisch muss erst auftauen.|Etin önce buzunun çözülmesi lazım.
+A2|Yiyecek ve içecek (ek)|einschenken|schenkt ein, schenkte ein, hat eingeschenkt|(içecek) koymak|Darf ich dir Tee einschenken?|Sana çay koyabilir miyim?
+A2|Yiyecek ve içecek (ek)|umrühren|rührt um, rührte um, hat umgerührt|karıştırmak|Ab und zu umrühren!|Ara sıra karıştırın!
+A2|Yiyecek ve içecek (ek)|hacken|hackt, hackte, hat gehackt|ince doğramak|Hacken Sie die Zwiebeln fein.|Soğanları ince doğrayın.
+A2|Yiyecek ve içecek (ek)|reiben|reibt, rieb, hat gerieben|rendelemek|Ich reibe den Käse.|Peyniri rendeliyorum.
+A2|Yiyecek ve içecek (ek)|die Reibe|die Reiben|rende|Wo ist die Reibe?|Rende nerede?
+A2|Yiyecek ve içecek (ek)|kneten|knetet, knetete, hat geknetet|yoğurmak|Den Teig zehn Minuten kneten.|Hamuru on dakika yoğurun.
+A2|Yiyecek ve içecek (ek)|dünsten|dünstet, dünstete, hat gedünstet|buğulamak|Ich dünste das Gemüse.|Sebzeyi buğuluyorum.
+A2|Yiyecek ve içecek (ek)|überbacken|überbäckt, überbuk, hat überbacken|üstü kızartılmış (fırında)|Die Nudeln werden mit Käse überbacken.|Makarna peynirle fırında kızartılıyor.
+A2|Yiyecek ve içecek (ek)|vorheizen|heizt vor, heizte vor, hat vorgeheizt|önceden ısıtmak|Den Ofen auf 180 Grad vorheizen.|Fırını 180 dereceye ısıtın.
+A2|Yiyecek ve içecek (ek)|abschmecken|schmeckt ab, schmeckte ab, hat abgeschmeckt|tadını ayarlamak|Mit Salz und Pfeffer abschmecken.|Tuz ve karabiberle tadını ayarlayın.
+A2|Yiyecek ve içecek (ek)|die Lebensmittelallergie|die Lebensmittelallergien|gıda alerjisi|Haben Sie eine Lebensmittelallergie?|Gıda alerjiniz var mı?
+A2|Yiyecek ve içecek (ek)|glutenfrei|(sıfat)|glütensiz|Haben Sie glutenfreies Brot?|Glütensiz ekmeğiniz var mı?
+A2|Yiyecek ve içecek (ek)|laktosefrei|(sıfat)|laktozsuz|Ich trinke nur laktosefreie Milch.|Sadece laktozsuz süt içerim.
+A2|Yiyecek ve içecek (ek)|halal|(sıfat)|helal|Ist das Fleisch halal?|Et helal mi?
+A2|Yiyecek ve içecek (ek)|alkoholfrei|(sıfat)|alkolsüz|Ich trinke alkoholfreies Bier.|Alkolsüz bira içiyorum.

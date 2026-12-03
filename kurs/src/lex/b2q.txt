@@ -1,0 +1,29 @@
+B2|Hukuk ve güvenlik|erlaubt|(sıfat)|izinli, serbest|Ist Parken hier erlaubt?|Burada park etmek serbest mi?
+B2|Hukuk ve güvenlik|der Staatsanwalt|die Staatsanwälte|savcı|Der Staatsanwalt hat Anklage erhoben.|Savcı dava açtı.
+B2|Hukuk ve güvenlik|die Anklage|die Anklagen|iddianame, suçlama|Die Anklage lautet auf Betrug.|Suçlama dolandırıcılık.
+B2|Hukuk ve güvenlik|der Angeklagte|die Angeklagten|sanık|Der Angeklagte schweigt.|Sanık susuyor.
+B2|Hukuk ve güvenlik|die Geldstrafe|die Geldstrafen|para cezası|Er musste eine Geldstrafe zahlen.|Para cezası ödemek zorunda kaldı.
+B2|Hukuk ve güvenlik|die Straftat|die Straftaten|suç (eylem)|Diebstahl ist eine Straftat.|Hırsızlık bir suçtur.
+B2|Hukuk ve güvenlik|der Betrug|(çoğulu nadir)|dolandırıcılık|Das ist eindeutig Betrug.|Bu açıkça dolandırıcılık.
+B2|Hukuk ve güvenlik|betrügen|betrügt, betrog, hat betrogen|dolandırmak; aldatmak|Er hat seine Kunden betrogen.|Müşterilerini dolandırdı.
+B2|Hukuk ve güvenlik|der Betrüger|die Betrüger|dolandırıcı|Am Telefon melden sich oft Betrüger.|Telefonda sık sık dolandırıcılar arıyor.
+B2|Hukuk ve güvenlik|die Erpressung|die Erpressungen|şantaj|Das ist Erpressung!|Bu şantaj!
+B2|Hukuk ve güvenlik|die Bestechung|die Bestechungen|rüşvet|Der Beamte wurde wegen Bestechung angeklagt.|Memur rüşvetten yargılandı.
+B2|Hukuk ve güvenlik|der Mord|die Morde|cinayet|Der Mord geschah in der Nacht.|Cinayet gece işlendi.
+B2|Hukuk ve güvenlik|die Festnahme|die Festnahmen|gözaltı|Nach der Festnahme wurde er verhört.|Gözaltından sonra sorgulandı.
+B2|Hukuk ve güvenlik|festnehmen|nimmt fest, nahm fest, hat festgenommen|gözaltına almak|Die Polizei hat zwei Männer festgenommen.|Polis iki adamı gözaltına aldı.
+B2|Hukuk ve güvenlik|der Verdächtige|die Verdächtigen|şüpheli|Die Polizei sucht einen Verdächtigen.|Polis bir şüpheliyi arıyor.
+B2|Hukuk ve güvenlik|der Verdacht|die Verdachte|şüphe|Er steht unter Verdacht.|Şüpheli durumda.
+B2|Hukuk ve güvenlik|die Ermittlung|die Ermittlungen|soruşturma|Die Ermittlungen dauern an.|Soruşturma sürüyor.
+B2|Hukuk ve güvenlik|anzeigen|zeigt an, zeigte an, hat angezeigt|şikâyet etmek (polise)|Der Nachbar hat ihn angezeigt.|Komşu onu şikâyet etti.
+B2|Hukuk ve güvenlik|die Berufung|die Berufungen|istinaf, itiraz|Er hat Berufung eingelegt.|İtiraz etti.
+B2|Hukuk ve güvenlik|das Testament|die Testamente|vasiyetname|Er hat kein Testament hinterlassen.|Vasiyetname bırakmadı.
+B2|Hukuk ve güvenlik|das Erbe|(çoğulu yok)|miras|Das Erbe wird geteilt.|Miras paylaşılıyor.
+B2|Hukuk ve güvenlik|das Sorgerecht|(çoğulu yok)|velayet|Die Mutter hat das Sorgerecht.|Velayet annede.
+B2|Hukuk ve güvenlik|der Anschlag|die Anschläge|saldırı|Bei dem Anschlag gab es Verletzte.|Saldırıda yaralılar var.
+B2|Hukuk ve güvenlik|die Grenzkontrolle|die Grenzkontrollen|sınır kontrolü|An der Grenze gibt es wieder Kontrollen.|Sınırda yine kontroller var.
+B2|Hukuk ve güvenlik|schmuggeln|schmuggelt, schmuggelte, hat geschmuggelt|kaçakçılık yapmak|Er hat Zigaretten geschmuggelt.|Sigara kaçırdı.
+B2|Hukuk ve güvenlik|die Ordnungswidrigkeit|die Ordnungswidrigkeiten|kabahat, idari suç|Zu schnelles Fahren ist eine Ordnungswidrigkeit.|Hız yapmak bir kabahattir.
+B2|Hukuk ve güvenlik|die Verjährung|die Verjährungen|zaman aşımı|Die Tat ist noch nicht verjährt.|Suç henüz zaman aşımına uğramadı.
+B2|Hukuk ve güvenlik|verstoßen gegen|verstößt, verstieß, hat verstoßen|ihlal etmek|Das verstößt gegen das Gesetz.|Bu kanunu ihlal ediyor.
+B2|Hukuk ve güvenlik|der Verstoß|die Verstöße|ihlal|Bei einem Verstoß droht eine Strafe.|İhlal durumunda ceza var.

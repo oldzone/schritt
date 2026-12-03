@@ -1,0 +1,69 @@
+B2|Çevre ve enerji|die Energiewende|(çoğulu nadir)|enerji dönüşümü|Die Energiewende kostet viel Geld.|Enerji dönüşümü çok paraya mal oluyor.
+B2|Çevre ve enerji|der Treibhauseffekt|(çoğulu nadir)|sera etkisi|Der Treibhauseffekt erwärmt die Erde.|Sera etkisi dünyayı ısıtıyor.
+B2|Çevre ve enerji|das Treibhausgas|die Treibhausgase|sera gazı|Methan ist ein starkes Treibhausgas.|Metan güçlü bir sera gazı.
+B2|Çevre ve enerji|die Emission|die Emissionen|emisyon|Die Emissionen müssen bis 2030 sinken.|Emisyonlar 2030'a kadar düşmeli.
+B2|Çevre ve enerji|der Ausstoß|(çoğulu nadir)|salım|Der CO2-Ausstoß ist gestiegen.|CO2 salımı arttı.
+B2|Çevre ve enerji|klimaneutral|(sıfat)|iklim nötr|Die Stadt will bis 2040 klimaneutral sein.|Şehir 2040'a kadar iklim nötr olmak istiyor.
+B2|Çevre ve enerji|fossil|(sıfat)|fosil|Fossile Brennstoffe schaden dem Klima.|Fosil yakıtlar iklime zarar verir.
+B2|Çevre ve enerji|der Brennstoff|die Brennstoffe|yakıt|Holz ist ein alter Brennstoff.|Odun eski bir yakıt.
+B2|Çevre ve enerji|die Kohle|die Kohlen|kömür|Das Kohlekraftwerk wird abgeschaltet.|Kömür santrali kapatılıyor.
+B2|Çevre ve enerji|abschalten|schaltet ab, schaltete ab, hat abgeschaltet|kapatmak (tesis)|Am Abend schalte ich komplett ab.|Akşam tamamen kafamı dinlendiririm.
+B2|Çevre ve enerji|die Photovoltaikanlage|die Photovoltaikanlagen|güneş paneli sistemi|Auf dem Dach haben wir eine Photovoltaikanlage.|Çatıda güneş paneli sistemimiz var.
+B2|Çevre ve enerji|die Wärmepumpe|die Wärmepumpen|ısı pompası|Wir heizen mit einer Wärmepumpe.|Isı pompasıyla ısınıyoruz.
+B2|Çevre ve enerji|der Energieverbrauch|(çoğulu nadir)|enerji tüketimi|Der Energieverbrauch muss sinken.|Enerji tüketimi düşmeli.
+B2|Çevre ve enerji|energiesparend|(sıfat)|enerji tasarruflu|Kaufen Sie energiesparende Geräte.|Enerji tasarruflu cihazlar alın.
+B2|Çevre ve enerji|die Dämmung|die Dämmungen|yalıtım|Eine gute Dämmung spart Heizkosten.|İyi yalıtım ısınma masrafından tasarruf sağlar.
+B2|Çevre ve enerji|der Artenschutz|(çoğulu yok)|tür koruma|Der Artenschutz ist eine globale Aufgabe.|Türlerin korunması küresel bir görev.
+B2|Çevre ve enerji|die Artenvielfalt|(çoğulu yok)|biyolojik çeşitlilik|Die Artenvielfalt nimmt ab.|Biyolojik çeşitlilik azalıyor.
+B2|Çevre ve enerji|das Ökosystem|die Ökosysteme|ekosistem|Das Ökosystem des Meeres ist bedroht.|Denizin ekosistemi tehdit altında.
+B2|Çevre ve enerji|der Lebensraum|die Lebensräume|yaşam alanı|Viele Tiere verlieren ihren Lebensraum.|Birçok hayvan yaşam alanını kaybediyor.
+B2|Çevre ve enerji|die Abholzung|(çoğulu nadir)|ormansızlaşma|Die Abholzung des Regenwaldes schreitet voran.|Yağmur ormanlarının yok edilmesi ilerliyor.
+B2|Çevre ve enerji|der Regenwald|die Regenwälder|yağmur ormanı|Der Regenwald ist die Lunge der Erde.|Yağmur ormanı dünyanın akciğeridir.
+B2|Çevre ve enerji|voranschreiten|schreitet voran, schritt voran, ist vorangeschritten|ilerlemek|Die Arbeiten schreiten gut voran.|Çalışmalar iyi ilerliyor.
+B2|Çevre ve enerji|die Dürre|die Dürren|kuraklık|Die Dürre bedroht die Ernte.|Kuraklık hasadı tehdit ediyor.
+B2|Çevre ve enerji|der Meeresspiegel|(çoğulu nadir)|deniz seviyesi|Der Meeresspiegel steigt jedes Jahr.|Deniz seviyesi her yıl yükseliyor.
+B2|Çevre ve enerji|die Naturkatastrophe|die Naturkatastrophen|doğal afet|Naturkatastrophen werden häufiger.|Doğal afetler sıklaşıyor.
+B2|Çevre ve enerji|der Waldbrand|die Waldbrände|orman yangını|Im Sommer gab es viele Waldbrände.|Yazın çok orman yangını oldu.
+B2|Çevre ve enerji|das Hochwasser|die Hochwasser|sel, taşkın|Das Hochwasser hat viele Häuser zerstört.|Taşkın birçok evi yıktı.
+B2|Çevre ve enerji|die Wasserknappheit|(çoğulu nadir)|su kıtlığı|In vielen Regionen herrscht Wasserknappheit.|Birçok bölgede su kıtlığı var.
+B2|Çevre ve enerji|herrschen|herrscht, herrschte, hat geherrscht|hüküm sürmek|Im Büro herrscht eine gute Stimmung.|Ofiste iyi bir hava hâkim.
+B2|Çevre ve enerji|die Müllvermeidung|(çoğulu yok)|atık önleme|Müllvermeidung ist besser als Recycling.|Atık önleme geri dönüşümden iyidir.
+B2|Çevre ve enerji|die Wiederverwendung|(çoğulu nadir)|yeniden kullanım|Die Wiederverwendung von Glas ist sinnvoll.|Camın yeniden kullanılması mantıklı.
+B2|Çevre ve enerji|wiederverwertbar|(sıfat)|geri dönüştürülebilir|Die Verpackung ist wiederverwertbar.|Ambalaj geri dönüştürülebilir.
+B2|Çevre ve enerji|die Einwegflasche|die Einwegflaschen|tek kullanımlık şişe|Einwegflaschen sind schlecht für die Umwelt.|Tek kullanımlık şişeler çevreye zararlı.
+B2|Çevre ve enerji|die Mehrwegflasche|die Mehrwegflaschen|depozitolu şişe|Mehrwegflaschen werden bis zu 50 Mal benutzt.|Depozitolu şişeler 50 kereye kadar kullanılır.
+B2|Çevre ve enerji|das Mikroplastik|(çoğulu yok)|mikroplastik|Mikroplastik findet man sogar im Trinkwasser.|Mikroplastik içme suyunda bile bulunuyor.
+B2|Çevre ve enerji|das Trinkwasser|(çoğulu yok)|içme suyu|Das Trinkwasser in Wien kommt aus den Alpen.|Viyana'nın içme suyu Alplerden geliyor.
+B2|Çevre ve enerji|das Abwasser|die Abwässer|atık su|Das Abwasser wird in einer Kläranlage gereinigt.|Atık su arıtma tesisinde temizleniyor.
+B2|Çevre ve enerji|der Feinstaub|(çoğulu yok)|ince toz (partikül)|Der Feinstaub in der Stadt ist gefährlich.|Şehirdeki ince toz tehlikeli.
+B2|Çevre ve enerji|der Smog|(çoğulu yok)|duman sisi|Wegen Smog dürfen Autos nicht fahren.|Duman sisi nedeniyle araçların trafiğe çıkması yasak.
+B2|Çevre ve enerji|der Verkehrslärm|(çoğulu yok)|trafik gürültüsü|Verkehrslärm macht krank.|Trafik gürültüsü hasta eder.
+B2|Çevre ve enerji|der ökologische Fußabdruck|(çoğulu nadir)|ekolojik ayak izi|Fliegen vergrößert den ökologischen Fußabdruck.|Uçmak ekolojik ayak izini büyütür.
+B2|Çevre ve enerji|der Verzicht|(çoğulu nadir)|vazgeçme|Umweltschutz bedeutet nicht nur Verzicht.|Çevre korumak sadece vazgeçmek demek değildir.
+B2|Çevre ve enerji|die Landwirtschaft|(çoğulu nadir)|tarım|Die Landwirtschaft verbraucht viel Wasser.|Tarım çok su tüketiyor.
+B2|Çevre ve enerji|der Ökolandbau|(çoğulu yok)|organik tarım|Im Ökolandbau werden keine Pestizide verwendet.|Organik tarımda pestisit kullanılmıyor.
+B2|Çevre ve enerji|das Pestizid|die Pestizide|tarım ilacı|Pestizide schaden den Bienen.|Tarım ilaçları arılara zarar veriyor.
+B2|Çevre ve enerji|die Massentierhaltung|(çoğulu nadir)|endüstriyel hayvancılık|Die Massentierhaltung wird kritisiert.|Endüstriyel hayvancılık eleştiriliyor.
+B2|Çevre ve enerji|der Tierschutz|(çoğulu yok)|hayvan hakları koruma|Der Tierschutz ist im Gesetz verankert.|Hayvan koruma yasada güvence altında.
+B2|Çevre ve enerji|verankern|verankert, verankerte, hat verankert|sabitlemek, güvence altına almak|Das Recht ist in der Verfassung verankert.|Hak anayasada güvence altında.
+B2|Çevre ve enerji|die Nachhaltigkeitsstrategie|die Nachhaltigkeitsstrategien|sürdürülebilirlik stratejisi|Die Firma hat eine Nachhaltigkeitsstrategie entwickelt.|Firma bir sürdürülebilirlik stratejisi geliştirdi.
+B2|Çevre ve enerji|der Klimaschutz|(çoğulu yok)|iklim koruma|Klimaschutz geht alle an.|İklim koruma herkesi ilgilendirir.
+B2|Çevre ve enerji|die Klimaanlage|die Klimaanlagen|klima (cihaz)|Die Klimaanlage verbraucht viel Strom.|Klima çok elektrik harcıyor.
+B2|Çevre ve enerji|der Ventilator|die Ventilatoren|vantilatör|Ein Ventilator reicht mir im Sommer.|Yazın bana vantilatör yetiyor.
+B2|Çevre ve enerji|die Mobilität|(çoğulu nadir)|hareketlilik, ulaşım|Die Mobilität der Zukunft ist elektrisch.|Geleceğin ulaşımı elektrikli.
+B2|Çevre ve enerji|der Nahverkehr|(çoğulu yok)|şehir içi toplu taşıma|Der Nahverkehr soll ausgebaut werden.|Şehir içi toplu taşıma genişletilecek.
+B2|Çevre ve enerji|ausbauen|baut aus, baute aus, hat ausgebaut|genişletmek|Das Radwegnetz wird ausgebaut.|Bisiklet yolu ağı genişletiliyor.
+B2|Çevre ve enerji|der Ausbau|(çoğulu nadir)|genişletme|Der Ausbau der Autobahn ist umstritten.|Otoyolun genişletilmesi tartışmalı.
+B2|Çevre ve enerji|die Stadtplanung|(çoğulu nadir)|şehir planlaması|Grünflächen sind wichtig für die Stadtplanung.|Yeşil alanlar şehir planlaması için önemli.
+B2|Çevre ve enerji|die Grünfläche|die Grünflächen|yeşil alan|Wien hat viele Grünflächen.|Viyana'da çok yeşil alan var.
+B2|Çevre ve enerji|die Versiegelung|(çoğulu nadir)|toprağın betonlaşması|Die Versiegelung der Böden ist ein Problem.|Toprağın betonlaşması bir sorun.
+B2|Çevre ve enerji|umweltschädlich|(sıfat)|çevreye zararlı|Plastiktüten sind umweltschädlich.|Plastik poşetler çevreye zararlı.
+B2|Çevre ve enerji|biologisch abbaubar|(sıfat)|biyolojik olarak çözünebilen|Die Tüte ist biologisch abbaubar.|Poşet biyolojik olarak çözünebilir.
+B2|Çevre ve enerji|der Rohstoffverbrauch|(çoğulu nadir)|hammadde tüketimi|Der Rohstoffverbrauch muss sinken.|Hammadde tüketimi düşmeli.
+B2|Çevre ve enerji|die Ressourcenschonung|(çoğulu yok)|kaynakları koruma|Ressourcenschonung ist ein Ziel der EU.|Kaynakları korumak AB'nin bir hedefi.
+B2|Çevre ve enerji|schonen|schont, schonte, hat geschont|korumak, özen göstermek|Du musst dein Knie schonen.|Dizini korumalısın.
+B2|Çevre ve enerji|die Verschwendung|(çoğulu nadir)|israf|Lebensmittelverschwendung ist ein großes Problem.|Gıda israfı büyük bir sorun.
+B2|Çevre ve enerji|verschwenden|verschwendet, verschwendete, hat verschwendet|israf etmek|Verschwende keine Zeit!|Vakit kaybetme!
+B2|Çevre ve enerji|das Lebensmittel|die Lebensmittel|gıda|Wir werfen zu viele Lebensmittel weg.|Çok fazla gıdayı çöpe atıyoruz.
+B2|Çevre ve enerji|haltbar machen|(kalıp)|dayanıklı hale getirmek|Durch Einkochen kann man Obst haltbar machen.|Konserve yaparak meyveyi uzun süre saklayabilirsiniz.
+B2|Çevre ve enerji|die Saisonware|(çoğulu nadir)|mevsim ürünü|Regionale Saisonware ist umweltfreundlich.|Yerel mevsim ürünleri çevre dostudur.

@@ -1,0 +1,111 @@
+B1|Şehir ve konut|die Wohnungssuche|(çoğulu nadir)|ev arama|Die Wohnungssuche in Wien ist schwierig.|Viyana'da ev aramak zor.
+B1|Şehir ve konut|die Besichtigung|die Besichtigungen|ev gezme; tur|Die Besichtigung ist am Samstag um zehn.|Evi gezme cumartesi saat onda.
+B1|Şehir ve konut|der Makler|die Makler|emlakçı|Der Makler verlangt zwei Monatsmieten.|Emlakçı iki aylık kira istiyor.
+B1|Şehir ve konut|die Provision|die Provisionen|komisyon|Die Provision zahlt der Vermieter.|Komisyonu ev sahibi ödüyor.
+B1|Şehir ve konut|die Eigentumswohnung|die Eigentumswohnungen|mülk daire|Sie haben eine Eigentumswohnung gekauft.|Bir daire satın aldılar.
+B1|Şehir ve konut|der Eigentümer|die Eigentümer|mal sahibi|Der Eigentümer wohnt im Erdgeschoss.|Mal sahibi zemin katta oturuyor.
+B1|Şehir ve konut|die Warmmiete|die Warmmieten|her şey dahil kira|Die Warmmiete beträgt 1100 Euro.|Her şey dahil kira 1100 avro.
+B1|Şehir ve konut|die Kaltmiete|die Kaltmieten|yalın kira|Die Kaltmiete ist 850 Euro.|Yalın kira 850 avro.
+B1|Şehir ve konut|der Altbau|die Altbauten|eski yapı|Wir wohnen in einem schönen Altbau.|Güzel eski bir binada oturuyoruz.
+B1|Şehir ve konut|der Neubau|die Neubauten|yeni yapı|Die Wohnung im Neubau ist teurer.|Yeni binadaki daire daha pahalı.
+B1|Şehir ve konut|die Einbauküche|die Einbauküchen|ankastre mutfak|Die Wohnung hat eine Einbauküche.|Dairede ankastre mutfak var.
+B1|Şehir ve konut|der Schimmel|(çoğulu yok)|küf|Im Bad ist Schimmel.|Banyoda küf var.
+B1|Şehir ve konut|lüften|lüftet, lüftete, hat gelüftet|havalandırmak|Man muss die Wohnung jeden Tag lüften.|Daireyi her gün havalandırmak lazım.
+B1|Şehir ve konut|der Mietrückstand|die Mietrückstände|kira borcu|Wegen Mietrückstand wurde ihm gekündigt.|Kira borcu yüzünden sözleşmesi feshedildi.
+B1|Şehir ve konut|die Wohnfläche|die Wohnflächen|yaşam alanı (m²)|Die Wohnfläche beträgt 90 Quadratmeter.|Yaşam alanı 90 metrekare.
+B1|Şehir ve konut|das Stockwerk|die Stockwerke|kat|Das Haus hat fünf Stockwerke.|Binanın beş katı var.
+B1|Şehir ve konut|der Dachboden|die Dachböden|çatı katı|Die alten Sachen liegen auf dem Dachboden.|Eski eşyalar çatı katında.
+B1|Şehir ve konut|der Zaun|die Zäune|çit|Um den Garten steht ein Zaun.|Bahçenin etrafında bir çit var.
+B1|Şehir ve konut|das Grundstück|die Grundstücke|arsa|Sie haben ein Grundstück am Stadtrand gekauft.|Şehrin kenarında bir arsa aldılar.
+B1|Şehir ve konut|der Stadtrand|die Stadtränder|şehrin kenarı|Am Stadtrand sind die Mieten günstiger.|Şehrin kenarında kiralar daha uygun.
+B1|Şehir ve konut|der Vorort|die Vororte|banliyö|Wir wohnen in einem Vorort von Wien.|Viyana'nın bir banliyösünde oturuyoruz.
+B1|Şehir ve konut|die Innenstadt|die Innenstädte|şehir merkezi|In der Innenstadt gibt es kaum Parkplätze.|Şehir merkezinde neredeyse hiç park yeri yok.
+B1|Şehir ve konut|die Infrastruktur|die Infrastrukturen|altyapı|Die Infrastruktur in der Stadt ist sehr gut.|Şehirdeki altyapı çok iyi.
+B1|Şehir ve konut|die öffentlichen Verkehrsmittel|(çoğul)|toplu taşıma araçları|Die öffentlichen Verkehrsmittel sind pünktlich.|Toplu taşıma araçları dakik.
+B1|Şehir ve konut|die Monatskarte|die Monatskarten|aylık abonman|Eine Monatskarte kostet 50 Euro.|Aylık abonman 50 avro.
+B1|Şehir ve konut|die Jahreskarte|die Jahreskarten|yıllık abonman|In Wien kostet die Jahreskarte 365 Euro.|Viyana'da yıllık abonman 365 avro.
+B1|Şehir ve konut|pendeln|pendelt, pendelte, ist gependelt|işe gidip gelmek (şehirler arası)|Er pendelt jeden Tag nach Linz.|Her gün Linz'e gidip geliyor.
+B1|Şehir ve konut|der Pendler|die Pendler|her gün gidip gelen|Viele Pendler fahren mit dem Zug.|Birçok kişi işe trenle gidip geliyor.
+B1|Şehir ve konut|der Arbeitsweg|die Arbeitswege|işe gidiş yolu|Mein Arbeitsweg dauert 40 Minuten.|İşe gidiş yolum 40 dakika sürüyor.
+B1|Şehir ve konut|der Radweg|die Radwege|bisiklet yolu|In der Stadt gibt es viele Radwege.|Şehirde çok bisiklet yolu var.
+B1|Şehir ve konut|die Baustelle|die Baustellen|şantiye, yol çalışması|Wegen der Baustelle ist die Straße gesperrt.|Yol çalışması nedeniyle cadde kapalı.
+B1|Şehir ve konut|gesperrt|(sıfat)|kapalı (trafiğe)|Die Brücke ist gesperrt.|Köprü trafiğe kapalı.
+B1|Şehir ve konut|die Umleitung|die Umleitungen|güzergâh değişikliği|Wegen Bauarbeiten gibt es eine Umleitung.|Çalışmalar nedeniyle güzergâh değişikliği var.
+B1|Şehir ve konut|der Verkehrsunfall|die Verkehrsunfälle|trafik kazası|Bei dem Verkehrsunfall wurde niemand verletzt.|Trafik kazasında kimse yaralanmadı.
+B1|Şehir ve konut|die Vorfahrt|(çoğulu nadir)|geçiş üstünlüğü|Wer hat hier Vorfahrt?|Burada geçiş önceliği kimin?
+B1|Şehir ve konut|überholen|überholt, überholte, hat überholt|sollamak|Hier darf man nicht überholen.|Burada sollamak yasak.
+B1|Şehir ve konut|bremsen|bremst, bremste, hat gebremst|fren yapmak|Er hat zu spät gebremst.|Çok geç fren yaptı.
+B1|Şehir ve konut|der Gurt|die Gurte|emniyet kemeri|Der Gurt rettet Leben.|Emniyet kemeri hayat kurtarır.
+B1|Şehir ve konut|sich anschnallen|schnallt sich an, schnallte sich an, hat sich angeschnallt|kemer takmak|Im Auto muss man sich anschnallen.|Arabada kemer takmak zorunlu.
+B1|Şehir ve konut|die Panne|die Pannen|arıza (araç)|Wir hatten eine Panne auf der Autobahn.|Otoyolda arabamız arızalandı.
+B1|Şehir ve konut|abschleppen|schleppt ab, schleppte ab, hat abgeschleppt|çekmek (araç)|Das Auto wurde abgeschleppt.|Araba çekiciyle çekildi.
+B1|Şehir ve konut|der Reifen|die Reifen|lastik|Der Reifen ist platt.|Lastik patladı.
+B1|Şehir ve konut|der Kofferraum|die Kofferräume|bagaj (araba)|Leg die Taschen in den Kofferraum.|Çantaları bagaja koy.
+B1|Şehir ve konut|das Navi|die Navis|navigasyon cihazı|Das Navi zeigt einen anderen Weg.|Navigasyon başka bir yol gösteriyor.
+B1|Şehir ve konut|die Fahrschule|die Fahrschulen|sürücü kursu|Ich gehe in die Fahrschule.|Sürücü kursuna gidiyorum.
+B1|Şehir ve konut|das Bußgeld|die Bußgelder|para cezası|Zu schnelles Fahren kostet Bußgeld.|Hızlı sürmenin para cezası var.
+B1|Şehir ve konut|das Carsharing|(çoğulu yok)|araç paylaşımı|In der Stadt nutze ich Carsharing.|Şehirde araç paylaşımı kullanıyorum.
+B1|Şehir ve konut|das E-Auto|die E-Autos|elektrikli araba|E-Autos werden immer beliebter.|Elektrikli arabalar giderek daha popüler oluyor.
+B1|Şehir ve konut|die Ladestation|die Ladestationen|şarj istasyonu|Wo ist die nächste Ladestation?|En yakın şarj istasyonu nerede?
+B1|Şehir ve konut|der Stadtverkehr|(çoğulu yok)|şehir içi trafik|Im Stadtverkehr ist das Fahrrad schneller.|Şehir içi trafikte bisiklet daha hızlı.
+B1|Şehir ve konut|der Anschluss|die Anschlüsse|aktarma bağlantısı; bağlantı|Ich habe meinen Anschluss verpasst.|Aktarma bağlantımı kaçırdım.
+B1|Şehir ve konut|der Fahrplan|die Fahrpläne|sefer tarifesi|Laut Fahrplan kommt der Bus um 8:10.|Tarifeye göre otobüs 8:10'da geliyor.
+B1|Şehir ve konut|ausfallen|fällt aus, fiel aus, ist ausgefallen|iptal olmak; arızalanmak|Der Zug fällt heute aus.|Tren bugün iptal.
+B1|Şehir ve konut|die Bahncard|die Bahncards|tren indirim kartı|Mit der Bahncard fahre ich günstiger.|İndirim kartıyla daha ucuza gidiyorum.
+B1|Şehir ve konut|der Fahrkartenkontrolleur|die Fahrkartenkontrolleure|bilet kontrolörü|Der Kontrolleur will meine Fahrkarte sehen.|Kontrolör biletimi görmek istiyor.
+B1|Şehir ve konut|schwarzfahren|fährt schwarz, fuhr schwarz, ist schwarzgefahren|biletsiz binmek|Schwarzfahren kostet 60 Euro Strafe.|Biletsiz binmenin cezası 60 avro.
+B1|Şehir ve konut|entwerten|entwertet, entwertete, hat entwertet|bileti damgalamak|Vergessen Sie nicht, die Fahrkarte zu entwerten.|Bileti damgalamayı unutmayın.
+B1|Seyahat ve kültür|die Pauschalreise|die Pauschalreisen|paket tur|Wir haben eine Pauschalreise nach Antalya gebucht.|Antalya'ya paket tur aldık.
+B1|Seyahat ve kültür|das Reisebüro|die Reisebüros|seyahat acentesi|Im Reisebüro bekommt man gute Angebote.|Seyahat acentesinde iyi teklifler bulunur.
+B1|Seyahat ve kültür|der Reiseveranstalter|die Reiseveranstalter|tur operatörü|Der Reiseveranstalter hat die Reise abgesagt.|Tur operatörü seyahati iptal etti.
+B1|Seyahat ve kültür|stornieren|storniert, stornierte, hat storniert|iptal etmek (rezervasyon)|Ich möchte meine Buchung stornieren.|Rezervasyonumu iptal etmek istiyorum.
+B1|Seyahat ve kültür|die Stornierung|die Stornierungen|iptal|Die Stornierung ist bis drei Tage vorher kostenlos.|İptal üç gün öncesine kadar ücretsiz.
+B1|Seyahat ve kültür|die Reiseversicherung|die Reiseversicherungen|seyahat sigortası|Für das Visum braucht man eine Reiseversicherung.|Vize için seyahat sigortası gerekiyor.
+B1|Seyahat ve kültür|der Reisepass|die Reisepässe|pasaport|Mein Reisepass ist noch fünf Jahre gültig.|Pasaportum beş yıl daha geçerli.
+B1|Seyahat ve kültür|die Einreise|die Einreisen|ülkeye giriş|Bei der Einreise muss man den Pass zeigen.|Ülkeye girişte pasaport gösterilmeli.
+B1|Seyahat ve kültür|die Ausreise|die Ausreisen|ülkeden çıkış|Bei der Ausreise gab es keine Kontrolle.|Çıkışta kontrol yoktu.
+B1|Seyahat ve kültür|einreisen|reist ein, reiste ein, ist eingereist|ülkeye girmek|Wann sind Sie eingereist?|Ülkeye ne zaman girdiniz?
+B1|Seyahat ve kültür|die Sicherheitskontrolle|die Sicherheitskontrollen|güvenlik kontrolü|An der Sicherheitskontrolle war eine lange Schlange.|Güvenlik kontrolünde uzun bir kuyruk vardı.
+B1|Seyahat ve kültür|das Handgepäck|(çoğulu yok)|el bagajı|Flüssigkeiten im Handgepäck sind begrenzt.|El bagajında sıvılar sınırlı.
+B1|Seyahat ve kültür|einchecken|checkt ein, checkte ein, hat eingecheckt|check-in yapmak|Wir haben schon online eingecheckt.|Çoktan online check-in yaptık.
+B1|Seyahat ve kültür|die Bordkarte|die Bordkarten|biniş kartı|Zeigen Sie bitte Ihre Bordkarte.|Lütfen biniş kartınızı gösterin.
+B1|Seyahat ve kültür|der Flugsteig|die Flugsteige|uçuş kapısı|Der Flug geht von Flugsteig B12.|Uçuş B12 kapısından.
+B1|Seyahat ve kültür|die Zwischenlandung|die Zwischenlandungen|ara iniş|Der Flug hat eine Zwischenlandung in München.|Uçuşun Münih'te ara inişi var.
+B1|Seyahat ve kültür|der Direktflug|die Direktflüge|direkt uçuş|Gibt es einen Direktflug nach Brüssel?|Brüksel'e direkt uçuş var mı?
+B1|Seyahat ve kültür|der Jetlag|die Jetlags|jet lag|Nach dem Flug hatte ich Jetlag.|Uçuştan sonra jet lag oldum.
+B1|Seyahat ve kültür|die Zeitverschiebung|die Zeitverschiebungen|saat farkı|Die Zeitverschiebung beträgt zwei Stunden.|Saat farkı iki saat.
+B1|Seyahat ve kültür|die Saison|die Saisons|sezon|In der Hauptsaison sind die Preise hoch.|Yüksek sezonda fiyatlar yüksek.
+B1|Seyahat ve kültür|die Nebensaison|(çoğulu nadir)|düşük sezon|In der Nebensaison ist es ruhiger.|Düşük sezonda daha sakin.
+B1|Seyahat ve kültür|die Rundreise|die Rundreisen|tur (birden çok yer)|Wir machen eine Rundreise durch Italien.|İtalya turu yapıyoruz.
+B1|Seyahat ve kültür|der Aufenthalt|die Aufenthalte|kalış, ikamet|Wir wünschen Ihnen einen angenehmen Aufenthalt.|Size hoş bir konaklama dileriz.
+B1|Seyahat ve kültür|die Gastfreundschaft|(çoğulu yok)|misafirperverlik|Die türkische Gastfreundschaft ist berühmt.|Türk misafirperverliği ünlüdür.
+B1|Seyahat ve kültür|die Sitte|die Sitten|âdet, örf|Andere Länder, andere Sitten.|Başka ülke, başka âdet.
+B1|Seyahat ve kültür|der Brauch|die Bräuche|gelenek, âdet|Zu Weihnachten gibt es viele Bräuche.|Noel'de birçok gelenek var.
+B1|Seyahat ve kültür|das Verhalten|(çoğulu yok)|davranış|Sein Verhalten war unhöflich.|Davranışı kabaydı.
+B1|Seyahat ve kültür|sich verhalten|verhält sich, verhielt sich, hat sich verhalten|davranmak|Wie verhält man sich bei einem Vorstellungsgespräch?|İş görüşmesinde nasıl davranılır?
+B1|Seyahat ve kültür|siezen|siezt, siezte, hat gesiezt|"Sie" diye hitap etmek|Im Büro siezen sich die Kollegen.|Ofiste iş arkadaşları birbirine "Sie" diyor.
+B1|Seyahat ve kültür|duzen|duzt, duzte, hat geduzt|"du" diye hitap etmek|Wollen wir uns duzen?|Birbirimize "sen" diyelim mi?
+B1|Seyahat ve kültür|die Mentalität|die Mentalitäten|zihniyet|Die Mentalität in Wien ist anders als in Berlin.|Viyana'daki zihniyet Berlin'dekinden farklı.
+B1|Seyahat ve kültür|der Dialekt|die Dialekte|lehçe, ağız|In Bayern spricht man einen starken Dialekt.|Bavyera'da güçlü bir ağız konuşulur.
+B1|Seyahat ve kültür|das Hochdeutsch|(çoğulu yok)|standart Almanca|Im Kurs lernen wir Hochdeutsch.|Kursta standart Almanca öğreniyoruz.
+B1|Seyahat ve kültür|die Spezialität|die Spezialitäten|yöresel lezzet|Wiener Schnitzel ist eine Spezialität aus Wien.|Viyana şnitzeli Viyana'ya özgü bir lezzet.
+B1|Seyahat ve kültür|die Kunstausstellung|die Kunstausstellungen|sanat sergisi|Die Kunstausstellung war sehr beeindruckend.|Sanat sergisi çok etkileyiciydi.
+B1|Seyahat ve kültür|beeindruckend|(sıfat)|etkileyici|Die Aussicht ist beeindruckend.|Manzara etkileyici.
+B1|Seyahat ve kültür|der Eindruck|die Eindrücke|izlenim|Mein erster Eindruck war positiv.|İlk izlenimim olumluydu.
+B1|Seyahat ve kültür|das Erlebnis|die Erlebnisse|yaşantı, deneyim|Die Reise war ein tolles Erlebnis.|Seyahat harika bir deneyimdi.
+B1|Seyahat ve kültür|erleben|erlebt, erlebte, hat erlebt|yaşamak (deneyim)|Wir haben viel erlebt.|Çok şey yaşadık.
+B1|Seyahat ve kültür|das Abenteuer|die Abenteuer|macera|Die Reise war ein echtes Abenteuer.|Seyahat gerçek bir maceraydı.
+B1|Seyahat ve kültür|die Oper|die Opern|opera|Wir gehen in die Wiener Staatsoper.|Viyana Devlet Operası'na gidiyoruz.
+B1|Seyahat ve kültür|das Orchester|die Orchester|orkestra|Das Orchester spielt Mozart.|Orkestra Mozart çalıyor.
+B1|Seyahat ve kültür|die Vorstellung|die Vorstellungen|gösteri; hayal; tanıtım|Die Vorstellung beginnt um 19:30 Uhr.|Gösteri 19:30'da başlıyor.
+B1|Seyahat ve kültür|die Bühne|die Bühnen|sahne|Die Schauspieler stehen auf der Bühne.|Oyuncular sahnede.
+B1|Seyahat ve kültür|der Applaus|(çoğulu nadir)|alkış|Am Ende gab es viel Applaus.|Sonunda çok alkış vardı.
+B1|Seyahat ve kültür|klatschen|klatscht, klatschte, hat geklatscht|alkışlamak|Alle klatschen begeistert.|Herkes coşkuyla alkışlıyor.
+B1|Seyahat ve kültür|das Publikum|(çoğulu yok)|seyirci kitlesi|Das Publikum war begeistert.|Seyirciler çok beğendi.
+B1|Seyahat ve kültür|das Gemälde|die Gemälde|tablo|Das Gemälde hängt im Belvedere.|Tablo Belvedere'de asılı.
+B1|Seyahat ve kültür|die Skulptur|die Skulpturen|heykel|Im Park stehen moderne Skulpturen.|Parkta modern heykeller var.
+B1|Seyahat ve kültür|die Architektur|(çoğulu nadir)|mimari|Die Architektur der Stadt ist beeindruckend.|Şehrin mimarisi etkileyici.
+B1|Seyahat ve kültür|historisch|(sıfat)|tarihi|Das ist ein historisches Gebäude.|Bu tarihi bir bina.
+B1|Seyahat ve kültür|das Mittelalter|(çoğulu yok)|Orta Çağ|Die Burg stammt aus dem Mittelalter.|Kale Orta Çağ'dan kalma.
+B1|Seyahat ve kültür|die Burg|die Burgen|kale|Auf dem Berg steht eine alte Burg.|Dağda eski bir kale var.
+B1|Seyahat ve kültür|stammen|stammt, stammte, hat gestammt|-den gelmek, kökenli olmak|Das Rezept stammt von meiner Oma.|Tarif büyükannemden geliyor.

@@ -1,0 +1,105 @@
+A1|Temel kelimeler|ja|(ünlem)|evet|Ja, gern!|Evet, memnuniyetle!
+A1|Temel kelimeler|nein|(ünlem)|hayır|Nein, danke.|Hayır, teşekkürler.
+A1|Temel kelimeler|doch|(ünlem/parçacık)|hayır, öyle (olumsuz soruya evet)|Kommst du nicht? – Doch!|Gelmiyor musun? – Geliyorum tabii!
+A1|Temel kelimeler|bitte|(zarf)|lütfen; buyurun; rica ederim|Bitte schön!|Buyurun! / Rica ederim!
+A1|Temel kelimeler|danke|(ünlem)|teşekkürler|Danke für die Hilfe!|Yardımın için teşekkürler!
+A1|Temel kelimeler|hallo|(ünlem)|merhaba|Hallo, wie geht's?|Merhaba, nasılsın?
+A1|Temel kelimeler|tschüss|(ünlem)|hoşça kal|Tschüss, bis morgen!|Hoşça kal, yarın görüşürüz!
+A1|Temel kelimeler|wer|(soru)|kim|Wer ist das?|Bu kim?
+A1|Temel kelimeler|was|(soru)|ne|Was ist das?|Bu ne?
+A1|Temel kelimeler|wo|(soru)|nerede|Wo wohnst du?|Nerede oturuyorsun?
+A1|Temel kelimeler|woher|(soru)|nereden|Woher kommen Sie?|Nerelisiniz?
+A1|Temel kelimeler|wohin|(soru)|nereye|Wohin fährst du im Urlaub?|Tatilde nereye gidiyorsun?
+A1|Temel kelimeler|wann|(soru)|ne zaman|Wann beginnt der Kurs?|Kurs ne zaman başlıyor?
+A1|Temel kelimeler|wie|(soru)|nasıl|Wie geht es Ihnen?|Nasılsınız?
+A1|Temel kelimeler|warum|(soru)|neden|Warum lernst du Deutsch?|Neden Almanca öğreniyorsun?
+A1|Temel kelimeler|welcher|welche, welches|hangi|Welcher Bus fährt zum Bahnhof?|Hangi otobüs istasyona gidiyor?
+A1|Temel kelimeler|wie viel|(soru)|ne kadar|Wie viel kostet das?|Bu ne kadar?
+A1|Temel kelimeler|wie viele|(soru)|kaç tane|Wie viele Kinder haben Sie?|Kaç çocuğunuz var?
+A1|Temel kelimeler|und|(bağlaç)|ve|Ich trinke Kaffee und du trinkst Tee.|Ben kahve içiyorum, sen de çay.
+A1|Temel kelimeler|oder|(bağlaç)|veya|Möchtest du Tee oder Kaffee?|Çay mı istersin kahve mi?
+A1|Temel kelimeler|aber|(bağlaç)|ama|Das Hotel ist alt, aber schön.|Otel eski ama güzel.
+A1|Temel kelimeler|denn|(bağlaç)|çünkü|Ich bleibe zu Hause, denn ich bin krank.|Evde kalıyorum, çünkü hastayım.
+A1|Temel kelimeler|nicht|(olumsuzluk)|değil, -me|Ich komme heute nicht.|Bugün gelmiyorum.
+A1|Temel kelimeler|kein|keine, keinen|hiç … yok, değil|Ich habe keine Zeit.|Hiç vaktim yok.
+A1|Temel kelimeler|auch|(zarf)|de, da, ayrıca|Ich komme auch mit.|Ben de geliyorum.
+A1|Temel kelimeler|nur|(zarf)|sadece|Ich habe nur zehn Euro.|Sadece on avrom var.
+A1|Temel kelimeler|sehr|(zarf)|çok|Das ist sehr nett von dir.|Çok naziksin.
+A1|Temel kelimeler|viel|mehr, am meisten|çok|Ich habe viel Arbeit.|Çok işim var.
+A1|Temel kelimeler|wenig|weniger, am wenigsten|az|Ich habe wenig Zeit.|Az vaktim var.
+A1|Temel kelimeler|alle|(zamir)|hepsi, herkes|Alle sind da.|Herkes burada.
+A1|Temel kelimeler|hier|(zarf)|burada|Ich wohne hier.|Burada oturuyorum.
+A1|Temel kelimeler|dort|(zarf)|orada|Dort ist der Bahnhof.|İstasyon orada.
+A1|Temel kelimeler|jetzt|(zarf)|şimdi|Ich habe jetzt keine Zeit.|Şimdi vaktim yok.
+A1|Temel kelimeler|heute|(zarf)|bugün|Heute ist Montag.|Bugün pazartesi.
+A1|Temel kelimeler|morgen|(zarf)|yarın|Bis morgen!|Yarın görüşürüz!
+A1|Temel kelimeler|gestern|(zarf)|dün|Gestern war ich im Kino.|Dün sinemadaydım.
+A1|Temel kelimeler|immer|(zarf)|her zaman|Er kommt immer zu spät.|Hep geç kalıyor.
+A1|Temel kelimeler|oft|(zarf)|sık sık|Wir gehen oft spazieren.|Sık sık yürüyüşe çıkarız.
+A1|Temel kelimeler|manchmal|(zarf)|bazen|Manchmal esse ich Fleisch.|Bazen et yerim.
+A1|Temel kelimeler|nie|(zarf)|asla, hiç|Ich trinke nie Alkohol.|Hiç alkol içmem.
+A1|Temel kelimeler|schon|(zarf)|çoktan, zaten|Bist du schon fertig?|Bitirdin mi bile?
+A1|Temel kelimeler|noch|(zarf)|hâlâ, daha|Ich habe noch Fragen.|Daha sorularım var.
+A1|Temel kelimeler|dann|(zarf)|sonra, o zaman|Erst essen wir, dann gehen wir.|Önce yiyoruz, sonra gidiyoruz.
+A1|Temel kelimeler|gleich|(zarf)|birazdan; aynı|Ich komme gleich.|Birazdan geliyorum.
+A1|Temel kelimeler|vielleicht|(zarf)|belki|Vielleicht regnet es morgen.|Belki yarın yağmur yağar.
+A1|Temel kelimeler|natürlich|(zarf)|tabii ki|Natürlich helfe ich dir.|Tabii ki sana yardım ederim.
+A1|Temel kelimeler|leider|(zarf)|maalesef|Ich kann leider nicht kommen.|Maalesef gelemiyorum.
+A1|Temel kelimeler|etwas|(zamir)|bir şey; biraz|Ich möchte etwas trinken.|Bir şey içmek istiyorum.
+A1|Temel kelimeler|nichts|(zamir)|hiçbir şey|Ich habe nichts verstanden.|Hiçbir şey anlamadım.
+A1|Temel kelimeler|man|(zamir)|insan (genel özne)|Wie schreibt man das?|Bu nasıl yazılır?
+A1|Temel kelimeler|in|(edat)|içinde; içine|Ich bin in der Küche.|Mutfaktayım.
+A1|Temel kelimeler|auf|(edat)|üstünde; üstüne|Das Buch liegt auf dem Tisch.|Kitap masanın üstünde.
+A1|Temel kelimeler|mit|(edat + Dat)|ile|Ich fahre mit dem Bus.|Otobüsle gidiyorum.
+A1|Temel kelimeler|ohne|(edat + Akk)|-sız|Ich trinke Kaffee ohne Zucker.|Kahveyi şekersiz içerim.
+A1|Temel kelimeler|für|(edat + Akk)|için|Das Geschenk ist für dich.|Hediye senin için.
+A1|Temel kelimeler|von|(edat + Dat)|-den; -in (sahiplik)|Das ist ein Geschenk von meinem Vater.|Bu babamdan bir hediye.
+A1|Temel kelimeler|zu|(edat + Dat)|-e (kişi/kurum)|Ich gehe zum Arzt.|Doktora gidiyorum.
+A1|Temel kelimeler|nach|(edat + Dat)|-e (şehir/ülke); sonra|Nach dem Essen fahren wir nach Hause.|Yemekten sonra eve gidiyoruz.
+A1|Temel kelimeler|aus|(edat + Dat)|-den (içinden, kökenden)|Ich komme aus Istanbul.|İstanbul'luyum.
+A1|Temel kelimeler|bei|(edat + Dat)|yanında, -de|Ich wohne bei meinen Eltern.|Annemlerin yanında kalıyorum.
+A1|Temel kelimeler|um|(edat + Akk)|saat …te; etrafında|Der Kurs beginnt um neun.|Kurs dokuzda başlıyor.
+A1|Temel kelimeler|eins|(sayı)|bir|Eins plus eins ist zwei.|Bir artı bir iki eder.
+A1|Temel kelimeler|zwei|(sayı)|iki|Ich habe zwei Brüder.|İki erkek kardeşim var.
+A1|Temel kelimeler|drei|(sayı)|üç|Wir bleiben drei Tage.|Üç gün kalıyoruz.
+A1|Temel kelimeler|vier|(sayı)|dört|Das Zimmer hat vier Fenster.|Odanın dört penceresi var.
+A1|Temel kelimeler|fünf|(sayı)|beş|Ich bin in fünf Minuten da.|Beş dakikaya oradayım.
+A1|Temel kelimeler|sechs|(sayı)|altı|Der Film beginnt um sechs.|Film altıda başlıyor.
+A1|Temel kelimeler|sieben|(sayı)|yedi|Die Woche hat sieben Tage.|Haftada yedi gün var.
+A1|Temel kelimeler|acht|(sayı)|sekiz|Ich arbeite acht Stunden.|Sekiz saat çalışıyorum.
+A1|Temel kelimeler|neun|(sayı)|dokuz|Das Geschäft öffnet um neun.|Dükkân dokuzda açılıyor.
+A1|Temel kelimeler|zehn|(sayı)|on|Das kostet zehn Euro.|Bu on avro.
+A1|Temel kelimeler|elf|(sayı)|on bir|Ich gehe um elf ins Bett.|On birde yatarım.
+A1|Temel kelimeler|zwölf|(sayı)|on iki|Das Jahr hat zwölf Monate.|Yılda on iki ay var.
+A1|Temel kelimeler|zwanzig|(sayı)|yirmi|Sie ist zwanzig Jahre alt.|Yirmi yaşında.
+A1|Temel kelimeler|dreißig|(sayı)|otuz|Heute sind es dreißig Grad.|Bugün otuz derece.
+A1|Temel kelimeler|hundert|(sayı)|yüz|Das Hotel hat hundert Zimmer.|Otelin yüz odası var.
+A1|Temel kelimeler|tausend|(sayı)|bin|Das Handy kostet tausend Euro.|Telefon bin avro.
+A1|Temel kelimeler|die Million|die Millionen|milyon|Istanbul hat über fünfzehn Millionen Einwohner.|İstanbul'un on beş milyondan fazla nüfusu var.
+A1|Temel kelimeler|erste|(sıra sayısı)|birinci|Das ist mein erster Tag hier.|Bu benim buradaki ilk günüm.
+A1|Temel kelimeler|zweite|(sıra sayısı)|ikinci|Nehmen Sie die zweite Straße links.|İkinci sokaktan sola dönün.
+A1|Temel kelimeler|dritte|(sıra sayısı)|üçüncü|Wir wohnen im dritten Stock.|Üçüncü katta oturuyoruz.
+A1|Temel kelimeler|die Hälfte|die Hälften|yarı|Die Hälfte ist für dich.|Yarısı senin için.
+A1|Temel kelimeler|das Mal|die Male|kez, defa|Das war das erste Mal.|Bu ilk seferdi.
+A1|Temel kelimeler|einmal|(zarf)|bir kez; bir zamanlar|Ich war einmal in Paris.|Bir kez Paris'te bulundum.
+A1|Temel kelimeler|die Entschuldigung|die Entschuldigungen|özür; affedersiniz|Entschuldigung, ist der Platz frei?|Affedersiniz, bu yer boş mu?
+A1|Temel kelimeler|das Problem|die Probleme|sorun|Kein Problem!|Sorun değil!
+A1|Temel kelimeler|die Idee|die Ideen|fikir|Das ist eine gute Idee.|Bu iyi bir fikir.
+A1|Temel kelimeler|die Zeit|die Zeiten|zaman, vakit|Hast du heute Zeit?|Bugün vaktin var mı?
+A1|Temel kelimeler|das Ding|die Dinge|şey|Das ist ein komisches Ding.|Bu tuhaf bir şey.
+A1|Temel kelimeler|die Sache|die Sachen|şey, eşya; konu|Pack deine Sachen!|Eşyalarını topla!
+A1|Temel kelimeler|die Nummer|die Nummern|numara|Welche Nummer hat dein Zimmer?|Odanın numarası kaç?
+A1|Temel kelimeler|die Information|die Informationen|bilgi|Wo bekomme ich Informationen?|Nereden bilgi alabilirim?
+A1|Temel kelimeler|die Nachricht|die Nachrichten|mesaj; haber|Ich habe deine Nachricht bekommen.|Mesajını aldım.
+A1|Temel kelimeler|der Brief|die Briefe|mektup|Ich schreibe einen Brief an meine Oma.|Büyükanneme mektup yazıyorum.
+A1|Temel kelimeler|das Paket|die Pakete|paket, koli|Das Paket kommt morgen.|Paket yarın geliyor.
+A1|Temel kelimeler|der Anfang|die Anfänge|başlangıç|Am Anfang war alles schwer.|Başta her şey zordu.
+A1|Temel kelimeler|das Ende|die Enden|son|Ende Mai fahren wir weg.|Mayıs sonunda bir yere gidiyoruz.
+A1|Temel kelimeler|das Beispiel|die Beispiele|örnek|Zum Beispiel: Ich heiße Ali.|Örneğin: Adım Ali.
+A1|Temel kelimeler|die Hilfe|die Hilfen|yardım|Danke für deine Hilfe!|Yardımın için teşekkürler!
+A1|Temel kelimeler|willkommen|(ünlem)|hoş geldiniz|Herzlich willkommen in Wien!|Viyana'ya hoş geldiniz!
+A1|Temel kelimeler|genau|(sıfat/zarf)|tam, kesin; aynen|Genau, so ist es!|Aynen, öyle!
+A1|Temel kelimeler|zurück|(zarf)|geri|Ich bin um fünf zurück.|Beşte dönerim.
+A1|Temel kelimeler|zu Hause|(kalıp)|evde|Bist du heute zu Hause?|Bugün evde misin?
+A1|Temel kelimeler|nach Hause|(kalıp)|eve|Ich gehe jetzt nach Hause.|Şimdi eve gidiyorum.
+A1|Temel kelimeler|am|(edat: an dem)|-de (gün, kenar)|Am Montag habe ich frei.|Pazartesi boşum.

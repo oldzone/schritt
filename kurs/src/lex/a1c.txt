@@ -1,0 +1,121 @@
+A1|Giysiler|die Kleidung|(çoğulu yok)|giyim, kıyafet|Im Winter braucht man warme Kleidung.|Kışın sıcak kıyafet gerekir.
+A1|Giysiler|die Jacke|die Jacken|ceket, mont|Zieh deine Jacke an, es ist kalt.|Montunu giy, hava soğuk.
+A1|Giysiler|der Mantel|die Mäntel|palto|Der Mantel ist zu lang.|Palto çok uzun.
+A1|Giysiler|die Hose|die Hosen|pantolon|Die Hose passt mir nicht.|Pantolon bana olmuyor.
+A1|Giysiler|das Hemd|die Hemden|gömlek|Er trägt ein weißes Hemd.|Beyaz bir gömlek giyiyor.
+A1|Giysiler|die Bluse|die Blusen|bluz|Die Bluse ist aus Seide.|Bluz ipekten.
+A1|Giysiler|das T-Shirt|die T-Shirts|tişört|Im Sommer trage ich nur T-Shirts.|Yazın sadece tişört giyerim.
+A1|Giysiler|der Pullover|die Pullover|kazak|Der Pullover ist sehr warm.|Kazak çok sıcak tutuyor.
+A1|Giysiler|der Rock|die Röcke|etek|Sie trägt einen blauen Rock.|Mavi bir etek giyiyor.
+A1|Giysiler|das Kleid|die Kleider|elbise|Das Kleid steht dir gut.|Elbise sana yakışıyor.
+A1|Giysiler|der Schuh|die Schuhe|ayakkabı|Ich brauche neue Schuhe.|Yeni ayakkabıya ihtiyacım var.
+A1|Giysiler|der Stiefel|die Stiefel|çizme, bot|Im Winter trage ich Stiefel.|Kışın bot giyerim.
+A1|Giysiler|die Socke|die Socken|çorap|Wo sind meine Socken?|Çoraplarım nerede?
+A1|Giysiler|die Mütze|die Mützen|bere|Setz deine Mütze auf!|Bereni tak!
+A1|Giysiler|der Hut|die Hüte|şapka|Der Hut schützt vor der Sonne.|Şapka güneşten korur.
+A1|Giysiler|der Schal|die Schals|atkı|Der Schal ist ein Geschenk von meiner Mutter.|Atkı annemden bir hediye.
+A1|Giysiler|die Tasche|die Taschen|çanta; cep|Die Tasche ist schwer.|Çanta ağır.
+A1|Giysiler|die Größe|die Größen|beden; boy|Welche Größe haben Sie?|Bedeniniz ne?
+A1|Giysiler|tragen|trägt, trug, hat getragen|giymek; taşımak|Sie trägt heute eine Brille.|Bugün gözlük takıyor.
+A1|Giysiler|anziehen|zieht an, zog an, hat angezogen|giymek|Ich ziehe mich schnell an.|Hızlıca giyiniyorum.
+A1|Giysiler|ausziehen|zieht aus, zog aus, hat ausgezogen|çıkarmak (giysi); taşınmak (evden)|Zieh bitte die Schuhe aus.|Lütfen ayakkabılarını çıkar.
+A1|Giysiler|anprobieren|probiert an, probierte an, hat anprobiert|denemek (giysi)|Kann ich die Hose anprobieren?|Pantolonu deneyebilir miyim?
+A1|Giysiler|passen|passt, passte, hat gepasst|olmak (beden); uymak|Die Schuhe passen perfekt.|Ayakkabılar tam oldu.
+A1|Giysiler|gefallen|gefällt, gefiel, hat gefallen|hoşuna gitmek|Das Kleid gefällt mir.|Elbiseyi beğendim.
+A1|Renkler ve sıfatlar|die Farbe|die Farben|renk|Welche Farbe magst du?|Hangi rengi seversin?
+A1|Renkler ve sıfatlar|rot|(sıfat)|kırmızı|Die Ampel ist rot.|Işık kırmızı.
+A1|Renkler ve sıfatlar|blau|(sıfat)|mavi|Der Himmel ist blau.|Gökyüzü mavi.
+A1|Renkler ve sıfatlar|grün|(sıfat)|yeşil|Im Frühling ist alles grün.|İlkbaharda her yer yeşil.
+A1|Renkler ve sıfatlar|gelb|(sıfat)|sarı|Die Banane ist gelb.|Muz sarı.
+A1|Renkler ve sıfatlar|schwarz|(sıfat)|siyah|Ich trinke den Kaffee schwarz.|Kahveyi sade içerim.
+A1|Renkler ve sıfatlar|weiß|(sıfat)|beyaz|Im Winter ist alles weiß.|Kışın her yer beyaz.
+A1|Renkler ve sıfatlar|grau|(sıfat)|gri|Der Himmel ist heute grau.|Gökyüzü bugün gri.
+A1|Renkler ve sıfatlar|braun|(sıfat)|kahverengi|Sie hat braune Augen.|Kahverengi gözleri var.
+A1|Renkler ve sıfatlar|orange|(sıfat)|turuncu|Die Jacke ist orange.|Ceket turuncu.
+A1|Renkler ve sıfatlar|rosa|(sıfat)|pembe|Das Baby trägt ein rosa Kleid.|Bebek pembe bir elbise giyiyor.
+A1|Renkler ve sıfatlar|hell|heller, am hellsten|aydınlık; açık (renk)|Die Wohnung ist schön hell.|Daire güzel aydınlık.
+A1|Renkler ve sıfatlar|dunkel|dunkler, am dunkelsten|karanlık; koyu|Im Winter wird es früh dunkel.|Kışın erken kararıyor.
+A1|Renkler ve sıfatlar|groß|größer, am größten|büyük; uzun boylu|Mein Bruder ist sehr groß.|Erkek kardeşim çok uzun boylu.
+A1|Renkler ve sıfatlar|klein|kleiner, am kleinsten|küçük|Das Zimmer ist zu klein.|Oda çok küçük.
+A1|Renkler ve sıfatlar|lang|länger, am längsten|uzun|Der Weg ist lang.|Yol uzun.
+A1|Renkler ve sıfatlar|kurz|kürzer, am kürzesten|kısa|Sie hat kurze Haare.|Kısa saçları var.
+A1|Renkler ve sıfatlar|neu|neuer, am neuesten|yeni|Ist das Auto neu?|Araba yeni mi?
+A1|Renkler ve sıfatlar|gut|besser, am besten|iyi|Das Essen ist gut.|Yemek iyi.
+A1|Renkler ve sıfatlar|schlecht|schlechter, am schlechtesten|kötü|Das Wetter ist schlecht.|Hava kötü.
+A1|Renkler ve sıfatlar|schön|schöner, am schönsten|güzel|Was für ein schöner Tag!|Ne güzel bir gün!
+A1|Renkler ve sıfatlar|hässlich|hässlicher, am hässlichsten|çirkin|Das Gebäude ist hässlich.|Bina çirkin.
+A1|Renkler ve sıfatlar|richtig|(sıfat)|doğru|Die Antwort ist richtig.|Cevap doğru.
+A1|Renkler ve sıfatlar|falsch|(sıfat)|yanlış|Das ist leider falsch.|Bu maalesef yanlış.
+A1|Renkler ve sıfatlar|leicht|leichter, am leichtesten|kolay; hafif|Die Übung ist leicht.|Alıştırma kolay.
+A1|Renkler ve sıfatlar|schwer|schwerer, am schwersten|zor; ağır|Deutsch ist nicht so schwer.|Almanca o kadar zor değil.
+A1|Renkler ve sıfatlar|einfach|einfacher, am einfachsten|basit, kolay|Das Rezept ist ganz einfach.|Tarif çok basit.
+A1|Renkler ve sıfatlar|schnell|schneller, am schnellsten|hızlı|Er fährt zu schnell.|Çok hızlı sürüyor.
+A1|Renkler ve sıfatlar|langsam|langsamer, am langsamsten|yavaş|Sprechen Sie bitte langsam.|Lütfen yavaş konuşun.
+A1|Renkler ve sıfatlar|laut|lauter, am lautesten|gürültülü; yüksek sesle|Die Musik ist zu laut.|Müzik çok yüksek.
+A1|Renkler ve sıfatlar|leise|leiser, am leisesten|sessiz, alçak sesle|Sei bitte leise, das Baby schläft.|Lütfen sessiz ol, bebek uyuyor.
+A1|Renkler ve sıfatlar|warm|wärmer, am wärmsten|ılık, sıcak|Heute ist es warm.|Bugün hava sıcak.
+A1|Renkler ve sıfatlar|kalt|kälter, am kältesten|soğuk|Das Wasser ist kalt.|Su soğuk.
+A1|Renkler ve sıfatlar|heiß|heißer, am heißesten|çok sıcak|Vorsicht, der Tee ist heiß!|Dikkat, çay sıcak!
+A1|Renkler ve sıfatlar|voll|voller, am vollsten|dolu|Der Bus ist ganz voll.|Otobüs tıklım tıklım.
+A1|Renkler ve sıfatlar|leer|(sıfat)|boş|Die Flasche ist leer.|Şişe boş.
+A1|Renkler ve sıfatlar|frei|(sıfat)|boş, serbest; ücretsiz|Ist hier noch frei?|Burası boş mu?
+A1|Renkler ve sıfatlar|besetzt|(sıfat)|dolu, meşgul|Die Toilette ist besetzt.|Tuvalet dolu.
+A1|Renkler ve sıfatlar|kaputt|(sıfat)|bozuk|Mein Handy ist kaputt.|Telefonum bozuk.
+A1|Renkler ve sıfatlar|sauber|sauberer, am saubersten|temiz|Die Küche ist sauber.|Mutfak temiz.
+A1|Renkler ve sıfatlar|schmutzig|schmutziger, am schmutzigsten|kirli|Die Schuhe sind schmutzig.|Ayakkabılar kirli.
+A1|Renkler ve sıfatlar|nett|netter, am nettesten|kibar, sevimli|Die Verkäuferin war sehr nett.|Satıcı kadın çok kibardı.
+A1|Renkler ve sıfatlar|freundlich|freundlicher, am freundlichsten|güler yüzlü, nazik|Die Leute hier sind freundlich.|Buradaki insanlar güler yüzlü.
+A1|Renkler ve sıfatlar|müde|müder, am müdesten|yorgun, uykulu|Ich bin heute sehr müde.|Bugün çok yorgunum.
+A1|Renkler ve sıfatlar|glücklich|glücklicher, am glücklichsten|mutlu|Wir sind sehr glücklich.|Çok mutluyuz.
+A1|Renkler ve sıfatlar|traurig|trauriger, am traurigsten|üzgün|Warum bist du traurig?|Neden üzgünsün?
+A1|Renkler ve sıfatlar|krank|kränker, am kränksten|hasta|Ich bin krank und bleibe zu Hause.|Hastayım ve evde kalıyorum.
+A1|Renkler ve sıfatlar|gesund|gesünder, am gesündesten|sağlıklı|Sport ist gesund.|Spor sağlıklıdır.
+A1|Renkler ve sıfatlar|wichtig|wichtiger, am wichtigsten|önemli|Das ist sehr wichtig für mich.|Bu benim için çok önemli.
+A1|Renkler ve sıfatlar|interessant|interessanter, am interessantesten|ilginç|Das Buch ist interessant.|Kitap ilginç.
+A1|Renkler ve sıfatlar|langweilig|langweiliger, am langweiligsten|sıkıcı|Der Film war langweilig.|Film sıkıcıydı.
+A1|Renkler ve sıfatlar|toll|toller, am tollsten|harika|Die Party war toll!|Parti harikaydı!
+A1|Renkler ve sıfatlar|super|(sıfat)|süper|Das ist eine super Idee!|Bu süper bir fikir!
+A1|Renkler ve sıfatlar|fertig|(sıfat)|hazır; bitmiş|Das Essen ist fertig!|Yemek hazır!
+A1|Renkler ve sıfatlar|möglich|(sıfat)|mümkün|Ist das möglich?|Bu mümkün mü?
+A1|Renkler ve sıfatlar|ruhig|ruhiger, am ruhigsten|sakin, sessiz|Die Straße ist sehr ruhig.|Sokak çok sakin.
+A1|Renkler ve sıfatlar|lustig|lustiger, am lustigsten|komik, eğlenceli|Mein Onkel ist sehr lustig.|Amcam çok komik.
+A1|Renkler ve sıfatlar|dick|dicker, am dicksten|şişman; kalın|Das Buch ist sehr dick.|Kitap çok kalın.
+A1|Renkler ve sıfatlar|dünn|dünner, am dünnsten|ince, zayıf|Der Pullover ist zu dünn.|Kazak çok ince.
+A1|Renkler ve sıfatlar|hoch|höher, am höchsten|yüksek|Der Berg ist sehr hoch.|Dağ çok yüksek.
+A1|Renkler ve sıfatlar|niedrig|niedriger, am niedrigsten|alçak, düşük|Die Preise sind niedrig.|Fiyatlar düşük.
+A1|Renkler ve sıfatlar|bekannt|bekannter, am bekanntesten|tanınmış, bilinen|Das Restaurant ist sehr bekannt.|Restoran çok tanınmış.
+A1|Renkler ve sıfatlar|beliebt|beliebter, am beliebtesten|sevilen, popüler|Fußball ist in Deutschland sehr beliebt.|Futbol Almanya'da çok popüler.
+A1|Renkler ve sıfatlar|allein|(zarf/sıfat)|yalnız|Ich wohne allein.|Yalnız yaşıyorum.
+A1|Renkler ve sıfatlar|zusammen|(zarf)|birlikte|Wir essen zusammen.|Birlikte yiyoruz.
+A1|Vücut ve sağlık|der Körper|die Körper|vücut|Sport ist gut für den Körper.|Spor vücut için iyidir.
+A1|Vücut ve sağlık|der Kopf|die Köpfe|baş, kafa|Mir tut der Kopf weh.|Başım ağrıyor.
+A1|Vücut ve sağlık|das Haar|die Haare|saç|Sie hat lange Haare.|Uzun saçları var.
+A1|Vücut ve sağlık|das Gesicht|die Gesichter|yüz|Wasch dir das Gesicht!|Yüzünü yıka!
+A1|Vücut ve sağlık|das Auge|die Augen|göz|Mach die Augen zu.|Gözlerini kapat.
+A1|Vücut ve sağlık|das Ohr|die Ohren|kulak|Ich habe Schmerzen im Ohr.|Kulağım ağrıyor.
+A1|Vücut ve sağlık|die Nase|die Nasen|burun|Meine Nase läuft.|Burnum akıyor.
+A1|Vücut ve sağlık|der Mund|die Münder|ağız|Mach bitte den Mund auf.|Lütfen ağzını aç.
+A1|Vücut ve sağlık|der Zahn|die Zähne|diş|Ich putze mir die Zähne.|Dişlerimi fırçalıyorum.
+A1|Vücut ve sağlık|der Hals|die Hälse|boyun; boğaz|Ich habe Halsschmerzen.|Boğazım ağrıyor.
+A1|Vücut ve sağlık|der Arm|die Arme|kol|Er hat sich den Arm gebrochen.|Kolunu kırdı.
+A1|Vücut ve sağlık|die Hand|die Hände|el|Wasch dir die Hände vor dem Essen.|Yemekten önce ellerini yıka.
+A1|Vücut ve sağlık|der Finger|die Finger|parmak|Ich habe mir in den Finger geschnitten.|Parmağımı kestim.
+A1|Vücut ve sağlık|das Bein|die Beine|bacak|Nach dem Laufen tun mir die Beine weh.|Koşudan sonra bacaklarım ağrıyor.
+A1|Vücut ve sağlık|der Fuß|die Füße|ayak|Ich gehe zu Fuß.|Yürüyerek gidiyorum.
+A1|Vücut ve sağlık|der Bauch|die Bäuche|karın|Ich habe Bauchschmerzen.|Karnım ağrıyor.
+A1|Vücut ve sağlık|der Rücken|die Rücken|sırt|Mein Rücken tut weh.|Sırtım ağrıyor.
+A1|Vücut ve sağlık|der Arzt|die Ärzte|doktor (erkek)|Du musst zum Arzt gehen.|Doktora gitmelisin.
+A1|Vücut ve sağlık|die Ärztin|die Ärztinnen|doktor (kadın)|Die Ärztin untersucht das Kind.|Doktor çocuğu muayene ediyor.
+A1|Vücut ve sağlık|die Praxis|die Praxen|muayenehane|Die Praxis ist im ersten Stock.|Muayenehane birinci katta.
+A1|Vücut ve sağlık|das Medikament|die Medikamente|ilaç|Nehmen Sie das Medikament dreimal am Tag.|İlacı günde üç kez alın.
+A1|Vücut ve sağlık|die Tablette|die Tabletten|tablet, hap|Ich nehme eine Tablette gegen Kopfschmerzen.|Baş ağrısı için bir hap alıyorum.
+A1|Vücut ve sağlık|das Fieber|(çoğulu yok)|ateş|Das Kind hat hohes Fieber.|Çocuğun ateşi yüksek.
+A1|Vücut ve sağlık|der Schmerz|die Schmerzen|ağrı|Wo haben Sie Schmerzen?|Neresi ağrıyor?
+A1|Vücut ve sağlık|die Erkältung|die Erkältungen|soğuk algınlığı|Ich habe eine Erkältung.|Soğuk algınlığım var.
+A1|Vücut ve sağlık|der Husten|(çoğulu yok)|öksürük|Der Husten geht nicht weg.|Öksürük geçmiyor.
+A1|Vücut ve sağlık|wehtun|tut weh, tat weh, hat wehgetan|acımak, ağrımak|Tut das weh?|Bu acıyor mu?
+A1|Vücut ve sağlık|untersuchen|untersucht, untersuchte, hat untersucht|muayene etmek; incelemek|Der Arzt untersucht meinen Rücken.|Doktor sırtımı muayene ediyor.
+A1|Vücut ve sağlık|liegen|liegt, lag, hat gelegen|yatmak, uzanmak; bulunmak|Er liegt mit Fieber im Bett.|Ateşle yatakta yatıyor.
+A1|Vücut ve sağlık|die Gesundheit|(çoğulu yok)|sağlık|Gute Besserung und viel Gesundheit!|Geçmiş olsun, bol sağlık!
+A1|Vücut ve sağlık|die Krankenkasse|die Krankenkassen|sağlık sigortası|Bei welcher Krankenkasse sind Sie versichert?|Hangi sağlık sigortasındasınız?
+A1|Vücut ve sağlık|der Notfall|die Notfälle|acil durum|Im Notfall rufen Sie 112 an.|Acil durumda 112'yi arayın.

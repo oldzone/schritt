@@ -1,0 +1,101 @@
+B1|Sıfatlar|abhängig|(sıfat)|bağımlı, bağlı|Das ist abhängig vom Wetter.|Bu havaya bağlı.
+B1|Sıfatlar|unabhängig|(sıfat)|bağımsız|Sie ist finanziell unabhängig.|Maddi olarak bağımsız.
+B1|Sıfatlar|aktiv|aktiver, am aktivsten|aktif|Meine Oma ist noch sehr aktiv.|Büyükannem hâlâ çok aktif.
+B1|Sıfatlar|aktuell|aktueller, am aktuellsten|güncel|Das ist ein aktuelles Thema.|Bu güncel bir konu.
+B1|Sıfatlar|allgemein|(sıfat)|genel|Im Allgemeinen bin ich zufrieden.|Genel olarak memnunum.
+B1|Sıfatlar|alltäglich|(sıfat)|gündelik|Das ist eine alltägliche Situation.|Bu gündelik bir durum.
+B1|Sıfatlar|aufmerksam|aufmerksamer, am aufmerksamsten|dikkatli; ilgili|Hören Sie aufmerksam zu.|Dikkatle dinleyin.
+B1|Sıfatlar|ausgezeichnet|(sıfat)|mükemmel|Das Essen war ausgezeichnet.|Yemek mükemmeldi.
+B1|Sıfatlar|ausführlich|ausführlicher, am ausführlichsten|ayrıntılı|Er hat alles ausführlich erklärt.|Her şeyi ayrıntılı açıkladı.
+B1|Sıfatlar|bedeutend|bedeutender, am bedeutendsten|önemli, kayda değer|Das ist ein bedeutender Unterschied.|Bu kayda değer bir fark.
+B1|Sıfatlar|begrenzt|(sıfat)|sınırlı|Die Plätze sind begrenzt.|Yerler sınırlı.
+B1|Sıfatlar|beliebig|(sıfat)|herhangi, istenilen|Sie können eine beliebige Farbe wählen.|İstediğiniz rengi seçebilirsiniz.
+B1|Sıfatlar|beruflich|(sıfat)|mesleki|Ich bin beruflich oft unterwegs.|İş nedeniyle sık seyahat ediyorum.
+B1|Sıfatlar|bisherig|(sıfat)|şimdiye kadarki|Die bisherigen Ergebnisse sind gut.|Şimdiye kadarki sonuçlar iyi.
+B1|Sıfatlar|deutlich|deutlicher, am deutlichsten|açık, net|Sprechen Sie bitte deutlich.|Lütfen net konuşun.
+B1|Sıfatlar|direkt|(sıfat)|doğrudan|Der Zug fährt direkt nach Wien.|Tren doğrudan Viyana'ya gidiyor.
+B1|Sıfatlar|dringend|dringender, am dringendsten|acil|Ich muss dich dringend sprechen.|Seninle acilen konuşmam lazım.
+B1|Sıfatlar|echt|(sıfat)|gerçek, hakiki|Ist der Ring aus echtem Gold?|Yüzük gerçek altın mı?
+B1|Sıfatlar|effektiv|effektiver, am effektivsten|etkili|Diese Methode ist sehr effektiv.|Bu yöntem çok etkili.
+B1|Sıfatlar|eigen|(sıfat)|kendi|Ich hätte gern ein eigenes Zimmer.|Kendi odam olsun isterdim.
+B1|Sıfatlar|eindeutig|(sıfat)|açık, kesin|Die Antwort ist eindeutig.|Cevap açık.
+B1|Sıfatlar|einzeln|(sıfat)|tek tek, ayrı|Die Teile kann man einzeln kaufen.|Parçalar tek tek satın alınabilir.
+B1|Sıfatlar|einzig|(sıfat)|tek, yegâne|Das ist die einzige Möglichkeit.|Bu tek olasılık.
+B1|Sıfatlar|entfernt|(sıfat)|uzak|Das Hotel ist zwei Kilometer vom Zentrum entfernt.|Otel merkeze iki kilometre uzaklıkta.
+B1|Sıfatlar|entspannt|entspannter, am entspanntesten|rahat, gevşemiş|Nach dem Urlaub bin ich ganz entspannt.|Tatilden sonra çok rahatım.
+B1|Sıfatlar|entsprechend|(sıfat)|uygun, ilgili|Bitte füllen Sie das entsprechende Formular aus.|Lütfen ilgili formu doldurun.
+B1|Sıfatlar|ernst|ernster, am ernstesten|ciddi|Das ist eine ernste Situation.|Bu ciddi bir durum.
+B1|Sıfatlar|erstaunlich|(sıfat)|şaşırtıcı|Es ist erstaunlich, wie schnell er lernt.|Ne kadar hızlı öğrendiği şaşırtıcı.
+B1|Sıfatlar|extrem|(sıfat)|aşırı|Die Hitze ist extrem.|Sıcak aşırı.
+B1|Sıfatlar|fair|fairer, am fairsten|adil|Das ist nicht fair!|Bu adil değil!
+B1|Sıfatlar|fest|fester, am festesten|sabit, sağlam|Ich habe eine feste Stelle.|Kadrolu bir işim var.
+B1|Sıfatlar|freundschaftlich|(sıfat)|dostane|Wir haben ein freundschaftliches Verhältnis.|Dostane bir ilişkimiz var.
+B1|Sıfatlar|fröhlich|fröhlicher, am fröhlichsten|neşeli|Sie ist immer fröhlich.|Hep neşeli.
+B1|Sıfatlar|gefährdet|(sıfat)|tehlike altında|Diese Tierart ist gefährdet.|Bu hayvan türü tehlike altında.
+B1|Sıfatlar|geeignet|(sıfat)|uygun|Der Film ist nicht für Kinder geeignet.|Film çocuklar için uygun değil.
+B1|Sıfatlar|genügend|(sıfat)|yeterli|Wir haben genügend Zeit.|Yeterli vaktimiz var.
+B1|Sıfatlar|gesamt|(sıfat)|bütün, toplam|Die gesamte Familie war da.|Bütün aile oradaydı.
+B1|Sıfatlar|gewohnt|(sıfat)|alışık|Ich bin es gewohnt, früh aufzustehen.|Erken kalkmaya alışığım.
+B1|Sıfatlar|gründlich|gründlicher, am gründlichsten|esaslı, iyice|Lesen Sie den Vertrag gründlich.|Sözleşmeyi iyice okuyun.
+B1|Sıfatlar|häufig|häufiger, am häufigsten|sık|Das ist ein häufiger Fehler.|Bu sık yapılan bir hata.
+B1|Sıfatlar|herzlich|herzlicher, am herzlichsten|içten, samimi|Herzlichen Dank!|İçten teşekkürler!
+B1|Sıfatlar|individuell|(sıfat)|bireysel|Jeder Kunde wird individuell beraten.|Her müşteriye bireysel danışmanlık veriliyor.
+B1|Sıfatlar|intensiv|intensiver, am intensivsten|yoğun|Ich mache einen Intensivkurs.|Yoğun bir kurs alıyorum.
+B1|Sıfatlar|jeweils|(zarf)|her biri, her defasında|Die Kinder bekommen jeweils zehn Euro.|Çocukların her biri on avro alıyor.
+B1|Sıfatlar|kompliziert|komplizierter, am kompliziertesten|karmaşık|Die Situation ist kompliziert.|Durum karmaşık.
+B1|Sıfatlar|konkret|konkreter, am konkretesten|somut|Können Sie ein konkretes Beispiel geben?|Somut bir örnek verebilir misiniz?
+B1|Sıfatlar|kreativ|kreativer, am kreativsten|yaratıcı|Sie ist sehr kreativ.|Çok yaratıcı.
+B1|Sıfatlar|kritisch|kritischer, am kritischsten|eleştirel; kritik|Die Lage ist kritisch.|Durum kritik.
+B1|Sıfatlar|künstlich|(sıfat)|yapay|Das ist künstliches Licht.|Bu yapay ışık.
+B1|Sıfatlar|lebendig|lebendiger, am lebendigsten|canlı, hayat dolu|Die Stadt ist sehr lebendig.|Şehir çok canlı.
+B1|Sıfatlar|logisch|logischer, am logischsten|mantıklı|Das ist doch logisch!|Bu çok mantıklı!
+B1|Sıfatlar|mehrere|(zamir)|birçok|Ich habe mehrere Male angerufen.|Birkaç kez aradım.
+B1|Sıfatlar|merkwürdig|merkwürdiger, am merkwürdigsten|tuhaf|Das ist merkwürdig.|Bu tuhaf.
+B1|Sıfatlar|national|(sıfat)|ulusal|Das ist ein nationaler Feiertag.|Bu ulusal bir bayram.
+B1|Sıfatlar|negativ|negativer, am negativsten|olumsuz|Das hat negative Folgen.|Bunun olumsuz sonuçları var.
+B1|Sıfatlar|positiv|positiver, am positivsten|olumlu|Denk positiv!|Olumlu düşün!
+B1|Sıfatlar|neutral|(sıfat)|tarafsız|Österreich ist ein neutrales Land.|Avusturya tarafsız bir ülke.
+B1|Sıfatlar|nützlich|nützlicher, am nützlichsten|yararlı|Das ist eine nützliche Information.|Bu yararlı bir bilgi.
+B1|Sıfatlar|offiziell|(sıfat)|resmî|Das ist noch nicht offiziell.|Bu henüz resmî değil.
+B1|Sıfatlar|ökologisch|(sıfat)|ekolojik|Wir bauen ein ökologisches Haus.|Ekolojik bir ev yapıyoruz.
+B1|Sıfatlar|optimal|(sıfat)|en uygun|Das ist die optimale Lösung.|Bu en uygun çözüm.
+B1|Sıfatlar|perfekt|(sıfat)|mükemmel|Dein Deutsch ist fast perfekt.|Almancan neredeyse mükemmel.
+B1|Sıfatlar|persönlich|(sıfat)|kişisel; şahsen|Ich möchte ihn persönlich kennenlernen.|Onunla şahsen tanışmak istiyorum.
+B1|Sıfatlar|politisch|(sıfat)|siyasi|Das ist eine politische Entscheidung.|Bu siyasi bir karar.
+B1|Sıfatlar|regional|(sıfat)|bölgesel|Wir kaufen regionale Produkte.|Bölgesel ürünler alıyoruz.
+B1|Sıfatlar|riesig|(sıfat)|devasa|Das Haus ist riesig.|Ev devasa.
+B1|Sıfatlar|selbstverständlich|(sıfat/zarf)|apaçık, elbette|Selbstverständlich helfe ich dir.|Elbette sana yardım ederim.
+B1|Sıfatlar|sinnvoll|sinnvoller, am sinnvollsten|anlamlı, mantıklı|Es ist sinnvoll, früh zu buchen.|Erken rezervasyon yapmak mantıklı.
+B1|Sıfatlar|sinnlos|(sıfat)|anlamsız|Es ist sinnlos, mit ihm zu streiten.|Onunla tartışmak anlamsız.
+B1|Sıfatlar|ständig|(sıfat)|sürekli|Er beschwert sich ständig.|Sürekli şikâyet ediyor.
+B1|Sıfatlar|stressig|stressiger, am stressigsten|stresli|Die Woche war sehr stressig.|Hafta çok stresliydi.
+B1|Sıfatlar|teilweise|(zarf)|kısmen|Ich bin teilweise einverstanden.|Kısmen katılıyorum.
+B1|Sıfatlar|total|(sıfat/zarf)|tamamen|Ich bin total müde.|Tamamen yorgunum.
+B1|Sıfatlar|traditionell|(sıfat)|geleneksel|Wir essen traditionelles Essen.|Geleneksel yemek yiyoruz.
+B1|Sıfatlar|überzeugend|(sıfat)|ikna edici|Seine Argumente sind überzeugend.|Argümanları ikna edici.
+B1|Sıfatlar|üblich|(sıfat)|alışılmış, olağan|In Österreich ist es üblich, Trinkgeld zu geben.|Avusturya'da bahşiş vermek olağan.
+B1|Sıfatlar|umfangreich|(sıfat)|kapsamlı|Das Buch ist sehr umfangreich.|Kitap çok kapsamlı.
+B1|Sıfatlar|unbedingt|(zarf)|mutlaka|Du musst unbedingt kommen!|Mutlaka gelmelisin!
+B1|Sıfatlar|unterschiedlich|(sıfat)|farklı|Die Meinungen sind unterschiedlich.|Görüşler farklı.
+B1|Sıfatlar|ursprünglich|(sıfat)|aslında, başlangıçta|Ursprünglich wollten wir nach Spanien fahren.|Başlangıçta İspanya'ya gitmek istiyorduk.
+B1|Sıfatlar|verfügbar|(sıfat)|mevcut|Das Produkt ist sofort verfügbar.|Ürün hemen mevcut.
+B1|Sıfatlar|vergleichbar|(sıfat)|karşılaştırılabilir|Die Preise sind vergleichbar.|Fiyatlar birbirine yakın.
+B1|Sıfatlar|verständlich|verständlicher, am verständlichsten|anlaşılır|Der Text ist leicht verständlich.|Metin kolay anlaşılır.
+B1|Sıfatlar|vollständig|(sıfat)|eksiksiz|Ist die Liste vollständig?|Liste eksiksiz mi?
+B1|Sıfatlar|wesentlich|(sıfat)|esaslı, önemli ölçüde|Das ist wesentlich besser.|Bu çok daha iyi.
+B1|Sıfatlar|wirksam|wirksamer, am wirksamsten|etkili|Das Medikament ist sehr wirksam.|İlaç çok etkili.
+B1|Sıfatlar|zufällig|(sıfat/zarf)|tesadüfen|Ich habe ihn zufällig getroffen.|Ona tesadüfen rastladım.
+B1|Sıfatlar|zukünftig|(sıfat)|gelecekteki|Das ist mein zukünftiger Arbeitsplatz.|Bu benim gelecekteki iş yerim.
+B1|Sıfatlar|zusätzlich|(sıfat)|ek, ilave|Für das Frühstück zahlen Sie zusätzlich zehn Euro.|Kahvaltı için ek olarak on avro ödüyorsunuz.
+B1|Sıfatlar|ausreichend|(sıfat)|yeterli|Die Informationen sind nicht ausreichend.|Bilgiler yeterli değil.
+B1|Sıfatlar|beschränkt|(sıfat)|kısıtlı|Die Teilnehmerzahl ist beschränkt.|Katılımcı sayısı kısıtlı.
+B1|Sıfatlar|dauerhaft|(sıfat)|kalıcı|Wir suchen eine dauerhafte Lösung.|Kalıcı bir çözüm arıyoruz.
+B1|Sıfatlar|vorläufig|(sıfat)|geçici|Das ist nur eine vorläufige Lösung.|Bu sadece geçici bir çözüm.
+B1|Sıfatlar|vorsichtig|vorsichtiger, am vorsichtigsten|dikkatli, temkinli|Fahr vorsichtig!|Dikkatli sür!
+B1|Sıfatlar|ungewöhnlich|(sıfat)|olağandışı|Das ist ein ungewöhnlicher Name.|Bu sıra dışı bir isim.
+B1|Sıfatlar|unglaublich|(sıfat)|inanılmaz|Das ist unglaublich!|Bu inanılmaz!
+B1|Sıfatlar|unbekannt|(sıfat)|bilinmeyen|Der Täter ist noch unbekannt.|Fail hâlâ bilinmiyor.
+B1|Sıfatlar|unzufrieden|(sıfat)|memnuniyetsiz|Viele Kunden sind unzufrieden.|Birçok müşteri memnun değil.
+B1|Sıfatlar|weiblich|(sıfat)|kadın, dişil|Das Wort ist weiblich.|Kelime dişil.
+B1|Sıfatlar|männlich|(sıfat)|erkek, eril|Der Artikel ist männlich: der.|Artikel eril: der.
+B1|Sıfatlar|sächlich|(sıfat)|nötr (dilbilgisi)|Das Wort Kind ist sächlich.|Kind kelimesi nötr.

@@ -1,0 +1,94 @@
+B1|Fiil + edat|achten auf|achtet, achtete, hat geachtet|-e dikkat etmek (+Akk)|Achten Sie auf Ihr Gepäck.|Bagajınıza dikkat edin.
+B1|Fiil + edat|anfangen mit|fängt an, fing an, hat angefangen|-e başlamak (+Dat)|Wann fängst du mit dem Studium an?|Üniversiteye ne zaman başlıyorsun?
+B1|Fiil + edat|antworten auf|antwortet, antwortete, hat geantwortet|-e cevap vermek (+Akk)|Bitte antworten Sie auf meine E-Mail.|Lütfen e-postama cevap verin.
+B1|Fiil + edat|sich ärgern über|ärgert sich, ärgerte sich, hat sich geärgert|-e sinirlenmek (+Akk)|Ich ärgere mich über den Lärm.|Gürültüye sinirleniyorum.
+B1|Fiil + edat|aufhören mit|hört auf, hörte auf, hat aufgehört|-i bırakmak (+Dat)|Er hat mit dem Rauchen aufgehört.|Sigarayı bıraktı.
+B1|Fiil + edat|aufpassen auf|passt auf, passte auf, hat aufgepasst|-e göz kulak olmak (+Akk)|Kannst du auf die Kinder aufpassen?|Çocuklara göz kulak olabilir misin?
+B1|Fiil + edat|sich bedanken für|bedankt sich, bedankte sich, hat sich bedankt|… için teşekkür etmek (+Akk)|Ich bedanke mich für Ihre Hilfe.|Yardımınız için teşekkür ederim.
+B1|Fiil + edat|beginnen mit|beginnt, begann, hat begonnen|ile başlamak (+Dat)|Wir beginnen mit der ersten Übung.|İlk alıştırmayla başlıyoruz.
+B1|Fiil + edat|sich beschäftigen mit|beschäftigt sich, beschäftigte sich, hat sich beschäftigt|ile uğraşmak (+Dat)|Ich beschäftige mich mit Geschichte.|Tarihle uğraşıyorum.
+B1|Fiil + edat|sich beschweren über|beschwert sich, beschwerte sich, hat sich beschwert|-den şikâyet etmek (+Akk)|Die Nachbarn beschweren sich über die Musik.|Komşular müzikten şikâyet ediyor.
+B1|Fiil + edat|sich bewerben um|bewirbt sich, bewarb sich, hat sich beworben|-e başvurmak (+Akk)|Er bewirbt sich um einen Studienplatz.|Üniversiteye başvuruyor.
+B1|Fiil + edat|sich bewerben bei|bewirbt sich, bewarb sich, hat sich beworben|… firmasına başvurmak (+Dat)|Ich bewerbe mich bei Siemens.|Siemens'e başvuruyorum.
+B1|Fiil + edat|bitten um|bittet, bat, hat gebeten|-i rica etmek (+Akk)|Darf ich Sie um einen Gefallen bitten?|Sizden bir iyilik rica edebilir miyim?
+B1|Fiil + edat|danken für|dankt, dankte, hat gedankt|… için teşekkür etmek (+Akk)|Ich danke dir für das Geschenk.|Hediye için teşekkür ederim.
+B1|Fiil + edat|denken an|denkt, dachte, hat gedacht|-i düşünmek (+Akk)|Ich denke oft an dich.|Seni sık sık düşünüyorum.
+B1|Fiil + edat|diskutieren über|diskutiert, diskutierte, hat diskutiert|hakkında tartışmak (+Akk)|Wir diskutieren über das neue Gesetz.|Yeni yasa hakkında tartışıyoruz.
+B1|Fiil + edat|sich entscheiden für|entscheidet sich, entschied sich, hat sich entschieden|-de karar kılmak (+Akk)|Ich habe mich für das blaue Auto entschieden.|Mavi arabada karar kıldım.
+B1|Fiil + edat|sich entschuldigen für|entschuldigt sich, entschuldigte sich, hat sich entschuldigt|… için özür dilemek (+Akk)|Ich entschuldige mich für die Verspätung.|Gecikme için özür dilerim.
+B1|Fiil + edat|sich entschuldigen bei|entschuldigt sich, entschuldigte sich, hat sich entschuldigt|-den özür dilemek (+Dat)|Du musst dich bei ihr entschuldigen.|Ondan özür dilemelisin.
+B1|Fiil + edat|sich erinnern an|erinnert sich, erinnerte sich, hat sich erinnert|-i hatırlamak (+Akk)|Ich erinnere mich gut an meine Kindheit.|Çocukluğumu iyi hatırlıyorum.
+B1|Fiil + edat|erzählen von|erzählt, erzählte, hat erzählt|-den bahsetmek (+Dat)|Erzähl mir von deiner Reise!|Bana seyahatinden bahset!
+B1|Fiil + edat|fragen nach|fragt, fragte, hat gefragt|-i sormak (+Dat)|Er hat nach dir gefragt.|Seni sordu.
+B1|Fiil + edat|sich freuen auf|freut sich, freute sich, hat sich gefreut|-i dört gözle beklemek (+Akk)|Ich freue mich auf den Urlaub.|Tatili dört gözle bekliyorum.
+B1|Fiil + edat|sich freuen über|freut sich, freute sich, hat sich gefreut|-e sevinmek (+Akk)|Sie freut sich über das Geschenk.|Hediyeye seviniyor.
+B1|Fiil + edat|gehören zu|gehört, gehörte, hat gehört|-e ait olmak, -in parçası olmak (+Dat)|Das gehört zu meinen Aufgaben.|Bu benim görevlerimden.
+B1|Fiil + edat|sich gewöhnen an|gewöhnt sich, gewöhnte sich, hat sich gewöhnt|-e alışmak (+Akk)|Ich gewöhne mich langsam an das Klima.|İklime yavaş yavaş alışıyorum.
+B1|Fiil + edat|glauben an|glaubt, glaubte, hat geglaubt|-e inanmak (+Akk)|Ich glaube an dich.|Sana inanıyorum.
+B1|Fiil + edat|gratulieren zu|gratuliert, gratulierte, hat gratuliert|-i tebrik etmek (+Dat)|Wir gratulieren dir zum Geburtstag.|Doğum gününü kutluyoruz.
+B1|Fiil + edat|halten von|hält, hielt, hat gehalten|hakkında düşünmek (+Dat)|Was hältst du von der Idee?|Fikir hakkında ne düşünüyorsun?
+B1|Fiil + edat|handeln von|handelt, handelte, hat gehandelt|-i konu almak (+Dat)|Der Film handelt von einer Familie.|Film bir aileyi konu alıyor.
+B1|Fiil + edat|helfen bei|hilft, half, hat geholfen|-de yardım etmek (+Dat)|Kannst du mir beim Umzug helfen?|Taşınmada bana yardım edebilir misin?
+B1|Fiil + edat|hoffen auf|hofft, hoffte, hat gehofft|-i ummak (+Akk)|Wir hoffen auf gutes Wetter.|İyi hava umuyoruz.
+B1|Fiil + edat|sich informieren über|informiert sich, informierte sich, hat sich informiert|hakkında bilgi almak (+Akk)|Ich informiere mich über das Studium in Wien.|Viyana'da üniversite eğitimi hakkında bilgi alıyorum.
+B1|Fiil + edat|sich interessieren für|interessiert sich, interessierte sich, hat sich interessiert|-e ilgi duymak (+Akk)|Er interessiert sich für Fußball.|Futbola ilgi duyuyor.
+B1|Fiil + edat|kämpfen für|kämpft, kämpfte, hat gekämpft|… için mücadele etmek (+Akk)|Sie kämpfen für ihre Rechte.|Hakları için mücadele ediyorlar.
+B1|Fiil + edat|kämpfen gegen|kämpft, kämpfte, hat gekämpft|-e karşı savaşmak (+Akk)|Die Ärzte kämpfen gegen die Krankheit.|Doktorlar hastalığa karşı savaşıyor.
+B1|Fiil + edat|sich konzentrieren auf|konzentriert sich, konzentrierte sich, hat sich konzentriert|-e odaklanmak (+Akk)|Ich konzentriere mich auf die Prüfung.|Sınava odaklanıyorum.
+B1|Fiil + edat|sich kümmern um|kümmert sich, kümmerte sich, hat sich gekümmert|ile ilgilenmek (+Akk)|Wer kümmert sich um den Hund?|Köpekle kim ilgileniyor?
+B1|Fiil + edat|lachen über|lacht, lachte, hat gelacht|-e gülmek (+Akk)|Alle lachen über seinen Witz.|Herkes onun şakasına gülüyor.
+B1|Fiil + edat|leiden an|leidet, litt, hat gelitten|(hastalık) çekmek (+Dat)|Er leidet an einer seltenen Krankheit.|Nadir bir hastalıktan muzdarip.
+B1|Fiil + edat|leiden unter|leidet, litt, hat gelitten|-den muzdarip olmak (+Dat)|Viele leiden unter dem Stress.|Birçok kişi stresten muzdarip.
+B1|Fiil + edat|nachdenken über|denkt nach, dachte nach, hat nachgedacht|üzerine düşünmek (+Akk)|Ich muss über dein Angebot nachdenken.|Teklifini düşünmem lazım.
+B1|Fiil + edat|protestieren gegen|protestiert, protestierte, hat protestiert|-i protesto etmek (+Akk)|Sie protestieren gegen den Krieg.|Savaşı protesto ediyorlar.
+B1|Fiil + edat|rechnen mit|rechnet, rechnete, hat gerechnet|-i beklemek, hesaba katmak (+Dat)|Mit so vielen Gästen habe ich nicht gerechnet.|Bu kadar misafir beklemiyordum.
+B1|Fiil + edat|reden über|redet, redete, hat geredet|hakkında konuşmak (+Akk)|Wir müssen über das Problem reden.|Sorun hakkında konuşmalıyız.
+B1|Fiil + edat|riechen nach|riecht, roch, hat gerochen|… kokmak (+Dat)|Es riecht nach Kuchen.|Kek kokuyor.
+B1|Fiil + edat|schmecken nach|schmeckt, schmeckte, hat geschmeckt|… tadı vermek (+Dat)|Das schmeckt nach Zitrone.|Limon tadı veriyor.
+B1|Fiil + edat|schreiben an|schreibt, schrieb, hat geschrieben|-e yazmak (+Akk)|Ich schreibe einen Brief an meine Mutter.|Anneme bir mektup yazıyorum.
+B1|Fiil + edat|sich sehnen nach|sehnt sich, sehnte sich, hat sich gesehnt|-i özlemek (+Dat)|Ich sehne mich nach dem Meer.|Denizi özlüyorum.
+B1|Fiil + edat|sich sorgen um|sorgt sich, sorgte sich, hat sich gesorgt|için endişelenmek (+Akk)|Die Mutter sorgt sich um ihren Sohn.|Anne oğlu için endişeleniyor.
+B1|Fiil + edat|sprechen über|spricht, sprach, hat gesprochen|hakkında konuşmak (+Akk)|Worüber sprecht ihr?|Ne hakkında konuşuyorsunuz?
+B1|Fiil + edat|sprechen mit|spricht, sprach, hat gesprochen|ile konuşmak (+Dat)|Ich muss mit dem Chef sprechen.|Şefle konuşmam lazım.
+B1|Fiil + edat|sterben an|stirbt, starb, ist gestorben|-den ölmek (+Dat)|Er ist an einem Herzinfarkt gestorben.|Kalp krizinden öldü.
+B1|Fiil + edat|streiten über|streitet, stritt, hat gestritten|hakkında tartışmak (+Akk)|Sie streiten oft über Geld.|Para hakkında sık tartışıyorlar.
+B1|Fiil + edat|teilnehmen an|nimmt teil, nahm teil, hat teilgenommen|-e katılmak (+Dat)|Ich nehme an dem Wettbewerb teil.|Yarışmaya katılıyorum.
+B1|Fiil + edat|telefonieren mit|telefoniert, telefonierte, hat telefoniert|ile telefonda konuşmak (+Dat)|Ich habe gerade mit meiner Mutter telefoniert.|Az önce annemle telefonda konuştum.
+B1|Fiil + edat|träumen von|träumt, träumte, hat geträumt|-i hayal etmek (+Dat)|Sie träumt von einem eigenen Café.|Kendi kafesini hayal ediyor.
+B1|Fiil + edat|sich treffen mit|trifft sich, traf sich, hat sich getroffen|ile buluşmak (+Dat)|Ich treffe mich mit Freunden.|Arkadaşlarla buluşuyorum.
+B1|Fiil + edat|überreden zu|überredet, überredete, hat überredet|-e ikna etmek (+Dat)|Er hat mich zu dem Ausflug überredet.|Beni geziye ikna etti.
+B1|Fiil + edat|sich unterhalten über|unterhält sich, unterhielt sich, hat sich unterhalten|hakkında sohbet etmek (+Akk)|Wir haben uns über Filme unterhalten.|Filmler hakkında sohbet ettik.
+B1|Fiil + edat|sich verabreden mit|verabredet sich, verabredete sich, hat sich verabredet|ile buluşmak üzere sözleşmek (+Dat)|Ich habe mich mit Anna verabredet.|Anna'yla buluşmak için sözleştim.
+B1|Fiil + edat|sich verlassen auf|verlässt sich, verließ sich, hat sich verlassen|-e güvenmek (+Akk)|Du kannst dich auf mich verlassen.|Bana güvenebilirsin.
+B1|Fiil + edat|sich verlieben in|verliebt sich, verliebte sich, hat sich verliebt|-e âşık olmak (+Akk)|Er hat sich in seine Kollegin verliebt.|İş arkadaşına âşık oldu.
+B1|Fiil + edat|verstehen von|versteht, verstand, hat verstanden|-den anlamak (+Dat)|Von Autos verstehe ich nichts.|Arabalardan hiç anlamam.
+B1|Fiil + edat|sich vorbereiten auf|bereitet sich vor, bereitete sich vor, hat sich vorbereitet|-e hazırlanmak (+Akk)|Sie bereitet sich auf das Interview vor.|Mülakata hazırlanıyor.
+B1|Fiil + edat|warnen vor|warnt, warnte, hat gewarnt|-e karşı uyarmak (+Dat)|Die Polizei warnt vor Taschendieben.|Polis yankesicilere karşı uyarıyor.
+B1|Fiil + edat|warten auf|wartet, wartete, hat gewartet|-i beklemek (+Akk)|Ich warte auf deine Antwort.|Cevabını bekliyorum.
+B1|Fiil + edat|sich wundern über|wundert sich, wunderte sich, hat sich gewundert|-e şaşırmak (+Akk)|Ich wundere mich über sein Verhalten.|Davranışına şaşırıyorum.
+B1|Fiil + edat|zweifeln an|zweifelt, zweifelte, hat gezweifelt|-den şüphe etmek (+Dat)|Ich zweifle an seiner Ehrlichkeit.|Dürüstlüğünden şüphe ediyorum.
+B1|Fiil + edat|abhängen von|hängt ab, hing ab, hat abgehangen|-e bağlı olmak (+Dat)|Das hängt vom Wetter ab.|Bu havaya bağlı.
+B1|Fiil + edat|sich beteiligen an|beteiligt sich, beteiligte sich, hat sich beteiligt|-e katılmak (+Dat)|Alle beteiligen sich an den Kosten.|Herkes masraflara katılıyor.
+B1|Fiil + edat|sich eignen für|eignet sich, eignete sich, hat sich geeignet|-e uygun olmak (+Akk)|Das Buch eignet sich für Anfänger.|Kitap yeni başlayanlara uygun.
+B1|Fiil + edat|einladen zu|lädt ein, lud ein, hat eingeladen|-e davet etmek (+Dat)|Ich lade dich zu meiner Party ein.|Seni partime davet ediyorum.
+B1|Fiil + edat|sich erkundigen nach|erkundigt sich, erkundigte sich, hat sich erkundigt|-i sormak, araştırmak (+Dat)|Ich erkundige mich nach dem Weg.|Yolu soruyorum.
+B1|Fiil + edat|führen zu|führt, führte, hat geführt|-e yol açmak (+Dat)|Stress kann zu Krankheiten führen.|Stres hastalıklara yol açabilir.
+B1|Fiil + edat|gelten als|gilt, galt, hat gegolten|… olarak kabul edilmek|Er gilt als bester Arzt der Stadt.|Şehrin en iyi doktoru olarak kabul ediliyor.
+B1|Fiil + edat|sich handeln um|handelt sich, handelte sich, hat sich gehandelt|söz konusu olmak (es + um + Akk)|Es handelt sich um einen Fehler.|Bir hata söz konusu.
+B1|Fiil + edat|hinweisen auf|weist hin, wies hin, hat hingewiesen|-e dikkat çekmek (+Akk)|Ich möchte auf einen Fehler hinweisen.|Bir hataya dikkat çekmek istiyorum.
+B1|Fiil + edat|neigen zu|neigt, neigte, hat geneigt|-e eğilimli olmak (+Dat)|Er neigt zu Übertreibungen.|Abartmaya eğilimli.
+B1|Fiil + edat|passen zu|passt, passte, hat gepasst|-e uymak, yakışmak (+Dat)|Die Schuhe passen gut zu deinem Kleid.|Ayakkabılar elbisene çok uyuyor.
+B1|Fiil + edat|reagieren auf|reagiert, reagierte, hat reagiert|-e tepki vermek (+Akk)|Wie hat er auf die Nachricht reagiert?|Habere nasıl tepki verdi?
+B1|Fiil + edat|sich richten nach|richtet sich, richtete sich, hat sich gerichtet|-e göre ayarlanmak (+Dat)|Der Preis richtet sich nach der Saison.|Fiyat sezona göre değişiyor.
+B1|Fiil + edat|suchen nach|sucht, suchte, hat gesucht|-i aramak (+Dat)|Ich suche nach einer Lösung.|Bir çözüm arıyorum.
+B1|Fiil + edat|überzeugen von|überzeugt, überzeugte, hat überzeugt|-e ikna etmek (+Dat)|Er hat mich von seiner Idee überzeugt.|Beni fikrine ikna etti.
+B1|Fiil + edat|sich verabschieden von|verabschiedet sich, verabschiedete sich, hat sich verabschiedet|ile vedalaşmak (+Dat)|Ich verabschiede mich von meinen Kollegen.|İş arkadaşlarımla vedalaşıyorum.
+B1|Fiil + edat|verzichten auf|verzichtet, verzichtete, hat verzichtet|-den vazgeçmek (+Akk)|Ich verzichte auf Zucker.|Şekerden vazgeçiyorum.
+B1|Fiil + edat|sich wenden an|wendet sich, wandte sich, hat sich gewandt|-e başvurmak (+Akk)|Bei Fragen wenden Sie sich an die Rezeption.|Sorularınız için resepsiyona başvurun.
+B1|Fiil + edat|zählen zu|zählt, zählte, hat gezählt|arasında sayılmak (+Dat)|Wien zählt zu den schönsten Städten der Welt.|Viyana dünyanın en güzel şehirleri arasında sayılır.
+B1|Fiil + edat|zuschauen bei|schaut zu, schaute zu, hat zugeschaut|izlemek (+Dat)|Ich schaue dir beim Kochen zu.|Yemek yapışını izliyorum.
+B1|Fiil + edat|bestehen auf|besteht, bestand, hat bestanden|-de ısrar etmek (+Dat)|Er besteht auf einer Entschuldigung.|Özür dilenmesinde ısrar ediyor.
+B1|Fiil + edat|sich befassen mit|befasst sich, befasste sich, hat sich befasst|ile ilgilenmek (+Dat)|Der Artikel befasst sich mit dem Klimawandel.|Makale iklim değişikliğini ele alıyor.
+B1|Fiil + edat|sich halten an|hält sich, hielt sich, hat sich gehalten|-e uymak (+Akk)|Bitte halten Sie sich an die Regeln.|Lütfen kurallara uyun.
+B1|Fiil + edat|denken über|denkt, dachte, hat gedacht|hakkında düşünmek (+Akk)|Wie denkst du über das Thema?|Konu hakkında ne düşünüyorsun?
+B1|Fiil + edat|sich bemühen um|bemüht sich, bemühte sich, hat sich bemüht|için çaba göstermek (+Akk)|Ich bemühe mich um eine gute Aussprache.|İyi bir telaffuz için çaba gösteriyorum.

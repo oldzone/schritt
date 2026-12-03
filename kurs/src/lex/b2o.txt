@@ -1,0 +1,74 @@
+B2|İş hayatı (ileri)|die Stellenbeschreibung|die Stellenbeschreibungen|iş tanımı|Die Stellenbeschreibung passt genau zu mir.|İş tanımı tam bana uygun.
+B2|İş hayatı (ileri)|das Aufgabengebiet|die Aufgabengebiete|görev alanı|Zu meinem Aufgabengebiet gehört die Systemwartung.|Sistem bakımı görev alanıma giriyor.
+B2|İş hayatı (ileri)|der Berufseinsteiger|die Berufseinsteiger|mesleğe yeni başlayan|Die Stelle ist auch für Berufseinsteiger geeignet.|Pozisyon mesleğe yeni başlayanlar için de uygun.
+B2|İş hayatı (ileri)|die Berufserfahrung|(çoğulu nadir)|iş deneyimi|Ich habe sieben Jahre Berufserfahrung.|Yedi yıllık iş deneyimim var.
+B2|İş hayatı (ileri)|der Werdegang|die Werdegänge|kariyer geçmişi|Erzählen Sie uns von Ihrem beruflichen Werdegang.|Bize kariyer geçmişinizi anlatın.
+B2|İş hayatı (ileri)|die Gehaltsvorstellung|die Gehaltsvorstellungen|maaş beklentisi|Was ist Ihre Gehaltsvorstellung?|Maaş beklentiniz nedir?
+B2|İş hayatı (ileri)|der Eintrittstermin|die Eintrittstermine|işe başlama tarihi|Der frühestmögliche Eintrittstermin ist der 1. März.|En erken işe başlama tarihi 1 Mart.
+B2|İş hayatı (ileri)|die Zusage|die Zusagen|olumlu yanıt|Ich habe eine Zusage von der Firma bekommen.|Firmadan olumlu yanıt aldım.
+B2|İş hayatı (ileri)|das Arbeitszeugnis|die Arbeitszeugnisse|bonservis|Das Arbeitszeugnis ist sehr gut.|Bonservis çok iyi.
+B2|İş hayatı (ileri)|die Referenz|die Referenzen|referans|Können Sie Referenzen angeben?|Referans gösterebilir misiniz?
+B2|İş hayatı (ileri)|das Networking|(çoğulu yok)|ilişki ağı kurma|Networking ist für Freiberufler wichtig.|İlişki ağı kurmak serbest çalışanlar için önemli.
+B2|İş hayatı (ileri)|die Kaltakquise|(çoğulu yok)|soğuk satış araması|Kaltakquise ist oft frustrierend.|Soğuk arama çoğu zaman yorucu.
+B2|İş hayatı (ileri)|das Alleinstellungsmerkmal|die Alleinstellungsmerkmale|ayırt edici özellik|Was ist Ihr Alleinstellungsmerkmal?|Sizi ayıran özellik ne?
+B2|İş hayatı (ileri)|der Mehrwert|(çoğulu nadir)|katma değer|Unser Service bietet echten Mehrwert.|Hizmetimiz gerçek katma değer sunuyor.
+B2|İş hayatı (ileri)|die Kundenbindung|(çoğulu nadir)|müşteri bağlılığı|Guter Service stärkt die Kundenbindung.|İyi hizmet müşteri bağlılığını güçlendirir.
+B2|İş hayatı (ileri)|die Kundenzufriedenheit|(çoğulu nadir)|müşteri memnuniyeti|Die Kundenzufriedenheit ist gestiegen.|Müşteri memnuniyeti arttı.
+B2|İş hayatı (ileri)|der Vertragspartner|die Vertragspartner|sözleşme tarafı|Beide Vertragspartner müssen unterschreiben.|Her iki taraf da imzalamalı.
+B2|İş hayatı (ileri)|die Vertragslaufzeit|die Vertragslaufzeiten|sözleşme süresi|Die Vertragslaufzeit beträgt ein Jahr.|Sözleşme süresi bir yıl.
+B2|İş hayatı (ileri)|die Klausel|die Klauseln|madde (sözleşme)|Diese Klausel ist unwirksam.|Bu madde geçersiz.
+B2|İş hayatı (ileri)|unwirksam|(sıfat)|geçersiz, etkisiz|Die Kündigung ist unwirksam.|Fesih geçersiz.
+B2|İş hayatı (ileri)|rechtsverbindlich|(sıfat)|hukuken bağlayıcı|Die Unterschrift ist rechtsverbindlich.|İmza hukuken bağlayıcı.
+B2|İş hayatı (ileri)|die Haftung|die Haftungen|sorumluluk (hukuki)|Wir übernehmen keine Haftung.|Sorumluluk kabul etmiyoruz.
+B2|İş hayatı (ileri)|die Gewährleistung|die Gewährleistungen|ayıplı mal garantisi|Die Gewährleistung beträgt zwei Jahre.|Garanti süresi iki yıl.
+B2|İş hayatı (ileri)|der Schadenersatz|(çoğulu yok)|tazminat|Er fordert Schadenersatz.|Tazminat talep ediyor.
+B2|İş hayatı (ileri)|die Entschädigung|die Entschädigungen|tazminat|Die Fluggäste bekommen eine Entschädigung.|Yolcular tazminat alıyor.
+B2|İş hayatı (ileri)|die Abfindung|die Abfindungen|kıdem tazminatı|Nach der Kündigung bekam er eine Abfindung.|İşten çıkarıldıktan sonra kıdem tazminatı aldı.
+B2|İş hayatı (ileri)|die Abmahnung|die Abmahnungen|ihtar (işte)|Er hat eine Abmahnung bekommen.|İhtar aldı.
+B2|İş hayatı (ileri)|fristlos|(sıfat)|bildirimsiz, derhal|Ihm wurde fristlos gekündigt.|Derhal işten çıkarıldı.
+B2|İş hayatı (ileri)|das Arbeitsrecht|(çoğulu yok)|iş hukuku|Im Arbeitsrecht gibt es klare Regeln.|İş hukukunda net kurallar var.
+B2|İş hayatı (ileri)|der Kündigungsschutz|(çoğulu yok)|işten çıkarılmaya karşı koruma|Schwangere genießen besonderen Kündigungsschutz.|Hamileler özel koruma altındadır.
+B2|İş hayatı (ileri)|das Arbeitsgericht|die Arbeitsgerichte|iş mahkemesi|Er klagt vor dem Arbeitsgericht.|İş mahkemesinde dava açıyor.
+B2|İş hayatı (ileri)|die Mitbestimmung|(çoğulu yok)|ortak karar hakkı|Der Betriebsrat hat ein Recht auf Mitbestimmung.|İşçi temsilciliğinin ortak karar hakkı var.
+B2|İş hayatı (ileri)|die Arbeitssicherheit|(çoğulu nadir)|iş güvenliği|Arbeitssicherheit hat oberste Priorität.|İş güvenliği en önceliklidir.
+B2|İş hayatı (ileri)|der Arbeitsunfall|die Arbeitsunfälle|iş kazası|Den Arbeitsunfall muss man sofort melden.|İş kazası hemen bildirilmeli.
+B2|İş hayatı (ileri)|die Unternehmenskultur|die Unternehmenskulturen|şirket kültürü|Die Unternehmenskultur ist offen und freundlich.|Şirket kültürü açık ve samimi.
+B2|İş hayatı (ileri)|die Hierarchie|die Hierarchien|hiyerarşi|In der Firma gibt es flache Hierarchien.|Firmada düz bir hiyerarşi var.
+B2|İş hayatı (ileri)|das Leitbild|die Leitbilder|misyon ve değerler|Das Leitbild der Firma steht auf der Webseite.|Firmanın misyonu web sitesinde.
+B2|İş hayatı (ileri)|die Zielvereinbarung|die Zielvereinbarungen|hedef anlaşması|Jedes Jahr gibt es eine Zielvereinbarung.|Her yıl bir hedef anlaşması yapılıyor.
+B2|İş hayatı (ileri)|das Mitarbeitergespräch|die Mitarbeitergespräche|performans görüşmesi|Im Mitarbeitergespräch geht es um meine Ziele.|Performans görüşmesinde hedeflerim konuşuluyor.
+B2|İş hayatı (ileri)|die Leistungsbeurteilung|die Leistungsbeurteilungen|performans değerlendirmesi|Die Leistungsbeurteilung war positiv.|Performans değerlendirmesi olumluydu.
+B2|İş hayatı (ileri)|die Aufstiegschance|die Aufstiegschancen|yükselme şansı|In der Firma gibt es gute Aufstiegschancen.|Firmada iyi yükselme şansları var.
+B2|İş hayatı (ileri)|der Quereinsteiger|die Quereinsteiger|başka alandan gelen|Viele Programmierer sind Quereinsteiger.|Birçok programcı başka alandan geliyor.
+B2|İş hayatı (ileri)|die Umschulung|die Umschulungen|meslek değiştirme eğitimi|Er macht eine Umschulung zum Pfleger.|Bakıcılık için meslek değiştirme eğitimi alıyor.
+B2|İş hayatı (ileri)|der Fachbereich|die Fachbereiche|uzmanlık alanı, bölüm|Er leitet den Fachbereich IT.|BT bölümünü yönetiyor.
+B2|İş hayatı (ileri)|der Stellvertreter|die Stellvertreter|vekil, yardımcı|Mein Stellvertreter kümmert sich darum.|Vekilim bununla ilgileniyor.
+B2|İş hayatı (ileri)|die Eskalation|die Eskalationen|üst kademeye taşıma|Bei Problemen gibt es eine Eskalation an den Chef.|Sorun olursa şefe iletiliyor.
+B2|İş hayatı (ileri)|die Störungsmeldung|die Störungsmeldungen|arıza bildirimi|Bitte schicken Sie eine Störungsmeldung.|Lütfen bir arıza bildirimi gönderin.
+B2|İş hayatı (ileri)|der Support|(çoğulu yok)|destek ekibi|Der Support antwortet innerhalb von 24 Stunden.|Destek ekibi 24 saat içinde cevap veriyor.
+B2|İş hayatı (ileri)|die Ausfallzeit|die Ausfallzeiten|kesinti süresi|Die Ausfallzeit soll so kurz wie möglich sein.|Kesinti süresi olabildiğince kısa olmalı.
+B2|İş hayatı (ileri)|das Wartungsfenster|die Wartungsfenster|bakım penceresi|Das Wartungsfenster ist am Samstag von 22 bis 2 Uhr.|Bakım penceresi cumartesi 22 ile 2 arası.
+B2|İş hayatı (ileri)|die Freigabe|die Freigaben|onay, serbest bırakma|Wir warten auf die Freigabe vom Kunden.|Müşteriden onay bekliyoruz.
+B2|İş hayatı (ileri)|freigeben|gibt frei, gab frei, hat freigegeben|onaylamak, serbest bırakmak|Der Chef hat das Budget freigegeben.|Şef bütçeyi onayladı.
+B2|İş hayatı (ileri)|der Meilenstein|die Meilensteine|kilometre taşı|Wir haben den ersten Meilenstein erreicht.|İlk kilometre taşına ulaştık.
+B2|İş hayatı (ileri)|der Projektleiter|die Projektleiter|proje yöneticisi|Die Projektleiterin plant die nächsten Schritte.|Proje yöneticisi sonraki adımları planlıyor.
+B2|İş hayatı (ileri)|das Lastenheft|die Lastenhefte|gereksinim dokümanı|Im Lastenheft stehen alle Anforderungen.|Gereksinim dokümanında tüm gereksinimler yazıyor.
+B2|İş hayatı (ileri)|die Machbarkeit|(çoğulu nadir)|yapılabilirlik|Wir prüfen die Machbarkeit des Projekts.|Projenin yapılabilirliğini inceliyoruz.
+B2|İş hayatı (ileri)|die Ressourcenplanung|(çoğulu nadir)|kaynak planlaması|Die Ressourcenplanung ist schwierig.|Kaynak planlaması zor.
+B2|İş hayatı (ileri)|die Aufwandsschätzung|die Aufwandsschätzungen|iş yükü tahmini|Die Aufwandsschätzung liegt bei 40 Stunden.|İş yükü tahmini 40 saat civarında.
+B2|İş hayatı (ileri)|der Mehraufwand|(çoğulu nadir)|ek iş yükü|Der Mehraufwand wird extra berechnet.|Ek iş yükü ayrıca ücretlendiriliyor.
+B2|İş hayatı (ileri)|die Verzögerung|die Verzögerungen|gecikme|Es kam zu Verzögerungen bei der Lieferung.|Teslimatta gecikmeler oldu.
+B2|İş hayatı (ileri)|in Verzug geraten|gerät, geriet, ist geraten|gecikmeye düşmek|Das Projekt ist in Verzug geraten.|Proje gecikmeye düştü.
+B2|İş hayatı (ileri)|der Verzug|(çoğulu yok)|gecikme, temerrüt|Bei Zahlungsverzug fallen Zinsen an.|Ödeme gecikmesinde faiz işler.
+B2|İş hayatı (ileri)|anfallen|fällt an, fiel an, ist angefallen|ortaya çıkmak (masraf, iş)|Es fallen keine weiteren Kosten an.|Başka masraf çıkmıyor.
+B2|İş hayatı (ileri)|die Reisekosten|(çoğul)|seyahat masrafları|Die Reisekosten werden erstattet.|Seyahat masrafları karşılanıyor.
+B2|İş hayatı (ileri)|die Spesen|(çoğul)|harcırah|Spesen werden am Monatsende abgerechnet.|Harcırahlar ay sonunda hesaplanıyor.
+B2|İş hayatı (ileri)|der Beleg|die Belege|belge, fiş|Bitte heben Sie alle Belege auf.|Lütfen tüm fişleri saklayın.
+B2|İş hayatı (ileri)|die Kostenstelle|die Kostenstellen|maliyet merkezi|Auf welche Kostenstelle buche ich das?|Bunu hangi maliyet merkezine kaydediyorum?
+B2|İş hayatı (ileri)|die Arbeitszeiterfassung|(çoğulu nadir)|mesai kaydı|Die Arbeitszeiterfassung erfolgt digital.|Mesai kaydı dijital yapılıyor.
+B2|İş hayatı (ileri)|der Zeitausgleich|(çoğulu nadir)|izinle telafi (fazla mesai)|Für die Überstunden nehme ich Zeitausgleich.|Fazla mesai için izin alıyorum.
+B2|İş hayatı (ileri)|das Sabbatical|die Sabbaticals|uzun süreli izin|Sie nimmt ein Sabbatical von sechs Monaten.|Altı aylık uzun bir izin alıyor.
+B2|İş hayatı (ileri)|die Teilzeitstelle|die Teilzeitstellen|yarı zamanlı iş|Sie sucht eine Teilzeitstelle.|Yarı zamanlı bir iş arıyor.
+B2|İş hayatı (ileri)|der Minijob|die Minijobs|mini iş (düşük ücretli)|Viele Studenten haben einen Minijob.|Birçok öğrencinin mini bir işi var.
+B2|İş hayatı (ileri)|die Zeitarbeit|(çoğulu yok)|geçici iş (ajans)|Er arbeitet bei einer Zeitarbeitsfirma.|Geçici iş ajansında çalışıyor.
+B2|İş hayatı (ileri)|der Auftragseingang|die Auftragseingänge|gelen sipariş|Der Auftragseingang ist gestiegen.|Gelen siparişler arttı.

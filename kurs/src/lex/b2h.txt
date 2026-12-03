@@ -1,0 +1,69 @@
+B2|Kültür ve sanat|das Kunstwerk|die Kunstwerke|sanat eseri|Das Kunstwerk ist Millionen wert.|Sanat eseri milyonlar değerinde.
+B2|Kültür ve sanat|das Werk|die Werke|eser; fabrika|Das ist sein bekanntestes Werk.|Bu onun en bilinen eseri.
+B2|Kültür ve sanat|der Komponist|die Komponisten|besteci|Mozart ist ein berühmter Komponist.|Mozart ünlü bir besteci.
+B2|Kültür ve sanat|komponieren|komponiert, komponierte, hat komponiert|bestelemek|Er hat mit fünf Jahren komponiert.|Beş yaşında beste yaptı.
+B2|Kültür ve sanat|der Dirigent|die Dirigenten|şef (orkestra)|Der Dirigent leitet das Orchester.|Şef orkestrayı yönetiyor.
+B2|Kültür ve sanat|die Aufführung|die Aufführungen|temsil, gösterim|Die Aufführung war ausverkauft.|Gösterimin biletleri tükenmişti.
+B2|Kültür ve sanat|aufführen|führt auf, führte auf, hat aufgeführt|sahnelemek|Das Stück wird im Burgtheater aufgeführt.|Oyun Burgtheater'da sahneleniyor.
+B2|Kültür ve sanat|die Premiere|die Premieren|gala, ilk gösterim|Die Premiere findet im März statt.|Gala martta yapılıyor.
+B2|Kültür ve sanat|das Theaterstück|die Theaterstücke|tiyatro oyunu|Das Theaterstück handelt von Liebe.|Tiyatro oyunu aşkı konu alıyor.
+B2|Kültür ve sanat|der Regisseur|die Regisseure|yönetmen|Der Regisseur hat einen Preis gewonnen.|Yönetmen bir ödül kazandı.
+B2|Kültür ve sanat|die Hauptrolle|die Hauptrollen|başrol|Sie spielt die Hauptrolle.|Başrolü oynuyor.
+B2|Kültür ve sanat|die Handlung|die Handlungen|olay örgüsü; eylem|Die Handlung ist spannend.|Olay örgüsü heyecanlı.
+B2|Kültür ve sanat|die Figur|die Figuren|karakter, figür|Die Hauptfigur ist ein junger Arzt.|Ana karakter genç bir doktor.
+B2|Kültür ve sanat|der Erzähler|die Erzähler|anlatıcı|Der Erzähler spricht in der Ich-Form.|Anlatıcı birinci tekil şahısla konuşuyor.
+B2|Kültür ve sanat|die Erzählung|die Erzählungen|öykü|Kafka schrieb viele Erzählungen.|Kafka birçok öykü yazdı.
+B2|Kültür ve sanat|die Kurzgeschichte|die Kurzgeschichten|kısa öykü|Wir lesen eine Kurzgeschichte von Borchert.|Borchert'ten bir kısa öykü okuyoruz.
+B2|Kültür ve sanat|der Verlag|die Verlage|yayınevi|Der Verlag veröffentlicht das Buch im Herbst.|Yayınevi kitabı sonbaharda yayımlıyor.
+B2|Kültür ve sanat|die Neuerscheinung|die Neuerscheinungen|yeni çıkan kitap|Das ist eine Neuerscheinung.|Bu yeni çıkan bir kitap.
+B2|Kültür ve sanat|der Bestseller|die Bestseller|çok satan|Ihr Roman wurde ein Bestseller.|Romanı çok satanlar listesine girdi.
+B2|Kültür ve sanat|die Lesung|die Lesungen|okuma etkinliği|Der Autor hält eine Lesung in der Buchhandlung.|Yazar kitapçıda bir okuma etkinliği yapıyor.
+B2|Kültür ve sanat|die Buchhandlung|die Buchhandlungen|kitapçı|In der Buchhandlung gibt es auch Kaffee.|Kitapçıda kahve de var.
+B2|Kültür ve sanat|die Epoche|die Epochen|dönem, çağ|Goethe gehört zur Epoche der Klassik.|Goethe Klasik döneme ait.
+B2|Kültür ve sanat|der Stil|die Stile|üslup, tarz|Sein Stil ist unverwechselbar.|Üslubu eşsiz.
+B2|Kültür ve sanat|unverwechselbar|(sıfat)|eşsiz, karıştırılamaz|Die Stimme ist unverwechselbar.|Ses eşsiz.
+B2|Kültür ve sanat|der Kritiker|die Kritiker|eleştirmen|Die Kritiker loben das Buch.|Eleştirmenler kitabı övüyor.
+B2|Kültür ve sanat|die Rezension|die Rezensionen|eleştiri yazısı|Ich habe eine Rezension über den Film geschrieben.|Film hakkında bir eleştiri yazısı yazdım.
+B2|Kültür ve sanat|das Meisterwerk|die Meisterwerke|başyapıt|Der Film ist ein Meisterwerk.|Film bir başyapıt.
+B2|Kültür ve sanat|die Kulturszene|die Kulturszenen|kültür ortamı|Wien hat eine lebendige Kulturszene.|Viyana'nın canlı bir kültür ortamı var.
+B2|Kültür ve sanat|das Kulturerbe|(çoğulu nadir)|kültürel miras|Die Altstadt gehört zum Weltkulturerbe.|Eski şehir dünya kültür mirasına ait.
+B2|Kültür ve sanat|restaurieren|restauriert, restaurierte, hat restauriert|restore etmek|Die Kirche wird restauriert.|Kilise restore ediliyor.
+B2|Kültür ve sanat|die Galerie|die Galerien|galeri|Die Galerie zeigt moderne Kunst.|Galeri modern sanat sergiliyor.
+B2|Kültür ve sanat|der Kurator|die Kuratoren|küratör|Die Kuratorin hat die Ausstellung organisiert.|Küratör sergiyi düzenledi.
+B2|Kültür ve sanat|die Fotografie|die Fotografien|fotoğrafçılık|Sie interessiert sich für Fotografie.|Fotoğrafçılıkla ilgileniyor.
+B2|Kültür ve sanat|die Melodie|die Melodien|melodi|Die Melodie geht mir nicht aus dem Kopf.|Melodi aklımdan çıkmıyor.
+B2|Kültür ve sanat|der Rhythmus|die Rhythmen|ritim|Der Rhythmus ist sehr schnell.|Ritim çok hızlı.
+B2|Kültür ve sanat|das Instrument|die Instrumente|enstrüman|Spielst du ein Instrument?|Bir enstrüman çalıyor musun?
+B2|Kültür ve sanat|die Geige|die Geigen|keman|Sie spielt seit zehn Jahren Geige.|On yıldır keman çalıyor.
+B2|Kültür ve sanat|das Klavier|die Klaviere|piyano|Im Wohnzimmer steht ein Klavier.|Oturma odasında bir piyano var.
+B2|Kültür ve sanat|die Trommel|die Trommeln|davul|Das Kind schlägt auf die Trommel.|Çocuk davula vuruyor.
+B2|Kültür ve sanat|der Chor|die Chöre|koro|Sie singt in einem Chor.|Bir koroda şarkı söylüyor.
+B2|Kültür ve sanat|das Festival|die Festivals|festival|Im Sommer gibt es viele Festivals.|Yazın çok festival var.
+B2|Kültür ve sanat|die Kreativität|(çoğulu nadir)|yaratıcılık|Kunst fördert die Kreativität.|Sanat yaratıcılığı geliştirir.
+B2|Kültür ve sanat|die Fantasie|die Fantasien|hayal gücü|Kinder haben viel Fantasie.|Çocukların hayal gücü geniştir.
+B2|Kültür ve sanat|die Inspiration|die Inspirationen|ilham|Die Natur ist meine Inspiration.|Doğa benim ilham kaynağım.
+B2|Kültür ve sanat|inspirieren|inspiriert, inspirierte, hat inspiriert|ilham vermek|Die Reise hat mich inspiriert.|Seyahat bana ilham verdi.
+B2|Kültür ve sanat|der Geschmack|die Geschmäcker|zevk; tat|Über Geschmack lässt sich streiten.|Zevkler tartışılır.
+B2|Kültür ve sanat|geschmackvoll|(sıfat)|zevkli|Die Wohnung ist geschmackvoll eingerichtet.|Daire zevkli döşenmiş.
+B2|Kültür ve sanat|kitschig|(sıfat)|kiç, zevksiz|Das Bild finde ich kitschig.|Resmi zevksiz buluyorum.
+B2|Kültür ve sanat|die Ästhetik|(çoğulu nadir)|estetik|Die Ästhetik des Gebäudes ist modern.|Binanın estetiği modern.
+B2|Kültür ve sanat|der Volkstanz|die Volkstänze|halk dansı|Beim Fest gibt es Volkstänze.|Şenlikte halk dansları var.
+B2|Kültür ve sanat|die Tracht|die Trachten|yöresel kıyafet|In Österreich trägt man zum Fest Tracht.|Avusturya'da bayramda yöresel kıyafet giyilir.
+B2|Kültür ve sanat|der Glaube|(çoğulu nadir)|inanç|Der Glaube gibt ihr Kraft.|İnanç ona güç veriyor.
+B2|Kültür ve sanat|gläubig|(sıfat)|dindar, inançlı|Meine Großeltern sind sehr gläubig.|Büyükannem ve büyükbabam çok dindar.
+B2|Kültür ve sanat|der Gottesdienst|die Gottesdienste|ayin|Am Sonntag gehen sie zum Gottesdienst.|Pazar günü ayine gidiyorlar.
+B2|Kültür ve sanat|das Gebet|die Gebete|dua, namaz|Er spricht ein Gebet.|Dua ediyor.
+B2|Kültür ve sanat|beten|betet, betete, hat gebetet|dua etmek, namaz kılmak|Sie betet fünfmal am Tag.|Günde beş kez namaz kılıyor.
+B2|Kültür ve sanat|fasten|fastet, fastete, hat gefastet|oruç tutmak|Im Ramadan fasten viele Muslime.|Ramazanda birçok Müslüman oruç tutar.
+B2|Kültür ve sanat|religiös|(sıfat)|dini|Das ist ein religiöses Fest.|Bu dini bir bayram.
+B2|Kültür ve sanat|der Denker|die Denker|düşünür|Kant war ein großer Denker.|Kant büyük bir düşünürdü.
+B2|Kültür ve sanat|die Aufklärung|(çoğulu nadir)|Aydınlanma; aydınlatma|Die Epoche der Aufklärung war wichtig für Europa.|Aydınlanma dönemi Avrupa için önemliydi.
+B2|Kültür ve sanat|die Vergangenheitsbewältigung|(çoğulu yok)|geçmişle yüzleşme|Die Vergangenheitsbewältigung ist in Deutschland ein wichtiges Thema.|Geçmişle yüzleşme Almanya'da önemli bir konu.
+B2|Kültür ve sanat|das Zeitalter|die Zeitalter|çağ|Wir leben im digitalen Zeitalter.|Dijital çağda yaşıyoruz.
+B2|Kültür ve sanat|das Reich|die Reiche|imparatorluk|Das Osmanische Reich war sehr groß.|Osmanlı İmparatorluğu çok büyüktü.
+B2|Kültür ve sanat|der Kaiser|die Kaiser|imparator|Kaiserin Sisi lebte in Wien.|İmparatoriçe Sisi Viyana'da yaşadı.
+B2|Kültür ve sanat|der König|die Könige|kral|Der König regierte vierzig Jahre.|Kral kırk yıl hüküm sürdü.
+B2|Kültür ve sanat|regieren|regiert, regierte, hat regiert|yönetmek (devlet)|Die Partei regiert seit acht Jahren.|Parti sekiz yıldır iktidarda.
+B2|Kültür ve sanat|die Revolution|die Revolutionen|devrim|Die Französische Revolution begann 1789.|Fransız Devrimi 1789'da başladı.
+B2|Kültür ve sanat|die Wiedervereinigung|(çoğulu nadir)|yeniden birleşme|Die Wiedervereinigung war 1990.|Yeniden birleşme 1990'daydı.
+B2|Kültür ve sanat|die Mauer|die Mauern|duvar (kalın)|Die Berliner Mauer fiel 1989.|Berlin Duvarı 1989'da yıkıldı.

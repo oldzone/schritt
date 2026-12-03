@@ -1,0 +1,85 @@
+B1|Çevre ve doğa|der Umweltschutz|(çoğulu yok)|çevre koruma|Umweltschutz geht uns alle an.|Çevre koruma hepimizi ilgilendirir.
+B1|Çevre ve doğa|der Klimawandel|(çoğulu yok)|iklim değişikliği|Der Klimawandel ist ein globales Problem.|İklim değişikliği küresel bir sorun.
+B1|Çevre ve doğa|die Erderwärmung|(çoğulu yok)|küresel ısınma|Die Erderwärmung lässt das Eis schmelzen.|Küresel ısınma buzları eritiyor.
+B1|Çevre ve doğa|schmelzen|schmilzt, schmolz, ist geschmolzen|erimek|Der Schnee schmilzt in der Sonne.|Kar güneşte eriyor.
+B1|Çevre ve doğa|die Verschmutzung|die Verschmutzungen|kirlilik|Die Verschmutzung der Meere nimmt zu.|Denizlerin kirliliği artıyor.
+B1|Çevre ve doğa|verschmutzen|verschmutzt, verschmutzte, hat verschmutzt|kirletmek|Fabriken verschmutzen die Flüsse.|Fabrikalar nehirleri kirletiyor.
+B1|Çevre ve doğa|die Abgase|(çoğul)|egzoz gazları|Autos produzieren viele Abgase.|Arabalar çok egzoz gazı üretiyor.
+B1|Çevre ve doğa|das Kohlendioxid|(çoğulu yok)|karbondioksit|Bäume nehmen Kohlendioxid auf.|Ağaçlar karbondioksit emer.
+B1|Çevre ve doğa|der Verbrauch|(çoğulu nadir)|tüketim|Der Verbrauch von Wasser ist gestiegen.|Su tüketimi arttı.
+B1|Çevre ve doğa|verbrauchen|verbraucht, verbrauchte, hat verbraucht|tüketmek|Das Auto verbraucht sechs Liter.|Araba altı litre yakıyor.
+B1|Çevre ve doğa|die Ressource|die Ressourcen|kaynak|Wir müssen Ressourcen sparen.|Kaynakları korumalıyız.
+B1|Çevre ve doğa|erneuerbar|(sıfat)|yenilenebilir|Erneuerbare Energien werden immer wichtiger.|Yenilenebilir enerjiler giderek önem kazanıyor.
+B1|Çevre ve doğa|die Solarenergie|(çoğulu yok)|güneş enerjisi|Auf dem Dach gibt es eine Anlage für Solarenergie.|Çatıda bir güneş enerjisi sistemi var.
+B1|Çevre ve doğa|die Windenergie|(çoğulu yok)|rüzgâr enerjisi|Norddeutschland nutzt viel Windenergie.|Kuzey Almanya çok rüzgâr enerjisi kullanıyor.
+B1|Çevre ve doğa|das Kraftwerk|die Kraftwerke|enerji santrali|Das alte Kraftwerk wird geschlossen.|Eski santral kapatılıyor.
+B1|Çevre ve doğa|nutzen|nutzt, nutzte, hat genutzt|kullanmak, yararlanmak|Nutzen Sie die Gelegenheit!|Fırsattan yararlanın!
+B1|Çevre ve doğa|der Nutzen|(çoğulu yok)|fayda|Welchen Nutzen hat das?|Bunun ne faydası var?
+B1|Çevre ve doğa|nachhaltig|nachhaltiger, am nachhaltigsten|sürdürülebilir|Wir möchten nachhaltig leben.|Sürdürülebilir yaşamak istiyoruz.
+B1|Çevre ve doğa|die Nachhaltigkeit|(çoğulu yok)|sürdürülebilirlik|Nachhaltigkeit ist der Firma wichtig.|Sürdürülebilirlik firma için önemli.
+B1|Çevre ve doğa|umweltfreundlich|umweltfreundlicher, am umweltfreundlichsten|çevre dostu|Das Fahrrad ist umweltfreundlich.|Bisiklet çevre dostu.
+B1|Çevre ve doğa|recyceln|recycelt, recycelte, hat recycelt|geri dönüştürmek|Glas kann man gut recyceln.|Cam iyi geri dönüştürülebilir.
+B1|Çevre ve doğa|der Abfall|die Abfälle|atık|Wir müssen weniger Abfall produzieren.|Daha az atık üretmeliyiz.
+B1|Çevre ve doğa|vermeiden|vermeidet, vermied, hat vermieden|kaçınmak|Vermeiden Sie Plastiktüten.|Plastik poşetlerden kaçının.
+B1|Çevre ve doğa|das Tierheim|die Tierheime|hayvan barınağı|Wir haben die Katze aus dem Tierheim geholt.|Kediyi barınaktan aldık.
+B1|Çevre ve doğa|aussterben|stirbt aus, starb aus, ist ausgestorben|nesli tükenmek|Viele Tierarten sterben aus.|Birçok hayvan türünün nesli tükeniyor.
+B1|Çevre ve doğa|die Art|die Arten|tür; tarz|Diese Art von Vogel ist selten.|Bu kuş türü nadir.
+B1|Çevre ve doğa|der Bär|die Bären|ayı|In den Alpen gibt es wieder Bären.|Alplerde yine ayılar var.
+B1|Çevre ve doğa|der Wolf|die Wölfe|kurt|Der Wolf ist nach Deutschland zurückgekehrt.|Kurt Almanya'ya geri döndü.
+B1|Çevre ve doğa|der Fuchs|die Füchse|tilki|Ein Fuchs lief über die Straße.|Bir tilki yolun karşısına geçti.
+B1|Çevre ve doğa|das Reh|die Rehe|karaca|Im Wald haben wir ein Reh gesehen.|Ormanda bir karaca gördük.
+B1|Çevre ve doğa|die Biene|die Bienen|arı|Bienen sind wichtig für die Natur.|Arılar doğa için önemli.
+B1|Çevre ve doğa|das Insekt|die Insekten|böcek|Im Sommer gibt es viele Insekten.|Yazın çok böcek olur.
+B1|Çevre ve doğa|die Mücke|die Mücken|sivrisinek|Die Mücken haben mich gestochen.|Sivrisinekler beni soktu.
+B1|Çevre ve doğa|die Schlange|die Schlangen|yılan; kuyruk|Vor der Kasse gibt es eine lange Schlange.|Kasanın önünde uzun bir kuyruk var.
+B1|Çevre ve doğa|der Schmetterling|die Schmetterlinge|kelebek|Im Garten fliegen Schmetterlinge.|Bahçede kelebekler uçuyor.
+B1|Çevre ve doğa|die Ente|die Enten|ördek|Die Kinder füttern die Enten am See.|Çocuklar göldeki ördekleri besliyor.
+B1|Çevre ve doğa|der Affe|die Affen|maymun|Im Zoo gibt es viele Affen.|Hayvanat bahçesinde çok maymun var.
+B1|Çevre ve doğa|der Löwe|die Löwen|aslan|Der Löwe schläft im Schatten.|Aslan gölgede uyuyor.
+B1|Çevre ve doğa|der Elefant|die Elefanten|fil|Elefanten haben ein gutes Gedächtnis.|Fillerin hafızası iyidir.
+B1|Çevre ve doğa|der Schatten|die Schatten|gölge|Setzen wir uns in den Schatten.|Gölgeye oturalım.
+B1|Çevre ve doğa|die Landschaft|die Landschaften|manzara, peyzaj|Die Landschaft in Tirol ist wunderschön.|Tirol'deki manzara çok güzel.
+B1|Çevre ve doğa|die Aussicht|die Aussichten|manzara; beklenti|Vom Balkon hat man eine tolle Aussicht.|Balkondan harika bir manzara var.
+B1|Çevre ve doğa|der Gipfel|die Gipfel|zirve|Wir sind bis zum Gipfel gewandert.|Zirveye kadar yürüdük.
+B1|Çevre ve doğa|das Tal|die Täler|vadi|Das Dorf liegt in einem Tal.|Köy bir vadide.
+B1|Çevre ve doğa|der Hügel|die Hügel|tepe|Hinter dem Haus ist ein kleiner Hügel.|Evin arkasında küçük bir tepe var.
+B1|Çevre ve doğa|die Höhle|die Höhlen|mağara|Die Höhle ist für Besucher geöffnet.|Mağara ziyaretçilere açık.
+B1|Çevre ve doğa|die Wüste|die Wüsten|çöl|In der Wüste regnet es selten.|Çölde nadiren yağmur yağar.
+B1|Çevre ve doğa|der Ozean|die Ozeane|okyanus|Der Pazifik ist der größte Ozean.|Pasifik en büyük okyanus.
+B1|Çevre ve doğa|die Welle|die Wellen|dalga|Die Wellen sind heute sehr hoch.|Dalgalar bugün çok yüksek.
+B1|Çevre ve doğa|das Ufer|die Ufer|kıyı (nehir/göl)|Wir picknicken am Ufer des Sees.|Göl kıyısında piknik yapıyoruz.
+B1|Çevre ve doğa|die Quelle|die Quellen|kaynak, pınar|Das Wasser kommt direkt aus der Quelle.|Su doğrudan pınardan geliyor.
+B1|Çevre ve doğa|die Ernte|die Ernten|hasat|Die Ernte war dieses Jahr gut.|Bu yıl hasat iyiydi.
+B1|Çevre ve doğa|ernten|erntet, erntete, hat geerntet|hasat etmek|Im Herbst ernten wir die Äpfel.|Sonbaharda elmaları topluyoruz.
+B1|Çevre ve doğa|pflanzen|pflanzt, pflanzte, hat gepflanzt|dikmek (bitki)|Wir pflanzen einen Baum im Garten.|Bahçeye bir ağaç dikiyoruz.
+B1|Çevre ve doğa|blühen|blüht, blühte, hat geblüht|çiçek açmak|Im April blühen die Kirschbäume.|Nisanda kiraz ağaçları çiçek açar.
+B1|Çevre ve doğa|die Rose|die Rosen|gül|Er schenkt ihr rote Rosen.|Ona kırmızı güller hediye ediyor.
+B1|Çevre ve doğa|der Ast|die Äste|dal|Der Sturm hat viele Äste abgebrochen.|Fırtına birçok dalı kırdı.
+B1|Çevre ve doğa|die Wurzel|die Wurzeln|kök|Der Baum hat tiefe Wurzeln.|Ağacın derin kökleri var.
+B1|Çevre ve doğa|die Hitze|(çoğulu nadir)|sıcak (hava)|Bei dieser Hitze kann ich nicht arbeiten.|Bu sıcakta çalışamam.
+B1|Çevre ve doğa|die Kälte|(çoğulu yok)|soğuk|Die Kälte ist in diesem Winter extrem.|Bu kış soğuk çok şiddetli.
+B1|Çevre ve doğa|die Trockenheit|(çoğulu nadir)|kuraklık|Die Trockenheit ist ein Problem für die Bauern.|Kuraklık çiftçiler için sorun.
+B1|Çevre ve doğa|der Blitz|die Blitze|şimşek, yıldırım|Der Blitz hat in den Baum eingeschlagen.|Yıldırım ağaca düştü.
+B1|Çevre ve doğa|der Donner|die Donner|gök gürültüsü|Nach dem Blitz kam der Donner.|Şimşekten sonra gök gürledi.
+B1|Çevre ve doğa|der Hagel|(çoğulu yok)|dolu|Der Hagel hat das Auto beschädigt.|Dolu arabaya zarar verdi.
+B1|Çevre ve doğa|der Frost|die Fröste|don|Heute Nacht gibt es Frost.|Bu gece don var.
+B1|Çevre ve doğa|die Vorhersage|die Vorhersagen|tahmin (hava)|Die Vorhersage für morgen ist gut.|Yarın için tahmin iyi.
+B1|Çevre ve doğa|vorhersagen|sagt vorher, sagte vorher, hat vorhergesagt|öngörmek|Man kann das Wetter nicht genau vorhersagen.|Havayı tam olarak öngörmek mümkün değil.
+B1|Çevre ve doğa|der Nationalpark|die Nationalparks|milli park|Wir waren im Nationalpark wandern.|Milli parkta yürüyüş yaptık.
+B1|Çevre ve doğa|das Naturschutzgebiet|die Naturschutzgebiete|doğa koruma alanı|Im Naturschutzgebiet darf man keine Blumen pflücken.|Koruma alanında çiçek koparmak yasak.
+B1|Çevre ve doğa|pflücken|pflückt, pflückte, hat gepflückt|koparmak (çiçek, meyve)|Die Kinder pflücken Erdbeeren.|Çocuklar çilek topluyor.
+B1|Çevre ve doğa|die Umweltverschmutzung|(çoğulu nadir)|çevre kirliliği|Umweltverschmutzung schadet unserer Gesundheit.|Çevre kirliliği sağlığımıza zarar veriyor.
+B1|Çevre ve doğa|schaden|schadet, schadete, hat geschadet|zarar vermek|Rauchen schadet der Gesundheit.|Sigara sağlığa zararlıdır.
+B1|Çevre ve doğa|schädlich|schädlicher, am schädlichsten|zararlı|Plastik ist schädlich für Tiere.|Plastik hayvanlar için zararlı.
+B1|Çevre ve doğa|giftig|giftiger, am giftigsten|zehirli|Diese Pilze sind giftig.|Bu mantarlar zehirli.
+B1|Çevre ve doğa|das Gift|die Gifte|zehir|Das Mittel enthält Gift.|Madde zehir içeriyor.
+B1|Çevre ve doğa|das Öko-Produkt|die Öko-Produkte|organik ürün|Öko-Produkte sind meist teurer.|Organik ürünler çoğunlukla daha pahalı.
+B1|Çevre ve doğa|der Rohstoff|die Rohstoffe|hammadde|Das Land ist reich an Rohstoffen.|Ülke hammadde bakımından zengin.
+B1|Çevre ve doğa|das Erdöl|(çoğulu nadir)|petrol|Der Preis für Erdöl ist gestiegen.|Petrol fiyatı yükseldi.
+B1|Çevre ve doğa|das Gas|die Gase|gaz|Wir heizen mit Gas.|Doğalgazla ısınıyoruz.
+B1|Çevre ve doğa|heizen|heizt, heizte, hat geheizt|ısıtmak|Im Winter heizen wir viel.|Kışın çok ısıtıyoruz.
+B1|Çevre ve doğa|isolieren|isoliert, isolierte, hat isoliert|yalıtmak|Das Haus ist gut isoliert.|Ev iyi yalıtılmış.
+B1|Çevre ve doğa|belasten|belastet, belastete, hat belastet|yük olmak; yüklemek|Der Stress belastet mich sehr.|Stres beni çok yıpratıyor.
+B1|Çevre ve doğa|die Belastung|die Belastungen|yük, baskı|Die Belastung bei der Arbeit ist hoch.|İşteki yük fazla.
+B1|Çevre ve doğa|weltweit|(sıfat/zarf)|dünya çapında|Das Problem gibt es weltweit.|Sorun dünya çapında var.
+B1|Çevre ve doğa|global|(sıfat)|küresel|Das ist ein globales Problem.|Bu küresel bir sorun.

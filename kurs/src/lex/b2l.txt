@@ -1,0 +1,95 @@
+B2|İsim-fiil kalıpları|eine Entscheidung treffen|trifft, traf, hat getroffen|karar vermek|Wir müssen bald eine Entscheidung treffen.|Yakında bir karar vermeliyiz.
+B2|İsim-fiil kalıpları|eine Frage stellen|stellt, stellte, hat gestellt|soru sormak|Darf ich Ihnen eine Frage stellen?|Size bir soru sorabilir miyim?
+B2|İsim-fiil kalıpları|einen Antrag stellen|stellt, stellte, hat gestellt|başvuru yapmak|Ich habe einen Antrag auf Elterngeld gestellt.|Ebeveyn ödeneği için başvuru yaptım.
+B2|İsim-fiil kalıpları|eine Forderung stellen|stellt, stellte, hat gestellt|talepte bulunmak|Die Gewerkschaft stellt hohe Forderungen.|Sendika yüksek taleplerde bulunuyor.
+B2|İsim-fiil kalıpları|zur Verfügung stellen|stellt, stellte, hat gestellt|hizmete sunmak|Die Firma stellt uns einen Laptop zur Verfügung.|Firma bize bir dizüstü bilgisayar sağlıyor.
+B2|İsim-fiil kalıpları|in Frage stellen|stellt, stellte, hat gestellt|sorgulamak|Er stellt alles in Frage.|Her şeyi sorguluyor.
+B2|İsim-fiil kalıpları|unter Beweis stellen|stellt, stellte, hat gestellt|kanıtlamak|Sie hat ihr Können unter Beweis gestellt.|Yeteneğini kanıtladı.
+B2|İsim-fiil kalıpları|in Aussicht stellen|stellt, stellte, hat gestellt|vaat etmek|Der Chef hat mir eine Beförderung in Aussicht gestellt.|Şef bana terfi vaat etti.
+B2|İsim-fiil kalıpları|Kritik üben|übt, übte, hat geübt|eleştiri yapmak|Die Opposition übt scharfe Kritik.|Muhalefet sert eleştiri yapıyor.
+B2|İsim-fiil kalıpları|Einfluss nehmen auf|nimmt, nahm, hat genommen|etkilemek|Eltern nehmen Einfluss auf die Berufswahl.|Ebeveynler meslek seçimini etkiler.
+B2|İsim-fiil kalıpları|Rücksicht nehmen auf|nimmt, nahm, hat genommen|-i dikkate almak, saygı göstermek|Bitte nehmen Sie Rücksicht auf die Nachbarn.|Lütfen komşulara saygı gösterin.
+B2|İsim-fiil kalıpları|in Anspruch nehmen|nimmt, nahm, hat genommen|yararlanmak; almak (zaman)|Die Arbeit nimmt viel Zeit in Anspruch.|İş çok zaman alıyor.
+B2|İsim-fiil kalıpları|Abschied nehmen|nimmt, nahm, hat genommen|veda etmek|Wir nahmen Abschied von unseren Freunden.|Arkadaşlarımıza veda ettik.
+B2|İsim-fiil kalıpları|in Kauf nehmen|nimmt, nahm, hat genommen|göze almak|Wir nehmen die längere Fahrt in Kauf.|Daha uzun yolculuğu göze alıyoruz.
+B2|İsim-fiil kalıpları|zur Kenntnis nehmen|nimmt, nahm, hat genommen|bilgi edinmek, not etmek|Ich habe Ihre Beschwerde zur Kenntnis genommen.|Şikâyetinizi not ettim.
+B2|İsim-fiil kalıpları|Platz nehmen|nimmt, nahm, hat genommen|yerine oturmak|Bitte nehmen Sie Platz!|Lütfen oturun!
+B2|İsim-fiil kalıpları|Bezug nehmen auf|nimmt, nahm, hat genommen|-e atıfta bulunmak|Ich nehme Bezug auf Ihr Schreiben vom 3. Mai.|3 Mayıs tarihli yazınıza atıfta bulunuyorum.
+B2|İsim-fiil kalıpları|eine Rolle spielen|spielt, spielte, hat gespielt|rol oynamak, önemli olmak|Geld spielt keine Rolle.|Paranın önemi yok.
+B2|İsim-fiil kalıpları|zum Ausdruck bringen|bringt, brachte, hat gebracht|ifade etmek|Er brachte seine Dankbarkeit zum Ausdruck.|Minnettarlığını ifade etti.
+B2|İsim-fiil kalıpları|in Erfahrung bringen|bringt, brachte, hat gebracht|öğrenmek, bilgi edinmek|Ich konnte seinen Namen in Erfahrung bringen.|Adını öğrenebildim.
+B2|İsim-fiil kalıpları|in Ordnung bringen|bringt, brachte, hat gebracht|düzeltmek, yoluna koymak|Ich bringe das in Ordnung.|Bunu yoluna koyarım.
+B2|İsim-fiil kalıpları|ins Gespräch bringen|bringt, brachte, hat gebracht|gündeme getirmek|Er brachte das Thema ins Gespräch.|Konuyu gündeme getirdi.
+B2|İsim-fiil kalıpları|in Verbindung bringen|bringt, brachte, hat gebracht|ilişkilendirmek|Man bringt ihn mit dem Skandal in Verbindung.|Onu skandalla ilişkilendiriyorlar.
+B2|İsim-fiil kalıpları|zur Sprache bringen|bringt, brachte, hat gebracht|dile getirmek|Ich möchte ein Problem zur Sprache bringen.|Bir sorunu dile getirmek istiyorum.
+B2|İsim-fiil kalıpları|zur Sprache kommen|kommt, kam, ist gekommen|gündeme gelmek|Das Thema kam in der Sitzung zur Sprache.|Konu toplantıda gündeme geldi.
+B2|İsim-fiil kalıpları|zum Einsatz kommen|kommt, kam, ist gekommen|kullanılmak|Moderne Technik kommt zum Einsatz.|Modern teknoloji kullanılıyor.
+B2|İsim-fiil kalıpları|zum Ergebnis kommen|kommt, kam, ist gekommen|sonuca varmak|Wir sind zu dem Ergebnis gekommen, dass …|… sonucuna vardık.
+B2|İsim-fiil kalıpları|zu Wort kommen|kommt, kam, ist gekommen|söz almak|Jeder soll zu Wort kommen.|Herkes söz almalı.
+B2|İsim-fiil kalıpları|in Frage kommen|kommt, kam, ist gekommen|söz konusu olmak|Das kommt nicht in Frage!|Bu söz konusu bile olamaz!
+B2|İsim-fiil kalıpları|ums Leben kommen|kommt, kam, ist gekommen|hayatını kaybetmek|Bei dem Unfall kamen zwei Menschen ums Leben.|Kazada iki kişi hayatını kaybetti.
+B2|İsim-fiil kalıpları|in Gang kommen|kommt, kam, ist gekommen|başlamak, işlemeye başlamak|Das Projekt kommt langsam in Gang.|Proje yavaş yavaş başlıyor.
+B2|İsim-fiil kalıpları|zum Abschluss kommen|kommt, kam, ist gekommen|sona ermek|Die Verhandlungen kamen zum Abschluss.|Müzakereler sona erdi.
+B2|İsim-fiil kalıpları|unter Druck stehen|steht, stand, hat gestanden|baskı altında olmak|Die Regierung steht unter Druck.|Hükümet baskı altında.
+B2|İsim-fiil kalıpları|im Mittelpunkt stehen|steht, stand, hat gestanden|odakta olmak|Der Kunde steht im Mittelpunkt.|Müşteri odak noktasında.
+B2|İsim-fiil kalıpları|in Kontakt stehen|steht, stand, hat gestanden|iletişimde olmak|Wir stehen in engem Kontakt.|Yakın iletişim içindeyiz.
+B2|İsim-fiil kalıpları|zur Diskussion stehen|steht, stand, hat gestanden|tartışmaya açık olmak|Das steht nicht zur Diskussion.|Bu tartışmaya açık değil.
+B2|İsim-fiil kalıpları|in Kraft sein|ist, war, ist gewesen|yürürlükte olmak|Das Gesetz ist seit Januar in Kraft.|Yasa ocaktan beri yürürlükte.
+B2|İsim-fiil kalıpları|in Kraft setzen|setzt, setzte, hat gesetzt|yürürlüğe koymak|Die Regierung setzt die Regel in Kraft.|Hükümet kuralı yürürlüğe koyuyor.
+B2|İsim-fiil kalıpları|außer Kraft setzen|setzt, setzte, hat gesetzt|yürürlükten kaldırmak|Das alte Gesetz wurde außer Kraft gesetzt.|Eski yasa yürürlükten kaldırıldı.
+B2|İsim-fiil kalıpları|in Gang setzen|setzt, setzte, hat gesetzt|harekete geçirmek|Wir setzen die Maschine in Gang.|Makineyi çalıştırıyoruz.
+B2|İsim-fiil kalıpları|sich in Verbindung setzen mit|setzt sich, setzte sich, hat sich gesetzt|ile irtibata geçmek|Bitte setzen Sie sich mit uns in Verbindung.|Lütfen bizimle irtibata geçin.
+B2|İsim-fiil kalıpları|unter Druck setzen|setzt, setzte, hat gesetzt|baskı yapmak|Setz mich nicht unter Druck!|Bana baskı yapma!
+B2|İsim-fiil kalıpları|Wert legen auf|legt, legte, hat gelegt|-e önem vermek|Wir legen großen Wert auf Qualität.|Kaliteye büyük önem veriyoruz.
+B2|İsim-fiil kalıpları|Wert darauf legen|legt, legte, hat gelegt|önemsemek|Ich lege Wert darauf, pünktlich zu sein.|Dakik olmayı önemserim.
+B2|İsim-fiil kalıpları|Bescheid geben|gibt, gab, hat gegeben|haber vermek|Gib mir Bescheid, wenn du ankommst.|Vardığında bana haber ver.
+B2|İsim-fiil kalıpları|Bescheid wissen|weiß, wusste, hat gewusst|haberdar olmak|Weißt du schon Bescheid?|Haberin var mı?
+B2|İsim-fiil kalıpları|eine Antwort geben|gibt, gab, hat gegeben|cevap vermek|Er hat mir keine Antwort gegeben.|Bana cevap vermedi.
+B2|İsim-fiil kalıpları|den Ausschlag geben|gibt, gab, hat gegeben|belirleyici olmak|Der Preis gab den Ausschlag.|Fiyat belirleyici oldu.
+B2|İsim-fiil kalıpları|in Auftrag geben|gibt, gab, hat gegeben|sipariş vermek, yaptırmak|Die Stadt hat eine Studie in Auftrag gegeben.|Şehir bir araştırma yaptırdı.
+B2|İsim-fiil kalıpları|Auskunft geben|gibt, gab, hat gegeben|bilgi vermek|Können Sie mir Auskunft geben?|Bana bilgi verebilir misiniz?
+B2|İsim-fiil kalıpları|eine Rede halten|hält, hielt, hat gehalten|konuşma yapmak|Der Bürgermeister hält eine Rede.|Belediye başkanı konuşma yapıyor.
+B2|İsim-fiil kalıpları|ein Versprechen halten|hält, hielt, hat gehalten|sözünü tutmak|Er hält immer seine Versprechen.|Her zaman sözünü tutar.
+B2|İsim-fiil kalıpları|Kontakt halten|hält, hielt, hat gehalten|iletişimi sürdürmek|Wir halten Kontakt per E-Mail.|E-postayla iletişimi sürdürüyoruz.
+B2|İsim-fiil kalıpları|für möglich halten|hält, hielt, hat gehalten|mümkün görmek|Ich halte das für möglich.|Bunu mümkün görüyorum.
+B2|İsim-fiil kalıpları|Schritt halten mit|hält, hielt, hat gehalten|-e ayak uydurmak|Es ist schwer, mit der Technik Schritt zu halten.|Teknolojiye ayak uydurmak zor.
+B2|İsim-fiil kalıpları|Maßnahmen ergreifen|ergreift, ergriff, hat ergriffen|önlem almak|Die Regierung ergreift Maßnahmen gegen die Inflation.|Hükümet enflasyona karşı önlem alıyor.
+B2|İsim-fiil kalıpları|die Initiative ergreifen|ergreift, ergriff, hat ergriffen|inisiyatif almak|Sie hat die Initiative ergriffen.|İnisiyatif aldı.
+B2|İsim-fiil kalıpları|die Gelegenheit ergreifen|ergreift, ergriff, hat ergriffen|fırsatı değerlendirmek|Ich habe die Gelegenheit ergriffen.|Fırsatı değerlendirdim.
+B2|İsim-fiil kalıpları|Verantwortung übernehmen|übernimmt, übernahm, hat übernommen|sorumluluk üstlenmek|Er übernimmt die Verantwortung für den Fehler.|Hatanın sorumluluğunu üstleniyor.
+B2|İsim-fiil kalıpları|eine Vereinbarung treffen|trifft, traf, hat getroffen|anlaşma yapmak|Wir haben eine Vereinbarung getroffen.|Bir anlaşma yaptık.
+B2|İsim-fiil kalıpları|Vorbereitungen treffen|trifft, traf, hat getroffen|hazırlık yapmak|Wir treffen Vorbereitungen für die Hochzeit.|Düğün için hazırlık yapıyoruz.
+B2|İsim-fiil kalıpları|Vorkehrungen treffen|trifft, traf, hat getroffen|tedbir almak|Wir haben alle nötigen Vorkehrungen getroffen.|Gerekli tüm tedbirleri aldık.
+B2|İsim-fiil kalıpları|eine Wahl treffen|trifft, traf, hat getroffen|seçim yapmak|Du musst eine Wahl treffen.|Bir seçim yapmalısın.
+B2|İsim-fiil kalıpları|eine Ausnahme machen|macht, machte, hat gemacht|istisna yapmak|Heute mache ich eine Ausnahme.|Bugün bir istisna yapıyorum.
+B2|İsim-fiil kalıpları|einen Vorschlag machen|macht, machte, hat gemacht|öneride bulunmak|Darf ich einen Vorschlag machen?|Bir öneride bulunabilir miyim?
+B2|İsim-fiil kalıpları|Gebrauch machen von|macht, machte, hat gemacht|-den yararlanmak|Machen Sie Gebrauch von diesem Angebot.|Bu tekliften yararlanın.
+B2|İsim-fiil kalıpları|sich Gedanken machen über|macht sich, machte sich, hat sich gemacht|hakkında kafa yormak|Mach dir keine Gedanken darüber.|Bunu kafana takma.
+B2|İsim-fiil kalıpları|sich Sorgen machen um|macht sich, machte sich, hat sich gemacht|için endişelenmek|Ich mache mir Sorgen um dich.|Senin için endişeleniyorum.
+B2|İsim-fiil kalıpları|einen Fehler begehen|begeht, beging, hat begangen|hata işlemek|Er hat einen schweren Fehler begangen.|Ağır bir hata işledi.
+B2|İsim-fiil kalıpları|eine Straftat begehen|begeht, beging, hat begangen|suç işlemek|Wer eine Straftat begeht, wird bestraft.|Suç işleyen cezalandırılır.
+B2|İsim-fiil kalıpları|Hilfe leisten|leistet, leistete, hat geleistet|yardım etmek|Die Passanten leisteten Erste Hilfe.|Yoldan geçenler ilk yardım yaptı.
+B2|İsim-fiil kalıpları|einen Beitrag leisten|leistet, leistete, hat geleistet|katkıda bulunmak|Jeder kann einen Beitrag leisten.|Herkes katkıda bulunabilir.
+B2|İsim-fiil kalıpları|Widerstand leisten|leistet, leistete, hat geleistet|direnmek|Die Bürger leisteten Widerstand.|Vatandaşlar direndi.
+B2|İsim-fiil kalıpları|Folge leisten|leistet, leistete, hat geleistet|uymak (talimat)|Bitte leisten Sie den Anweisungen Folge.|Lütfen talimatlara uyun.
+B2|İsim-fiil kalıpları|ein Ziel verfolgen|verfolgt, verfolgte, hat verfolgt|bir hedefin peşinde olmak|Wir verfolgen ein klares Ziel.|Net bir hedefin peşindeyiz.
+B2|İsim-fiil kalıpları|eine Lösung finden|findet, fand, hat gefunden|çözüm bulmak|Wir haben eine Lösung gefunden.|Bir çözüm bulduk.
+B2|İsim-fiil kalıpları|Anwendung finden|findet, fand, hat gefunden|uygulanmak|Die Regel findet hier keine Anwendung.|Kural burada uygulanmıyor.
+B2|İsim-fiil kalıpları|Beachtung finden|findet, fand, hat gefunden|ilgi görmek|Das Buch fand große Beachtung.|Kitap büyük ilgi gördü.
+B2|İsim-fiil kalıpları|Zustimmung finden|findet, fand, hat gefunden|onay görmek|Der Vorschlag fand breite Zustimmung.|Öneri geniş onay gördü.
+B2|İsim-fiil kalıpları|eine Auswahl treffen|trifft, traf, hat getroffen|seçim yapmak|Wir haben eine Auswahl getroffen.|Bir seçim yaptık.
+B2|İsim-fiil kalıpları|eine Prüfung ablegen|legt ab, legte ab, hat abgelegt|sınava girmek|Ich lege im Mai die Prüfung ab.|Mayısta sınava giriyorum.
+B2|İsim-fiil kalıpları|einen Eid ablegen|legt ab, legte ab, hat abgelegt|yemin etmek|Der Minister legt den Eid ab.|Bakan yemin ediyor.
+B2|İsim-fiil kalıpları|ein Geständnis ablegen|legt ab, legte ab, hat abgelegt|itirafta bulunmak|Der Täter hat ein Geständnis abgelegt.|Fail itirafta bulundu.
+B2|İsim-fiil kalıpları|Interesse zeigen an|zeigt, zeigte, hat gezeigt|-e ilgi göstermek|Viele Firmen zeigen Interesse an dem Produkt.|Birçok firma ürüne ilgi gösteriyor.
+B2|İsim-fiil kalıpları|Verständnis haben für|hat, hatte, hat gehabt|-e anlayış göstermek|Ich habe Verständnis für Ihre Situation.|Durumunuza anlayış gösteriyorum.
+B2|İsim-fiil kalıpları|Angst haben vor|hat, hatte, hat gehabt|-den korkmak|Ich habe Angst vor der Prüfung.|Sınavdan korkuyorum.
+B2|İsim-fiil kalıpları|Recht haben|hat, hatte, hat gehabt|haklı olmak|Du hast völlig Recht.|Tamamen haklısın.
+B2|İsim-fiil kalıpları|Glück haben|hat, hatte, hat gehabt|şanslı olmak|Wir hatten Glück mit dem Wetter.|Havayla şanslıydık.
+B2|İsim-fiil kalıpları|zur Folge haben|hat, hatte, hat gehabt|sonucunu doğurmak|Der Fehler hatte hohe Kosten zur Folge.|Hata yüksek maliyetlere yol açtı.
+B2|İsim-fiil kalıpları|in Betracht ziehen|zieht, zog, hat gezogen|göz önünde bulundurmak|Wir ziehen alle Möglichkeiten in Betracht.|Tüm olasılıkları göz önünde bulunduruyoruz.
+B2|İsim-fiil kalıpları|zur Verantwortung ziehen|zieht, zog, hat gezogen|hesap sormak|Die Täter werden zur Verantwortung gezogen.|Faillerden hesap sorulacak.
+B2|İsim-fiil kalıpları|Bilanz ziehen|zieht, zog, hat gezogen|değerlendirme yapmak|Nach einem Jahr ziehen wir Bilanz.|Bir yıl sonra değerlendirme yapıyoruz.
+B2|İsim-fiil kalıpları|Schlüsse ziehen aus|zieht, zog, hat gezogen|-den sonuç çıkarmak|Wir müssen Schlüsse aus dem Fehler ziehen.|Hatadan ders çıkarmalıyız.
+B2|İsim-fiil kalıpları|Aufmerksamkeit erregen|erregt, erregte, hat erregt|dikkat çekmek|Das Auto erregt viel Aufmerksamkeit.|Araba çok dikkat çekiyor.
+B2|İsim-fiil kalıpları|Aufsehen erregen|erregt, erregte, hat erregt|olay yaratmak|Der Fall erregte großes Aufsehen.|Olay büyük ses getirdi.

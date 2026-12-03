@@ -1,0 +1,123 @@
+B2|Toplum ve değerler|die Technologie|die Technologien|teknoloji|Neue Technologien verändern unser Leben.|Yeni teknolojiler hayatımızı değiştiriyor.
+B2|Toplum ve değerler|das Erdgas|(çoğulu nadir)|doğalgaz|Österreich importiert viel Erdgas.|Avusturya çok doğalgaz ithal ediyor.
+B2|Toplum ve değerler|die Atomkraft|(çoğulu yok)|nükleer enerji|Viele lehnen Atomkraft ab.|Birçok kişi nükleer enerjiye karşı.
+B2|Toplum ve değerler|die Windkraft|(çoğulu yok)|rüzgâr gücü|Windkraft ist eine saubere Energie.|Rüzgâr gücü temiz bir enerji.
+B2|Toplum ve değerler|die Solaranlage|die Solaranlagen|güneş enerjisi sistemi|Wir haben eine Solaranlage auf dem Dach.|Çatıda bir güneş enerjisi sistemimiz var.
+B2|Toplum ve değerler|sparsam|sparsamer, am sparsamsten|tutumlu|Sie ist sehr sparsam.|Çok tutumlu.
+B2|Toplum ve değerler|umweltbewusst|(sıfat)|çevre bilinçli|Wir leben umweltbewusst.|Çevre bilinciyle yaşıyoruz.
+B2|Toplum ve değerler|der Follower|die Follower|takipçi|Sie hat eine Million Follower.|Bir milyon takipçisi var.
+B2|Toplum ve değerler|das Unterbewusstsein|(çoğulu yok)|bilinçaltı|Das Unterbewusstsein beeinflusst unser Handeln.|Bilinçaltı davranışlarımızı etkiler.
+B2|Toplum ve değerler|die Überforderung|die Überforderungen|aşırı yüklenme|Die Überforderung führte zum Burnout.|Aşırı yüklenme tükenmişliğe yol açtı.
+B2|Toplum ve değerler|die Zuneigung|(çoğulu nadir)|sevgi, yakınlık|Kinder brauchen Zuneigung.|Çocukların sevgiye ihtiyacı var.
+B2|Toplum ve değerler|die Abneigung|die Abneigungen|hoşlanmama, antipati|Er hat eine Abneigung gegen Spinat.|Ispanaktan hoşlanmıyor.
+B2|Toplum ve değerler|die Konfliktlösung|die Konfliktlösungen|çatışma çözümü|Kommunikation ist der Schlüssel zur Konfliktlösung.|İletişim çatışma çözümünün anahtarıdır.
+B2|Toplum ve değerler|die Bachelorarbeit|die Bachelorarbeiten|lisans tezi|Ich schreibe gerade meine Bachelorarbeit.|Şu an lisans tezimi yazıyorum.
+B2|Toplum ve değerler|die Forschungsarbeit|die Forschungsarbeiten|araştırma çalışması|Die Forschungsarbeit wurde veröffentlicht.|Araştırma çalışması yayımlandı.
+B2|Toplum ve değerler|die Zulassung|die Zulassungen|kabul (üniversite), ruhsat|Ich habe die Zulassung zum Studium bekommen.|Üniversiteye kabul aldım.
+B2|Toplum ve değerler|die Immatrikulation|die Immatrikulationen|üniversite kaydı|Die Immatrikulation ist bis Ende September möglich.|Üniversite kaydı eylül sonuna kadar yapılabilir.
+B2|Toplum ve değerler|erfreulich|(sıfat)|sevindirici|Das ist eine erfreuliche Nachricht.|Bu sevindirici bir haber.
+B2|Toplum ve değerler|hervorragend|(sıfat)|mükemmel, üstün|Sie spricht hervorragend Deutsch.|Mükemmel Almanca konuşuyor.
+B2|Toplum ve değerler|leidenschaftlich|(sıfat)|tutkulu|Er ist ein leidenschaftlicher Koch.|Tutkulu bir aşçı.
+B2|Toplum ve değerler|mangelhaft|(sıfat)|eksik, yetersiz|Die Qualität ist mangelhaft.|Kalite yetersiz.
+B2|Toplum ve değerler|missverständlich|(sıfat)|yanlış anlaşılabilir|Die Formulierung ist missverständlich.|İfade yanlış anlaşılabilir.
+B2|Toplum ve değerler|nachdenklich|(sıfat)|düşünceli|Nach dem Film war ich nachdenklich.|Filmden sonra düşünceliydim.
+B2|Toplum ve değerler|spontan|(sıfat)|kendiliğinden, plansız|Wir sind spontan ans Meer gefahren.|Plansızca denize gittik.
+B2|Toplum ve değerler|umfassend|(sıfat)|kapsamlı|Wir bieten eine umfassende Beratung.|Kapsamlı danışmanlık sunuyoruz.
+B2|Toplum ve değerler|unverständlich|(sıfat)|anlaşılmaz|Seine Erklärung war unverständlich.|Açıklaması anlaşılmazdı.
+B2|Toplum ve değerler|vorübergehend|(sıfat)|geçici|Das Geschäft ist vorübergehend geschlossen.|Dükkân geçici olarak kapalı.
+B2|Toplum ve değerler|begrenzen|begrenzt, begrenzte, hat begrenzt|sınırlamak|Die Teilnehmerzahl ist auf 20 begrenzt.|Katılımcı sayısı 20 ile sınırlı.
+B2|Toplum ve değerler|beschleunigen|beschleunigt, beschleunigte, hat beschleunigt|hızlandırmak|Die Digitalisierung beschleunigt die Prozesse.|Dijitalleşme süreçleri hızlandırıyor.
+B2|Toplum ve değerler|bevorzugen|bevorzugt, bevorzugte, hat bevorzugt|tercih etmek|Ich bevorzuge Tee.|Çayı tercih ederim.
+B2|Toplum ve değerler|erfordern|erfordert, erforderte, hat erfordert|gerektirmek|Die Arbeit erfordert viel Geduld.|İş çok sabır gerektiriyor.
+B2|Toplum ve değerler|ermutigen|ermutigt, ermutigte, hat ermutigt|cesaretlendirmek|Meine Lehrerin hat mich ermutigt.|Öğretmenim beni cesaretlendirdi.
+B2|Toplum ve değerler|erweitern|erweitert, erweiterte, hat erweitert|genişletmek|Ich möchte meinen Wortschatz erweitern.|Kelime hazinemi genişletmek istiyorum.
+B2|Toplum ve değerler|profitieren|profitiert, profitierte, hat profitiert|yararlanmak, kâr etmek|Alle profitieren von der neuen Regel.|Yeni kuraldan herkes yararlanıyor.
+B2|Toplum ve değerler|überwiegen|überwiegt, überwog, hat überwogen|ağır basmak|Die Vorteile überwiegen.|Avantajlar ağır basıyor.
+B2|Toplum ve değerler|unterdrücken|unterdrückt, unterdrückte, hat unterdrückt|bastırmak, ezmek|Sie konnte ihr Lachen nicht unterdrücken.|Gülmesini bastıramadı.
+B2|Toplum ve değerler|vereinfachen|vereinfacht, vereinfachte, hat vereinfacht|basitleştirmek|Die App vereinfacht die Arbeit.|Uygulama işi basitleştiriyor.
+B2|Toplum ve değerler|die Stadtentwicklung|(çoğulu nadir)|kentsel gelişim|Die Stadtentwicklung ist eine politische Aufgabe.|Kentsel gelişim siyasi bir görev.
+B2|Toplum ve değerler|der Wohnungsmarkt|die Wohnungsmärkte|konut piyasası|Der Wohnungsmarkt in Wien ist angespannt.|Viyana'da konut piyasası gergin.
+B2|Toplum ve değerler|die Wohnungsnot|(çoğulu nadir)|konut sıkıntısı|In vielen Städten herrscht Wohnungsnot.|Birçok şehirde konut sıkıntısı var.
+B2|Toplum ve değerler|das Eigentum|(çoğulu nadir)|mülkiyet|Das Haus ist unser Eigentum.|Ev bizim mülkümüz.
+B2|Toplum ve değerler|die Hypothek|die Hypotheken|ipotek|Wir haben eine Hypothek auf das Haus aufgenommen.|Ev için ipotekli kredi aldık.
+B2|Toplum ve değerler|die Gentrifizierung|(çoğulu nadir)|soylulaştırma|Gentrifizierung treibt die Mieten hoch.|Soylulaştırma kiraları artırıyor.
+B2|Toplum ve değerler|ländlich|(sıfat)|kırsal|Sie lebt in einer ländlichen Gegend.|Kırsal bir bölgede yaşıyor.
+B2|Toplum ve değerler|städtisch|(sıfat)|kentsel, belediyeye ait|Das ist ein städtisches Schwimmbad.|Bu belediyeye ait bir yüzme havuzu.
+B2|Toplum ve değerler|ehrenamtlich|(sıfat)|gönüllü olarak|Sie arbeitet ehrenamtlich im Krankenhaus.|Hastanede gönüllü çalışıyor.
+B2|Toplum ve değerler|das Zusammenleben|(çoğulu yok)|birlikte yaşam|Regeln erleichtern das Zusammenleben.|Kurallar birlikte yaşamı kolaylaştırır.
+B2|Toplum ve değerler|die Kriminalität|(çoğulu nadir)|suç oranı|Die Kriminalität ist gesunken.|Suç oranı düştü.
+B2|Toplum ve değerler|der Aufstieg|die Aufstiege|yükseliş|Der soziale Aufstieg ist schwierig.|Sosyal yükseliş zor.
+B2|Toplum ve değerler|die Teamfähigkeit|(çoğulu yok)|ekip çalışmasına yatkınlık|Teamfähigkeit ist eine wichtige Kompetenz.|Ekip çalışmasına yatkınlık önemli bir yetkinlik.
+B2|Toplum ve değerler|die Arbeitsatmosphäre|(çoğulu nadir)|çalışma ortamı|Die Arbeitsatmosphäre ist angenehm.|Çalışma ortamı hoş.
+B2|Toplum ve değerler|die Argumentation|die Argumentationen|argümantasyon|Seine Argumentation ist überzeugend.|Argümantasyonu ikna edici.
+B2|Toplum ve değerler|das Gegenargument|die Gegenargumente|karşı argüman|Gibt es ein Gegenargument?|Bir karşı argüman var mı?
+B2|Toplum ve değerler|die Zustimmung|die Zustimmungen|onay, katılma|Der Plan fand breite Zustimmung.|Plan geniş destek buldu.
+B2|Toplum ve değerler|die Ablehnung|die Ablehnungen|ret|Ich habe eine Ablehnung bekommen.|Ret yanıtı aldım.
+B2|Toplum ve değerler|argumentieren|argumentiert, argumentierte, hat argumentiert|argüman sunmak|Sie argumentiert sehr sachlich.|Çok nesnel argümanlar sunuyor.
+B2|Toplum ve değerler|leugnen|leugnet, leugnete, hat geleugnet|inkâr etmek|Er leugnet die Tat.|Eylemi inkâr ediyor.
+B2|Toplum ve değerler|der Hackerangriff|die Hackerangriffe|siber saldırı|Die Firma wurde Opfer eines Hackerangriffs.|Firma bir siber saldırının kurbanı oldu.
+B2|Toplum ve değerler|die Benutzeroberfläche|die Benutzeroberflächen|kullanıcı arayüzü|Die Benutzeroberfläche ist intuitiv.|Kullanıcı arayüzü sezgisel.
+B2|Toplum ve değerler|die Festplatte|die Festplatten|sabit disk|Die Festplatte ist voll.|Sabit disk dolu.
+B2|Toplum ve değerler|automatisieren|automatisiert, automatisierte, hat automatisiert|otomatikleştirmek|Wir automatisieren die Berichte.|Raporları otomatikleştiriyoruz.
+B2|Toplum ve değerler|vernetzen|vernetzt, vernetzte, hat vernetzt|ağa bağlamak|Alle Geräte sind miteinander vernetzt.|Tüm cihazlar birbirine bağlı.
+B2|Toplum ve değerler|die Antike|(çoğulu yok)|antik çağ|In der Antike war Rom sehr mächtig.|Antik çağda Roma çok güçlüydü.
+B2|Toplum ve değerler|der Bildhauer|die Bildhauer|heykeltıraş|Der Bildhauer arbeitet mit Marmor.|Heykeltıraş mermerle çalışıyor.
+B2|Toplum ve değerler|die Uraufführung|die Uraufführungen|ilk gösterim (dünya)|Die Uraufführung der Oper war 1791.|Operanın ilk gösterimi 1791'deydi.
+B2|Toplum ve değerler|der Veranstalter|die Veranstalter|organizatör|Der Veranstalter hat das Konzert abgesagt.|Organizatör konseri iptal etti.
+B2|Toplum ve değerler|die Gattung|die Gattungen|tür (edebi, biyoloji)|Der Roman ist eine literarische Gattung.|Roman edebi bir türdür.
+B2|Toplum ve değerler|dagegen|(zarf)|buna karşı; oysa|Ich bin dagegen.|Ben buna karşıyım.
+B2|Toplum ve değerler|aus diesem Grund|(kalıp)|bu nedenle|Aus diesem Grund bleibe ich zu Hause.|Bu nedenle evde kalıyorum.
+B2|Toplum ve değerler|unter anderem|(kalıp)|diğerlerinin yanı sıra|Wir besuchen unter anderem Salzburg.|Diğerlerinin yanı sıra Salzburg'u ziyaret ediyoruz.
+B2|Toplum ve değerler|auf diese Weise|(kalıp)|bu şekilde|Auf diese Weise sparen wir Zeit.|Bu şekilde zaman kazanıyoruz.
+B2|Toplum ve değerler|nach wie vor|(kalıp)|hâlâ, eskisi gibi|Er wohnt nach wie vor in Ankara.|Hâlâ Ankara'da oturuyor.
+B2|Toplum ve değerler|von Anfang an|(kalıp)|baştan beri|Von Anfang an war das klar.|Bu baştan beri belliydi.
+B2|Toplum ve değerler|Erfahrungen sammeln|sammelt, sammelte, hat gesammelt|deneyim kazanmak|Im Ausland habe ich viele Erfahrungen gesammelt.|Yurt dışında çok deneyim kazandım.
+B2|Toplum ve değerler|in Erfüllung gehen|geht, ging, ist gegangen|gerçekleşmek (dilek)|Mein Traum ist in Erfüllung gegangen.|Hayalim gerçekleşti.
+B2|Toplum ve değerler|der Zulieferer|die Zulieferer|tedarikçi|Der Zulieferer liefert die Teile pünktlich.|Tedarikçi parçaları zamanında teslim ediyor.
+B2|Toplum ve değerler|die Qualitätskontrolle|die Qualitätskontrollen|kalite kontrol|Jedes Produkt durchläuft eine Qualitätskontrolle.|Her ürün kalite kontrolünden geçiyor.
+B2|Toplum ve değerler|die Kalkulation|die Kalkulationen|maliyet hesabı|Die Kalkulation war zu optimistisch.|Maliyet hesabı fazla iyimserdi.
+B2|Toplum ve değerler|das Image|die Images|imaj|Die Firma hat ein gutes Image.|Firmanın iyi bir imajı var.
+B2|Toplum ve değerler|die Kampagne|die Kampagnen|kampanya|Die Kampagne war sehr erfolgreich.|Kampanya çok başarılıydı.
+B2|Toplum ve değerler|die Vertragsbedingungen|(çoğul)|sözleşme koşulları|Lesen Sie die Vertragsbedingungen genau.|Sözleşme koşullarını dikkatlice okuyun.
+B2|Toplum ve değerler|der Widerruf|die Widerrufe|geri alma, cayma|Der Widerruf muss schriftlich erfolgen.|Cayma yazılı olarak yapılmalı.
+B2|Toplum ve değerler|die Gültigkeit|(çoğulu nadir)|geçerlilik|Prüfen Sie die Gültigkeit Ihres Passes.|Pasaportunuzun geçerliliğini kontrol edin.
+B2|Toplum ve değerler|das Urheberrecht|die Urheberrechte|telif hakkı|Das Foto ist durch das Urheberrecht geschützt.|Fotoğraf telif hakkıyla korunuyor.
+B2|Toplum ve değerler|die Rechtslage|(çoğulu nadir)|hukuki durum|Die Rechtslage ist kompliziert.|Hukuki durum karmaşık.
+B2|Toplum ve değerler|die Leidenschaft|die Leidenschaften|tutku|Kochen ist meine Leidenschaft.|Yemek yapmak benim tutkum.
+B2|Toplum ve değerler|die Treue|(çoğulu yok)|sadakat|Treue ist in einer Beziehung wichtig.|İlişkide sadakat önemli.
+B2|Toplum ve değerler|die Fernbeziehung|die Fernbeziehungen|uzak mesafe ilişkisi|Eine Fernbeziehung ist schwierig.|Uzak mesafe ilişkisi zor.
+B2|Toplum ve değerler|die Geborgenheit|(çoğulu yok)|güvende hissetme|Kinder brauchen Geborgenheit.|Çocukların kendini güvende hissetmesi gerekir.
+B2|Toplum ve değerler|die Nähe|(çoğulu yok)|yakınlık|Ich brauche deine Nähe.|Senin yakınlığına ihtiyacım var.
+B2|Toplum ve değerler|die Distanz|die Distanzen|mesafe|Er hält Distanz zu seinen Kollegen.|İş arkadaşlarıyla mesafeli.
+B2|Toplum ve değerler|die Rücksichtnahme|(çoğulu nadir)|saygı, düşünceli olma|Im Straßenverkehr ist Rücksichtnahme wichtig.|Trafikte başkalarını düşünmek önemlidir.
+B2|Toplum ve değerler|die Kränkung|die Kränkungen|gönül kırma|Die Kränkung tat ihr weh.|Gönlünün kırılması onu yaraladı.
+B2|Toplum ve değerler|kränken|kränkt, kränkte, hat gekränkt|gücendirmek|Ich wollte dich nicht kränken.|Seni gücendirmek istemedim.
+B2|Toplum ve değerler|die Versöhnung|die Versöhnungen|barışma|Nach dem Streit kam die Versöhnung.|Kavgadan sonra barışma geldi.
+B2|Toplum ve değerler|die Ungewissheit|die Ungewissheiten|belirsizlik|Die Ungewissheit macht mir Angst.|Belirsizlik beni korkutuyor.
+B2|Toplum ve değerler|die Neugier|(çoğulu yok)|merak|Aus Neugier habe ich den Brief gelesen.|Meraktan mektubu okudum.
+B2|Toplum ve değerler|die Bewunderung|(çoğulu yok)|hayranlık|Ich habe große Bewunderung für sie.|Ona büyük hayranlık duyuyorum.
+B2|Toplum ve değerler|die Verachtung|(çoğulu yok)|küçümseme|Er sah ihn mit Verachtung an.|Ona küçümseyerek baktı.
+B2|Toplum ve değerler|verachten|verachtet, verachtete, hat verachtet|küçümsemek, hor görmek|Ich verachte Lügner.|Yalancıları hor görürüm.
+B2|Toplum ve değerler|der Tourismus|(çoğulu yok)|turizm|Der Tourismus ist wichtig für die Region.|Turizm bölge için önemli.
+B2|Toplum ve değerler|das Reiseziel|die Reiseziele|seyahat hedefi|Wien ist ein beliebtes Reiseziel.|Viyana popüler bir seyahat hedefi.
+B2|Toplum ve değerler|die Vollpension|(çoğulu nadir)|tam pansiyon|Wir haben Vollpension gebucht.|Tam pansiyon ayırttık.
+B2|Toplum ve değerler|die Landeswährung|die Landeswährungen|ülkenin para birimi|Zahlen Sie in der Landeswährung.|Ülkenin para birimiyle ödeyin.
+B2|Toplum ve değerler|das Fernweh|(çoğulu yok)|uzaklara özlem|Im Winter habe ich oft Fernweh.|Kışın çoğu zaman uzaklara özlem duyarım.
+B2|Toplum ve değerler|die Luftverschmutzung|(çoğulu nadir)|hava kirliliği|Die Luftverschmutzung in der Stadt ist hoch.|Şehirdeki hava kirliliği yüksek.
+B2|Toplum ve değerler|der Gletscher|die Gletscher|buzul|Die Gletscher in den Alpen schmelzen.|Alplerdeki buzullar eriyor.
+B2|Toplum ve değerler|der Vulkan|die Vulkane|yanardağ|Der Vulkan ist wieder aktiv.|Yanardağ yeniden aktif.
+B2|Toplum ve değerler|die Atmosphäre|die Atmosphären|atmosfer|Die Atmosphäre im Restaurant war gemütlich.|Restoranın atmosferi rahattı.
+B2|Toplum ve değerler|die Ozonschicht|(çoğulu nadir)|ozon tabakası|Die Ozonschicht schützt uns vor der Sonne.|Ozon tabakası bizi güneşten korur.
+B2|Toplum ve değerler|der Niederschlag|die Niederschläge|yağış|Morgen gibt es viel Niederschlag.|Yarın çok yağış var.
+B2|Toplum ve değerler|die Luftfeuchtigkeit|(çoğulu nadir)|nem|Die Luftfeuchtigkeit ist sehr hoch.|Nem çok yüksek.
+B2|Toplum ve değerler|die Wettervorhersage|die Wettervorhersagen|hava tahmini|Laut Wettervorhersage wird es sonnig.|Hava tahminine göre güneşli olacak.
+B2|Toplum ve değerler|die Hitzewelle|die Hitzewellen|sıcak hava dalgası|Europa erlebt eine Hitzewelle.|Avrupa bir sıcak hava dalgası yaşıyor.
+B2|Toplum ve değerler|das Glatteis|(çoğulu yok)|buzlanma (yolda)|Vorsicht, Glatteis!|Dikkat, buzlanma!
+B2|Toplum ve değerler|die Soziologie|(çoğulu yok)|sosyoloji|Sie studiert Soziologie.|Sosyoloji okuyor.
+B2|Toplum ve değerler|die Plattform|die Plattformen|platform|Die Plattform hat Millionen Nutzer.|Platformun milyonlarca kullanıcısı var.
+B2|Toplum ve değerler|das soziale Netzwerk|die sozialen Netzwerke|sosyal ağ|Sie ist in vielen sozialen Netzwerken aktiv.|Birçok sosyal ağda aktif.
+B2|Toplum ve değerler|die Desinformation|(çoğulu nadir)|dezenformasyon|Desinformation verbreitet sich schnell im Internet.|Dezenformasyon internette hızla yayılıyor.
+B2|Toplum ve değerler|die Verschwörungstheorie|die Verschwörungstheorien|komplo teorisi|Er glaubt an Verschwörungstheorien.|Komplo teorilerine inanıyor.
+B2|Toplum ve değerler|die Meinungsfreiheit|(çoğulu yok)|ifade özgürlüğü|Die Meinungsfreiheit ist ein Grundrecht.|İfade özgürlüğü temel bir hak.
+B2|Toplum ve değerler|streamen|streamt, streamte, hat gestreamt|canlı yayınlamak, izlemek|Wir streamen den Film.|Filmi internetten izliyoruz.
+B2|Toplum ve değerler|liken|likt, likte, hat gelikt|beğenmek (sosyal medya)|Er likt alle meine Fotos.|Tüm fotoğraflarımı beğeniyor.

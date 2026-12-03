@@ -1,0 +1,78 @@
+B1|Hobiler ve spor (ek)|die Leichtathletik|(çoğulu yok)|atletizm|Sie macht seit Jahren Leichtathletik.|Yıllardır atletizm yapıyor.
+B1|Hobiler ve spor (ek)|der Marathon|die Marathons|maraton|Er läuft jedes Jahr den Wien-Marathon.|Her yıl Viyana Maratonu'nu koşuyor.
+B1|Hobiler ve spor (ek)|das Tennis|(çoğulu yok)|tenis|Wir spielen am Wochenende Tennis.|Hafta sonu tenis oynuyoruz.
+B1|Hobiler ve spor (ek)|das Tischtennis|(çoğulu yok)|masa tenisi|Im Keller spielen wir Tischtennis.|Bodrumda masa tenisi oynuyoruz.
+B1|Hobiler ve spor (ek)|der Basketball|die Basketbälle|basketbol|Basketball ist in der Türkei sehr beliebt.|Basketbol Türkiye'de çok popüler.
+B1|Hobiler ve spor (ek)|der Volleyball|die Volleybälle|voleybol|Am Strand spielen wir Volleyball.|Plajda voleybol oynuyoruz.
+B1|Hobiler ve spor (ek)|das Handball|(çoğulu yok)|hentbol|Handball ist in Deutschland populär.|Hentbol Almanya'da popüler.
+B1|Hobiler ve spor (ek)|das Eishockey|(çoğulu yok)|buz hokeyi|In Österreich schaut man gern Eishockey.|Avusturya'da buz hokeyi izlenmeyi sever.
+B1|Hobiler ve spor (ek)|der Schlittschuh|die Schlittschuhe|paten (buz)|Im Winter laufen wir Schlittschuh.|Kışın buz pateni yapıyoruz.
+B1|Hobiler ve spor (ek)|der Schlitten|die Schlitten|kızak|Die Kinder fahren Schlitten.|Çocuklar kızak kayıyor.
+B1|Hobiler ve spor (ek)|das Snowboard|die Snowboards|snowboard|Er fährt lieber Snowboard als Ski.|Kayaktan çok snowboard yapmayı seviyor.
+B1|Hobiler ve spor (ek)|das Reiten|(çoğulu yok)|binicilik|Reiten ist ein teures Hobby.|Binicilik pahalı bir hobi.
+B1|Hobiler ve spor (ek)|reiten|reitet, ritt, ist/hat geritten|ata binmek|Meine Tochter reitet seit drei Jahren.|Kızım üç yıldır ata biniyor.
+B1|Hobiler ve spor (ek)|das Boxen|(çoğulu yok)|boks|Er trainiert Boxen.|Boks antrenmanı yapıyor.
+B1|Hobiler ve spor (ek)|der Kampfsport|die Kampfsportarten|dövüş sporu|Judo ist ein Kampfsport.|Judo bir dövüş sporu.
+B1|Hobiler ve spor (ek)|das Tauchen|(çoğulu yok)|dalış|Im Urlaub mache ich einen Tauchkurs.|Tatilde dalış kursu alıyorum.
+B1|Hobiler ve spor (ek)|tauchen|taucht, tauchte, ist/hat getaucht|dalmak|Wir tauchen im Roten Meer.|Kızıldeniz'de dalıyoruz.
+B1|Hobiler ve spor (ek)|surfen|surft, surfte, hat/ist gesurft|sörf yapmak; internette gezinmek|Er surft gern im Internet.|İnternette gezinmeyi seviyor.
+B1|Hobiler ve spor (ek)|rudern|rudert, ruderte, hat/ist gerudert|kürek çekmek|Wir rudern auf dem See.|Gölde kürek çekiyoruz.
+B1|Hobiler ve spor (ek)|paddeln|paddelt, paddelte, hat/ist gepaddelt|kano kürekle sürmek|Auf dem Fluss kann man paddeln.|Nehirde kano yapılabilir.
+B1|Hobiler ve spor (ek)|das Kanu|die Kanus|kano|Wir leihen uns ein Kanu.|Bir kano kiralıyoruz.
+B1|Hobiler ve spor (ek)|das Golf|(çoğulu yok)|golf|Mein Chef spielt Golf.|Şefim golf oynuyor.
+B1|Hobiler ve spor (ek)|das Schach|(çoğulu yok)|satranç|Spielst du Schach?|Satranç oynar mısın?
+B1|Hobiler ve spor (ek)|das Kartenspiel|die Kartenspiele|iskambil oyunu|Am Abend spielen wir Karten.|Akşam iskambil oynuyoruz.
+B1|Hobiler ve spor (ek)|würfeln|würfelt, würfelte, hat gewürfelt|zar atmak|Du bist dran, würfel!|Sıra sende, zar at!
+B1|Hobiler ve spor (ek)|der Würfel|die Würfel|zar; küp|Der Würfel zeigt eine Sechs.|Zar altı gösteriyor.
+B1|Hobiler ve spor (ek)|das Puzzle|die Puzzles|yapboz|Wir machen ein Puzzle mit 1000 Teilen.|1000 parçalık bir yapboz yapıyoruz.
+B1|Hobiler ve spor (ek)|das Kreuzworträtsel|die Kreuzworträtsel|çengel bulmaca|Opa löst jeden Tag ein Kreuzworträtsel.|Dede her gün bir bulmaca çözüyor.
+B1|Hobiler ve spor (ek)|das Videospiel|die Videospiele|video oyunu|Mein Sohn spielt zu viele Videospiele.|Oğlum çok fazla video oyunu oynuyor.
+B1|Hobiler ve spor (ek)|zocken|zockt, zockte, hat gezockt|oyun oynamak (argo)|Am Wochenende zocken wir.|Hafta sonu oyun oynuyoruz.
+B1|Hobiler ve spor (ek)|die Briefmarkensammlung|die Briefmarkensammlungen|pul koleksiyonu|Er hat eine große Briefmarkensammlung.|Büyük bir pul koleksiyonu var.
+B1|Hobiler ve spor (ek)|die Sammlung|die Sammlungen|koleksiyon|Das Museum hat eine große Sammlung.|Müzenin büyük bir koleksiyonu var.
+B1|Hobiler ve spor (ek)|nähen|näht, nähte, hat genäht|dikiş dikmek|Meine Mutter näht mir ein Kleid.|Annem bana elbise dikiyor.
+B1|Hobiler ve spor (ek)|die Nähmaschine|die Nähmaschinen|dikiş makinesi|Die Nähmaschine ist sehr alt.|Dikiş makinesi çok eski.
+B1|Hobiler ve spor (ek)|töpfern|töpfert, töpferte, hat getöpfert|çömlek yapmak|Im Kurs lernen wir töpfern.|Kursta çömlekçilik öğreniyoruz.
+B1|Hobiler ve spor (ek)|das Gärtnern|(çoğulu yok)|bahçıvanlık|Gärtnern entspannt mich.|Bahçıvanlık beni rahatlatıyor.
+B1|Hobiler ve spor (ek)|die Flöte|die Flöten|flüt|Das Kind lernt Flöte.|Çocuk flüt öğreniyor.
+B1|Hobiler ve spor (ek)|das Schlagzeug|die Schlagzeuge|bateri|Er spielt Schlagzeug in einer Band.|Bir grupta bateri çalıyor.
+B1|Hobiler ve spor (ek)|die Saz|die Saz|saz, bağlama|Mein Vater spielt Saz.|Babam saz çalıyor.
+B1|Hobiler ve spor (ek)|der Chorgesang|(çoğulu yok)|koro şarkıcılığı|Chorgesang macht Spaß.|Koroda şarkı söylemek eğlenceli.
+B1|Hobiler ve spor (ek)|der Tanzkurs|die Tanzkurse|dans kursu|Wir machen einen Tanzkurs für die Hochzeit.|Düğün için dans kursuna gidiyoruz.
+B1|Hobiler ve spor (ek)|der Salsa|(çoğulu yok)|salsa|Sie tanzt gern Salsa.|Salsa yapmayı seviyor.
+B1|Hobiler ve spor (ek)|das Objektiv|die Objektive|objektif|Ich kaufe ein neues Objektiv für die Kamera.|Kamera için yeni bir objektif alıyorum.
+B1|Hobiler ve spor (ek)|das Fernglas|die Ferngläser|dürbün|Mit dem Fernglas beobachten wir Vögel.|Dürbünle kuşları gözlemliyoruz.
+B1|Hobiler ve spor (ek)|der Vogelbeobachter|die Vogelbeobachter|kuş gözlemcisi|Vogelbeobachter stehen früh auf.|Kuş gözlemcileri erken kalkar.
+B1|Hobiler ve spor (ek)|das Camping|(çoğulu yok)|kamp|Camping ist billiger als Hotel.|Kamp otelden ucuz.
+B1|Hobiler ve spor (ek)|das Picknick|die Picknicks|piknik|Am Sonntag machen wir ein Picknick im Park.|Pazar parkta piknik yapıyoruz.
+B1|Hobiler ve spor (ek)|der Grill|die Grills|mangal|Der Grill ist schon heiß.|Mangal ısındı bile.
+B1|Hobiler ve spor (ek)|die Holzkohle|(çoğulu nadir)|mangal kömürü|Wir brauchen mehr Holzkohle.|Daha fazla mangal kömürüne ihtiyacımız var.
+B1|Hobiler ve spor (ek)|der Fitnesstrainer|die Fitnesstrainer|fitness antrenörü|Mein Fitnesstrainer hat mir einen Plan gemacht.|Fitness antrenörüm bana bir plan yaptı.
+B1|Hobiler ve spor (ek)|der Trainingsplan|die Trainingspläne|antrenman planı|Ich halte mich an meinen Trainingsplan.|Antrenman planıma uyuyorum.
+B1|Hobiler ve spor (ek)|die Hantel|die Hanteln|dambıl|Ich trainiere mit Hanteln.|Dambılla antrenman yapıyorum.
+B1|Hobiler ve spor (ek)|der Liegestütz|die Liegestütze|şınav|Er macht jeden Morgen 50 Liegestütze.|Her sabah 50 şınav çekiyor.
+B1|Hobiler ve spor (ek)|der Klimmzug|die Klimmzüge|barfiks|Ich schaffe schon zehn Klimmzüge.|Şimdiden on barfiks çekebiliyorum.
+B1|Hobiler ve spor (ek)|die Kniebeuge|die Kniebeugen|squat|Drei Sätze Kniebeugen, bitte.|Üç set squat lütfen.
+B1|Hobiler ve spor (ek)|der Trainingssatz|die Trainingssätze|set (antrenman)|Mach drei Sätze mit je zehn Wiederholungen.|Her biri on tekrarlı üç set yap.
+B1|Hobiler ve spor (ek)|die Wiederholung|die Wiederholungen|tekrar|Nach zehn Wiederholungen mache ich eine Pause.|On tekrardan sonra mola veriyorum.
+B1|Hobiler ve spor (ek)|das Aufwärmen|(çoğulu yok)|ısınma|Vor dem Training ist Aufwärmen wichtig.|Antrenmandan önce ısınma önemli.
+B1|Hobiler ve spor (ek)|sich aufwärmen|wärmt sich auf, wärmte sich auf, hat sich aufgewärmt|ısınmak|Die Spieler wärmen sich auf.|Oyuncular ısınıyor.
+B1|Hobiler ve spor (ek)|der Muskelkater|(çoğulu nadir)|kas ağrısı (antrenman sonrası)|Nach dem Training habe ich Muskelkater.|Antrenmandan sonra kaslarım ağrıyor.
+B1|Hobiler ve spor (ek)|die Kondition|(çoğulu nadir)|kondisyon|Meine Kondition ist nicht gut.|Kondisyonum iyi değil.
+B1|Hobiler ve spor (ek)|der Rekord|die Rekorde|rekor|Sie hat einen neuen Rekord aufgestellt.|Yeni bir rekor kırdı.
+B1|Hobiler ve spor (ek)|die Medaille|die Medaillen|madalya|Er hat eine Goldmedaille gewonnen.|Altın madalya kazandı.
+B1|Hobiler ve spor (ek)|der Pokal|die Pokale|kupa|Die Mannschaft hat den Pokal gewonnen.|Takım kupayı kazandı.
+B1|Hobiler ve spor (ek)|die Olympischen Spiele|(çoğul)|Olimpiyat Oyunları|Die Olympischen Spiele finden alle vier Jahre statt.|Olimpiyat Oyunları dört yılda bir yapılır.
+B1|Hobiler ve spor (ek)|die Weltmeisterschaft|die Weltmeisterschaften|dünya şampiyonası|Die Fußball-Weltmeisterschaft ist im Sommer.|Futbol Dünya Kupası yazın.
+B1|Hobiler ve spor (ek)|das Endspiel|die Endspiele|final maçı|Das Endspiel war sehr spannend.|Final maçı çok heyecanlıydı.
+B1|Hobiler ve spor (ek)|das Halbfinale|die Halbfinals|yarı final|Wir sind im Halbfinale!|Yarı finaldeyiz!
+B1|Hobiler ve spor (ek)|der Elfmeter|die Elfmeter|penaltı|Er hat den Elfmeter verschossen.|Penaltıyı kaçırdı.
+B1|Hobiler ve spor (ek)|das Abseits|(çoğulu nadir)|ofsayt|Das Tor zählt nicht, es war Abseits.|Gol sayılmıyor, ofsayttı.
+B1|Hobiler ve spor (ek)|die gelbe Karte|die gelben Karten|sarı kart|Der Spieler bekam die gelbe Karte.|Oyuncu sarı kart gördü.
+B1|Hobiler ve spor (ek)|der Torwart|die Torwarte|kaleci|Der Torwart hat super gehalten.|Kaleci harika kurtardı.
+B1|Hobiler ve spor (ek)|der Stürmer|die Stürmer|forvet|Der Stürmer hat zwei Tore geschossen.|Forvet iki gol attı.
+B1|Hobiler ve spor (ek)|die Halbzeit|die Halbzeiten|devre arası; devre|In der Halbzeit steht es 1:0.|Devre arasında skor 1-0.
+B1|Hobiler ve spor (ek)|die Verlängerung|die Verlängerungen|uzatma|Das Spiel geht in die Verlängerung.|Maç uzatmaya gidiyor.
+B1|Hobiler ve spor (ek)|schießen|schießt, schoss, hat geschossen|şut atmak; ateş etmek|Er schießt aufs Tor.|Kaleye şut atıyor.
+B1|Hobiler ve spor (ek)|anfeuern|feuert an, feuerte an, hat angefeuert|tezahürat yapmak|Die Fans feuern die Mannschaft an.|Taraftarlar takımı destekliyor.
+B1|Hobiler ve spor (ek)|der Ausdauersport|die Ausdauersportarten|dayanıklılık sporu|Radfahren ist ein guter Ausdauersport.|Bisiklet iyi bir dayanıklılık sporu.

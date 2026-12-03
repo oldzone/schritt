@@ -1,0 +1,83 @@
+C1|İleri fiiller|abzielen auf|zielt ab, zielte ab, hat abgezielt|-i hedeflemek|Die Maßnahme zielt auf junge Menschen ab.|Önlem gençleri hedefliyor.
+C1|İleri fiiller|anknüpfen an|knüpft an, knüpfte an, hat angeknüpft|-e bağlanmak, devam ettirmek|Ich knüpfe an das letzte Gespräch an.|Son konuşmaya bağlanarak devam ediyorum.
+C1|İleri fiiller|anstoßen (tartışma)|stößt an, stieß an, hat angestoßen|başlatmak (tartışma)|Der Artikel hat eine Debatte angestoßen.|Makale bir tartışma başlattı.
+C1|İleri fiiller|aufgreifen|greift auf, griff auf, hat aufgegriffen|ele almak (konu)|Ich greife Ihren Vorschlag gern auf.|Önerinizi memnuniyetle ele alıyorum.
+C1|İleri fiiller|aufwerfen|wirft auf, warf auf, hat aufgeworfen|gündeme getirmek (soru)|Der Fall wirft viele Fragen auf.|Olay birçok soruyu gündeme getiriyor.
+C1|İleri fiiller|ausblenden|blendet aus, blendete aus, hat ausgeblendet|görmezden gelmek|Man kann die Probleme nicht ausblenden.|Sorunlar görmezden gelinemez.
+C1|İleri fiiller|ausloten|lotet aus, lotete aus, hat ausgelotet|araştırmak, yoklamak|Wir loten die Möglichkeiten aus.|Olasılıkları yokluyoruz.
+C1|İleri fiiller|ausschöpfen|schöpft aus, schöpfte aus, hat ausgeschöpft|tüketmek, sonuna kadar kullanmak|Alle Möglichkeiten sind ausgeschöpft.|Tüm olasılıklar tüketildi.
+C1|İleri fiiller|bagatellisieren|bagatellisiert, bagatellisierte, hat bagatellisiert|önemsizleştirmek|Man sollte das Problem nicht bagatellisieren.|Sorun önemsizleştirilmemeli.
+C1|İleri fiiller|beanspruchen|beansprucht, beanspruchte, hat beansprucht|talep etmek; gerektirmek|Die Arbeit beansprucht viel Zeit.|İş çok zaman gerektiriyor.
+C1|İleri fiiller|bedingen|bedingt, bedingte, hat bedingt|gerektirmek, neden olmak|Das eine bedingt das andere.|Biri diğerini gerektiriyor.
+C1|İleri fiiller|bedingt|(sıfat)|kaynaklı, koşullu|Die Verspätung ist wetterbedingt.|Gecikme hava kaynaklı.
+C1|İleri fiiller|befähigen|befähigt, befähigte, hat befähigt|yetkin kılmak|Die Ausbildung befähigt ihn zu dieser Arbeit.|Eğitim onu bu işe yetkin kılıyor.
+C1|İleri fiiller|begreifen|begreift, begriff, hat begriffen|kavramak|Ich habe endlich begriffen, worum es geht.|Sonunda konunun ne olduğunu kavradım.
+C1|İleri fiiller|beimessen|misst bei, maß bei, hat beigemessen|atfetmek (önem)|Man misst dem Thema große Bedeutung bei.|Konuya büyük önem atfediliyor.
+C1|İleri fiiller|bekunden|bekundet, bekundete, hat bekundet|beyan etmek, göstermek|Sie bekundete ihr Interesse an der Stelle.|Pozisyona ilgisini beyan etti.
+C1|İleri fiiller|bemängeln|bemängelt, bemängelte, hat bemängelt|kusur bulmak|Die Kunden bemängeln die Qualität.|Müşteriler kaliteden yakınıyor.
+C1|İleri fiiller|beschönigen|beschönigt, beschönigte, hat beschönigt|olduğundan iyi göstermek|Wir dürfen die Lage nicht beschönigen.|Durumu olduğundan iyi göstermemeliyiz.
+C1|İleri fiiller|bestreiten|bestreitet, bestritt, hat bestritten|inkâr etmek; karşılamak (masraf)|Er bestreitet die Vorwürfe.|Suçlamaları reddediyor.
+C1|İleri fiiller|bewahren|bewahrt, bewahrte, hat bewahrt|korumak, muhafaza etmek|Bewahren Sie Ruhe!|Sakinliğinizi koruyun!
+C1|İleri fiiller|bewerkstelligen|bewerkstelligt, bewerkstelligte, hat bewerkstelligt|başarmak, halletmek|Wie sollen wir das bewerkstelligen?|Bunu nasıl başaracağız?
+C1|İleri fiiller|bezwecken|bezweckt, bezweckte, hat bezweckt|amaçlamak|Was bezweckt er damit?|Bununla neyi amaçlıyor?
+C1|İleri fiiller|billigen|billigt, billigte, hat gebilligt|onaylamak, tasvip etmek|Ich billige sein Verhalten nicht.|Davranışını tasvip etmiyorum.
+C1|İleri fiiller|einbüßen|büßt ein, büßte ein, hat eingebüßt|kaybetmek (değer)|Die Partei hat viel Vertrauen eingebüßt.|Parti çok güven kaybetti.
+C1|İleri fiiller|eindämmen|dämmt ein, dämmte ein, hat eingedämmt|sınırlamak, önünü almak|Man versucht, die Epidemie einzudämmen.|Salgının önü alınmaya çalışılıyor.
+C1|İleri fiiller|einbeziehen|bezieht ein, bezog ein, hat einbezogen|dahil etmek|Wir beziehen alle Mitarbeiter in die Entscheidung ein.|Tüm çalışanları karara dahil ediyoruz.
+C1|İleri fiiller|einfordern|fordert ein, forderte ein, hat eingefordert|talep etmek (hak)|Die Bürger fordern ihre Rechte ein.|Vatandaşlar haklarını talep ediyor.
+C1|İleri fiiller|eingestehen|gesteht ein, gestand ein, hat eingestanden|itiraf etmek|Er hat seinen Fehler eingestanden.|Hatasını itiraf etti.
+C1|İleri fiiller|einhergehen mit|geht einher, ging einher, ist einhergegangen|ile birlikte gelmek|Der Erfolg geht mit viel Arbeit einher.|Başarı çok çalışmayla birlikte gelir.
+C1|İleri fiiller|entbehren|entbehrt, entbehrte, hat entbehrt|-den yoksun olmak|Die Behauptung entbehrt jeder Grundlage.|İddia hiçbir temele dayanmıyor.
+C1|İleri fiiller|entfallen|entfällt, entfiel, ist entfallen|düşmek, iptal olmak; unutulmak|Der Termin entfällt.|Randevu iptal.
+C1|İleri fiiller|entgegenwirken|wirkt entgegen, wirkte entgegen, hat entgegengewirkt|karşı koymak, önlemek|Wir müssen dem Trend entgegenwirken.|Bu eğilime karşı koymalıyız.
+C1|İleri fiiller|entkräften|entkräftet, entkräftete, hat entkräftet|çürütmek|Er konnte die Vorwürfe entkräften.|Suçlamaları çürütebildi.
+C1|İleri fiiller|entziehen|entzieht, entzog, hat entzogen|elinden almak|Ihm wurde der Führerschein entzogen.|Ehliyeti elinden alındı.
+C1|İleri fiiller|erachten|erachtet, erachtete, hat erachtet|saymak, görmek|Ich erachte das als notwendig.|Bunu gerekli görüyorum.
+C1|İleri fiiller|erbringen|erbringt, erbrachte, hat erbracht|sağlamak, sunmak|Die Firma erbringt Dienstleistungen.|Firma hizmet sunuyor.
+C1|İleri fiiller|erschließen|erschließt, erschloss, hat erschlossen|açmak (pazar); çıkarmak (anlam)|Die Firma erschließt neue Märkte.|Firma yeni pazarlar açıyor.
+C1|İleri fiiller|erweisen|erweist, erwies, hat erwiesen|göstermek (sich als: çıkmak)|Die Entscheidung erwies sich als richtig.|Karar doğru çıktı.
+C1|İleri fiiller|fortbestehen|besteht fort, bestand fort, hat fortbestanden|devam etmek, sürmek|Das Problem besteht fort.|Sorun sürüyor.
+C1|İleri fiiller|gebieten|gebietet, gebot, hat geboten|gerektirmek; buyurmak|Die Lage gebietet Vorsicht.|Durum dikkat gerektiriyor.
+C1|İleri fiiller|gedenken|gedenkt, gedachte, hat gedacht|anmak; niyetinde olmak|Wir gedenken der Opfer.|Kurbanları anıyoruz.
+C1|İleri fiiller|hegen|hegt, hegte, hat gehegt|beslemek (duygu)|Ich hege keinen Groll gegen ihn.|Ona karşı kin beslemiyorum.
+C1|İleri fiiller|heranziehen|zieht heran, zog heran, hat herangezogen|başvurmak, kullanmak|Für die Analyse ziehen wir mehrere Quellen heran.|Analiz için birkaç kaynağa başvuruyoruz.
+C1|İleri fiiller|herbeiführen|führt herbei, führte herbei, hat herbeigeführt|meydana getirmek|Das hat eine Wende herbeigeführt.|Bu bir dönüm noktası yarattı.
+C1|İleri fiiller|hinnehmen|nimmt hin, nahm hin, hat hingenommen|kabullenmek|Das kann ich nicht einfach hinnehmen.|Bunu öylece kabullenemem.
+C1|İleri fiiller|innehaben|hat inne, hatte inne, hat innegehabt|sahip olmak (makam)|Sie hat das Amt seit zehn Jahren inne.|On yıldır bu makamda.
+C1|İleri fiiller|kundtun|tut kund, tat kund, hat kundgetan|bildirmek|Er tat seine Meinung offen kund.|Görüşünü açıkça bildirdi.
+C1|İleri fiiller|missachten|missachtet, missachtete, hat missachtet|hiçe saymak|Er hat die Regeln missachtet.|Kuralları hiçe saydı.
+C1|İleri fiiller|nachgehen|geht nach, ging nach, ist nachgegangen|takip etmek, uğraşmak; (saat) geri kalmak|Die Polizei geht jedem Hinweis nach.|Polis her ipucunun peşine düşüyor.
+C1|İleri fiiller|obliegen|obliegt, oblag, hat oblegen|görevi olmak|Die Entscheidung obliegt dem Chef.|Karar şefin görevi.
+C1|İleri fiiller|plädieren für|plädiert, plädierte, hat plädiert|savunmak|Ich plädiere für eine schnelle Lösung.|Hızlı bir çözümü savunuyorum.
+C1|İleri fiiller|relativieren|relativiert, relativierte, hat relativiert|göreceleştirmek|Er relativierte seine Aussage später.|İfadesini sonradan yumuşattı.
+C1|İleri fiiller|resultieren aus|resultiert, resultierte, hat resultiert|-den kaynaklanmak|Das Problem resultiert aus einem Fehler.|Sorun bir hatadan kaynaklanıyor.
+C1|İleri fiiller|revidieren|revidiert, revidierte, hat revidiert|gözden geçirip değiştirmek|Ich musste meine Meinung revidieren.|Fikrimi değiştirmek zorunda kaldım.
+C1|İleri fiiller|sich abzeichnen|zeichnet sich ab, zeichnete sich ab, hat sich abgezeichnet|belirginleşmek|Eine Lösung zeichnet sich ab.|Bir çözüm belirginleşiyor.
+C1|İleri fiiller|sich anbahnen|bahnt sich an, bahnte sich an, hat sich angebahnt|filizlenmek, yaklaşmak|Eine Krise bahnt sich an.|Bir kriz yaklaşıyor.
+C1|İleri fiiller|sich behaupten|behauptet sich, behauptete sich, hat sich behauptet|tutunmak, kendini kabul ettirmek|Die Firma behauptet sich am Markt.|Firma piyasada tutunuyor.
+C1|İleri fiiller|sich belaufen auf|beläuft sich, belief sich, hat sich belaufen|-e ulaşmak (miktar)|Die Kosten belaufen sich auf 5000 Euro.|Masraflar 5000 avroyu buluyor.
+C1|İleri fiiller|sich bewähren|bewährt sich, bewährte sich, hat sich bewährt|kendini kanıtlamak|Die Methode hat sich bewährt.|Yöntem kendini kanıtladı.
+C1|İleri fiiller|sich erübrigen|erübrigt sich, erübrigte sich, hat sich erübrigt|gereksiz hale gelmek|Damit erübrigt sich die Frage.|Böylece soru gereksiz hale geliyor.
+C1|İleri fiiller|sich ergeben aus|ergibt sich, ergab sich, hat sich ergeben|-den ortaya çıkmak|Daraus ergeben sich neue Möglichkeiten.|Buradan yeni olanaklar doğuyor.
+C1|İleri fiiller|sich herausstellen|stellt sich heraus, stellte sich heraus, hat sich herausgestellt|ortaya çıkmak|Es stellte sich heraus, dass er gelogen hatte.|Yalan söylediği ortaya çıktı.
+C1|İleri fiiller|sich niederschlagen in|schlägt sich nieder, schlug sich nieder, hat sich niedergeschlagen|-e yansımak|Die Krise schlägt sich in den Zahlen nieder.|Kriz rakamlara yansıyor.
+C1|İleri fiiller|sich vergewissern|vergewissert sich, vergewisserte sich, hat sich vergewissert|emin olmak|Ich vergewissere mich, dass die Tür zu ist.|Kapının kapalı olduğundan emin oluyorum.
+C1|İleri fiiller|sich zurechtfinden|findet sich zurecht, fand sich zurecht, hat sich zurechtgefunden|alışmak, yolunu bulmak|In Wien habe ich mich schnell zurechtgefunden.|Viyana'da çabuk yolumu buldum.
+C1|İleri fiiller|sich zuspitzen|spitzt sich zu, spitzte sich zu, hat sich zugespitzt|kızışmak, gerginleşmek|Die Lage spitzt sich zu.|Durum gerginleşiyor.
+C1|İleri fiiller|unterbinden|unterbindet, unterband, hat unterbunden|engellemek|Die Polizei unterband die Demonstration.|Polis gösteriyi engelledi.
+C1|İleri fiiller|unterlassen|unterlässt, unterließ, hat unterlassen|yapmamak, kaçınmak|Bitte unterlassen Sie das Rauchen.|Lütfen sigara içmekten kaçının.
+C1|İleri fiiller|unterstellen|unterstellt, unterstellte, hat unterstellt|isnat etmek, iftira etmek|Willst du mir etwas unterstellen?|Bana bir şey mi yakıştırmaya çalışıyorsun?
+C1|İleri fiiller|veranschlagen|veranschlagt, veranschlagte, hat veranschlagt|tahmin etmek (maliyet)|Die Kosten werden auf eine Million veranschlagt.|Masrafların bir milyon olacağı tahmin ediliyor.
+C1|İleri fiiller|verhängen|verhängt, verhängte, hat verhängt|uygulamak (ceza, yasak)|Die Regierung verhängte ein Ausgehverbot.|Hükümet sokağa çıkma yasağı uyguladı.
+C1|İleri fiiller|verkörpern|verkörpert, verkörperte, hat verkörpert|temsil etmek, cisimleştirmek|Er verkörpert den typischen Wiener.|Tipik Viyanalıyı temsil ediyor.
+C1|İleri fiiller|verleihen|verleiht, verlieh, hat verliehen|vermek (ödül); ödünç vermek|Ihr wurde ein Preis verliehen.|Ona bir ödül verildi.
+C1|İleri fiiller|vernachlässigen|vernachlässigt, vernachlässigte, hat vernachlässigt|ihmal etmek|Er vernachlässigt seine Familie.|Ailesini ihmal ediyor.
+C1|İleri fiiller|verwerfen|verwirft, verwarf, hat verworfen|reddetmek, bir kenara atmak|Wir haben den Plan verworfen.|Planı rafa kaldırdık.
+C1|İleri fiiller|vorantreiben|treibt voran, trieb voran, hat vorangetrieben|ilerletmek|Wir treiben die Digitalisierung voran.|Dijitalleşmeyi ilerletiyoruz.
+C1|İleri fiiller|wahren|wahrt, wahrte, hat gewahrt|korumak (saygınlık)|Er versucht, das Gesicht zu wahren.|Yüzünü kurtarmaya çalışıyor.
+C1|İleri fiiller|würdigen|würdigt, würdigte, hat gewürdigt|takdir etmek, onurlandırmak|Der Bürgermeister würdigte ihre Arbeit.|Belediye başkanı çalışmalarını takdir etti.
+C1|İleri fiiller|zugrunde liegen|liegt zugrunde, lag zugrunde, hat zugrunde gelegen|temelinde yatmak|Dem Problem liegt ein Missverständnis zugrunde.|Sorunun temelinde bir yanlış anlama yatıyor.
+C1|İleri fiiller|zurückgreifen auf|greift zurück, griff zurück, hat zurückgegriffen|-e başvurmak|Wir greifen auf alte Daten zurück.|Eski verilere başvuruyoruz.
+C1|İleri fiiller|zusichern|sichert zu, sicherte zu, hat zugesichert|güvence vermek|Er hat mir seine Hilfe zugesichert.|Bana yardım edeceğine dair güvence verdi.
+C1|İleri fiiller|zuweisen|weist zu, wies zu, hat zugewiesen|tahsis etmek|Jedem Mitarbeiter wird ein Platz zugewiesen.|Her çalışana bir yer tahsis ediliyor.
+C1|İleri fiiller|zuwiderlaufen|läuft zuwider, lief zuwider, ist zuwidergelaufen|aykırı olmak|Das läuft unseren Interessen zuwider.|Bu çıkarlarımıza aykırı.

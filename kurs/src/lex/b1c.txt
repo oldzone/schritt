@@ -1,0 +1,82 @@
+B1|Toplum ve politika|die Demokratie|die Demokratien|demokrasi|In einer Demokratie wählt das Volk.|Demokraside halk seçer.
+B1|Toplum ve politika|das Volk|die Völker|halk, millet|Das Volk hat entschieden.|Halk karar verdi.
+B1|Toplum ve politika|der Bürger|die Bürger|vatandaş|Alle Bürger haben die gleichen Rechte.|Tüm vatandaşlar eşit haklara sahip.
+B1|Toplum ve politika|das Recht|die Rechte|hak; hukuk|Jeder hat das Recht auf Bildung.|Herkesin eğitim hakkı var.
+B1|Toplum ve politika|die Pflicht|die Pflichten|görev, yükümlülük|Steuern zu zahlen ist Pflicht.|Vergi ödemek zorunludur.
+B1|Toplum ve politika|die Freiheit|die Freiheiten|özgürlük|Die Meinungsfreiheit ist wichtig.|İfade özgürlüğü önemli.
+B1|Toplum ve politika|die Gleichberechtigung|(çoğulu yok)|eşit haklar|Gleichberechtigung von Mann und Frau ist im Gesetz verankert.|Kadın erkek eşitliği yasada güvence altında.
+B1|Toplum ve politika|die Partei|die Parteien|parti (siyasi)|Welche Partei hat die Wahl gewonnen?|Seçimi hangi parti kazandı?
+B1|Toplum ve politika|der Politiker|die Politiker|politikacı|Viele Politiker versprechen viel.|Birçok politikacı çok şey vaat eder.
+B1|Toplum ve politika|der Bundeskanzler|die Bundeskanzler|federal şansölye|Der Bundeskanzler hält eine Rede.|Federal şansölye bir konuşma yapıyor.
+B1|Toplum ve politika|der Präsident|die Präsidenten|cumhurbaşkanı, başkan|Der Präsident besucht Berlin.|Cumhurbaşkanı Berlin'i ziyaret ediyor.
+B1|Toplum ve politika|der Minister|die Minister|bakan|Die Ministerin hat ein neues Gesetz vorgestellt.|Bakan yeni bir yasa tanıttı.
+B1|Toplum ve politika|das Parlament|die Parlamente|parlamento, meclis|Das Parlament stimmt über das Gesetz ab.|Meclis yasa hakkında oylama yapıyor.
+B1|Toplum ve politika|abstimmen|stimmt ab, stimmte ab, hat abgestimmt|oylamak|Die Bürger stimmen über das Projekt ab.|Vatandaşlar proje hakkında oy kullanıyor.
+B1|Toplum ve politika|wählen gehen|geht wählen, ging wählen, ist wählen gegangen|oy vermeye gitmek|Am Sonntag gehe ich wählen.|Pazar günü oy vermeye gidiyorum.
+B1|Toplum ve politika|die Stimme|die Stimmen|ses; oy|Die Partei bekam 30 Prozent der Stimmen.|Parti oyların yüzde 30'unu aldı.
+B1|Toplum ve politika|die Mehrheit|die Mehrheiten|çoğunluk|Die Mehrheit ist dagegen.|Çoğunluk buna karşı.
+B1|Toplum ve politika|die Minderheit|die Minderheiten|azınlık|Die Rechte von Minderheiten müssen geschützt werden.|Azınlıkların hakları korunmalı.
+B1|Toplum ve politika|die Opposition|die Oppositionen|muhalefet|Die Opposition kritisiert die Regierung.|Muhalefet hükümeti eleştiriyor.
+B1|Toplum ve politika|kritisieren|kritisiert, kritisierte, hat kritisiert|eleştirmek|Er kritisiert alles.|Her şeyi eleştiriyor.
+B1|Toplum ve politika|die Kritik|die Kritiken|eleştiri|Danke für die konstruktive Kritik.|Yapıcı eleştiri için teşekkürler.
+B1|Toplum ve politika|die Demonstration|die Demonstrationen|gösteri yürüyüşü|Tausende nahmen an der Demonstration teil.|Binlerce kişi gösteriye katıldı.
+B1|Toplum ve politika|protestieren|protestiert, protestierte, hat protestiert|protesto etmek|Die Studenten protestieren gegen die Gebühren.|Öğrenciler harçları protesto ediyor.
+B1|Toplum ve politika|teilnehmen|nimmt teil, nahm teil, hat teilgenommen|katılmak|Ich nehme an dem Kurs teil.|Kursa katılıyorum.
+B1|Toplum ve politika|die Teilnahme|(çoğulu nadir)|katılım|Die Teilnahme ist freiwillig.|Katılım gönüllü.
+B1|Toplum ve politika|freiwillig|(sıfat)|gönüllü|Er arbeitet freiwillig im Tierheim.|Hayvan barınağında gönüllü çalışıyor.
+B1|Toplum ve politika|das Ehrenamt|die Ehrenämter|gönüllü görev|Viele Menschen engagieren sich im Ehrenamt.|Birçok insan gönüllü işlerde yer alıyor.
+B1|Toplum ve politika|sich engagieren|engagiert sich, engagierte sich, hat sich engagiert|aktif olarak katılmak|Sie engagiert sich für den Umweltschutz.|Çevre koruma için aktif çalışıyor.
+B1|Toplum ve politika|die Integration|(çoğulu nadir)|uyum, entegrasyon|Sprache ist der Schlüssel zur Integration.|Dil uyumun anahtarıdır.
+B1|Toplum ve politika|der Integrationskurs|die Integrationskurse|uyum kursu|Im Integrationskurs lernt man Sprache und Kultur.|Uyum kursunda dil ve kültür öğrenilir.
+B1|Toplum ve politika|die Einwanderung|(çoğulu nadir)|göç (gelen)|Das Land braucht Einwanderung.|Ülkenin göçe ihtiyacı var.
+B1|Toplum ve politika|der Einwanderer|die Einwanderer|göçmen|Viele Einwanderer arbeiten in der Pflege.|Birçok göçmen bakım sektöründe çalışıyor.
+B1|Toplum ve politika|auswandern|wandert aus, wanderte aus, ist ausgewandert|göç etmek (ülkeden)|Wir wollen nach Österreich auswandern.|Avusturya'ya göç etmek istiyoruz.
+B1|Toplum ve politika|der Flüchtling|die Flüchtlinge|mülteci|Das Land hat viele Flüchtlinge aufgenommen.|Ülke birçok mülteci kabul etti.
+B1|Toplum ve politika|die Herkunft|(çoğulu nadir)|köken|Die Herkunft spielt keine Rolle.|Kökenin önemi yok.
+B1|Toplum ve politika|die Staatsbürgerschaft|die Staatsbürgerschaften|vatandaşlık|Er hat die österreichische Staatsbürgerschaft beantragt.|Avusturya vatandaşlığına başvurdu.
+B1|Toplum ve politika|die Aufenthaltserlaubnis|die Aufenthaltserlaubnisse|oturma izni|Meine Aufenthaltserlaubnis läuft im Mai ab.|Oturma iznim mayısta bitiyor.
+B1|Toplum ve politika|die Diskriminierung|die Diskriminierungen|ayrımcılık|Diskriminierung am Arbeitsplatz ist verboten.|İş yerinde ayrımcılık yasaktır.
+B1|Toplum ve politika|das Vorurteil|die Vorurteile|önyargı|Wir müssen Vorurteile abbauen.|Önyargıları azaltmalıyız.
+B1|Toplum ve politika|die Toleranz|(çoğulu nadir)|hoşgörü|Toleranz ist die Basis für das Zusammenleben.|Hoşgörü birlikte yaşamın temelidir.
+B1|Toplum ve politika|respektieren|respektiert, respektierte, hat respektiert|saygı duymak|Ich respektiere deine Meinung.|Fikrine saygı duyuyorum.
+B1|Toplum ve politika|der Respekt|(çoğulu yok)|saygı|Er behandelt alle mit Respekt.|Herkese saygıyla davranıyor.
+B1|Toplum ve politika|die Armut|(çoğulu yok)|yoksulluk|Armut ist ein großes Problem.|Yoksulluk büyük bir sorun.
+B1|Toplum ve politika|der Reichtum|die Reichtümer|zenginlik|Der Reichtum ist ungleich verteilt.|Zenginlik eşit olmayan şekilde dağılmış.
+B1|Toplum ve politika|die Gerechtigkeit|(çoğulu yok)|adalet|Sie kämpft für soziale Gerechtigkeit.|Sosyal adalet için mücadele ediyor.
+B1|Toplum ve politika|gerecht|gerechter, am gerechtesten|adil|Das ist nicht gerecht!|Bu adil değil!
+B1|Toplum ve politika|ungerecht|(sıfat)|adaletsiz|Die Entscheidung ist ungerecht.|Karar adaletsiz.
+B1|Toplum ve politika|sozial|(sıfat)|sosyal|Er arbeitet in einem sozialen Beruf.|Sosyal bir meslekte çalışıyor.
+B1|Toplum ve politika|die Bevölkerung|die Bevölkerungen|nüfus, halk|Die Bevölkerung wird älter.|Nüfus yaşlanıyor.
+B1|Toplum ve politika|die Generation|die Generationen|kuşak|Die junge Generation denkt anders.|Genç kuşak farklı düşünüyor.
+B1|Toplum ve politika|die Gemeinschaft|die Gemeinschaften|topluluk|Die Gemeinschaft hilft den Nachbarn.|Topluluk komşulara yardım ediyor.
+B1|Toplum ve politika|die Gemeinde|die Gemeinden|belde, cemaat|Die Gemeinde baut eine neue Schule.|Belediye yeni bir okul yapıyor.
+B1|Toplum ve politika|das Bundesland|die Bundesländer|eyalet|Österreich hat neun Bundesländer.|Avusturya'nın dokuz eyaleti var.
+B1|Toplum ve politika|die Europäische Union|(çoğulu yok)|Avrupa Birliği|Österreich ist Mitglied der Europäischen Union.|Avusturya Avrupa Birliği üyesi.
+B1|Toplum ve politika|sorgen für|sorgt, sorgte, hat gesorgt|sağlamak, ilgilenmek|Wer sorgt für die Kinder?|Çocuklara kim bakıyor?
+B1|Toplum ve politika|das Verbrechen|die Verbrechen|suç|Die Zahl der Verbrechen ist gesunken.|Suç sayısı düştü.
+B1|Toplum ve politika|der Verbrecher|die Verbrecher|suçlu|Die Polizei hat den Verbrecher gefasst.|Polis suçluyu yakaladı.
+B1|Toplum ve politika|der Dieb|die Diebe|hırsız|Der Dieb ist geflohen.|Hırsız kaçtı.
+B1|Toplum ve politika|der Diebstahl|die Diebstähle|hırsızlık|Ich möchte einen Diebstahl melden.|Bir hırsızlık bildirmek istiyorum.
+B1|Toplum ve politika|Anzeige erstatten|erstattet Anzeige, erstattete Anzeige, hat Anzeige erstattet|şikâyette bulunmak (polise)|Ich habe Anzeige bei der Polizei erstattet.|Polise şikâyette bulundum.
+B1|Toplum ve politika|der Prozess|die Prozesse|dava; süreç|Der Prozess dauert schon zwei Jahre.|Dava iki yıldır sürüyor.
+B1|Toplum ve politika|schuldig|(sıfat)|suçlu|Der Angeklagte ist schuldig.|Sanık suçlu.
+B1|Toplum ve politika|unschuldig|(sıfat)|masum|Er sagt, er ist unschuldig.|Masum olduğunu söylüyor.
+B1|Toplum ve politika|das Gefängnis|die Gefängnisse|hapishane|Er muss zwei Jahre ins Gefängnis.|İki yıl hapse girmesi gerekiyor.
+B1|Toplum ve politika|der Zeuge|die Zeugen|tanık|Gibt es Zeugen für den Unfall?|Kazanın tanığı var mı?
+B1|Toplum ve politika|der Vorfall|die Vorfälle|olay|Der Vorfall wurde der Polizei gemeldet.|Olay polise bildirildi.
+B1|Toplum ve politika|melden|meldet, meldete, hat gemeldet|bildirmek|Melden Sie den Schaden der Versicherung.|Hasarı sigortaya bildirin.
+B1|Toplum ve politika|der Schaden|die Schäden|hasar, zarar|Der Sturm hat großen Schaden angerichtet.|Fırtına büyük hasara yol açtı.
+B1|Toplum ve politika|die Katastrophe|die Katastrophen|felaket|Das Erdbeben war eine Katastrophe.|Deprem bir felaketti.
+B1|Toplum ve politika|das Erdbeben|die Erdbeben|deprem|In der Türkei gibt es oft Erdbeben.|Türkiye'de sık deprem olur.
+B1|Toplum ve politika|die Überschwemmung|die Überschwemmungen|sel|Nach dem Regen gab es Überschwemmungen.|Yağmurdan sonra seller oldu.
+B1|Toplum ve politika|das Feuer|die Feuer|ateş, yangın|Das Feuer hat das ganze Haus zerstört.|Yangın bütün evi yok etti.
+B1|Toplum ve politika|zerstören|zerstört, zerstörte, hat zerstört|yok etmek, tahrip etmek|Der Krieg hat die Stadt zerstört.|Savaş şehri yıktı.
+B1|Toplum ve politika|retten|rettet, rettete, hat gerettet|kurtarmak|Die Feuerwehr hat die Familie gerettet.|İtfaiye aileyi kurtardı.
+B1|Toplum ve politika|die Hilfsorganisation|die Hilfsorganisationen|yardım kuruluşu|Die Hilfsorganisation sammelt Spenden.|Yardım kuruluşu bağış topluyor.
+B1|Toplum ve politika|die Spende|die Spenden|bağış|Jede Spende hilft.|Her bağış yardımcı olur.
+B1|Toplum ve politika|spenden|spendet, spendete, hat gespendet|bağışlamak|Wir spenden jedes Jahr Geld.|Her yıl para bağışlıyoruz.
+B1|Toplum ve politika|unterstützen|unterstützt, unterstützte, hat unterstützt|desteklemek|Meine Familie unterstützt mich.|Ailem beni destekliyor.
+B1|Toplum ve politika|die Unterstützung|die Unterstützungen|destek|Danke für deine Unterstützung!|Desteğin için teşekkürler!
+B1|Toplum ve politika|die Öffentlichkeit|(çoğulu yok)|kamuoyu|Die Öffentlichkeit wurde informiert.|Kamuoyu bilgilendirildi.
+B1|Toplum ve politika|informieren|informiert, informierte, hat informiert|bilgilendirmek|Bitte informieren Sie mich rechtzeitig.|Lütfen beni zamanında bilgilendirin.
+B1|Toplum ve politika|sich informieren|informiert sich, informierte sich, hat sich informiert|bilgi edinmek|Ich informiere mich im Internet.|İnternetten bilgi ediniyorum.

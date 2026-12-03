@@ -1,0 +1,94 @@
+B1|Eğitim ve bilim|die Bildung|(çoğulu yok)|eğitim (genel)|Bildung ist der Schlüssel zum Erfolg.|Eğitim başarının anahtarıdır.
+B1|Eğitim ve bilim|das Bildungssystem|die Bildungssysteme|eğitim sistemi|Das österreichische Bildungssystem ist anders.|Avusturya eğitim sistemi farklı.
+B1|Eğitim ve bilim|die Schulpflicht|(çoğulu yok)|zorunlu eğitim|In Deutschland gibt es eine Schulpflicht.|Almanya'da zorunlu eğitim var.
+B1|Eğitim ve bilim|der Schulabschluss|die Schulabschlüsse|okul diploması|Ohne Schulabschluss ist es schwer, Arbeit zu finden.|Okul diploması olmadan iş bulmak zor.
+B1|Eğitim ve bilim|die Hochschule|die Hochschulen|yüksekokul, üniversite|Sie studiert an einer Fachhochschule.|Bir uygulamalı bilimler üniversitesinde okuyor.
+B1|Eğitim ve bilim|das Studienfach|die Studienfächer|bölüm (üniversite)|Welches Studienfach hast du gewählt?|Hangi bölümü seçtin?
+B1|Eğitim ve bilim|der Studiengang|die Studiengänge|program, bölüm|Der Studiengang dauert sechs Semester.|Program altı dönem sürüyor.
+B1|Eğitim ve bilim|der Bachelor|die Bachelors|lisans derecesi|Nach dem Bachelor mache ich einen Master.|Lisanstan sonra yüksek lisans yapacağım.
+B1|Eğitim ve bilim|der Master|die Master|yüksek lisans|Er hat einen Master in Elektrotechnik.|Elektrik mühendisliğinde yüksek lisansı var.
+B1|Eğitim ve bilim|die Doktorarbeit|die Doktorarbeiten|doktora tezi|Sie schreibt an ihrer Doktorarbeit.|Doktora tezini yazıyor.
+B1|Eğitim ve bilim|das Stipendium|die Stipendien|burs|Er hat ein Stipendium bekommen.|Burs aldı.
+B1|Eğitim ve bilim|die Studiengebühr|die Studiengebühren|okul harcı|In Österreich sind die Studiengebühren niedrig.|Avusturya'da okul harçları düşük.
+B1|Eğitim ve bilim|sich einschreiben|schreibt sich ein, schrieb sich ein, hat sich eingeschrieben|kaydolmak (üniversiteye)|Ich habe mich an der Uni eingeschrieben.|Üniversiteye kaydoldum.
+B1|Eğitim ve bilim|der Professor|die Professoren|profesör|Der Professor hält eine Vorlesung.|Profesör ders veriyor.
+B1|Eğitim ve bilim|das Seminar|die Seminare|seminer|Im Seminar diskutieren wir viel.|Seminerde çok tartışıyoruz.
+B1|Eğitim ve bilim|das Referat|die Referate|sunum, ödev sunumu|Ich halte morgen ein Referat über Wien.|Yarın Viyana hakkında bir sunum yapıyorum.
+B1|Eğitim ve bilim|die Hausarbeit|die Hausarbeiten|dönem ödevi|Die Hausarbeit muss 15 Seiten lang sein.|Dönem ödevi 15 sayfa olmalı.
+B1|Eğitim ve bilim|die Klausur|die Klausuren|yazılı sınav|Die Klausur war sehr schwer.|Yazılı sınav çok zordu.
+B1|Eğitim ve bilim|die mündliche Prüfung|die mündlichen Prüfungen|sözlü sınav|Die mündliche Prüfung dauert 15 Minuten.|Sözlü sınav 15 dakika sürüyor.
+B1|Eğitim ve bilim|schriftlich|(sıfat)|yazılı|Bitte antworten Sie schriftlich.|Lütfen yazılı cevap verin.
+B1|Eğitim ve bilim|mündlich|(sıfat)|sözlü|Die Vereinbarung war nur mündlich.|Anlaşma sadece sözlüydü.
+B1|Eğitim ve bilim|sich vorbereiten|bereitet sich vor, bereitete sich vor, hat sich vorbereitet|hazırlanmak|Ich bereite mich auf die Prüfung vor.|Sınava hazırlanıyorum.
+B1|Eğitim ve bilim|die Vorbereitung|die Vorbereitungen|hazırlık|Die Vorbereitung hat drei Monate gedauert.|Hazırlık üç ay sürdü.
+B1|Eğitim ve bilim|auswendig lernen|lernt auswendig, lernte auswendig, hat auswendig gelernt|ezberlemek|Ich lerne die Verben auswendig.|Fiilleri ezberliyorum.
+B1|Eğitim ve bilim|die Vokabel|die Vokabeln|kelime (öğrenilen)|Ich lerne zehn neue Vokabeln pro Tag.|Günde on yeni kelime öğreniyorum.
+B1|Eğitim ve bilim|der Wortschatz|(çoğulu nadir)|kelime hazinesi|Mein Wortschatz wird immer größer.|Kelime hazinem gittikçe büyüyor.
+B1|Eğitim ve bilim|der Fortschritt|die Fortschritte|ilerleme|Du machst große Fortschritte.|Büyük ilerleme kaydediyorsun.
+B1|Eğitim ve bilim|die Lernmethode|die Lernmethoden|öğrenme yöntemi|Jeder hat seine eigene Lernmethode.|Herkesin kendi öğrenme yöntemi var.
+B1|Eğitim ve bilim|die Methode|die Methoden|yöntem|Diese Methode funktioniert gut.|Bu yöntem iyi işliyor.
+B1|Eğitim ve bilim|die Wissenschaft|die Wissenschaften|bilim|Die Wissenschaft macht große Fortschritte.|Bilim büyük ilerlemeler kaydediyor.
+B1|Eğitim ve bilim|wissenschaftlich|(sıfat)|bilimsel|Das ist wissenschaftlich bewiesen.|Bu bilimsel olarak kanıtlanmış.
+B1|Eğitim ve bilim|die Forschung|die Forschungen|araştırma|Sie arbeitet in der Forschung.|Araştırma alanında çalışıyor.
+B1|Eğitim ve bilim|forschen|forscht, forschte, hat geforscht|araştırma yapmak|Er forscht über Krebs.|Kanser üzerine araştırma yapıyor.
+B1|Eğitim ve bilim|die Studie|die Studien|araştırma, çalışma|Eine neue Studie zeigt, dass Schlaf wichtig ist.|Yeni bir çalışma uykunun önemli olduğunu gösteriyor.
+B1|Eğitim ve bilim|das Experiment|die Experimente|deney|Die Schüler machen ein Experiment.|Öğrenciler bir deney yapıyor.
+B1|Eğitim ve bilim|beweisen|beweist, bewies, hat bewiesen|kanıtlamak|Kannst du das beweisen?|Bunu kanıtlayabilir misin?
+B1|Eğitim ve bilim|der Beweis|die Beweise|kanıt|Es gibt keine Beweise.|Hiç kanıt yok.
+B1|Eğitim ve bilim|die Theorie|die Theorien|teori|In der Theorie klingt das gut.|Teoride kulağa iyi geliyor.
+B1|Eğitim ve bilim|die Erfindung|die Erfindungen|icat|Das Telefon war eine wichtige Erfindung.|Telefon önemli bir icattı.
+B1|Eğitim ve bilim|erfinden|erfindet, erfand, hat erfunden|icat etmek|Wer hat das Auto erfunden?|Arabayı kim icat etti?
+B1|Eğitim ve bilim|entdecken|entdeckt, entdeckte, hat entdeckt|keşfetmek|Kolumbus hat Amerika entdeckt.|Kolomb Amerika'yı keşfetti.
+B1|Eğitim ve bilim|die Entdeckung|die Entdeckungen|keşif|Die Entdeckung war eine Sensation.|Keşif büyük bir olaydı.
+B1|Eğitim ve bilim|die Entwicklung|die Entwicklungen|gelişme, geliştirme|Die Entwicklung der Technik ist rasant.|Teknolojinin gelişimi çok hızlı.
+B1|Eğitim ve bilim|entwickeln|entwickelt, entwickelte, hat entwickelt|geliştirmek|Die Firma entwickelt neue Software.|Firma yeni yazılım geliştiriyor.
+B1|Eğitim ve bilim|die Technik|die Techniken|teknik, teknoloji|Ich interessiere mich für Technik.|Teknolojiyle ilgileniyorum.
+B1|Eğitim ve bilim|technisch|(sıfat)|teknik|Wir haben ein technisches Problem.|Teknik bir sorunumuz var.
+B1|Eğitim ve bilim|die Mathematik|(çoğulu yok)|matematik|Mathematik war mein Lieblingsfach.|Matematik en sevdiğim dersti.
+B1|Eğitim ve bilim|die Physik|(çoğulu yok)|fizik|Er studiert Physik.|Fizik okuyor.
+B1|Eğitim ve bilim|die Chemie|(çoğulu yok)|kimya|Chemie fand ich in der Schule schwer.|Okulda kimyayı zor bulurdum.
+B1|Eğitim ve bilim|die Biologie|(çoğulu yok)|biyoloji|In Biologie lernen wir über Pflanzen.|Biyolojide bitkileri öğreniyoruz.
+B1|Eğitim ve bilim|das Schulfach Geschichte|(çoğulu yok)|tarih dersi|In Geschichte lernen wir über das Mittelalter.|Tarih dersinde Orta Çağ'ı öğreniyoruz.
+B1|Eğitim ve bilim|die Erdkunde|(çoğulu yok)|coğrafya|In Erdkunde lernen wir die Hauptstädte.|Coğrafyada başkentleri öğreniyoruz.
+B1|Eğitim ve bilim|die Informatik|(çoğulu yok)|bilgisayar bilimleri|Informatik ist ein beliebtes Studienfach.|Bilgisayar bilimleri popüler bir bölüm.
+B1|Eğitim ve bilim|die Elektrotechnik|(çoğulu yok)|elektrik mühendisliği|Ich habe Elektrotechnik studiert.|Elektrik mühendisliği okudum.
+B1|Eğitim ve bilim|die Medizin|(çoğulu yok)|tıp; ilaç|Sie studiert Medizin in Wien.|Viyana'da tıp okuyor.
+B1|Eğitim ve bilim|die Philosophie|die Philosophien|felsefe|Philosophie stellt große Fragen.|Felsefe büyük sorular sorar.
+B1|Eğitim ve bilim|die Psychologie|(çoğulu yok)|psikoloji|Sie interessiert sich für Psychologie.|Psikolojiyle ilgileniyor.
+B1|Eğitim ve bilim|die Kunst|die Künste|sanat|Moderne Kunst verstehe ich nicht.|Modern sanatı anlamıyorum.
+B1|Eğitim ve bilim|die Literatur|die Literaturen|edebiyat|Ich lese gern deutsche Literatur.|Alman edebiyatı okumayı severim.
+B1|Eğitim ve bilim|der Roman|die Romane|roman|Der Roman hat 500 Seiten.|Roman 500 sayfa.
+B1|Eğitim ve bilim|der Autor|die Autoren|yazar|Der Autor liest aus seinem neuen Buch.|Yazar yeni kitabından okuyor.
+B1|Eğitim ve bilim|der Schriftsteller|die Schriftsteller|yazar (edebî)|Goethe ist ein berühmter Schriftsteller.|Goethe ünlü bir yazar.
+B1|Eğitim ve bilim|das Gedicht|die Gedichte|şiir|Die Kinder lernen ein Gedicht.|Çocuklar bir şiir öğreniyor.
+B1|Eğitim ve bilim|die Sprachschule|die Sprachschulen|dil okulu|Ich lerne Deutsch an einer Sprachschule.|Almancayı bir dil okulunda öğreniyorum.
+B1|Eğitim ve bilim|der Teilnehmer|die Teilnehmer|katılımcı|Der Kurs hat zwölf Teilnehmer.|Kursun on iki katılımcısı var.
+B1|Eğitim ve bilim|der Dozent|die Dozenten|öğretim görevlisi|Der Dozent erklärt sehr gut.|Öğretim görevlisi çok iyi anlatıyor.
+B1|Eğitim ve bilim|die Bewertung|die Bewertungen|değerlendirme|Die Bewertung erfolgt nach Punkten.|Değerlendirme puanlara göre yapılıyor.
+B1|Eğitim ve bilim|bewerten|bewertet, bewertete, hat bewertet|değerlendirmek|Der Lehrer bewertet die Aufsätze.|Öğretmen kompozisyonları değerlendiriyor.
+B1|Eğitim ve bilim|der Aufsatz|die Aufsätze|kompozisyon|Schreiben Sie einen Aufsatz über Ihre Heimat.|Memleketiniz hakkında bir kompozisyon yazın.
+B1|Eğitim ve bilim|die Zusammenfassung|die Zusammenfassungen|özet|Schreib eine kurze Zusammenfassung des Textes.|Metnin kısa bir özetini yaz.
+B1|Eğitim ve bilim|zusammenfassen|fasst zusammen, fasste zusammen, hat zusammengefasst|özetlemek|Kannst du das kurz zusammenfassen?|Bunu kısaca özetleyebilir misin?
+B1|Eğitim ve bilim|die Tabelle|die Tabellen|tablo|Die Tabelle zeigt die Ergebnisse.|Tablo sonuçları gösteriyor.
+B1|Eğitim ve bilim|die Grafik|die Grafiken|grafik|In der Grafik sieht man die Entwicklung.|Grafikte gelişme görülüyor.
+B1|Eğitim ve bilim|das Thema|die Themen|konu|Das Thema ist sehr interessant.|Konu çok ilginç.
+B1|Eğitim ve bilim|der Inhalt|die Inhalte|içerik|Der Inhalt des Buches ist spannend.|Kitabın içeriği heyecanlı.
+B1|Eğitim ve bilim|der Begriff|die Begriffe|kavram, terim|Diesen Begriff kenne ich nicht.|Bu terimi bilmiyorum.
+B1|Eğitim ve bilim|die Definition|die Definitionen|tanım|Wie lautet die Definition?|Tanımı nedir?
+B1|Eğitim ve bilim|das Kapitel|die Kapitel|bölüm (kitap)|Lest bis morgen das dritte Kapitel.|Yarına kadar üçüncü bölümü okuyun.
+B1|Eğitim ve bilim|der Absatz|die Absätze|paragraf|Im zweiten Absatz steht die Antwort.|Cevap ikinci paragrafta.
+B1|Eğitim ve bilim|die Zeile|die Zeilen|satır|Lesen Sie die erste Zeile.|İlk satırı okuyun.
+B1|Eğitim ve bilim|unterstreichen|unterstreicht, unterstrich, hat unterstrichen|altını çizmek|Unterstreichen Sie die Verben.|Fiillerin altını çizin.
+B1|Eğitim ve bilim|markieren|markiert, markierte, hat markiert|işaretlemek|Markieren Sie die richtige Antwort.|Doğru cevabı işaretleyin.
+B1|Eğitim ve bilim|ankreuzen|kreuzt an, kreuzte an, hat angekreuzt|çarpı ile işaretlemek|Kreuzen Sie an: richtig oder falsch?|İşaretleyin: doğru mu yanlış mı?
+B1|Eğitim ve bilim|ergänzen|ergänzt, ergänzte, hat ergänzt|tamamlamak|Ergänzen Sie die Sätze.|Cümleleri tamamlayın.
+B1|Eğitim ve bilim|zuordnen|ordnet zu, ordnete zu, hat zugeordnet|eşleştirmek|Ordnen Sie die Bilder den Texten zu.|Resimleri metinlerle eşleştirin.
+B1|Eğitim ve bilim|die Lücke|die Lücken|boşluk|Füllen Sie die Lücken aus.|Boşlukları doldurun.
+B1|Eğitim ve bilim|begründen|begründet, begründete, hat begründet|gerekçelendirmek|Begründen Sie Ihre Meinung.|Fikrinizi gerekçelendirin.
+B1|Eğitim ve bilim|die Begründung|die Begründungen|gerekçe|Ohne Begründung ist die Antwort nicht vollständig.|Gerekçe olmadan cevap eksik.
+B1|Eğitim ve bilim|das Argument|die Argumente|argüman|Das ist ein gutes Argument.|Bu iyi bir argüman.
+B1|Eğitim ve bilim|der Vorteil|die Vorteile|avantaj|Das hat viele Vorteile.|Bunun birçok avantajı var.
+B1|Eğitim ve bilim|der Nachteil|die Nachteile|dezavantaj|Der Nachteil ist der hohe Preis.|Dezavantajı yüksek fiyat.
+B1|Eğitim ve bilim|die Erklärung|die Erklärungen|açıklama|Danke für die gute Erklärung.|İyi açıklama için teşekkürler.
+B1|Eğitim ve bilim|das Missverständnis|die Missverständnisse|yanlış anlama|Das war ein Missverständnis.|Bu bir yanlış anlamaydı.
+B1|Eğitim ve bilim|missverstehen|missversteht, missverstand, hat missverstanden|yanlış anlamak|Du hast mich missverstanden.|Beni yanlış anladın.

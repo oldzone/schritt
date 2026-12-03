@@ -1,0 +1,85 @@
+B2|Sıfatlar|angemessen|(sıfat)|uygun, makul|Der Preis ist angemessen.|Fiyat makul.
+B2|Sıfatlar|unangemessen|(sıfat)|uygunsuz|Sein Verhalten war unangemessen.|Davranışı uygunsuzdu.
+B2|Sıfatlar|anspruchsvoll|anspruchsvoller, am anspruchsvollsten|zahmetli, yüksek beklentili|Die Aufgabe ist sehr anspruchsvoll.|Görev çok zorlu.
+B2|Sıfatlar|anschaulich|(sıfat)|açık, somut|Er erklärt sehr anschaulich.|Çok somut anlatıyor.
+B2|Sıfatlar|auffällig|(sıfat)|göze çarpan|Sie trägt auffällige Kleidung.|Dikkat çekici kıyafetler giyiyor.
+B2|Sıfatlar|aufwendig|aufwendiger, am aufwendigsten|zahmetli, masraflı|Die Renovierung war sehr aufwendig.|Tadilat çok zahmetliydi.
+B2|Sıfatlar|ausgeglichen|(sıfat)|dengeli|Sie ist ein ausgeglichener Mensch.|Dengeli bir insan.
+B2|Sıfatlar|ausschlaggebend|(sıfat)|belirleyici|Der Preis war ausschlaggebend.|Fiyat belirleyici oldu.
+B2|Sıfatlar|außergewöhnlich|(sıfat)|olağanüstü|Das ist eine außergewöhnliche Leistung.|Bu olağanüstü bir başarı.
+B2|Sıfatlar|bedenklich|(sıfat)|endişe verici|Die Entwicklung ist bedenklich.|Gelişme endişe verici.
+B2|Sıfatlar|beachtlich|(sıfat)|kayda değer|Er hat beachtliche Fortschritte gemacht.|Kayda değer ilerleme kaydetti.
+B2|Sıfatlar|befriedigend|(sıfat)|tatmin edici|Das Ergebnis ist nicht befriedigend.|Sonuç tatmin edici değil.
+B2|Sıfatlar|belastend|(sıfat)|yıpratıcı|Die Situation ist sehr belastend.|Durum çok yıpratıcı.
+B2|Sıfatlar|berechtigt|(sıfat)|haklı, yetkili|Ihre Kritik ist berechtigt.|Eleştiriniz haklı.
+B2|Sıfatlar|bewährt|(sıfat)|kendini kanıtlamış|Das ist eine bewährte Methode.|Bu kendini kanıtlamış bir yöntem.
+B2|Sıfatlar|bezahlbar|(sıfat)|uygun fiyatlı|Bezahlbarer Wohnraum ist knapp.|Uygun fiyatlı konut kıt.
+B2|Sıfatlar|durchschnittlich|(sıfat)|ortalama|Das durchschnittliche Einkommen ist gestiegen.|Ortalama gelir arttı.
+B2|Sıfatlar|eigenständig|(sıfat)|bağımsız|Sie arbeitet sehr eigenständig.|Çok bağımsız çalışıyor.
+B2|Sıfatlar|eindrucksvoll|(sıfat)|etkileyici|Die Rede war eindrucksvoll.|Konuşma etkileyiciydi.
+B2|Sıfatlar|einheitlich|(sıfat)|tek tip, birörnek|Es gibt keine einheitliche Regelung.|Tek tip bir düzenleme yok.
+B2|Sıfatlar|entscheidend|(sıfat)|belirleyici|Das ist der entscheidende Punkt.|Belirleyici nokta bu.
+B2|Sıfatlar|enorm|(sıfat)|muazzam|Die Kosten sind enorm.|Masraflar muazzam.
+B2|Sıfatlar|erforderlich|(sıfat)|gerekli|Eine Anmeldung ist erforderlich.|Kayıt gerekli.
+B2|Sıfatlar|erheblich|(sıfat)|önemli ölçüde|Die Preise sind erheblich gestiegen.|Fiyatlar önemli ölçüde arttı.
+B2|Sıfatlar|ersichtlich|(sıfat)|görülebilir, açık|Aus der Tabelle ist ersichtlich, dass …|Tablodan görüldüğü üzere …
+B2|Sıfatlar|fragwürdig|(sıfat)|şüpheli, sorgulanabilir|Die Methoden sind fragwürdig.|Yöntemler şüpheli.
+B2|Sıfatlar|gegenseitig|(sıfat)|karşılıklı|Wir helfen uns gegenseitig.|Birbirimize yardım ediyoruz.
+B2|Sıfatlar|gegenwärtig|(sıfat)|şimdiki, mevcut|Die gegenwärtige Lage ist schwierig.|Mevcut durum zor.
+B2|Sıfatlar|gering|geringer, am geringsten|az, düşük|Das Risiko ist gering.|Risk düşük.
+B2|Sıfatlar|gezielt|(sıfat)|hedefli|Wir suchen gezielt nach Fachkräften.|Hedefli olarak uzman eleman arıyoruz.
+B2|Sıfatlar|gleichberechtigt|(sıfat)|eşit haklara sahip|Mann und Frau sind gleichberechtigt.|Kadın ve erkek eşit haklara sahip.
+B2|Sıfatlar|gleichgültig|(sıfat)|kayıtsız|Das ist mir gleichgültig.|Bu benim için fark etmez.
+B2|Sıfatlar|gleichzeitig|(sıfat/zarf)|aynı anda|Ich kann nicht zwei Dinge gleichzeitig machen.|Aynı anda iki şey yapamam.
+B2|Sıfatlar|grundlegend|(sıfat)|temel, köklü|Es gab grundlegende Veränderungen.|Köklü değişiklikler oldu.
+B2|Sıfatlar|heftig|heftiger, am heftigsten|şiddetli|Es gab heftigen Regen.|Şiddetli yağmur yağdı.
+B2|Sıfatlar|hilfreich|(sıfat)|yardımcı, faydalı|Ihre Tipps waren sehr hilfreich.|İpuçlarınız çok faydalıydı.
+B2|Sıfatlar|hinreichend|(sıfat)|yeterli|Es gibt keine hinreichenden Beweise.|Yeterli kanıt yok.
+B2|Sıfatlar|irreführend|(sıfat)|yanıltıcı|Die Werbung ist irreführend.|Reklam yanıltıcı.
+B2|Sıfatlar|komplex|komplexer, am komplexesten|karmaşık|Das Thema ist sehr komplex.|Konu çok karmaşık.
+B2|Sıfatlar|konsequent|konsequenter, am konsequentesten|tutarlı, kararlı|Man muss konsequent bleiben.|Tutarlı kalmak gerekir.
+B2|Sıfatlar|kontrovers|(sıfat)|tartışmalı|Das Thema wird kontrovers diskutiert.|Konu tartışmalı biçimde ele alınıyor.
+B2|Sıfatlar|kostspielig|(sıfat)|masraflı|Das Projekt ist kostspielig.|Proje masraflı.
+B2|Sıfatlar|langfristig|(sıfat)|uzun vadeli|Wir brauchen eine langfristige Lösung.|Uzun vadeli bir çözüme ihtiyacımız var.
+B2|Sıfatlar|kurzfristig|(sıfat)|kısa vadeli; son dakika|Der Termin wurde kurzfristig abgesagt.|Randevu son dakika iptal edildi.
+B2|Sıfatlar|mittelfristig|(sıfat)|orta vadeli|Mittelfristig wollen wir expandieren.|Orta vadede büyümek istiyoruz.
+B2|Sıfatlar|maßgeblich|(sıfat)|belirleyici, önemli|Er war maßgeblich am Erfolg beteiligt.|Başarıda belirleyici rolü vardı.
+B2|Sıfatlar|mehrdeutig|(sıfat)|çok anlamlı|Der Satz ist mehrdeutig.|Cümle birden fazla anlama gelebilir.
+B2|Sıfatlar|nachvollziehbar|(sıfat)|anlaşılır|Ihre Entscheidung ist nachvollziehbar.|Kararınız anlaşılır.
+B2|Sıfatlar|offensichtlich|(sıfat)|apaçık|Das ist offensichtlich falsch.|Bu apaçık yanlış.
+B2|Sıfatlar|plausibel|(sıfat)|makul, akla yatkın|Die Erklärung klingt plausibel.|Açıklama akla yatkın.
+B2|Sıfatlar|pragmatisch|(sıfat)|pragmatik|Wir brauchen eine pragmatische Lösung.|Pragmatik bir çözüme ihtiyacımız var.
+B2|Sıfatlar|realistisch|realistischer, am realistischsten|gerçekçi|Das Ziel ist nicht realistisch.|Hedef gerçekçi değil.
+B2|Sıfatlar|relevant|(sıfat)|ilgili, önemli|Das ist für uns nicht relevant.|Bu bizim için önemli değil.
+B2|Sıfatlar|repräsentativ|(sıfat)|temsili|Die Umfrage ist nicht repräsentativ.|Anket temsili değil.
+B2|Sıfatlar|sachlich|sachlicher, am sachlichsten|nesnel, konuya bağlı|Bleiben Sie bitte sachlich.|Lütfen nesnel kalın.
+B2|Sıfatlar|schonend|(sıfat)|nazik, özenli|Das Gemüse wird schonend gegart.|Sebze özenle pişiriliyor.
+B2|Sıfatlar|sorgfältig|sorgfältiger, am sorgfältigsten|özenli, dikkatli|Er arbeitet sehr sorgfältig.|Çok özenli çalışıyor.
+B2|Sıfatlar|spürbar|(sıfat)|hissedilir|Die Veränderung ist spürbar.|Değişim hissediliyor.
+B2|Sıfatlar|stabil|stabiler, am stabilsten|istikrarlı, sağlam|Die Lage ist stabil.|Durum istikrarlı.
+B2|Sıfatlar|überflüssig|(sıfat)|gereksiz|Das ist völlig überflüssig.|Bu tamamen gereksiz.
+B2|Sıfatlar|übersichtlich|übersichtlicher, am übersichtlichsten|derli toplu, anlaşılır|Die Webseite ist sehr übersichtlich.|Web sitesi çok derli toplu.
+B2|Sıfatlar|umständlich|umständlicher, am umständlichsten|zahmetli, dolambaçlı|Das Verfahren ist sehr umständlich.|İşlem çok zahmetli.
+B2|Sıfatlar|unumgänglich|(sıfat)|kaçınılmaz|Eine Reform ist unumgänglich.|Reform kaçınılmaz.
+B2|Sıfatlar|unvermeidlich|(sıfat)|kaçınılmaz|Der Konflikt war unvermeidlich.|Çatışma kaçınılmazdı.
+B2|Sıfatlar|unzählig|(sıfat)|sayısız|Es gibt unzählige Möglichkeiten.|Sayısız olanak var.
+B2|Sıfatlar|unzumutbar|(sıfat)|kabul edilemez|Die Bedingungen sind unzumutbar.|Koşullar kabul edilemez.
+B2|Sıfatlar|verbindlich|(sıfat)|bağlayıcı|Die Anmeldung ist verbindlich.|Kayıt bağlayıcı.
+B2|Sıfatlar|unverbindlich|(sıfat)|bağlayıcı olmayan|Das Angebot ist unverbindlich.|Teklif bağlayıcı değil.
+B2|Sıfatlar|vergänglich|(sıfat)|geçici, fani|Schönheit ist vergänglich.|Güzellik geçicidir.
+B2|Sıfatlar|verlässlich|(sıfat)|güvenilir|Die Daten sind verlässlich.|Veriler güvenilir.
+B2|Sıfatlar|vielfältig|vielfältiger, am vielfältigsten|çeşitli|Das Angebot ist sehr vielfältig.|Seçenekler çok çeşitli.
+B2|Sıfatlar|vielversprechend|(sıfat)|umut verici|Die ersten Ergebnisse sind vielversprechend.|İlk sonuçlar umut verici.
+B2|Sıfatlar|vorhanden|(sıfat)|mevcut|Die nötigen Mittel sind vorhanden.|Gerekli imkânlar mevcut.
+B2|Sıfatlar|vorteilhaft|(sıfat)|avantajlı|Das ist für beide Seiten vorteilhaft.|Bu her iki taraf için avantajlı.
+B2|Sıfatlar|nachteilig|(sıfat)|dezavantajlı|Das kann sich nachteilig auswirken.|Bu olumsuz etki yapabilir.
+B2|Sıfatlar|zahlreich|(sıfat)|çok sayıda|Zahlreiche Gäste kamen zur Feier.|Kutlamaya çok sayıda misafir geldi.
+B2|Sıfatlar|zeitgemäß|(sıfat)|çağa uygun|Die Methoden sind nicht mehr zeitgemäß.|Yöntemler artık çağa uygun değil.
+B2|Sıfatlar|zielstrebig|(sıfat)|hedefine kararlı|Sie ist sehr zielstrebig.|Hedefine çok kararlı.
+B2|Sıfatlar|zufriedenstellend|(sıfat)|tatmin edici|Die Lösung ist zufriedenstellend.|Çözüm tatmin edici.
+B2|Sıfatlar|zulässig|(sıfat)|izin verilen|Die zulässige Höchstgeschwindigkeit ist 50.|İzin verilen azami hız 50.
+B2|Sıfatlar|zunehmend|(sıfat/zarf)|giderek artan|Das Problem wird zunehmend größer.|Sorun giderek büyüyor.
+B2|Sıfatlar|zutreffend|(sıfat)|doğru, isabetli|Zutreffendes bitte ankreuzen.|Uygun olanı işaretleyin.
+B2|Sıfatlar|zuversichtlich|(sıfat)|iyimser, emin|Ich bin zuversichtlich, dass es klappt.|Olacağından eminim.
+B2|Sıfatlar|zwangsläufig|(sıfat/zarf)|kaçınılmaz olarak|Das führt zwangsläufig zu Problemen.|Bu kaçınılmaz olarak sorunlara yol açar.
+B2|Sıfatlar|zweifelhaft|(sıfat)|şüpheli|Es ist zweifelhaft, ob er kommt.|Gelip gelmeyeceği şüpheli.

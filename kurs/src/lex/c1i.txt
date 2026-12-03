@@ -1,0 +1,102 @@
+C1|Akademik dil|die Annäherung|die Annäherungen|yakınlaşma|Es gibt eine Annäherung zwischen den Parteien.|Partiler arasında bir yakınlaşma var.
+C1|Akademik dil|die Begrifflichkeit|die Begrifflichkeiten|kavramsal çerçeve|Die Begrifflichkeit ist unklar.|Kavramsal çerçeve belirsiz.
+C1|Akademik dil|die Beweisführung|die Beweisführungen|ispat yolu|Die Beweisführung ist lückenhaft.|İspat yolu eksik.
+C1|Akademik dil|die Deutung|die Deutungen|yorum|Es gibt verschiedene Deutungen des Gedichts.|Şiirin farklı yorumları var.
+C1|Akademik dil|die Interpretation|die Interpretationen|yorum|Ihre Interpretation des Textes ist interessant.|Metni yorumlayışınız ilginç.
+C1|Akademik dil|die Literaturrecherche|die Literaturrecherchen|literatür taraması|Die Literaturrecherche dauerte Wochen.|Literatür taraması haftalar sürdü.
+C1|Akademik dil|die Validität|(çoğulu nadir)|geçerlilik|Die Validität der Studie wird angezweifelt.|Araştırmanın geçerliliği sorgulanıyor.
+C1|Akademik dil|paraphrasieren|paraphrasiert, paraphrasierte, hat paraphrasiert|başka sözcüklerle ifade etmek|Paraphrasieren Sie den Absatz.|Paragrafı başka sözcüklerle ifade edin.
+C1|Akademik dil|kategorisieren|kategorisiert, kategorisierte, hat kategorisiert|sınıflandırmak|Wir kategorisieren die Antworten.|Cevapları sınıflandırıyoruz.
+C1|Akademik dil|konstatieren|konstatiert, konstatierte, hat konstatiert|saptamak|Der Bericht konstatiert einen Rückgang.|Rapor bir düşüş saptıyor.
+C1|Akademik dil|postulieren|postuliert, postulierte, hat postuliert|öne sürmek|Er postuliert eine neue Theorie.|Yeni bir teori öne sürüyor.
+C1|Akademik dil|reflektieren|reflektiert, reflektierte, hat reflektiert|üzerine düşünmek; yansıtmak|Wir reflektieren über unsere Erfahrungen.|Deneyimlerimiz üzerine düşünüyoruz.
+C1|Akademik dil|verifizieren|verifiziert, verifizierte, hat verifiziert|doğrulamak|Die Daten müssen verifiziert werden.|Verilerin doğrulanması gerekiyor.
+C1|Akademik dil|falsifizieren|falsifiziert, falsifizierte, hat falsifiziert|yanlışlamak|Eine Theorie muss falsifizierbar sein.|Bir teori yanlışlanabilir olmalı.
+C1|Toplum (C1)|die Rechtsstaatlichkeit|(çoğulu yok)|hukukun üstünlüğü|Die EU fordert Rechtsstaatlichkeit.|AB hukukun üstünlüğünü talep ediyor.
+C1|Toplum (C1)|die Zivilgesellschaft|die Zivilgesellschaften|sivil toplum|Die Zivilgesellschaft spielt eine wichtige Rolle.|Sivil toplum önemli bir rol oynuyor.
+C1|Toplum (C1)|der Lobbyismus|(çoğulu yok)|lobicilik|Der Lobbyismus beeinflusst die Politik.|Lobicilik siyaseti etkiliyor.
+C1|Toplum (C1)|die Radikalisierung|die Radikalisierungen|radikalleşme|Die Radikalisierung junger Menschen ist besorgniserregend.|Gençlerin radikalleşmesi endişe verici.
+C1|Toplum (C1)|der Wohlstand|(çoğulu yok)|refah|Der Wohlstand ist ungleich verteilt.|Refah eşitsiz dağılmış.
+C1|Toplum (C1)|die Umverteilung|die Umverteilungen|yeniden dağıtım|Die Partei fordert eine Umverteilung des Vermögens.|Parti servetin yeniden dağıtımını talep ediyor.
+C1|Toplum (C1)|die Bevormundung|(çoğulu nadir)|vesayet, dayatma|Viele empfinden die Regel als Bevormundung.|Birçok kişi kuralı bir dayatma olarak görüyor.
+C1|Toplum (C1)|das Embargo|die Embargos|ambargo|Gegen das Land wurde ein Embargo verhängt.|Ülkeye ambargo uygulandı.
+C1|Toplum (C1)|die Abrüstung|(çoğulu nadir)|silahsızlanma|Die Verhandlungen über Abrüstung sind gescheitert.|Silahsızlanma müzakereleri başarısız oldu.
+C1|Toplum (C1)|die Aufrüstung|(çoğulu nadir)|silahlanma|Die Aufrüstung kostet Milliarden.|Silahlanma milyarlara mal oluyor.
+C1|Toplum (C1)|die Völkerverständigung|(çoğulu yok)|halklar arası anlayış|Der Austausch fördert die Völkerverständigung.|Değişim programı halklar arası anlayışı geliştiriyor.
+C1|Toplum (C1)|die Entwicklungshilfe|(çoğulu nadir)|kalkınma yardımı|Österreich leistet Entwicklungshilfe.|Avusturya kalkınma yardımı yapıyor.
+C1|Toplum (C1)|die Asylpolitik|(çoğulu nadir)|sığınma politikası|Die Asylpolitik ist umstritten.|Sığınma politikası tartışmalı.
+C1|Toplum (C1)|der Asylantrag|die Asylanträge|sığınma başvurusu|Sein Asylantrag wurde abgelehnt.|Sığınma başvurusu reddedildi.
+C1|Toplum (C1)|die Parallelgesellschaft|die Parallelgesellschaften|paralel toplum|Integration verhindert Parallelgesellschaften.|Uyum paralel toplumların oluşmasını önler.
+C1|Toplum (C1)|die Volkswirtschaft|die Volkswirtschaften|ulusal ekonomi; iktisat|Er studiert Volkswirtschaft.|İktisat okuyor.
+C1|Toplum (C1)|die Betriebswirtschaft|(çoğulu nadir)|işletme|Sie hat Betriebswirtschaft studiert.|İşletme okudu.
+C1|Toplum (C1)|das Haushaltsdefizit|die Haushaltsdefizite|bütçe açığı|Das Haushaltsdefizit ist gestiegen.|Bütçe açığı arttı.
+C1|Toplum (C1)|die Spekulation|die Spekulationen|spekülasyon|Spekulationen treiben die Preise hoch.|Spekülasyonlar fiyatları yükseltiyor.
+C1|Toplum (C1)|die Anleihe|die Anleihen|tahvil|Der Staat gibt Anleihen aus.|Devlet tahvil ihraç ediyor.
+C1|Toplum (C1)|der Fonds|die Fonds|fon|Das Geld fließt in einen Fonds.|Para bir fona akıyor.
+C1|Toplum (C1)|die Rationalisierung|die Rationalisierungen|rasyonalizasyon|Durch Rationalisierung gingen Jobs verloren.|Rasyonalizasyonla işler kayboldu.
+C1|Toplum (C1)|die Deregulierung|die Deregulierungen|kuralsızlaştırma|Die Deregulierung des Marktes war ein Fehler.|Piyasanın kuralsızlaştırılması bir hataydı.
+C1|Toplum (C1)|die Privatisierung|die Privatisierungen|özelleştirme|Die Privatisierung der Bahn ist umstritten.|Demiryollarının özelleştirilmesi tartışmalı.
+C1|Toplum (C1)|die Verstaatlichung|die Verstaatlichungen|devletleştirme|Die Partei fordert die Verstaatlichung der Banken.|Parti bankaların devletleştirilmesini istiyor.
+C1|Toplum (C1)|das Monopol|die Monopole|tekel|Die Firma hat ein Monopol auf dem Markt.|Firmanın piyasada tekeli var.
+C1|Toplum (C1)|das Kartell|die Kartelle|kartel|Das Kartellamt prüft die Fusion.|Rekabet kurumu birleşmeyi inceliyor.
+C1|Toplum (C1)|der Wettbewerbsdruck|(çoğulu nadir)|rekabet baskısı|Der Wettbewerbsdruck ist enorm.|Rekabet baskısı muazzam.
+C1|Toplum (C1)|die Standortverlagerung|die Standortverlagerungen|tesisin taşınması|Die Standortverlagerung nach Asien kostet Arbeitsplätze.|Üretimin Asya'ya taşınması iş kaybına yol açıyor.
+C1|Toplum (C1)|der Strukturwandel|(çoğulu nadir)|yapısal dönüşüm|Die Region erlebt einen Strukturwandel.|Bölge yapısal bir dönüşüm yaşıyor.
+C1|Toplum (C1)|die Kaufzurückhaltung|(çoğulu nadir)|alım isteksizliği|Die Kaufzurückhaltung der Kunden ist spürbar.|Müşterilerin alım isteksizliği hissediliyor.
+C1|Toplum (C1)|die Lohnnebenkosten|(çoğul)|ücret dışı işçilik maliyetleri|Die Lohnnebenkosten sind in Österreich hoch.|Avusturya'da ücret dışı işçilik maliyetleri yüksek.
+C1|Hukuk ve siyaset (C1)|der Rechtsweg|(çoğulu nadir)|yargı yolu|Der Rechtsweg ist ausgeschlossen.|Yargı yolu kapalıdır.
+C1|Hukuk ve siyaset (C1)|der Beschluss|die Beschlüsse|karar|Der Beschluss wurde einstimmig gefasst.|Karar oybirliğiyle alındı.
+C1|Hukuk ve siyaset (C1)|einstimmig|(sıfat)|oybirliğiyle|Der Vorschlag wurde einstimmig angenommen.|Öneri oybirliğiyle kabul edildi.
+C1|Hukuk ve siyaset (C1)|das Inkrafttreten|(çoğulu yok)|yürürlüğe giriş|Mit Inkrafttreten des Gesetzes ändert sich viel.|Yasanın yürürlüğe girmesiyle çok şey değişiyor.
+C1|Hukuk ve siyaset (C1)|die Befugnis|die Befugnisse|yetki|Dazu hat er keine Befugnis.|Buna yetkisi yok.
+C1|Hukuk ve siyaset (C1)|der Tatbestand|die Tatbestände|suç unsuru, olgu|Der Tatbestand des Betrugs ist erfüllt.|Dolandırıcılık suçunun unsurları oluşmuş.
+C1|Hukuk ve siyaset (C1)|die Haft|(çoğulu yok)|hapis, tutukluluk|Er sitzt seit drei Monaten in Haft.|Üç aydır tutuklu.
+C1|Hukuk ve siyaset (C1)|die Unschuldsvermutung|(çoğulu yok)|masumiyet karinesi|Es gilt die Unschuldsvermutung.|Masumiyet karinesi geçerlidir.
+C1|Hukuk ve siyaset (C1)|der Gutachter|die Gutachter|bilirkişi|Der Gutachter hat den Schaden geschätzt.|Bilirkişi hasarı değerlendirdi.
+C1|Hukuk ve siyaset (C1)|die Vollstreckung|die Vollstreckungen|infaz, icra|Die Vollstreckung des Urteils wurde ausgesetzt.|Kararın infazı ertelendi.
+C1|Hukuk ve siyaset (C1)|die Pfändung|die Pfändungen|haciz|Ihm droht eine Pfändung.|Haciz tehlikesiyle karşı karşıya.
+C1|Hukuk ve siyaset (C1)|die Schlichtung|die Schlichtungen|arabuluculuk|Die Schlichtung hat zu einer Einigung geführt.|Arabuluculuk anlaşmaya yol açtı.
+C1|Hukuk ve siyaset (C1)|der gerichtliche Vergleich|die Vergleiche|sulh, uzlaşma|Die Parteien einigten sich auf einen Vergleich.|Taraflar sulhte anlaştı.
+C1|Düşünce ve duygu (C1)|die Weltanschauung|die Weltanschauungen|dünya görüşü|Jeder hat seine eigene Weltanschauung.|Herkesin kendi dünya görüşü var.
+C1|Düşünce ve duygu (C1)|die Ethik|die Ethiken|etik|Die Ethik der künstlichen Intelligenz wird diskutiert.|Yapay zekânın etiği tartışılıyor.
+C1|Düşünce ve duygu (C1)|die Moralvorstellung|die Moralvorstellungen|ahlak anlayışı|Die Moralvorstellungen ändern sich.|Ahlak anlayışları değişiyor.
+C1|Düşünce ve duygu (C1)|die Ambivalenz|die Ambivalenzen|çelişik duygu|Die Ambivalenz der Figur macht sie interessant.|Karakterin çelişkili yapısı onu ilginç kılıyor.
+C1|Düşünce ve duygu (C1)|die Ironie|(çoğulu nadir)|ironi|Er spricht mit viel Ironie.|Çok ironik konuşuyor.
+C1|Düşünce ve duygu (C1)|der Sarkasmus|(çoğulu nadir)|alay, iğneleme|Sein Sarkasmus verletzt manchmal.|Alaycılığı bazen incitiyor.
+C1|Düşünce ve duygu (C1)|die Selbstreflexion|(çoğulu nadir)|öz yansıtma|Selbstreflexion ist der erste Schritt zur Veränderung.|Öz yansıtma değişimin ilk adımı.
+C1|Düşünce ve duygu (C1)|die Selbstverwirklichung|(çoğulu nadir)|kendini gerçekleştirme|Für viele ist Arbeit Selbstverwirklichung.|Birçokları için iş kendini gerçekleştirme yolu.
+C1|Düşünce ve duygu (C1)|die Sinnsuche|(çoğulu nadir)|anlam arayışı|Viele junge Menschen sind auf Sinnsuche.|Birçok genç anlam arayışında.
+C1|Düşünce ve duygu (C1)|die Vergänglichkeit|(çoğulu yok)|geçicilik, fanilik|Das Gedicht handelt von der Vergänglichkeit.|Şiir faniliği konu alıyor.
+C1|Düşünce ve duygu (C1)|die Ohnmacht|die Ohnmachten|aciz kalma; baygınlık|Ich spürte eine tiefe Ohnmacht.|Derin bir acizlik hissettim.
+C1|Düşünce ve duygu (C1)|die Resignation|(çoğulu nadir)|teslimiyet, umutsuzluk|In seiner Stimme lag Resignation.|Sesinde teslimiyet vardı.
+C1|Düşünce ve duygu (C1)|die Verdrängung|die Verdrängungen|bastırma (psikoloji)|Verdrängung löst keine Probleme.|Bastırmak sorunları çözmez.
+C1|Düşünce ve duygu (C1)|die Projektion|die Projektionen|yansıtma, izdüşüm|Das ist nur eine Projektion deiner Ängste.|Bu sadece korkularının bir yansıması.
+C1|Düşünce ve duygu (C1)|das Schuldgefühl|die Schuldgefühle|suçluluk duygusu|Er hat Schuldgefühle.|Suçluluk duygusu var.
+C1|Düşünce ve duygu (C1)|die Wehmut|(çoğulu yok)|hüzünlü özlem|Mit Wehmut denke ich an die Kindheit.|Çocukluğumu hüzünle anıyorum.
+C1|Düşünce ve duygu (C1)|die Genugtuung|(çoğulu nadir)|tatmin, hınç alma|Das Urteil war eine Genugtuung für die Opfer.|Karar kurbanlar için bir tatmin oldu.
+C1|Düşünce ve duygu (C1)|die Gleichgültigkeit|(çoğulu yok)|kayıtsızlık|Seine Gleichgültigkeit ärgert mich.|Kayıtsızlığı beni sinirlendiriyor.
+C1|Düşünce ve duygu (C1)|die Hingabe|(çoğulu yok)|kendini adama|Sie pflegt ihre Mutter mit großer Hingabe.|Annesine büyük bir adanmışlıkla bakıyor.
+C1|Düşünce ve duygu (C1)|die Anmaßung|die Anmaßungen|küstahlık|Das ist eine Anmaßung!|Bu küstahlık!
+C1|Düşünce ve duygu (C1)|die Eitelkeit|die Eitelkeiten|kibir, kendini beğenme|Seine Eitelkeit kennt keine Grenzen.|Kibrinin sınırı yok.
+C1|Düşünce ve duygu (C1)|die Willenskraft|(çoğulu yok)|irade gücü|Dazu braucht man viel Willenskraft.|Bunun için çok irade gücü gerekir.
+C1|Düşünce ve duygu (C1)|die Selbstdisziplin|(çoğulu yok)|öz disiplin|Selbstdisziplin ist beim Lernen wichtig.|Öğrenirken öz disiplin önemlidir.
+C1|Düşünce ve duygu (C1)|anmaßend|(sıfat)|küstah|Sein Ton war anmaßend.|Tonu küstahçaydı.
+C1|Düşünce ve duygu (C1)|bezeichnend|(sıfat)|tipik, manidar|Es ist bezeichnend, dass er schweigt.|Susması manidar.
+C1|Düşünce ve duygu (C1)|eindringlich|(sıfat)|ısrarlı, etkili|Sie warnte eindringlich vor den Gefahren.|Tehlikelere karşı ısrarla uyardı.
+C1|Düşünce ve duygu (C1)|einschlägig|(sıfat)|ilgili, alakalı|Er hat einschlägige Erfahrung.|İlgili deneyimi var.
+C1|Düşünce ve duygu (C1)|erschöpfend|(sıfat)|eksiksiz, ayrıntılı|Das Thema wurde erschöpfend behandelt.|Konu enine boyuna ele alındı.
+C1|Düşünce ve duygu (C1)|erwägenswert|(sıfat)|düşünmeye değer|Der Vorschlag ist erwägenswert.|Öneri düşünmeye değer.
+C1|Düşünce ve duygu (C1)|folgenschwer|(sıfat)|ağır sonuçlu|Das war ein folgenschwerer Fehler.|Ağır sonuçlu bir hataydı.
+C1|Düşünce ve duygu (C1)|haltlos|(sıfat)|asılsız|Die Vorwürfe sind haltlos.|Suçlamalar asılsız.
+C1|Düşünce ve duygu (C1)|herablassend|(sıfat)|tepeden bakan|Er spricht herablassend mit den Mitarbeitern.|Çalışanlarla tepeden konuşuyor.
+C1|Düşünce ve duygu (C1)|mutwillig|(sıfat)|kasıtlı (zarar)|Das Auto wurde mutwillig beschädigt.|Araba kasıtlı olarak hasar gördü.
+C1|Düşünce ve duygu (C1)|nachlässig|(sıfat)|özensiz|Er arbeitet sehr nachlässig.|Çok özensiz çalışıyor.
+C1|Düşünce ve duygu (C1)|obsolet|(sıfat)|eskimiş, geçersiz|Die Technik ist längst obsolet.|Teknoloji çoktan eskidi.
+C1|Düşünce ve duygu (C1)|pikant|(sıfat)|baharatlı; çekici, ilginç|Ein pikantes Detail kam ans Licht.|İlginç bir ayrıntı gün yüzüne çıktı.
+C1|Düşünce ve duygu (C1)|skrupellos|(sıfat)|vicdansız|Er ist ein skrupelloser Geschäftsmann.|Vicdansız bir işadamı.
+C1|Düşünce ve duygu (C1)|sporadisch|(sıfat)|ara sıra, seyrek|Er meldet sich nur sporadisch.|Sadece ara sıra haber veriyor.
+C1|Düşünce ve duygu (C1)|subtil|(sıfat)|ince, belli belirsiz|Der Unterschied ist subtil.|Fark ince.
+C1|Düşünce ve duygu (C1)|tendenziös|(sıfat)|taraflı|Der Bericht ist tendenziös.|Rapor taraflı.
+C1|Düşünce ve duygu (C1)|trügerisch|(sıfat)|aldatıcı|Die Ruhe ist trügerisch.|Sükûnet aldatıcı.
+C1|Düşünce ve duygu (C1)|verhängnisvoll|(sıfat)|feci, uğursuz|Das war ein verhängnisvoller Irrtum.|Feci bir yanılgıydı.
+C1|Düşünce ve duygu (C1)|verwerflich|(sıfat)|kınanası|Sein Verhalten ist moralisch verwerflich.|Davranışı ahlaken kınanacak türden.

@@ -1,0 +1,90 @@
+B2|Ekonomi|die Konjunktur|die Konjunkturen|ekonomik durum, konjonktür|Die Konjunktur hat sich abgeschwächt.|Ekonomik durum zayıfladı.
+B2|Ekonomi|der Aufschwung|die Aufschwünge|canlanma, yükseliş|Nach der Krise kam ein Aufschwung.|Krizden sonra bir canlanma geldi.
+B2|Ekonomi|die Rezession|die Rezessionen|durgunluk|Das Land befindet sich in einer Rezession.|Ülke bir durgunluk içinde.
+B2|Ekonomi|die Wirtschaftskrise|die Wirtschaftskrisen|ekonomik kriz|Die Wirtschaftskrise traf viele Familien.|Ekonomik kriz birçok aileyi vurdu.
+B2|Ekonomi|das Wachstum|(çoğulu yok)|büyüme|Das Wachstum liegt bei zwei Prozent.|Büyüme yüzde iki civarında.
+B2|Ekonomi|das Bruttoinlandsprodukt|die Bruttoinlandsprodukte|gayrisafi yurtiçi hasıla|Das Bruttoinlandsprodukt ist gestiegen.|GSYH arttı.
+B2|Ekonomi|die Arbeitskraft|die Arbeitskräfte|işgücü|Es fehlen qualifizierte Arbeitskräfte.|Nitelikli işgücü eksik.
+B2|Ekonomi|der Arbeitsmarkt|die Arbeitsmärkte|iş piyasası|Der Arbeitsmarkt ist stabil.|İş piyasası istikrarlı.
+B2|Ekonomi|die Nachfrage|die Nachfragen|talep|Die Nachfrage nach Wohnungen ist groß.|Daireye talep büyük.
+B2|Ekonomi|der Wettbewerb|die Wettbewerbe|rekabet; yarışma|Der Wettbewerb unter den Firmen ist hart.|Firmalar arasındaki rekabet sert.
+B2|Ekonomi|wettbewerbsfähig|(sıfat)|rekabet edebilir|Wir müssen wettbewerbsfähig bleiben.|Rekabet edebilir kalmalıyız.
+B2|Ekonomi|der Konzern|die Konzerne|holding, büyük şirket|Der Konzern hat weltweit 50.000 Mitarbeiter.|Holdingin dünya çapında 50.000 çalışanı var.
+B2|Ekonomi|die Niederlassung|die Niederlassungen|şube|Die Firma eröffnet eine Niederlassung in Istanbul.|Firma İstanbul'da şube açıyor.
+B2|Ekonomi|die Filiale|die Filialen|şube (mağaza, banka)|Die Bank schließt viele Filialen.|Banka birçok şubesini kapatıyor.
+B2|Ekonomi|die Fusion|die Fusionen|birleşme|Die Fusion der beiden Firmen ist geplant.|İki firmanın birleşmesi planlanıyor.
+B2|Ekonomi|die Insolvenz|die Insolvenzen|iflas|Das Unternehmen hat Insolvenz angemeldet.|Şirket iflas başvurusu yaptı.
+B2|Ekonomi|pleite|(sıfat)|iflas etmiş; meteliksiz|Die Firma ist pleite.|Firma iflas etti.
+B2|Ekonomi|der Aktionär|die Aktionäre|hissedar|Die Aktionäre sind unzufrieden.|Hissedarlar memnun değil.
+B2|Ekonomi|die Dividende|die Dividenden|temettü|Die Dividende wird im Mai ausgezahlt.|Temettü mayısta ödeniyor.
+B2|Ekonomi|der Aktienkurs|die Aktienkurse|hisse fiyatı|Der Kurs der Aktie ist gefallen.|Hissenin fiyatı düştü.
+B2|Ekonomi|die Bilanz|die Bilanzen|bilanço|Die Bilanz des Jahres ist positiv.|Yılın bilançosu olumlu.
+B2|Ekonomi|der Staatshaushalt|die Staatshaushalte|devlet bütçesi|Der Staatshaushalt hat ein Defizit.|Devlet bütçesi açık veriyor.
+B2|Ekonomi|das Defizit|die Defizite|açık (bütçe)|Das Defizit muss reduziert werden.|Açık azaltılmalı.
+B2|Ekonomi|die Staatsverschuldung|(çoğulu nadir)|kamu borcu|Die Staatsverschuldung ist hoch.|Kamu borcu yüksek.
+B2|Ekonomi|die Subvention|die Subventionen|sübvansiyon|Die Bauern bekommen Subventionen.|Çiftçiler sübvansiyon alıyor.
+B2|Ekonomi|die Steuererhöhung|die Steuererhöhungen|vergi artışı|Eine Steuererhöhung ist unpopulär.|Vergi artışı sevilmez.
+B2|Ekonomi|die Kaufkraft|(çoğulu yok)|alım gücü|Die Kaufkraft der Bürger sinkt.|Vatandaşların alım gücü düşüyor.
+B2|Ekonomi|der Lebensstandard|die Lebensstandards|yaşam standardı|Der Lebensstandard in Österreich ist hoch.|Avusturya'da yaşam standardı yüksek.
+B2|Ekonomi|die Lebenshaltungskosten|(çoğul)|geçim maliyeti|Die Lebenshaltungskosten in Wien steigen.|Viyana'da geçim maliyeti artıyor.
+B2|Ekonomi|der Mindestlohn|die Mindestlöhne|asgari ücret|Der Mindestlohn wurde erhöht.|Asgari ücret artırıldı.
+B2|Ekonomi|das Existenzminimum|(çoğulu nadir)|asgari geçim|Viele leben am Existenzminimum.|Birçok kişi asgari geçimle yaşıyor.
+B2|Ekonomi|die Globalisierung|(çoğulu nadir)|küreselleşme|Die Globalisierung hat Vor- und Nachteile.|Küreselleşmenin artıları ve eksileri var.
+B2|Ekonomi|der Standort|die Standorte|konum (iş yeri)|Wien ist ein attraktiver Standort für Firmen.|Viyana firmalar için cazip bir konum.
+B2|Ekonomi|die Lieferkette|die Lieferketten|tedarik zinciri|Die Lieferketten sind unterbrochen.|Tedarik zincirleri kesintiye uğradı.
+B2|Ekonomi|die Ausfuhr|die Ausfuhren|ihracat|Die Ausfuhr nach China ist gestiegen.|Çin'e ihracat arttı.
+B2|Ekonomi|die Einfuhr|die Einfuhren|ithalat|Die Einfuhr von Energie ist teuer.|Enerji ithalatı pahalı.
+B2|Ekonomi|der Zollsatz|die Zollsätze|gümrük vergisi oranı|Die USA erhöhen die Zollsätze.|ABD gümrük vergisi oranlarını artırıyor.
+B2|Ekonomi|das Unternehmertum|(çoğulu yok)|girişimcilik|Das Unternehmertum wird in Österreich gefördert.|Avusturya'da girişimcilik destekleniyor.
+B2|Ekonomi|das Startup|die Startups|girişim şirketi|Er hat ein Startup gegründet.|Bir girişim şirketi kurdu.
+B2|Ekonomi|der Investor|die Investoren|yatırımcı|Wir suchen Investoren für das Projekt.|Proje için yatırımcı arıyoruz.
+B2|Ekonomi|das Kapital|die Kapitale|sermaye|Für die Gründung braucht man Kapital.|Kuruluş için sermaye gerekiyor.
+B2|Ekonomi|die Rendite|die Renditen|getiri|Die Rendite ist gering.|Getiri düşük.
+B2|Ekonomi|rentabel|(sıfat)|kârlı|Das Geschäft ist nicht rentabel.|İş kârlı değil.
+B2|Ekonomi|der Marktanteil|die Marktanteile|pazar payı|Die Firma hat ihren Marktanteil erhöht.|Firma pazar payını artırdı.
+B2|Ekonomi|die Marktforschung|(çoğulu nadir)|pazar araştırması|Die Marktforschung zeigt großes Interesse.|Pazar araştırması büyük ilgi gösteriyor.
+B2|Ekonomi|das Marketing|(çoğulu yok)|pazarlama|Sie arbeitet im Marketing.|Pazarlamada çalışıyor.
+B2|Ekonomi|der Vertrieb|(çoğulu nadir)|satış (departmanı)|Er leitet den Vertrieb.|Satış bölümünü yönetiyor.
+B2|Ekonomi|die Akquise|(çoğulu nadir)|müşteri kazanımı|Die Akquise neuer Kunden ist schwierig.|Yeni müşteri kazanmak zor.
+B2|Ekonomi|akquirieren|akquiriert, akquirierte, hat akquiriert|kazanmak (müşteri)|Wir haben drei neue Kunden akquiriert.|Üç yeni müşteri kazandık.
+B2|Ekonomi|die Dienstleistungsbranche|die Dienstleistungsbranchen|hizmet sektörü|Die meisten arbeiten in der Dienstleistungsbranche.|Çoğu kişi hizmet sektöründe çalışıyor.
+B2|Ekonomi|die Arbeitsbedingungen|(çoğul)|çalışma koşulları|Die Arbeitsbedingungen haben sich verbessert.|Çalışma koşulları iyileşti.
+B2|Ekonomi|die Ausbeutung|(çoğulu nadir)|sömürü|Die Ausbeutung der Arbeiter ist ein Skandal.|İşçilerin sömürülmesi bir skandal.
+B2|Ekonomi|der Tarifvertrag|die Tarifverträge|toplu sözleşme|Der neue Tarifvertrag gilt ab Januar.|Yeni toplu sözleşme ocaktan itibaren geçerli.
+B2|Ekonomi|der Arbeitskampf|die Arbeitskämpfe|grev, iş mücadelesi|Der Arbeitskampf dauert schon zwei Wochen.|İş mücadelesi iki haftadır sürüyor.
+B2|Ekonomi|die Kurzarbeit|(çoğulu yok)|kısa çalışma ödeneği|Wegen der Krise gibt es Kurzarbeit.|Kriz nedeniyle kısa çalışma uygulanıyor.
+B2|Ekonomi|der Stellenabbau|(çoğulu yok)|kadro azaltma|Die Firma plant einen Stellenabbau.|Firma kadro azaltmayı planlıyor.
+B2|Ekonomi|jemanden entlassen|entlässt, entließ, hat entlassen|işten çıkarmak|Die Firma hat 200 Mitarbeiter entlassen.|Firma 200 çalışanı işten çıkardı.
+B2|Ekonomi|einstellen|stellt ein, stellte ein, hat eingestellt|işe almak; ayarlamak; durdurmak|Wir stellen zehn neue Mitarbeiter ein.|On yeni çalışan işe alıyoruz.
+B2|Ekonomi|die Einstellung|die Einstellungen|işe alım; tutum; ayar|Ihre Einstellung zur Arbeit ist sehr positiv.|İşe karşı tutumu çok olumlu.
+B2|Ekonomi|befördern|befördert, beförderte, hat befördert|terfi ettirmek; taşımak|Sie wurde zur Abteilungsleiterin befördert.|Bölüm müdürlüğüne terfi etti.
+B2|Ekonomi|die Führungskraft|die Führungskräfte|yönetici|Führungskräfte tragen viel Verantwortung.|Yöneticiler çok sorumluluk taşır.
+B2|Ekonomi|der Vorstand|die Vorstände|yönetim kurulu|Der Vorstand hat die Strategie beschlossen.|Yönetim kurulu stratejiyi onayladı.
+B2|Ekonomi|der Aufsichtsrat|die Aufsichtsräte|denetim kurulu|Der Aufsichtsrat kontrolliert den Vorstand.|Denetim kurulu yönetim kurulunu denetler.
+B2|Ekonomi|die Strategie|die Strategien|strateji|Wir brauchen eine neue Strategie.|Yeni bir stratejiye ihtiyacımız var.
+B2|Ekonomi|die Effizienz|(çoğulu nadir)|verimlilik|Die Effizienz der Prozesse muss steigen.|Süreçlerin verimliliği artmalı.
+B2|Ekonomi|effizient|effizienter, am effizientesten|verimli|Das System arbeitet sehr effizient.|Sistem çok verimli çalışıyor.
+B2|Ekonomi|der Geschäftsprozess|die Geschäftsprozesse|iş süreci|Wir optimieren unsere Prozesse.|Süreçlerimizi optimize ediyoruz.
+B2|Ekonomi|optimieren|optimiert, optimierte, hat optimiert|optimize etmek|Wir müssen die Datenbank optimieren.|Veritabanını optimize etmeliyiz.
+B2|Ekonomi|die Optimierung|die Optimierungen|optimizasyon|Die Optimierung spart viel Speicher.|Optimizasyon çok bellek tasarrufu sağlıyor.
+B2|Ekonomi|umsetzen|setzt um, setzte um, hat umgesetzt|hayata geçirmek; satmak (ciro)|Wir setzen das Projekt bis Juni um.|Projeyi hazirana kadar hayata geçiriyoruz.
+B2|Ekonomi|die Umsetzung|die Umsetzungen|uygulama, hayata geçirme|Die Umsetzung war schwieriger als gedacht.|Uygulama düşünüldüğünden zordu.
+B2|Ekonomi|die Ausschreibung|die Ausschreibungen|ihale|Wir nehmen an der Ausschreibung teil.|İhaleye katılıyoruz.
+B2|Ekonomi|das Gutachten|die Gutachten|bilirkişi raporu|Das Gutachten liegt noch nicht vor.|Bilirkişi raporu henüz hazır değil.
+B2|Ekonomi|die Vereinbarung|die Vereinbarungen|anlaşma, mutabakat|Wir haben eine Vereinbarung getroffen.|Bir anlaşmaya vardık.
+B2|Ekonomi|die Kooperation|die Kooperationen|iş birliği|Die Kooperation mit dem Partner läuft gut.|Ortakla iş birliği iyi gidiyor.
+B2|Ekonomi|der Geschäftspartner|die Geschäftspartner|iş ortağı|Unser Geschäftspartner kommt aus Japan.|İş ortağımız Japonya'dan.
+B2|Ekonomi|der Kostenvoranschlag|die Kostenvoranschläge|fiyat tahmini, teklif|Können Sie mir einen Kostenvoranschlag machen?|Bana bir fiyat teklifi verebilir misiniz?
+B2|Ekonomi|der Auftraggeber|die Auftraggeber|iş veren (müşteri)|Der Auftraggeber ist mit dem Ergebnis zufrieden.|İşi veren sonuçtan memnun.
+B2|Ekonomi|abrechnen|rechnet ab, rechnete ab, hat abgerechnet|hesaplamak, faturalandırmak|Wir rechnen nach Stunden ab.|Saat başına faturalandırıyoruz.
+B2|Ekonomi|der Stundensatz|die Stundensätze|saat ücreti|Mein Stundensatz liegt bei 120 Euro.|Saat ücretim 120 avro civarında.
+B2|Ekonomi|die Pauschale|die Pauschalen|götürü ücret|Wir vereinbaren eine monatliche Pauschale.|Aylık götürü ücret üzerinde anlaşıyoruz.
+B2|Ekonomi|das Honorar|die Honorare|ücret (serbest meslek)|Das Honorar wird nach Abschluss bezahlt.|Ücret iş bitince ödeniyor.
+B2|Ekonomi|steuerlich|(sıfat)|vergisel|Das ist steuerlich absetzbar.|Bu vergiden düşülebilir.
+B2|Ekonomi|absetzen|setzt ab, setzte ab, hat abgesetzt|düşmek (vergiden); indirmek|Die Kosten kann man von der Steuer absetzen.|Masraflar vergiden düşülebilir.
+B2|Ekonomi|die Buchhaltung|(çoğulu nadir)|muhasebe|Die Buchhaltung prüft die Rechnungen.|Muhasebe faturaları kontrol ediyor.
+B2|Ekonomi|der Steuerberater|die Steuerberater|mali müşavir|Mein Steuerberater macht die Steuererklärung.|Mali müşavirim vergi beyannamesini yapıyor.
+B2|Ekonomi|das Gewerbe|die Gewerbe|ticari faaliyet|Er hat ein Gewerbe angemeldet.|Bir ticari faaliyet kaydettirdi.
+B2|Ekonomi|die GmbH|die GmbHs|limited şirket|Wir gründen eine GmbH.|Bir limited şirket kuruyoruz.
+B2|Ekonomi|der Gesellschafter|die Gesellschafter|ortak (şirket)|Die Firma hat zwei Gesellschafter.|Firmanın iki ortağı var.
+B2|Ekonomi|haften für|haftet, haftete, hat gehaftet|-den sorumlu olmak|Die Gesellschafter haften nur mit ihrer Einlage.|Ortaklar sadece sermaye paylarıyla sorumlu.

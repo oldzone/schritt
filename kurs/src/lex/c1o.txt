@@ -1,0 +1,102 @@
+C1|Soyut kavramlar (C1)|die Abwägung|die Abwägungen|tartma, değerlendirme|Nach sorgfältiger Abwägung haben wir entschieden.|Dikkatli bir değerlendirmeden sonra karar verdik.
+C1|Soyut kavramlar (C1)|die Aneignung|die Aneignungen|edinme; sahiplenme|Die Aneignung von Wissen braucht Zeit.|Bilgi edinmek zaman alır.
+C1|Soyut kavramlar (C1)|die Anmut|(çoğulu yok)|zarafet|Sie tanzt mit großer Anmut.|Büyük bir zarafetle dans ediyor.
+C1|Soyut kavramlar (C1)|die Anschuldigung|die Anschuldigungen|suçlama|Er weist alle Anschuldigungen zurück.|Tüm suçlamaları reddediyor.
+C1|Soyut kavramlar (C1)|zurückweisen|weist zurück, wies zurück, hat zurückgewiesen|reddetmek|Die Firma weist die Vorwürfe zurück.|Firma suçlamaları reddediyor.
+C1|Soyut kavramlar (C1)|die Befangenheit|(çoğulu nadir)|taraflılık; çekingenlik|Der Richter wurde wegen Befangenheit abgelehnt.|Hâkim taraflılık nedeniyle reddedildi.
+C1|Soyut kavramlar (C1)|die Befindlichkeit|die Befindlichkeiten|ruh hali, hassasiyet|Man muss auf die Befindlichkeiten der Kollegen achten.|İş arkadaşlarının hassasiyetlerine dikkat etmek gerek.
+C1|Soyut kavramlar (C1)|die Begebenheit|die Begebenheiten|olay|Der Film beruht auf einer wahren Begebenheit.|Film gerçek bir olaya dayanıyor.
+C1|Soyut kavramlar (C1)|die Beharrlichkeit|(çoğulu yok)|sebat|Mit Beharrlichkeit erreicht man viel.|Sebatla çok şey başarılır.
+C1|Soyut kavramlar (C1)|die Beschaffung|(çoğulu nadir)|tedarik|Die Beschaffung der Materialien ist schwierig.|Malzemelerin tedariki zor.
+C1|Soyut kavramlar (C1)|die Besonnenheit|(çoğulu yok)|sağduyu|Sie handelte mit großer Besonnenheit.|Büyük bir sağduyuyla hareket etti.
+C1|Soyut kavramlar (C1)|die Beteuerung|die Beteuerungen|güvence verme, yemin|Trotz aller Beteuerungen glaube ich ihm nicht.|Tüm güvencelerine rağmen ona inanmıyorum.
+C1|Soyut kavramlar (C1)|die Bewandtnis|(çoğulu nadir)|durum, aslı (es hat eine Bewandtnis)|Damit hat es eine besondere Bewandtnis.|Bunun özel bir hikâyesi var.
+C1|Soyut kavramlar (C1)|die Darbietung|die Darbietungen|gösteri, sunum|Die Darbietung der Tänzer war großartig.|Dansçıların gösterisi muhteşemdi.
+C1|Soyut kavramlar (C1)|die Dringlichkeit|(çoğulu nadir)|aciliyet|Die Dringlichkeit des Problems wird unterschätzt.|Sorunun aciliyeti küçümseniyor.
+C1|Soyut kavramlar (C1)|die Eingebung|die Eingebungen|ilham|Plötzlich hatte ich eine Eingebung.|Birden aklıma bir fikir geldi.
+C1|Soyut kavramlar (C1)|die Einsicht|die Einsichten|kavrayış; içgörü; inceleme|Er kam zu der Einsicht, dass er falsch lag.|Yanıldığını kavradı.
+C1|Soyut kavramlar (C1)|die Eintracht|(çoğulu yok)|uyum, birlik|Die Familie lebt in Eintracht.|Aile uyum içinde yaşıyor.
+C1|Soyut kavramlar (C1)|die Empörung|(çoğulu nadir)|öfke, infial|Die Entscheidung löste Empörung aus.|Karar infiale yol açtı.
+C1|Soyut kavramlar (C1)|die Entfremdung|(çoğulu nadir)|yabancılaşma|Die Entfremdung zwischen den Brüdern ist traurig.|Kardeşler arasındaki yabancılaşma üzücü.
+C1|Soyut kavramlar (C1)|die Entschlossenheit|(çoğulu yok)|kararlılık|Mit Entschlossenheit hat sie ihr Ziel erreicht.|Kararlılıkla hedefine ulaştı.
+C1|Soyut kavramlar (C1)|die Entwertung|die Entwertungen|değer kaybı|Die Inflation führt zur Entwertung des Geldes.|Enflasyon paranın değer kaybetmesine yol açar.
+C1|Soyut kavramlar (C1)|die Erschütterung|die Erschütterungen|sarsıntı|Die Nachricht löste große Erschütterung aus.|Haber büyük bir sarsıntı yarattı.
+C1|Soyut kavramlar (C1)|die Fehleinschätzung|die Fehleinschätzungen|yanlış değerlendirme|Das war eine klare Fehleinschätzung.|Bu açık bir yanlış değerlendirmeydi.
+C1|Soyut kavramlar (C1)|die Fügung|die Fügungen|kader, tecelli|Es war eine glückliche Fügung.|Mutlu bir tesadüftü.
+C1|Soyut kavramlar (C1)|die Gesinnung|die Gesinnungen|zihniyet, kanaat|Seine politische Gesinnung ist bekannt.|Siyasi kanaati biliniyor.
+C1|Soyut kavramlar (C1)|die Gewichtung|die Gewichtungen|ağırlıklandırma|Die Gewichtung der Kriterien ist entscheidend.|Kriterlerin ağırlıklandırılması belirleyici.
+C1|Soyut kavramlar (C1)|die Gratwanderung|die Gratwanderungen|ince çizgide yürüme|Das ist eine Gratwanderung zwischen Ehrlichkeit und Höflichkeit.|Bu dürüstlük ile nezaket arasında ince bir çizgi.
+C1|Soyut kavramlar (C1)|die Hemmschwelle|die Hemmschwellen|çekinme eşiği|Im Internet sinkt die Hemmschwelle.|İnternette çekinme eşiği düşüyor.
+C1|Soyut kavramlar (C1)|die Instabilität|die Instabilitäten|istikrarsızlık|Die politische Instabilität schreckt Investoren ab.|Siyasi istikrarsızlık yatırımcıları caydırıyor.
+C1|Soyut kavramlar (C1)|die Knappheit|(çoğulu nadir)|kıtlık|Die Knappheit an Wohnungen treibt die Preise.|Konut kıtlığı fiyatları artırıyor.
+C1|Soyut kavramlar (C1)|die Komplexität|die Komplexitäten|karmaşıklık|Die Komplexität des Systems ist hoch.|Sistemin karmaşıklığı yüksek.
+C1|Soyut kavramlar (C1)|die Kontinuität|(çoğulu nadir)|süreklilik|Kinder brauchen Kontinuität.|Çocukların sürekliliğe ihtiyacı var.
+C1|Soyut kavramlar (C1)|die Nachwirkung|die Nachwirkungen|sonraki etki|Die Nachwirkungen der Krise sind noch spürbar.|Krizin sonraki etkileri hâlâ hissediliyor.
+C1|Soyut kavramlar (C1)|die Notlage|die Notlagen|zor durum|Er hat ihre Notlage ausgenutzt.|Onun zor durumunu istismar etti.
+C1|Soyut kavramlar (C1)|die Reizüberflutung|(çoğulu nadir)|uyaran bombardımanı|In der Großstadt leidet man unter Reizüberflutung.|Büyük şehirde uyaran bombardımanından muzdarip olunur.
+C1|Soyut kavramlar (C1)|die Rückständigkeit|(çoğulu nadir)|geri kalmışlık|Die Region kämpft gegen ihre Rückständigkeit.|Bölge geri kalmışlıkla mücadele ediyor.
+C1|Soyut kavramlar (C1)|die Schieflage|die Schieflagen|dengesizlik, kötü durum|Die Bank geriet in eine Schieflage.|Banka zor duruma düştü.
+C1|Soyut kavramlar (C1)|die Selbstverständlichkeit|die Selbstverständlichkeiten|olağan şey|Für mich ist Pünktlichkeit eine Selbstverständlichkeit.|Benim için dakiklik olağan bir şey.
+C1|Soyut kavramlar (C1)|die Spannweite|die Spannweiten|kapsam; kanat açıklığı|Die Spannweite der Themen ist groß.|Konuların kapsamı geniş.
+C1|Soyut kavramlar (C1)|die Übereinstimmung|die Übereinstimmungen|uyum, mutabakat|Es gibt große Übereinstimmung zwischen uns.|Aramızda büyük bir uyum var.
+C1|Soyut kavramlar (C1)|die Überlegenheit|(çoğulu nadir)|üstünlük|Die Mannschaft zeigte ihre Überlegenheit.|Takım üstünlüğünü gösterdi.
+C1|Soyut kavramlar (C1)|die Unvereinbarkeit|die Unvereinbarkeiten|bağdaşmazlık|Es gibt eine Unvereinbarkeit zwischen den Zielen.|Hedefler arasında bir bağdaşmazlık var.
+C1|Soyut kavramlar (C1)|die Unzulänglichkeit|die Unzulänglichkeiten|yetersizlik|Die Unzulänglichkeiten des Systems sind bekannt.|Sistemin yetersizlikleri biliniyor.
+C1|Soyut kavramlar (C1)|die Verfremdung|die Verfremdungen|yabancılaştırma (sanat)|Brecht arbeitet mit Verfremdung.|Brecht yabancılaştırma tekniğiyle çalışır.
+C1|Soyut kavramlar (C1)|die Vergeltung|(çoğulu nadir)|misilleme|Das Land droht mit Vergeltung.|Ülke misillemeyle tehdit ediyor.
+C1|Soyut kavramlar (C1)|die Verlockung|die Verlockungen|cazibe, ayartı|Der Verlockung konnte ich nicht widerstehen.|Cazibeye direnemedim.
+C1|Soyut kavramlar (C1)|die Vermessenheit|(çoğulu nadir)|haddini bilmezlik|Es wäre Vermessenheit, das zu behaupten.|Bunu iddia etmek haddini bilmezlik olur.
+C1|Soyut kavramlar (C1)|die Verunsicherung|die Verunsicherungen|belirsizlik, tedirginlik|Die Verunsicherung in der Bevölkerung ist groß.|Halk arasında tedirginlik büyük.
+C1|Soyut kavramlar (C1)|die Vorahnung|die Vorahnungen|önsezi|Ich hatte eine schlimme Vorahnung.|Kötü bir önsezim vardı.
+C1|Soyut kavramlar (C1)|die Wechselhaftigkeit|(çoğulu yok)|değişkenlik|Die Wechselhaftigkeit des Wetters nervt.|Havanın değişkenliği sinir bozucu.
+C1|Soyut kavramlar (C1)|die Zurückhaltung|(çoğulu nadir)|çekingenlik, ölçülülük|Die Kunden üben Zurückhaltung.|Müşteriler temkinli davranıyor.
+C1|Toplum (C1)|die Lebensführung|(çoğulu nadir)|yaşam tarzı|Eine gesunde Lebensführung ist wichtig.|Sağlıklı bir yaşam tarzı önemli.
+C1|Toplum (C1)|die Lebenseinstellung|die Lebenseinstellungen|hayata bakış|Sie hat eine positive Lebenseinstellung.|Olumlu bir hayat görüşü var.
+C1|Toplum (C1)|die Lebensumstände|(çoğul)|yaşam koşulları|Die Lebensumstände haben sich verbessert.|Yaşam koşulları iyileşti.
+C1|Toplum (C1)|der Lebensunterhalt|(çoğulu nadir)|geçim|Er verdient seinen Lebensunterhalt als Taxifahrer.|Geçimini taksi şoförü olarak sağlıyor.
+C1|Toplum (C1)|die Existenzangst|die Existenzängste|geçim kaygısı|Viele haben Existenzängste.|Birçok kişinin geçim kaygısı var.
+C1|Toplum (C1)|die Altersarmut|(çoğulu yok)|yaşlılık yoksulluğu|Altersarmut betrifft vor allem Frauen.|Yaşlılık yoksulluğu özellikle kadınları etkiliyor.
+C1|Toplum (C1)|die Patchworkfamilie|die Patchworkfamilien|karma aile|Sie leben in einer Patchworkfamilie.|Karma bir ailede yaşıyorlar.
+C1|Toplum (C1)|die Pflegebedürftigkeit|(çoğulu yok)|bakıma muhtaçlık|Die Pflegebedürftigkeit im Alter nimmt zu.|Yaşlılıkta bakıma muhtaçlık artıyor.
+C1|Toplum (C1)|die Lebenserfahrung|die Lebenserfahrungen|hayat tecrübesi|Mit Lebenserfahrung sieht man vieles anders.|Hayat tecrübesiyle birçok şey farklı görülür.
+C1|Toplum (C1)|der Lebensabend|(çoğulu nadir)|yaşlılık yılları|Sie verbringen ihren Lebensabend in Spanien.|Yaşlılık yıllarını İspanya'da geçiriyorlar.
+C1|Toplum (C1)|der Generationenvertrag|(çoğulu nadir)|kuşaklar arası sözleşme|Das Rentensystem beruht auf dem Generationenvertrag.|Emeklilik sistemi kuşaklar arası sözleşmeye dayanır.
+C1|Toplum (C1)|die Landflucht|(çoğulu yok)|kırdan kente göç|Die Landflucht lässt Dörfer aussterben.|Kırdan kente göç köyleri boşaltıyor.
+C1|Toplum (C1)|die Verstädterung|(çoğulu nadir)|kentleşme|Die Verstädterung schreitet voran.|Kentleşme ilerliyor.
+C1|Toplum (C1)|die Wohlstandsgesellschaft|die Wohlstandsgesellschaften|refah toplumu|In der Wohlstandsgesellschaft wird viel weggeworfen.|Refah toplumunda çok şey atılıyor.
+C1|Toplum (C1)|die Konsumgesellschaft|die Konsumgesellschaften|tüketim toplumu|Die Konsumgesellschaft wird kritisiert.|Tüketim toplumu eleştiriliyor.
+C1|Toplum (C1)|der Konsumverzicht|(çoğulu nadir)|tüketimden kaçınma|Konsumverzicht schont die Umwelt.|Tüketimden kaçınmak çevreyi korur.
+C1|Toplum (C1)|der Minimalismus|(çoğulu yok)|minimalizm|Minimalismus liegt im Trend.|Minimalizm moda.
+C1|Toplum (C1)|die Entschleunigung|(çoğulu nadir)|yavaşlama|Im Urlaub suche ich Entschleunigung.|Tatilde yavaşlamak istiyorum.
+C1|Toplum (C1)|die Leistungsgesellschaft|die Leistungsgesellschaften|başarı odaklı toplum|In der Leistungsgesellschaft zählt nur Erfolg.|Başarı odaklı toplumda sadece başarı önemlidir.
+C1|Toplum (C1)|der Zeitgeist|(çoğulu nadir)|çağın ruhu|Der Film trifft den Zeitgeist.|Film çağın ruhunu yakalıyor.
+C1|Toplum (C1)|die Eigenverantwortung|(çoğulu yok)|kişisel sorumluluk|Wir setzen auf Eigenverantwortung.|Kişisel sorumluluğa güveniyoruz.
+C1|Toplum (C1)|die Fremdbestimmung|(çoğulu yok)|başkalarınca belirlenme|Viele empfinden ihre Arbeit als Fremdbestimmung.|Birçoğu işini başkalarınca dayatılmış hissediyor.
+C1|Toplum (C1)|die Willkommenskultur|(çoğulu nadir)|hoş karşılama kültürü|Die Stadt pflegt eine Willkommenskultur.|Şehir bir hoş karşılama kültürü yaşatıyor.
+C1|Toplum (C1)|die Fremdenfeindlichkeit|(çoğulu yok)|yabancı düşmanlığı|Fremdenfeindlichkeit hat keinen Platz in unserer Gesellschaft.|Yabancı düşmanlığının toplumumuzda yeri yok.
+C1|Toplum (C1)|der Rassismus|(çoğulu yok)|ırkçılık|Wir kämpfen gegen Rassismus.|Irkçılığa karşı mücadele ediyoruz.
+C1|Toplum (C1)|der Antisemitismus|(çoğulu yok)|antisemitizm|Antisemitismus ist eine Gefahr für die Demokratie.|Antisemitizm demokrasi için bir tehlike.
+C1|Toplum (C1)|die Islamfeindlichkeit|(çoğulu yok)|İslam düşmanlığı|Die Studie untersucht Islamfeindlichkeit in Europa.|Araştırma Avrupa'daki İslam düşmanlığını inceliyor.
+C1|Toplum (C1)|die Zuwanderung|(çoğulu nadir)|göç (gelen)|Österreich braucht qualifizierte Zuwanderung.|Avusturya'nın nitelikli göçe ihtiyacı var.
+C1|Toplum (C1)|die Abschottung|(çoğulu nadir)|kendini kapatma, izolasyon|Abschottung ist keine Lösung.|Kendini kapatmak çözüm değil.
+C1|Toplum (C1)|die Weltoffenheit|(çoğulu yok)|dünyaya açıklık|Wien steht für Weltoffenheit.|Viyana dünyaya açıklığı temsil ediyor.
+C1|İş ve yönetim (C1)|das Organigramm|die Organigramme|organizasyon şeması|Im Organigramm sieht man die Hierarchie.|Organizasyon şemasında hiyerarşi görülüyor.
+C1|İş ve yönetim (C1)|der Verantwortungsbereich|die Verantwortungsbereiche|sorumluluk alanı|Das fällt in meinen Verantwortungsbereich.|Bu benim sorumluluk alanıma giriyor.
+C1|İş ve yönetim (C1)|das Pflichtenheft|die Pflichtenhefte|teknik şartname|Im Pflichtenheft steht die Umsetzung.|Teknik şartnamede uygulama yazıyor.
+C1|İş ve yönetim (C1)|die Machbarkeitsstudie|die Machbarkeitsstudien|fizibilite çalışması|Wir erstellen eine Machbarkeitsstudie.|Bir fizibilite çalışması hazırlıyoruz.
+C1|İş ve yönetim (C1)|erstellen|erstellt, erstellte, hat erstellt|hazırlamak, oluşturmak|Bitte erstellen Sie einen Bericht.|Lütfen bir rapor hazırlayın.
+C1|İş ve yönetim (C1)|die Stärken-Schwächen-Analyse|die Stärken-Schwächen-Analysen|güçlü-zayıf yön analizi (SWOT)|Wir machen eine Stärken-Schwächen-Analyse.|Güçlü-zayıf yön analizi yapıyoruz.
+C1|İş ve yönetim (C1)|die Unternehmensnachfolge|(çoğulu nadir)|şirket devri|Die Unternehmensnachfolge ist geregelt.|Şirket devri düzenlendi.
+C1|İş ve yönetim (C1)|der Geschäftsbericht|die Geschäftsberichte|faaliyet raporu|Der Geschäftsbericht zeigt gute Zahlen.|Faaliyet raporu iyi rakamlar gösteriyor.
+C1|İş ve yönetim (C1)|die Hauptversammlung|die Hauptversammlungen|genel kurul|Die Hauptversammlung findet im Mai statt.|Genel kurul mayısta yapılıyor.
+C1|İş ve yönetim (C1)|die Beteiligung|die Beteiligungen|katılım; hisse|Die Firma hat eine Beteiligung an dem Startup.|Firmanın girişimde hissesi var.
+C1|İş ve yönetim (C1)|die Tochtergesellschaft|die Tochtergesellschaften|bağlı şirket|Die Tochtergesellschaft sitzt in Wien.|Bağlı şirket Viyana'da.
+C1|İş ve yönetim (C1)|die Muttergesellschaft|die Muttergesellschaften|ana şirket|Die Muttergesellschaft ist in den USA.|Ana şirket ABD'de.
+C1|İş ve yönetim (C1)|der Wirtschaftsprüfer|die Wirtschaftsprüfer|denetçi (bağımsız)|Der Wirtschaftsprüfer prüft die Bilanz.|Denetçi bilançoyu inceliyor.
+C1|İş ve yönetim (C1)|die Rechnungsprüfung|die Rechnungsprüfungen|hesap denetimi|Die Rechnungsprüfung ergab keine Fehler.|Hesap denetiminde hata çıkmadı.
+C1|İş ve yönetim (C1)|die Geschäftsordnung|die Geschäftsordnungen|iç yönetmelik|Laut Geschäftsordnung ist das nicht erlaubt.|İç yönetmeliğe göre buna izin yok.
+C1|İş ve yönetim (C1)|die Weisung|die Weisungen|talimat|Er handelte auf Weisung des Chefs.|Şefin talimatıyla hareket etti.
+C1|İş ve yönetim (C1)|die Kündigungsschutzklage|die Kündigungsschutzklagen|işe iade davası|Er hat eine Kündigungsschutzklage eingereicht.|İşe iade davası açtı.
+C1|İş ve yönetim (C1)|der Aufhebungsvertrag|die Aufhebungsverträge|karşılıklı fesih sözleşmesi|Wir haben einen Aufhebungsvertrag unterschrieben.|Karşılıklı fesih sözleşmesi imzaladık.
+C1|İş ve yönetim (C1)|das Wettbewerbsverbot|die Wettbewerbsverbote|rekabet yasağı|Im Vertrag gibt es ein Wettbewerbsverbot.|Sözleşmede rekabet yasağı var.
+C1|İş ve yönetim (C1)|die Verschwiegenheitspflicht|(çoğulu nadir)|gizlilik yükümlülüğü|Ärzte haben eine Verschwiegenheitspflicht.|Doktorların gizlilik yükümlülüğü var.

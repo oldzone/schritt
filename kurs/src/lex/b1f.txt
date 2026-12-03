@@ -1,0 +1,121 @@
+B1|Medya ve teknoloji|die Medien|(çoğul)|medya|Die Medien berichten jeden Tag darüber.|Medya her gün bunu haber yapıyor.
+B1|Medya ve teknoloji|die sozialen Medien|(çoğul)|sosyal medya|Jugendliche verbringen viel Zeit in den sozialen Medien.|Gençler sosyal medyada çok zaman geçiriyor.
+B1|Medya ve teknoloji|der Beitrag|die Beiträge|gönderi; katkı; aidat|Ihr Beitrag hat viele Likes bekommen.|Gönderisi çok beğeni aldı.
+B1|Medya ve teknoloji|der Kommentar|die Kommentare|yorum|Lies nicht die Kommentare!|Yorumları okuma!
+B1|Medya ve teknoloji|kommentieren|kommentiert, kommentierte, hat kommentiert|yorum yapmak|Viele haben das Foto kommentiert.|Birçok kişi fotoğrafa yorum yaptı.
+B1|Medya ve teknoloji|der Nutzer|die Nutzer|kullanıcı|Die App hat Millionen Nutzer.|Uygulamanın milyonlarca kullanıcısı var.
+B1|Medya ve teknoloji|löschen|löscht, löschte, hat gelöscht|silmek|Lösch bitte das Foto!|Fotoğrafı sil lütfen!
+B1|Medya ve teknoloji|hochladen|lädt hoch, lud hoch, hat hochgeladen|yüklemek (internete)|Ich lade die Fotos in die Cloud hoch.|Fotoğrafları buluta yüklüyorum.
+B1|Medya ve teknoloji|installieren|installiert, installierte, hat installiert|kurmak (yazılım)|Ich muss das Programm neu installieren.|Programı yeniden kurmam lazım.
+B1|Medya ve teknoloji|das Update|die Updates|güncelleme|Für das Handy gibt es ein neues Update.|Telefon için yeni bir güncelleme var.
+B1|Medya ve teknoloji|aktualisieren|aktualisiert, aktualisierte, hat aktualisiert|güncellemek|Die Seite wird jede Stunde aktualisiert.|Sayfa her saat güncelleniyor.
+B1|Medya ve teknoloji|die Software|die Softwares|yazılım|Die Software ist kostenlos.|Yazılım ücretsiz.
+B1|Medya ve teknoloji|die Hardware|(çoğulu yok)|donanım|Die Hardware ist schon fünf Jahre alt.|Donanım beş yaşında.
+B1|Medya ve teknoloji|der Speicher|die Speicher|bellek, depolama|Der Speicher meines Handys ist voll.|Telefonumun hafızası dolu.
+B1|Medya ve teknoloji|die Daten|(çoğul)|veriler|Schützen Sie Ihre Daten!|Verilerinizi koruyun!
+B1|Medya ve teknoloji|der Datenschutz|(çoğulu yok)|veri koruma|Datenschutz ist in der EU sehr streng.|AB'de veri koruma çok sıkı.
+B1|Medya ve teknoloji|die Sicherheitslücke|die Sicherheitslücken|güvenlik açığı|Das Update schließt eine Sicherheitslücke.|Güncelleme bir güvenlik açığını kapatıyor.
+B1|Medya ve teknoloji|der Hacker|die Hacker|hacker|Hacker haben die Daten gestohlen.|Hackerlar verileri çaldı.
+B1|Medya ve teknoloji|das Netzwerk|die Netzwerke|ağ|Das Netzwerk ist ausgefallen.|Ağ çöktü.
+B1|Medya ve teknoloji|das WLAN|die WLANs|kablosuz ağ (Wi-Fi)|Wie ist das WLAN-Passwort?|Wi-Fi şifresi ne?
+B1|Medya ve teknoloji|die Suchmaschine|die Suchmaschinen|arama motoru|Ich suche das mit einer Suchmaschine.|Bunu bir arama motoruyla arıyorum.
+B1|Medya ve teknoloji|googeln|googelt, googelte, hat gegoogelt|Google'da aramak|Ich habe das Restaurant gegoogelt.|Restoranı Google'da aradım.
+B1|Medya ve teknoloji|die Videokonferenz|die Videokonferenzen|video konferans|Die Besprechung findet als Videokonferenz statt.|Toplantı video konferans olarak yapılıyor.
+B1|Medya ve teknoloji|das Mikrofon|die Mikrofone|mikrofon|Dein Mikrofon ist stumm geschaltet.|Mikrofonun kapalı.
+B1|Medya ve teknoloji|die Kamera|die Kameras|kamera|Mach bitte die Kamera an.|Lütfen kamerayı aç.
+B1|Medya ve teknoloji|der Kopfhörer|die Kopfhörer|kulaklık|Ich höre Musik mit Kopfhörern.|Kulaklıkla müzik dinliyorum.
+B1|Medya ve teknoloji|der Lautsprecher|die Lautsprecher|hoparlör|Der Lautsprecher ist zu leise.|Hoparlörün sesi çok düşük.
+B1|Medya ve teknoloji|die Fernbedienung|die Fernbedienungen|kumanda|Wo ist die Fernbedienung?|Kumanda nerede?
+B1|Medya ve teknoloji|das Ladegerät|die Ladegeräte|şarj aleti|Ich habe mein Ladegerät vergessen.|Şarj aletimi unuttum.
+B1|Medya ve teknoloji|das Kabel|die Kabel|kablo|Das Kabel ist zu kurz.|Kablo çok kısa.
+B1|Medya ve teknoloji|der Stecker|die Stecker|fiş|Zieh den Stecker raus!|Fişi çek!
+B1|Medya ve teknoloji|die Batterie|die Batterien|pil|Die Fernbedienung braucht neue Batterien.|Kumandanın yeni pile ihtiyacı var.
+B1|Medya ve teknoloji|digital|(sıfat)|dijital|Viele Formulare gibt es jetzt digital.|Birçok form artık dijital.
+B1|Medya ve teknoloji|die Digitalisierung|(çoğulu nadir)|dijitalleşme|Die Digitalisierung verändert die Arbeitswelt.|Dijitalleşme iş dünyasını değiştiriyor.
+B1|Medya ve teknoloji|die künstliche Intelligenz|(çoğulu yok)|yapay zekâ|Künstliche Intelligenz hilft beim Übersetzen.|Yapay zekâ çeviride yardımcı oluyor.
+B1|Medya ve teknoloji|der Roboter|die Roboter|robot|In der Fabrik arbeiten viele Roboter.|Fabrikada birçok robot çalışıyor.
+B1|Medya ve teknoloji|die Erreichbarkeit|(çoğulu yok)|ulaşılabilirlik|Ständige Erreichbarkeit erzeugt Stress.|Sürekli ulaşılabilir olmak stres yaratıyor.
+B1|Medya ve teknoloji|erreichbar|(sıfat)|ulaşılabilir|Ich bin ab 9 Uhr erreichbar.|Saat 9'dan itibaren ulaşılabilirim.
+B1|Medya ve teknoloji|die Mediathek|die Mediatheken|çevrimiçi arşiv (TV)|Die Folge kann man in der Mediathek sehen.|Bölüm çevrimiçi arşivde izlenebilir.
+B1|Medya ve teknoloji|die Folge|die Folgen|bölüm (dizi); sonuç|Ich habe die letzte Folge noch nicht gesehen.|Son bölümü henüz izlemedim.
+B1|Medya ve teknoloji|die Serie|die Serien|dizi|Welche Serie schaust du gerade?|Şu an hangi diziyi izliyorsun?
+B1|Medya ve teknoloji|der Krimi|die Krimis|polisiye|Am Sonntag sehen wir einen Krimi.|Pazar günü bir polisiye izliyoruz.
+B1|Medya ve teknoloji|der Dokumentarfilm|die Dokumentarfilme|belgesel|Der Dokumentarfilm über Wale war toll.|Balinalarla ilgili belgesel harikaydı.
+B1|Medya ve teknoloji|die Schlagzeile|die Schlagzeilen|manşet|Die Nachricht machte Schlagzeilen.|Haber manşetlere çıktı.
+B1|Medya ve teknoloji|die Falschmeldung|die Falschmeldungen|yalan haber|Im Internet gibt es viele Falschmeldungen.|İnternette çok yalan haber var.
+B1|Medya ve teknoloji|der Leser|die Leser|okuyucu|Die Zeitung hat viele Leser.|Gazetenin çok okuyucusu var.
+B1|Medya ve teknoloji|der Zuschauer|die Zuschauer|izleyici|Die Sendung hatte drei Millionen Zuschauer.|Programı üç milyon kişi izledi.
+B1|Medya ve teknoloji|der Zuhörer|die Zuhörer|dinleyici|Liebe Zuhörer, guten Morgen!|Sevgili dinleyiciler, günaydın!
+B1|Medya ve teknoloji|das Interview|die Interviews|röportaj|Der Minister gab ein Interview.|Bakan bir röportaj verdi.
+B1|Medya ve teknoloji|veröffentlichen|veröffentlicht, veröffentlichte, hat veröffentlicht|yayımlamak|Das Buch wurde 2020 veröffentlicht.|Kitap 2020'de yayımlandı.
+B1|Medya ve teknoloji|erscheinen|erscheint, erschien, ist erschienen|çıkmak (yayın); görünmek|Die Zeitschrift erscheint monatlich.|Dergi aylık çıkıyor.
+B1|Medya ve teknoloji|die Ausgabe|die Ausgaben|sayı (yayın); harcama|In der neuen Ausgabe gibt es einen Artikel über Wien.|Yeni sayıda Viyana hakkında bir makale var.
+B1|Medya ve teknoloji|das Abonnement|die Abonnements|abonelik|Ich habe das Abonnement gekündigt.|Aboneliği iptal ettim.
+B1|Medya ve teknoloji|abonnieren|abonniert, abonnierte, hat abonniert|abone olmak|Ich habe den Kanal abonniert.|Kanala abone oldum.
+B1|Medya ve teknoloji|der Kanal|die Kanäle|kanal|Auf welchem Kanal läuft das Spiel?|Maç hangi kanalda?
+B1|Medya ve teknoloji|übertragen|überträgt, übertrug, hat übertragen|yayınlamak (canlı); aktarmak|Das Spiel wird live übertragen.|Maç canlı yayınlanıyor.
+B1|Medya ve teknoloji|live|(zarf)|canlı|Wir sehen das Konzert live im Fernsehen.|Konseri televizyonda canlı izliyoruz.
+B1|İlişkiler ve duygular|die Partnerschaft|die Partnerschaften|birliktelik, ortaklık|In einer Partnerschaft ist Vertrauen wichtig.|Birliktelikte güven önemli.
+B1|İlişkiler ve duygular|das Vertrauen|(çoğulu yok)|güven|Vertrauen muss man sich verdienen.|Güven kazanılmalıdır.
+B1|İlişkiler ve duygular|die Eifersucht|(çoğulu yok)|kıskançlık|Eifersucht kann eine Beziehung zerstören.|Kıskançlık bir ilişkiyi mahvedebilir.
+B1|İlişkiler ve duygular|eifersüchtig|(sıfat)|kıskanç|Er ist sehr eifersüchtig.|Çok kıskanç.
+B1|İlişkiler ve duygular|der Konflikt|die Konflikte|çatışma, anlaşmazlık|Wir müssen den Konflikt lösen.|Anlaşmazlığı çözmeliyiz.
+B1|İlişkiler ve duygular|sich versöhnen|versöhnt sich, versöhnte sich, hat sich versöhnt|barışmak|Nach dem Streit haben sie sich versöhnt.|Kavgadan sonra barıştılar.
+B1|İlişkiler ve duygular|verzeihen|verzeiht, verzieh, hat verziehen|affetmek|Kannst du mir verzeihen?|Beni affedebilir misin?
+B1|İlişkiler ve duygular|sich scheiden lassen|lässt sich scheiden, ließ sich scheiden, hat sich scheiden lassen|boşanmak|Sie haben sich nach zehn Jahren scheiden lassen.|On yıl sonra boşandılar.
+B1|İlişkiler ve duygular|die Scheidung|die Scheidungen|boşanma|Die Scheidung war schwierig.|Boşanma zordu.
+B1|İlişkiler ve duygular|alleinerziehend|(sıfat)|tek ebeveyn|Sie ist alleinerziehende Mutter.|Çocuğunu tek başına büyüten bir anne.
+B1|İlişkiler ve duygular|die Verlobung|die Verlobungen|nişan|Wir feiern heute unsere Verlobung.|Bugün nişanımızı kutluyoruz.
+B1|İlişkiler ve duygular|sich verloben|verlobt sich, verlobte sich, hat sich verlobt|nişanlanmak|Sie haben sich im Sommer verlobt.|Yazın nişanlandılar.
+B1|İlişkiler ve duygular|die Sehnsucht|die Sehnsüchte|özlem|Ich habe Sehnsucht nach meiner Heimat.|Memleketime özlem duyuyorum.
+B1|İlişkiler ve duygular|das Heimweh|(çoğulu yok)|sıla hasreti|Am Anfang hatte ich starkes Heimweh.|Başlangıçta sıla hasretim çok güçlüydü.
+B1|İlişkiler ve duygular|die Enttäuschung|die Enttäuschungen|hayal kırıklığı|Das Ergebnis war eine große Enttäuschung.|Sonuç büyük bir hayal kırıklığıydı.
+B1|İlişkiler ve duygular|die Überraschung|die Überraschungen|sürpriz|Was für eine schöne Überraschung!|Ne güzel bir sürpriz!
+B1|İlişkiler ve duygular|überraschen|überrascht, überraschte, hat überrascht|şaşırtmak|Wir wollen sie zum Geburtstag überraschen.|Doğum gününde ona sürpriz yapmak istiyoruz.
+B1|İlişkiler ve duygular|die Wut|(çoğulu yok)|öfke|Er konnte seine Wut nicht kontrollieren.|Öfkesini kontrol edemedi.
+B1|İlişkiler ve duygular|die Trauer|(çoğulu yok)|yas, keder|Die Trauer um seinen Vater ist groß.|Babasının yası büyük.
+B1|İlişkiler ve duygular|die Scham|(çoğulu yok)|utanç|Sie wurde rot vor Scham.|Utançtan kızardı.
+B1|İlişkiler ve duygular|sich schämen|schämt sich, schämte sich, hat sich geschämt|utanmak|Du musst dich nicht schämen.|Utanmana gerek yok.
+B1|İlişkiler ve duygular|peinlich|peinlicher, am peinlichsten|utandırıcı, mahcup edici|Das war mir sehr peinlich.|Bu beni çok utandırdı.
+B1|İlişkiler ve duygular|die Geduld|(çoğulu yok)|sabır|Ich verliere langsam die Geduld.|Yavaş yavaş sabrım tükeniyor.
+B1|İlişkiler ve duygular|das Mitleid|(çoğulu yok)|acıma|Ich brauche kein Mitleid.|Acımaya ihtiyacım yok.
+B1|İlişkiler ve duygular|die Dankbarkeit|(çoğulu yok)|minnettarlık|Ich möchte meine Dankbarkeit zeigen.|Minnettarlığımı göstermek istiyorum.
+B1|İlişkiler ve duygular|dankbar|(sıfat)|minnettar|Ich bin dir sehr dankbar.|Sana çok minnettarım.
+B1|İlişkiler ve duygular|die Zufriedenheit|(çoğulu yok)|memnuniyet|Die Zufriedenheit der Kunden ist wichtig.|Müşteri memnuniyeti önemli.
+B1|İlişkiler ve duygular|die Hoffnung|die Hoffnungen|umut|Ich habe die Hoffnung nicht aufgegeben.|Umudumu kaybetmedim.
+B1|İlişkiler ve duygular|aufgeben|gibt auf, gab auf, hat aufgegeben|vazgeçmek; bırakmak|Gib nicht auf!|Pes etme!
+B1|İlişkiler ve duygular|die Verzweiflung|(çoğulu yok)|çaresizlik|In seiner Verzweiflung rief er die Polizei.|Çaresizlik içinde polisi aradı.
+B1|İlişkiler ve duygular|verzweifelt|(sıfat)|çaresiz|Sie war völlig verzweifelt.|Tamamen çaresizdi.
+B1|İlişkiler ve duygular|die Aufregung|die Aufregungen|heyecan, telaş|Vor lauter Aufregung konnte ich nicht schlafen.|Heyecandan uyuyamadım.
+B1|İlişkiler ve duygular|aufgeregt|(sıfat)|heyecanlı|Die Kinder sind vor Weihnachten aufgeregt.|Çocuklar Noel'den önce heyecanlı.
+B1|İlişkiler ve duygular|spannend|spannender, am spannendsten|heyecanlı, sürükleyici|Das Buch ist sehr spannend.|Kitap çok sürükleyici.
+B1|İlişkiler ve duygular|die Begeisterung|(çoğulu yok)|coşku|Mit Begeisterung erzählt er von seiner Reise.|Seyahatini coşkuyla anlatıyor.
+B1|İlişkiler ve duygular|begeistert|(sıfat)|coşkulu, hayran|Ich bin von der Stadt begeistert.|Şehre hayran kaldım.
+B1|İlişkiler ve duygular|beleidigen|beleidigt, beleidigte, hat beleidigt|hakaret etmek, kırmak|Ich wollte dich nicht beleidigen.|Seni kırmak istemedim.
+B1|İlişkiler ve duygular|beleidigt|(sıfat)|kırgın, alınmış|Warum bist du beleidigt?|Neden alındın?
+B1|İlişkiler ve duygular|trösten|tröstet, tröstete, hat getröstet|teselli etmek|Die Mutter tröstet das weinende Kind.|Anne ağlayan çocuğu teselli ediyor.
+B1|İlişkiler ve duygular|der Trost|(çoğulu yok)|teselli|Das ist ein schwacher Trost.|Bu zayıf bir teselli.
+B1|İlişkiler ve duygular|loben|lobt, lobte, hat gelobt|övmek|Der Chef hat mich gelobt.|Şef beni övdü.
+B1|İlişkiler ve duygular|das Lob|(çoğulu yok)|övgü|Danke für das Lob!|Övgü için teşekkürler!
+B1|İlişkiler ve duygular|das Kompliment|die Komplimente|iltifat|Er macht ihr ein Kompliment.|Ona iltifat ediyor.
+B1|İlişkiler ve duygular|die Umarmung|die Umarmungen|sarılma|Sie gab ihm eine lange Umarmung.|Ona uzun uzun sarıldı.
+B1|İlişkiler ve duygular|umarmen|umarmt, umarmte, hat umarmt|sarılmak|Komm her, lass dich umarmen!|Gel buraya, sarılayım!
+B1|İlişkiler ve duygular|die Einsamkeit|(çoğulu yok)|yalnızlık|Viele alte Menschen leiden unter Einsamkeit.|Birçok yaşlı insan yalnızlıktan muzdarip.
+B1|İlişkiler ve duygular|leiden|leidet, litt, hat gelitten|acı çekmek|Er leidet unter Kopfschmerzen.|Baş ağrısı çekiyor.
+B1|İlişkiler ve duygular|das Selbstbewusstsein|(çoğulu yok)|özgüven|Sie hat viel Selbstbewusstsein.|Çok özgüvenli.
+B1|İlişkiler ve duygular|selbstbewusst|(sıfat)|özgüvenli|Er tritt sehr selbstbewusst auf.|Çok özgüvenli davranıyor.
+B1|İlişkiler ve duygular|die Persönlichkeit|die Persönlichkeiten|kişilik|Sie hat eine starke Persönlichkeit.|Güçlü bir kişiliği var.
+B1|İlişkiler ve duygular|der Charakter|die Charaktere|karakter|Er hat einen guten Charakter.|İyi bir karakteri var.
+B1|İlişkiler ve duygular|die Eigenschaft|die Eigenschaften|özellik|Welche Eigenschaften schätzen Sie an Freunden?|Arkadaşlarınızda hangi özellikleri takdir edersiniz?
+B1|İlişkiler ve duygular|schätzen|schätzt, schätzte, hat geschätzt|takdir etmek; tahmin etmek|Ich schätze deine Ehrlichkeit.|Dürüstlüğünü takdir ediyorum.
+B1|İlişkiler ve duygular|die Ehrlichkeit|(çoğulu yok)|dürüstlük|Ehrlichkeit ist mir wichtig.|Dürüstlük benim için önemli.
+B1|İlişkiler ve duygular|großzügig|großzügiger, am großzügigsten|cömert|Mein Onkel ist sehr großzügig.|Amcam çok cömert.
+B1|İlişkiler ve duygular|geizig|geiziger, am geizigsten|cimri|Sei nicht so geizig!|Bu kadar cimri olma!
+B1|İlişkiler ve duygular|egoistisch|(sıfat)|bencil|Das war sehr egoistisch von dir.|Bu senin açından çok bencilceydi.
+B1|İlişkiler ve duygular|ehrgeizig|ehrgeiziger, am ehrgeizigsten|hırslı|Sie ist sehr ehrgeizig.|Çok hırslı.
+B1|İlişkiler ve duygular|zurückhaltend|(sıfat)|çekingen, ağırbaşlı|Er ist eher zurückhaltend.|Daha çok çekingen biri.
+B1|İlişkiler ve duygular|tolerant|toleranter, am tolerantesten|hoşgörülü|Wir müssen toleranter sein.|Daha hoşgörülü olmalıyız.
+B1|İlişkiler ve duygular|empfindlich|empfindlicher, am empfindlichsten|hassas, alıngan|Er ist sehr empfindlich.|Çok alıngan.
+B1|İlişkiler ve duygular|launisch|(sıfat)|huysuz, kaprisli|Sie ist morgens oft launisch.|Sabahları çoğu zaman huysuz.
+B1|İlişkiler ve duygular|vernünftig|vernünftiger, am vernünftigsten|makul, mantıklı|Das ist eine vernünftige Entscheidung.|Bu makul bir karar.
+B1|İlişkiler ve duygular|verrückt|(sıfat)|deli, çılgın|Bist du verrückt?|Delirdin mi?

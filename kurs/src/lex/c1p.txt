@@ -1,0 +1,100 @@
+C1|Dönüşlü fiiller (C1)|sich hineinversetzen in|versetzt sich hinein, versetzte sich hinein, hat sich hineinversetzt|kendini -in yerine koymak|Versuch dich in meine Lage hineinzuversetzen.|Kendini benim yerime koymaya çalış.
+C1|Dönüşlü fiiller (C1)|sich auseinanderleben|lebt sich auseinander, lebte sich auseinander, hat sich auseinandergelebt|zamanla birbirinden uzaklaşmak|Wir haben uns auseinandergelebt.|Zamanla birbirimizden uzaklaştık.
+C1|Dönüşlü fiiller (C1)|sich zusammenraufen|rauft sich zusammen, raufte sich zusammen, hat sich zusammengerauft|zorlukla da olsa anlaşmak|Am Ende haben sie sich zusammengerauft.|Sonunda zorla da olsa anlaştılar.
+C1|Dönüşlü fiiller (C1)|sich herausreden|redet sich heraus, redete sich heraus, hat sich herausgeredet|bahane bulup sıyrılmak|Er versucht, sich herauszureden.|Bahane bulup sıyrılmaya çalışıyor.
+C1|Dönüşlü fiiller (C1)|sich zurückziehen|zieht sich zurück, zog sich zurück, hat sich zurückgezogen|geri çekilmek|Nach der Wahl zog er sich aus der Politik zurück.|Seçimden sonra siyasetten çekildi.
+C1|Dönüşlü fiiller (C1)|sich aufraffen|rafft sich auf, raffte sich auf, hat sich aufgerafft|kendini toparlayıp başlamak|Ich muss mich aufraffen, Sport zu machen.|Kendimi toparlayıp spor yapmam lazım.
+C1|Dönüşlü fiiller (C1)|sich überwinden|überwindet sich, überwand sich, hat sich überwunden|kendini zorlamak|Ich musste mich überwinden, ihn anzurufen.|Onu aramak için kendimi zorlamam gerekti.
+C1|Dönüşlü fiiller (C1)|sich anbiedern|biedert sich an, biederte sich an, hat sich angebiedert|yaltaklanmak|Er biedert sich beim Chef an.|Şefe yaltaklanıyor.
+C1|Dönüşlü fiiller (C1)|sich verrennen|verrennt sich, verrannte sich, hat sich verrannt|bir fikre saplanıp yanılmak|Er hat sich in eine Idee verrannt.|Bir fikre saplanıp yanıldı.
+C1|Dönüşlü fiiller (C1)|sich verzetteln|verzettelt sich, verzettelte sich, hat sich verzettelt|dağılmak, çok işe bölünmek|Ich verzettele mich mit zu vielen Projekten.|Çok fazla projeyle dağılıyorum.
+C1|Dönüşlü fiiller (C1)|sich vergreifen an|vergreift sich, vergriff sich, hat sich vergriffen|-e el uzatmak, saldırmak|Er hat sich am Geld der Firma vergriffen.|Firmanın parasına el uzattı.
+C1|Dönüşlü fiiller (C1)|sich verausgaben|verausgabt sich, verausgabte sich, hat sich verausgabt|kendini tüketmek|Beim Marathon hat er sich völlig verausgabt.|Maratonda kendini tamamen tüketti.
+C1|Dönüşlü fiiller (C1)|sich besinnen|besinnt sich, besann sich, hat sich besonnen|aklını başına toplamak|Er besann sich und entschuldigte sich.|Aklını başına toplayıp özür diledi.
+C1|Dönüşlü fiiller (C1)|sich entfalten|entfaltet sich, entfaltete sich, hat sich entfaltet|gelişmek, açılmak|Kinder brauchen Raum, um sich zu entfalten.|Çocukların gelişmek için alana ihtiyacı var.
+C1|Dönüşlü fiiller (C1)|sich ereignen|ereignet sich, ereignete sich, hat sich ereignet|meydana gelmek|Der Unfall ereignete sich am Morgen.|Kaza sabah meydana geldi.
+C1|Dönüşlü fiiller (C1)|sich etablieren|etabliert sich, etablierte sich, hat sich etabliert|yerleşmek, kendini kabul ettirmek|Die Firma hat sich am Markt etabliert.|Firma piyasada yerini sağlamlaştırdı.
+C1|Dönüşlü fiiller (C1)|sich herauskristallisieren|kristallisiert sich heraus, kristallisierte sich heraus, hat sich herauskristallisiert|netleşmek|Langsam kristallisiert sich eine Lösung heraus.|Yavaş yavaş bir çözüm netleşiyor.
+C1|Dönüşlü fiiller (C1)|sich einbringen|bringt sich ein, brachte sich ein, hat sich eingebracht|katkıda bulunmak|Jeder kann sich mit Ideen einbringen.|Herkes fikirleriyle katkıda bulunabilir.
+C1|Dönüşlü fiiller (C1)|sich zuwenden|wendet sich zu, wandte sich zu, hat sich zugewandt|yönelmek|Sie wandte sich einem neuen Thema zu.|Yeni bir konuya yöneldi.
+C1|Dönüşlü fiiller (C1)|sich abwenden|wendet sich ab, wandte sich ab, hat sich abgewandt|yüz çevirmek|Die Wähler wenden sich von der Partei ab.|Seçmenler partiden yüz çeviriyor.
+C1|Dönüşlü fiiller (C1)|sich verlagern|verlagert sich, verlagerte sich, hat sich verlagert|kaymak (ağırlık)|Der Schwerpunkt verlagert sich ins Internet.|Ağırlık internete kayıyor.
+C1|Dönüşlü fiiller (C1)|sich verflüchtigen|verflüchtigt sich, verflüchtigte sich, hat sich verflüchtigt|uçup gitmek|Meine Sorgen haben sich verflüchtigt.|Endişelerim uçup gitti.
+C1|Dönüşlü fiiller (C1)|sich wappnen|wappnet sich, wappnete sich, hat sich gewappnet|hazırlanmak (zorluğa)|Wir müssen uns gegen die Krise wappnen.|Krize karşı hazırlıklı olmalıyız.
+C1|Dönüşlü fiiller (C1)|sich ins Zeug legen|legt sich, legte sich, hat sich gelegt|kendini işe vermek|Für das Projekt hat sie sich richtig ins Zeug gelegt.|Proje için kendini iyice işe verdi.
+C1|Dönüşlü fiiller (C1)|sich Gehör verschaffen|verschafft sich, verschaffte sich, hat sich verschafft|sesini duyurmak|Es ist schwer, sich Gehör zu verschaffen.|Sesini duyurmak zor.
+C1|Dönüşlü fiiller (C1)|sich zu Wort melden|meldet sich, meldete sich, hat sich gemeldet|söz istemek|Er meldete sich zu Wort.|Söz istedi.
+C1|Bilim (C1)|die Biodiversität|(çoğulu yok)|biyoçeşitlilik|Die Biodiversität ist in Gefahr.|Biyoçeşitlilik tehlikede.
+C1|Bilim (C1)|die Fotosynthese|(çoğulu yok)|fotosentez|Pflanzen erzeugen durch Fotosynthese Sauerstoff.|Bitkiler fotosentezle oksijen üretir.
+C1|Bilim (C1)|die Evolution|(çoğulu nadir)|evrim|Darwin entwickelte die Evolutionstheorie.|Darwin evrim teorisini geliştirdi.
+C1|Bilim (C1)|die Mutation|die Mutationen|mutasyon|Das Virus hat eine neue Mutation.|Virüsün yeni bir mutasyonu var.
+C1|Bilim (C1)|die Vererbung|(çoğulu nadir)|kalıtım|Die Vererbung spielt eine große Rolle.|Kalıtım büyük bir rol oynar.
+C1|Bilim (C1)|die Nervenbahn|die Nervenbahnen|sinir yolu|Die Nervenbahnen leiten Signale weiter.|Sinir yolları sinyalleri iletir.
+C1|Bilim (C1)|das Hormon|die Hormone|hormon|Stress setzt Hormone frei.|Stres hormon salgılatır.
+C1|Bilim (C1)|freisetzen|setzt frei, setzte frei, hat freigesetzt|açığa çıkarmak, salmak|Bei der Reaktion wird Energie freigesetzt.|Tepkimede enerji açığa çıkar.
+C1|Bilim (C1)|die Gleichung|die Gleichungen|denklem|Löse die Gleichung!|Denklemi çöz!
+C1|Bilim (C1)|die Formel|die Formeln|formül|Die Formel ist ganz einfach.|Formül çok basit.
+C1|Bilim (C1)|die Kurve|die Kurven|eğri; viraj|Die Kurve zeigt nach oben.|Eğri yukarı gidiyor.
+C1|Bilim (C1)|der Höhepunkt|die Höhepunkte|doruk, zirve|Das Konzert war der Höhepunkt des Abends.|Konser akşamın doruk noktasıydı.
+C1|Bilim (C1)|der Tiefpunkt|die Tiefpunkte|en düşük nokta|Die Stimmung erreichte einen Tiefpunkt.|Moral dibe vurdu.
+C1|Bilim (C1)|die Schwankung|die Schwankungen|dalgalanma|Die Preise unterliegen starken Schwankungen.|Fiyatlar güçlü dalgalanmalara tabi.
+C1|Bilim (C1)|die Hochrechnung|die Hochrechnungen|tahmini sonuç (seçim)|Laut Hochrechnung liegt die Partei vorn.|Tahmini sonuçlara göre parti önde.
+C1|Bilim (C1)|hervorgehen aus|geht hervor, ging hervor, ist hervorgegangen|-den anlaşılmak, çıkmak|Aus der Studie geht hervor, dass …|Araştırmadan anlaşılıyor ki …
+C1|Bilim (C1)|festhalten|hält fest, hielt fest, hat festgehalten|kayda geçirmek; tutmak|Wir halten fest: Das Projekt ist gescheitert.|Kayda geçirelim: proje başarısız oldu.
+C1|Bilim (C1)|davon ausgehen|geht aus, ging aus, ist ausgegangen|varsaymak|Wir gehen davon aus, dass die Preise steigen.|Fiyatların artacağını varsayıyoruz.
+C1|Bilim (C1)|anhaltend|(sıfat)|süregelen|Die anhaltende Hitze ist gefährlich.|Süregelen sıcak tehlikeli.
+C1|Bilim (C1)|veraltet|(sıfat)|eskimiş, modası geçmiş|Die Software ist veraltet.|Yazılım eskimiş.
+C1|Bilim (C1)|versichern|versichert, versicherte, hat versichert|temin etmek; sigortalamak|Ich versichere Ihnen, dass alles in Ordnung ist.|Her şeyin yolunda olduğunu size temin ederim.
+C1|Bilim (C1)|laut eigenen Angaben|(kalıp)|kendi ifadesine göre|Laut eigenen Angaben war er zu Hause.|Kendi ifadesine göre evdeydi.
+C1|Bilim (C1)|die Angabe|die Angaben|bilgi, beyan|Bitte machen Sie genaue Angaben.|Lütfen kesin bilgi verin.
+C1|Bilim (C1)|unklar|(sıfat)|belirsiz|Die Ursache ist noch unklar.|Neden henüz belirsiz.
+C1|Bilim (C1)|fehlerhaft|(sıfat)|hatalı|Die Daten sind fehlerhaft.|Veriler hatalı.
+C1|Bilim (C1)|leistungsfähig|(sıfat)|verimli, kapasiteli|Das System ist sehr leistungsfähig.|Sistem çok kapasiteli.
+C1|Bilim (C1)|ratlos|(sıfat)|şaşkın, çaresiz|Die Ärzte waren ratlos.|Doktorlar çaresizdi.
+C1|Ofis yazışması (C1)|Sehr geehrte Damen und Herren|(kalıp)|Sayın ilgililer|Sehr geehrte Damen und Herren, ich bewerbe mich um die Stelle.|Sayın ilgililer, pozisyona başvuruyorum.
+C1|Ofis yazışması (C1)|Mit freundlichen Grüßen|(kalıp)|Saygılarımla|Mit freundlichen Grüßen, Mahsun Ak|Saygılarımla, Mahsun Ak
+C1|Ofis yazışması (C1)|Ich freue mich auf Ihre Antwort.|(kalıp)|Cevabınızı bekliyorum.|Ich freue mich auf Ihre baldige Antwort.|Cevabınızı en kısa zamanda bekliyorum.
+C1|Ofis yazışması (C1)|für Rückfragen stehe ich zur Verfügung|(kalıp)|sorularınız için hazırım|Für Rückfragen stehe ich Ihnen gern zur Verfügung.|Sorularınız için memnuniyetle hazırım.
+C1|Ofis yazışması (C1)|vielen Dank im Voraus|(kalıp)|şimdiden teşekkürler|Vielen Dank im Voraus für Ihre Hilfe.|Yardımınız için şimdiden teşekkürler.
+C1|Ofis yazışması (C1)|wie besprochen|(kalıp)|konuştuğumuz gibi|Wie besprochen sende ich Ihnen das Angebot.|Konuştuğumuz gibi teklifi gönderiyorum.
+C1|Ofis yazışması (C1)|wie vereinbart|(kalıp)|kararlaştırdığımız gibi|Wie vereinbart rufe ich Sie am Montag an.|Kararlaştırdığımız gibi pazartesi sizi arıyorum.
+C1|Ofis yazışması (C1)|ich möchte Sie darauf hinweisen|(kalıp)|dikkatinizi çekmek isterim|Ich möchte Sie darauf hinweisen, dass die Frist abläuft.|Sürenin dolmak üzere olduğuna dikkatinizi çekmek isterim.
+C1|Ofis yazışması (C1)|leider muss ich Ihnen mitteilen|(kalıp)|maalesef size bildirmem gerekir|Leider muss ich Ihnen mitteilen, dass der Termin entfällt.|Maalesef randevunun iptal olduğunu bildirmem gerekiyor.
+C1|Ofis yazışması (C1)|ich bitte um Verständnis|(kalıp)|anlayışınızı rica ederim|Ich bitte um Ihr Verständnis für die Verzögerung.|Gecikme için anlayışınızı rica ederim.
+C1|Ofis yazışması (C1)|ich wäre Ihnen dankbar, wenn|(kalıp)|… minnettar olurum|Ich wäre Ihnen dankbar, wenn Sie mir bald antworten könnten.|Bana yakında cevap verebilirseniz minnettar olurum.
+C1|Ofis yazışması (C1)|in der Anlage|(kalıp)|ekte|In der Anlage finden Sie meine Zeugnisse.|Belgelerimi ekte bulabilirsiniz.
+C1|Ofis yazışması (C1)|die Anlage|die Anlagen|ek; tesis; yatırım|Die Anlagen sind im PDF-Format.|Ekler PDF formatında.
+C1|Ofis yazışması (C1)|zu Händen|(kalıp)|dikkatine (z. Hd.)|Zu Händen Herrn Müller|Bay Müller'in dikkatine
+C1|Ofis yazışması (C1)|das Anliegen|die Anliegen|talep, rica|Was ist Ihr Anliegen?|Talebiniz nedir?
+C1|Ofis yazışması (C1)|die Angelegenheit|die Angelegenheiten|mesele, iş|Das ist eine private Angelegenheit.|Bu özel bir mesele.
+C1|Ofis yazışması (C1)|die Kleinigkeit|die Kleinigkeiten|ufak şey|Das ist nur eine Kleinigkeit.|Bu sadece ufak bir şey.
+C1|Ofis yazışması (C1)|die Auskunft|die Auskünfte|bilgi (danışma)|Am Schalter bekommen Sie Auskunft.|Gişede bilgi alabilirsiniz.
+C1|Ofis yazışması (C1)|die Beratung|die Beratungen|danışmanlık|Die Beratung ist kostenlos.|Danışmanlık ücretsiz.
+C1|Ofis yazışması (C1)|die Ermäßigung|die Ermäßigungen|indirim|Studenten bekommen eine Ermäßigung.|Öğrenciler indirim alıyor.
+C1|Ofis yazışması (C1)|die Gebrauchsanweisung|die Gebrauchsanweisungen|kullanım talimatı|Lesen Sie die Gebrauchsanweisung.|Kullanım talimatını okuyun.
+C1|Ofis yazışması (C1)|das Versehen|die Versehen|yanlışlık, dalgınlık|Das war ein Versehen.|Bu bir dalgınlıktı.
+C1|Ofis yazışması (C1)|aus Versehen|(kalıp)|yanlışlıkla|Ich habe die Datei aus Versehen gelöscht.|Dosyayı yanlışlıkla sildim.
+C1|Ofis yazışması (C1)|die Verwechslung|die Verwechslungen|karıştırma|Das muss eine Verwechslung sein.|Bu bir karışıklık olmalı.
+C1|Ofis yazışması (C1)|verwechseln|verwechselt, verwechselte, hat verwechselt|karıştırmak (biriyle)|Ich verwechsle immer die Zwillinge.|İkizleri hep karıştırıyorum.
+C1|Ofis yazışması (C1)|der Zwischenfall|die Zwischenfälle|olay, aksilik|Die Feier verlief ohne Zwischenfälle.|Kutlama aksiliksiz geçti.
+C1|Ofis yazışması (C1)|die Abmeldung|die Abmeldungen|kayıt sildirme|Die Abmeldung muss schriftlich erfolgen.|Kayıt sildirme yazılı yapılmalı.
+C1|Ofis yazışması (C1)|die Bearbeitung|die Bearbeitungen|işleme|Die Bearbeitung Ihres Antrags dauert zwei Wochen.|Başvurunuzun işlenmesi iki hafta sürüyor.
+C1|Ofis yazışması (C1)|anfordern|fordert an, forderte an, hat angefordert|talep etmek (belge)|Bitte fordern Sie das Formular an.|Lütfen formu talep edin.
+C1|Ofis yazışması (C1)|festlegen|legt fest, legte fest, hat festgelegt|belirlemek|Wir legen den Termin fest.|Tarihi belirliyoruz.
+C1|Ofis yazışması (C1)|überarbeiten|überarbeitet, überarbeitete, hat überarbeitet|gözden geçirip düzeltmek|Ich überarbeite den Text noch einmal.|Metni bir kez daha gözden geçiriyorum.
+C1|Ofis yazışması (C1)|verfassen|verfasst, verfasste, hat verfasst|kaleme almak|Er hat einen Brief verfasst.|Bir mektup kaleme aldı.
+C1|Ofis yazışması (C1)|verwalten|verwaltet, verwaltete, hat verwaltet|yönetmek, idare etmek|Er verwaltet die Server der Firma.|Firmanın sunucularını yönetiyor.
+C1|Ofis yazışması (C1)|klarstellen|stellt klar, stellte klar, hat klargestellt|açıklığa kavuşturmak|Ich möchte etwas klarstellen.|Bir şeyi açıklığa kavuşturmak istiyorum.
+C1|Ofis yazışması (C1)|entwerfen|entwirft, entwarf, hat entworfen|tasarlamak, taslağını çizmek|Der Architekt entwirft das Haus.|Mimar evi tasarlıyor.
+C1|Ofis yazışması (C1)|erarbeiten|erarbeitet, erarbeitete, hat erarbeitet|çalışarak ortaya koymak|Wir erarbeiten ein neues Konzept.|Yeni bir konsept geliştiriyoruz.
+C1|Ofis yazışması (C1)|zustande kommen|kommt zustande, kam zustande, ist zustande gekommen|gerçekleşmek, oluşmak|Der Vertrag ist nicht zustande gekommen.|Sözleşme gerçekleşmedi.
+C1|Ofis yazışması (C1)|der Bedarf|(çoğulu nadir)|ihtiyaç, talep|Bei Bedarf rufen Sie mich an.|İhtiyaç olursa beni arayın.
+C1|Ofis yazışması (C1)|der Abstand|die Abstände|mesafe; ara|Halten Sie Abstand!|Mesafeyi koruyun!
+C1|Ofis yazışması (C1)|die Abwechslung|die Abwechslungen|değişiklik, çeşitlilik|Zur Abwechslung essen wir heute Fisch.|Değişiklik olsun diye bugün balık yiyoruz.
+C1|Ofis yazışması (C1)|die Begabung|die Begabungen|yetenek|Sie hat eine Begabung für Sprachen.|Dillere yeteneği var.
+C1|Ofis yazışması (C1)|die Dimension|die Dimensionen|boyut|Das Problem hat neue Dimensionen erreicht.|Sorun yeni boyutlara ulaştı.
+C1|Ofis yazışması (C1)|die Entfaltung|(çoğulu nadir)|gelişme, açılım|Freiheit ist wichtig für die persönliche Entfaltung.|Özgürlük kişisel gelişim için önemli.
+C1|Ofis yazışması (C1)|der Faktor|die Faktoren|etken|Zeit ist ein wichtiger Faktor.|Zaman önemli bir etken.
+C1|Ofis yazışması (C1)|die Haltung|die Haltungen|tutum; duruş|Seine Haltung zu dem Thema ist klar.|Konuya ilişkin tutumu net.
+C1|Ofis yazışması (C1)|der Kern|die Kerne|çekirdek, öz|Das ist der Kern des Problems.|Sorunun özü bu.
+C1|Ofis yazışması (C1)|das Muster|die Muster|desen; örnek, kalıp|Das Kleid hat ein schönes Muster.|Elbisenin güzel bir deseni var.

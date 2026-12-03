@@ -1,0 +1,93 @@
+A2|Şehirde yerler|die Bücherei|die Büchereien|halk kütüphanesi|In der Bücherei kann man Bücher ausleihen.|Kütüphaneden kitap ödünç alınabilir.
+A2|Şehirde yerler|das Schreibwarengeschäft|die Schreibwarengeschäfte|kırtasiye|Hefte kaufe ich im Schreibwarengeschäft.|Defterleri kırtasiyeden alırım.
+A2|Şehirde yerler|der Kiosk|die Kioske|büfe, bayi|Am Kiosk gibt es Zeitungen.|Büfede gazete var.
+A2|Şehirde yerler|die Konditorei|die Konditoreien|pastane|In der Konditorei gibt es leckere Torten.|Pastanede lezzetli pastalar var.
+A2|Şehirde yerler|der Waschsalon|die Waschsalons|çamaşırhane|Ich wasche meine Wäsche im Waschsalon.|Çamaşırlarımı çamaşırhanede yıkıyorum.
+A2|Şehirde yerler|das Parkhaus|die Parkhäuser|katlı otopark|Das Parkhaus ist voll.|Katlı otopark dolu.
+A2|Şehirde yerler|die Tiefgarage|die Tiefgaragen|yeraltı otoparkı|Das Auto steht in der Tiefgarage.|Araba yeraltı otoparkında.
+A2|Şehirde yerler|der Busbahnhof|die Busbahnhöfe|otogar|Der Bus nach Graz fährt vom Busbahnhof.|Graz otobüsü otogardan kalkıyor.
+A2|Şehirde yerler|der Hauptbahnhof|die Hauptbahnhöfe|ana tren istasyonu|Treffen wir uns am Hauptbahnhof!|Ana istasyonda buluşalım!
+A2|Şehirde yerler|die Bushaltestelle|die Bushaltestellen|otobüs durağı|Die Bushaltestelle ist vor dem Haus.|Otobüs durağı evin önünde.
+A2|Şehirde yerler|die Sporthalle|die Sporthallen|spor salonu (kapalı)|Das Training ist in der Sporthalle.|Antrenman kapalı spor salonunda.
+A2|Şehirde yerler|der Sportplatz|die Sportplätze|spor sahası|Die Kinder spielen auf dem Sportplatz.|Çocuklar spor sahasında oynuyor.
+A2|Şehirde yerler|das Hallenbad|die Hallenbäder|kapalı yüzme havuzu|Im Winter gehe ich ins Hallenbad.|Kışın kapalı havuza gidiyorum.
+A2|Şehirde yerler|das Freibad|die Freibäder|açık yüzme havuzu|Im Sommer ist das Freibad voll.|Yazın açık havuz kalabalık.
+A2|Şehirde yerler|der Friedhof|die Friedhöfe|mezarlık|Der Zentralfriedhof in Wien ist sehr groß.|Viyana Merkez Mezarlığı çok büyük.
+A2|Şehirde yerler|das Gerichtsgebäude|die Gerichtsgebäude|adliye binası|Das Gerichtsgebäude ist in der Innenstadt.|Adliye şehir merkezinde.
+A2|Şehirde yerler|die Polizeiwache|die Polizeiwachen|karakol|Die Polizeiwache ist um die Ecke.|Karakol köşede.
+A2|Şehirde yerler|die Feuerwache|die Feuerwachen|itfaiye istasyonu|Neben der Schule ist eine Feuerwache.|Okulun yanında itfaiye istasyonu var.
+A2|Şehirde yerler|das Altersheim|die Altersheime|huzurevi|Meine Großmutter lebt im Altersheim.|Büyükannem huzurevinde yaşıyor.
+A2|Şehirde yerler|die Kita|die Kitas|kreş (Kindertagesstätte)|Unsere Tochter geht in die Kita.|Kızımız kreşe gidiyor.
+A2|Şehirde yerler|das Studentenwohnheim|die Studentenwohnheime|öğrenci yurdu|Er wohnt im Studentenwohnheim.|Öğrenci yurdunda kalıyor.
+A2|Şehirde yerler|die Mensa|die Mensen|üniversite yemekhanesi|In der Mensa ist das Essen billig.|Üniversite yemekhanesinde yemek ucuz.
+A2|Şehirde yerler|der Hörsaal|die Hörsäle|amfi|Die Vorlesung ist im Hörsaal 3.|Ders 3 numaralı amfide.
+A2|Şehirde yerler|die Bar|die Bars|bar|Nach dem Kino gehen wir in eine Bar.|Sinemadan sonra bir bara gidiyoruz.
+A2|Şehirde yerler|die Kneipe|die Kneipen|meyhane, birahane|In der Kneipe trinken wir ein Bier.|Birahanede bir bira içiyoruz.
+A2|Şehirde yerler|die Disco|die Discos|disko|Am Samstag gehen wir in die Disco.|Cumartesi diskoya gidiyoruz.
+A2|Şehirde yerler|der Club|die Clubs|kulüp (gece)|Der Club ist bis fünf Uhr offen.|Kulüp saat beşe kadar açık.
+A2|Şehirde yerler|der Biergarten|die Biergärten|bira bahçesi|Im Sommer sitzen wir im Biergarten.|Yazın bira bahçesinde oturuyoruz.
+A2|Şehirde yerler|die Eisdiele|die Eisdielen|dondurmacı|Gehen wir zur Eisdiele!|Dondurmacıya gidelim!
+A2|Şehirde yerler|der Baumarkt|die Baumärkte|yapı market|Im Baumarkt kaufe ich Farbe.|Yapı marketten boya alıyorum.
+A2|Şehirde yerler|das Möbelhaus|die Möbelhäuser|mobilya mağazası|Wir kaufen ein Sofa im Möbelhaus.|Mobilya mağazasından kanepe alıyoruz.
+A2|Şehirde yerler|der Juwelier|die Juweliere|kuyumcu|Beim Juwelier kaufe ich einen Ring.|Kuyumcudan bir yüzük alıyorum.
+A2|Şehirde yerler|der Optiker|die Optiker|gözlükçü|Ich brauche eine neue Brille vom Optiker.|Gözlükçüden yeni bir gözlüğe ihtiyacım var.
+A2|Şehirde yerler|das Blumengeschäft|die Blumengeschäfte|çiçekçi|Im Blumengeschäft kaufe ich Rosen.|Çiçekçiden gül alıyorum.
+A2|Şehirde yerler|der Kinderspielplatz|die Kinderspielplätze|çocuk parkı|Der Kinderspielplatz ist neu.|Çocuk parkı yeni.
+A2|Şehirde yerler|der Zebrastreifen|die Zebrastreifen|yaya geçidi|Geh über den Zebrastreifen!|Yaya geçidinden geç!
+A2|Şehirde yerler|die Fußgängerampel|die Fußgängerampeln|yaya ışığı|Die Fußgängerampel ist grün.|Yaya ışığı yeşil.
+A2|Şehirde yerler|der Kreisverkehr|die Kreisverkehre|döner kavşak|Fahren Sie im Kreisverkehr die zweite Ausfahrt.|Döner kavşakta ikinci çıkışı alın.
+A2|Şehirde yerler|die Einbahnstraße|die Einbahnstraßen|tek yönlü yol|Das ist eine Einbahnstraße.|Bu tek yönlü bir yol.
+A2|Şehirde yerler|die Sackgasse|die Sackgassen|çıkmaz sokak|Wir sind in einer Sackgasse.|Çıkmaz sokaktayız.
+A2|Şehirde yerler|die Hauptstraße|die Hauptstraßen|ana cadde|Das Geschäft ist an der Hauptstraße.|Dükkân ana caddede.
+A2|Şehirde yerler|die Gasse|die Gassen|dar sokak|Die Altstadt hat viele enge Gassen.|Eski şehirde çok dar sokak var.
+A2|Şehirde yerler|der Marktplatz|die Marktplätze|pazar meydanı|Auf dem Marktplatz steht ein Brunnen.|Pazar meydanında bir çeşme var.
+A2|Şehirde yerler|die Grünanlage|die Grünanlagen|yeşil alan, park|In der Grünanlage sitzen viele Leute.|Yeşil alanda çok insan oturuyor.
+A2|Şehirde yerler|der Stadtpark|die Stadtparks|şehir parkı|Im Stadtpark gibt es einen See.|Şehir parkında bir göl var.
+A2|Şehirde yerler|die Wechselstube|die Wechselstuben|döviz bürosu|In der Wechselstube tausche ich Geld.|Döviz bürosunda para bozduruyorum.
+A2|Şehirde yerler|die Touristeninformation|die Touristeninformationen|turizm danışma|In der Touristeninformation gibt es Stadtpläne.|Turizm danışmada şehir haritası var.
+A2|Vücut (ek)|der Ellenbogen|die Ellenbogen|dirsek|Ich habe mir den Ellenbogen gestoßen.|Dirseğimi çarptım.
+A2|Vücut (ek)|die Augenbraue|die Augenbrauen|kaş|Er hat dicke Augenbrauen.|Kalın kaşları var.
+A2|Vücut (ek)|die Wimper|die Wimpern|kirpik|Sie hat lange Wimpern.|Uzun kirpikleri var.
+A2|Vücut (ek)|das Kinn|die Kinne|çene (dış)|Er hat einen Bart am Kinn.|Çenesinde sakal var.
+A2|Vücut (ek)|der Kiefer|die Kiefer|çene kemiği|Mir tut der Kiefer weh.|Çenem ağrıyor.
+A2|Vücut (ek)|die Hüfte|die Hüften|kalça|Sie hat Schmerzen in der Hüfte.|Kalçasında ağrı var.
+A2|Vücut (ek)|der Po|die Pos|popo|Das Baby hat einen roten Po.|Bebeğin poposu kızarmış.
+A2|Vücut (ek)|der Oberschenkel|die Oberschenkel|uyluk|Nach dem Laufen tun mir die Oberschenkel weh.|Koşudan sonra uyluklarım ağrıyor.
+A2|Vücut (ek)|die Wade|die Waden|baldır|Ich habe einen Krampf in der Wade.|Baldırıma kramp girdi.
+A2|Vücut (ek)|der Knöchel|die Knöchel|ayak bileği; parmak eklemi|Ich habe mir den Knöchel verstaucht.|Ayak bileğimi burktum.
+A2|Vücut (ek)|die Ferse|die Fersen|topuk|Die Schuhe drücken an der Ferse.|Ayakkabılar topuğu sıkıyor.
+A2|Vücut (ek)|der Daumen|die Daumen|başparmak|Ich drücke dir die Daumen!|Sana şans diliyorum!
+A2|Vücut (ek)|der Fingernagel|die Fingernägel|el tırnağı|Sie lackiert ihre Fingernägel.|Tırnaklarını ojeliyor.
+A2|Vücut (ek)|die Faust|die Fäuste|yumruk|Er schlug mit der Faust auf den Tisch.|Yumruğunu masaya vurdu.
+A2|Vücut (ek)|der Schweiß|(çoğulu yok)|ter|Nach dem Training bin ich voller Schweiß.|Antrenmandan sonra ter içindeyim.
+A2|Vücut (ek)|schwitzen|schwitzt, schwitzte, hat geschwitzt|terlemek|Im Sommer schwitze ich viel.|Yazın çok terlerim.
+A2|Vücut (ek)|frieren|friert, fror, hat gefroren|üşümek; donmak|Ich friere, mach bitte das Fenster zu.|Üşüyorum, pencereyi kapat lütfen.
+A2|Vücut (ek)|gähnen|gähnt, gähnte, hat gegähnt|esnemek|Er gähnt die ganze Zeit.|Sürekli esniyor.
+A2|Vücut (ek)|zittern|zittert, zitterte, hat gezittert|titremek|Das Kind zittert vor Kälte.|Çocuk soğuktan titriyor.
+A2|Vücut (ek)|blass|blasser, am blassesten|solgun|Du siehst blass aus.|Solgun görünüyorsun.
+A2|Vücut (ek)|die Narbe|die Narben|yara izi|Er hat eine Narbe am Arm.|Kolunda bir yara izi var.
+A2|Vücut (ek)|der Pickel|die Pickel|sivilce|Ich habe einen Pickel auf der Nase.|Burnumda bir sivilce var.
+A2|Vücut (ek)|die Falte|die Falten|kırışıklık; pli|Mit dem Alter bekommt man Falten.|Yaşla kırışıklıklar oluşur.
+A2|Vücut (ek)|die Glatze|die Glatzen|kel kafa|Mein Onkel hat eine Glatze.|Amcamın kafası kel.
+A2|Giyim (ek)|die Strumpfhose|die Strumpfhosen|külotlu çorap|Im Winter trage ich eine Strumpfhose.|Kışın külotlu çorap giyerim.
+A2|Giyim (ek)|die Weste|die Westen|yelek|Die Weste passt gut zum Hemd.|Yelek gömleğe çok uyuyor.
+A2|Giyim (ek)|der Anorak|die Anoraks|rüzgârlık mont|Für die Wanderung brauche ich einen Anorak.|Doğa yürüyüşü için rüzgârlığa ihtiyacım var.
+A2|Giyim (ek)|der Bademantel|die Bademäntel|bornoz|Im Hotel gibt es einen Bademantel.|Otelde bornoz var.
+A2|Giyim (ek)|die Badehose|die Badehosen|mayo (erkek)|Hast du deine Badehose dabei?|Mayon yanında mı?
+A2|Giyim (ek)|der Bikini|die Bikinis|bikini|Sie kauft einen neuen Bikini.|Yeni bir bikini alıyor.
+A2|Giyim (ek)|die Kapuze|die Kapuzen|kapüşon|Setz die Kapuze auf, es regnet!|Kapüşonunu tak, yağmur yağıyor!
+A2|Giyim (ek)|der Ärmel|die Ärmel|kol (giysi)|Die Ärmel sind zu lang.|Kollar çok uzun.
+A2|Giyim (ek)|der Kragen|die Kragen|yaka|Der Kragen ist schmutzig.|Yaka kirli.
+A2|Giyim (ek)|die Hosentasche|die Hosentaschen|pantolon cebi|Der Schlüssel ist in meiner Hosentasche.|Anahtar cebimde.
+A2|Giyim (ek)|der Schuhabsatz|die Schuhabsätze|topuk (ayakkabı)|Die Schuhe haben hohe Absätze.|Ayakkabıların yüksek topukları var.
+A2|Giyim (ek)|die Wolle|(çoğulu nadir)|yün|Der Pullover ist aus Wolle.|Kazak yünden.
+A2|Giyim (ek)|die Seide|die Seiden|ipek|Das Tuch ist aus Seide.|Eşarp ipekten.
+A2|Giyim (ek)|das Leder|die Leder|deri|Die Jacke ist aus echtem Leder.|Ceket hakiki deriden.
+A2|Giyim (ek)|das Kopftuch|die Kopftücher|başörtüsü|Sie trägt ein buntes Kopftuch.|Renkli bir başörtüsü takıyor.
+A2|Giyim (ek)|das Tuch|die Tücher|eşarp; bez|Sie trägt ein Tuch um den Hals.|Boynuna bir eşarp takıyor.
+A2|Giyim (ek)|der Geldbeutel|die Geldbeutel|cüzdan (para kesesi)|Mein Geldbeutel ist leer.|Cüzdanım boş.
+A2|Giyim (ek)|die Brieftasche|die Brieftaschen|cüzdan|Ich habe meine Brieftasche im Taxi vergessen.|Cüzdanımı takside unuttum.
+A2|Giyim (ek)|die Handtasche|die Handtaschen|el çantası|Die Handtasche ist von Gucci.|El çantası Gucci.
+A2|Giyim (ek)|eng anliegend|(sıfat)|vücuda oturan|Das Kleid ist eng anliegend.|Elbise vücuda oturuyor.
+A2|Giyim (ek)|zu weit|(kalıp)|çok bol|Die Hose ist mir zu weit.|Pantolon bana çok bol.
+A2|Giyim (ek)|kürzen lassen|lässt kürzen, ließ kürzen, hat kürzen lassen|kısalttırmak|Ich lasse die Hose kürzen.|Pantolonu kısalttırıyorum.

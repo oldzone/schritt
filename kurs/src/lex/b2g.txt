@@ -1,0 +1,75 @@
+B2|Medya ve iletişim|die Berichterstattung|(çoğulu nadir)|haber yapma, habercilik|Die Berichterstattung war einseitig.|Habercilik tek taraflıydı.
+B2|Medya ve iletişim|einseitig|(sıfat)|tek taraflı|Die Darstellung ist sehr einseitig.|Anlatım çok tek taraflı.
+B2|Medya ve iletişim|objektiv|objektiver, am objektivsten|nesnel|Journalisten sollten objektiv berichten.|Gazeteciler nesnel haber yapmalı.
+B2|Medya ve iletişim|subjektiv|(sıfat)|öznel|Das ist meine subjektive Meinung.|Bu benim öznel görüşüm.
+B2|Medya ve iletişim|die Darstellung|die Darstellungen|sunum, tasvir|Die Darstellung der Fakten ist korrekt.|Gerçeklerin sunumu doğru.
+B2|Medya ve iletişim|darstellen|stellt dar, stellte dar, hat dargestellt|tasvir etmek, oluşturmak|Die Grafik stellt die Entwicklung dar.|Grafik gelişimi gösteriyor.
+B2|Medya ve iletişim|die Glaubwürdigkeit|(çoğulu yok)|inandırıcılık|Die Glaubwürdigkeit der Medien hat gelitten.|Medyanın inandırıcılığı zarar gördü.
+B2|Medya ve iletişim|glaubwürdig|glaubwürdiger, am glaubwürdigsten|inandırıcı|Die Quelle ist glaubwürdig.|Kaynak güvenilir.
+B2|Medya ve iletişim|die Manipulation|die Manipulationen|manipülasyon|Bilder können zur Manipulation genutzt werden.|Görüntüler manipülasyon için kullanılabilir.
+B2|Medya ve iletişim|manipulieren|manipuliert, manipulierte, hat manipuliert|manipüle etmek|Die Wahl wurde manipuliert.|Seçime hile karıştırıldı.
+B2|Medya ve iletişim|die Fake News|(çoğul)|sahte haberler|Fake News verbreiten sich schnell.|Sahte haberler hızla yayılıyor.
+B2|Medya ve iletişim|verbreiten|verbreitet, verbreitete, hat verbreitet|yaymak|Er verbreitet Gerüchte.|Söylenti yayıyor.
+B2|Medya ve iletişim|das Gerücht|die Gerüchte|söylenti|Das ist nur ein Gerücht.|Bu sadece bir söylenti.
+B2|Medya ve iletişim|die Pressekonferenz|die Pressekonferenzen|basın toplantısı|Der Minister gibt eine Pressekonferenz.|Bakan basın toplantısı düzenliyor.
+B2|Medya ve iletişim|die Presse|(çoğulu nadir)|basın|Die Presse berichtet ausführlich.|Basın ayrıntılı haber yapıyor.
+B2|Medya ve iletişim|der Korrespondent|die Korrespondenten|muhabir|Der Korrespondent berichtet aus Brüssel.|Muhabir Brüksel'den bildiriyor.
+B2|Medya ve iletişim|die Redaktion|die Redaktionen|yazı işleri|Die Redaktion hat den Artikel gekürzt.|Yazı işleri makaleyi kısalttı.
+B2|Medya ve iletişim|kürzen|kürzt, kürzte, hat gekürzt|kısaltmak; kesmek|Die Regierung kürzt die Ausgaben.|Hükümet harcamaları kısıyor.
+B2|Medya ve iletişim|die Reportage|die Reportagen|röportaj (haber)|Die Reportage zeigt das Leben auf dem Land.|Röportaj kırsal hayatı gösteriyor.
+B2|Medya ve iletişim|der Leitartikel|die Leitartikel|başyazı|Im Leitartikel kritisiert der Autor die Regierung.|Başyazıda yazar hükümeti eleştiriyor.
+B2|Medya ve iletişim|die Kolumne|die Kolumnen|köşe yazısı|Sie schreibt eine wöchentliche Kolumne.|Haftalık bir köşe yazısı yazıyor.
+B2|Medya ve iletişim|die Auflage|die Auflagen|tiraj; baskı; koşul|Die Zeitung hat eine hohe Auflage.|Gazetenin tirajı yüksek.
+B2|Medya ve iletişim|die Einschaltquote|die Einschaltquoten|reyting|Die Sendung hat hohe Einschaltquoten.|Programın reytingi yüksek.
+B2|Medya ve iletişim|der Sender|die Sender|kanal, yayıncı|Der Sender zeigt viele Serien.|Kanal çok dizi gösteriyor.
+B2|Medya ve iletişim|ausstrahlen|strahlt aus, strahlte aus, hat ausgestrahlt|yayınlamak; yaymak|Die Sendung wird um 20 Uhr ausgestrahlt.|Program saat 20'de yayınlanıyor.
+B2|Medya ve iletişim|das Streaming|(çoğulu yok)|yayın akışı (internet)|Streaming hat das Fernsehen verändert.|İnternet yayını televizyonu değiştirdi.
+B2|Medya ve iletişim|der Podcast|die Podcasts|podcast|Ich höre einen Podcast über Geschichte.|Tarih hakkında bir podcast dinliyorum.
+B2|Medya ve iletişim|der Influencer|die Influencer|sosyal medya fenomeni|Influencer verdienen mit Werbung Geld.|Fenomenler reklamla para kazanıyor.
+B2|Medya ve iletişim|die Reichweite|die Reichweiten|erişim (kitle)|Der Kanal hat eine große Reichweite.|Kanalın erişimi büyük.
+B2|Medya ve iletişim|die Privatsphäre|(çoğulu nadir)|özel hayat|Man sollte die Privatsphäre respektieren.|Özel hayata saygı gösterilmeli.
+B2|Medya ve iletişim|das Cybermobbing|(çoğulu yok)|siber zorbalık|Cybermobbing ist an Schulen ein Problem.|Siber zorbalık okullarda bir sorun.
+B2|Medya ve iletişim|die Mediennutzung|(çoğulu nadir)|medya kullanımı|Die Mediennutzung von Kindern wird untersucht.|Çocukların medya kullanımı araştırılıyor.
+B2|Medya ve iletişim|die Medienkompetenz|(çoğulu nadir)|medya okuryazarlığı|Schulen sollen Medienkompetenz vermitteln.|Okullar medya okuryazarlığı kazandırmalı.
+B2|Medya ve iletişim|vermitteln|vermittelt, vermittelte, hat vermittelt|aktarmak; arabuluculuk yapmak|Der Lehrer vermittelt Wissen.|Öğretmen bilgi aktarıyor.
+B2|Medya ve iletişim|die Bildschirmzeit|(çoğulu nadir)|ekran süresi|Die Bildschirmzeit der Kinder ist zu hoch.|Çocukların ekran süresi çok fazla.
+B2|Medya ve iletişim|süchtig|(sıfat)|bağımlı|Viele sind süchtig nach ihrem Handy.|Birçok kişi telefonuna bağımlı.
+B2|Medya ve iletişim|die Aufmerksamkeitsspanne|die Aufmerksamkeitsspannen|dikkat süresi|Die Aufmerksamkeitsspanne wird kürzer.|Dikkat süresi kısalıyor.
+B2|Medya ve iletişim|die Ansprache|die Ansprachen|konuşma, hitabe|Der Präsident hielt eine Ansprache.|Cumhurbaşkanı bir konuşma yaptı.
+B2|Medya ve iletişim|die Rede|die Reden|konuşma, nutuk|Er hält eine Rede auf der Hochzeit.|Düğünde bir konuşma yapıyor.
+B2|Medya ve iletişim|die Stellungnahme|die Stellungnahmen|görüş bildirimi, açıklama|Die Firma hat eine Stellungnahme veröffentlicht.|Firma bir açıklama yayımladı.
+B2|Medya ve iletişim|Stellung nehmen|nimmt Stellung, nahm Stellung, hat Stellung genommen|görüş bildirmek|Bitte nehmen Sie zu dem Vorwurf Stellung.|Lütfen suçlamayla ilgili görüş bildirin.
+B2|Medya ve iletişim|die Äußerung|die Äußerungen|ifade, söz|Seine Äußerung hat viele verärgert.|Sözü birçok kişiyi kızdırdı.
+B2|Medya ve iletişim|sich äußern|äußert sich, äußerte sich, hat sich geäußert|görüş belirtmek|Er wollte sich nicht dazu äußern.|Bu konuda görüş belirtmek istemedi.
+B2|Medya ve iletişim|die Aussage|die Aussagen|ifade, beyan|Die Aussage des Zeugen ist wichtig.|Tanığın ifadesi önemli.
+B2|Medya ve iletişim|aussagen|sagt aus, sagte aus, hat ausgesagt|ifade vermek|Sie hat vor Gericht ausgesagt.|Mahkemede ifade verdi.
+B2|Medya ve iletişim|betonen|betont, betonte, hat betont|vurgulamak|Er betonte, dass er unschuldig ist.|Masum olduğunu vurguladı.
+B2|Medya ve iletişim|hervorheben|hebt hervor, hob hervor, hat hervorgehoben|öne çıkarmak|Sie hob die Vorteile hervor.|Avantajları öne çıkardı.
+B2|Medya ve iletişim|andeuten|deutet an, deutete an, hat angedeutet|ima etmek|Er hat angedeutet, dass er kündigen will.|İstifa etmek istediğini ima etti.
+B2|Medya ve iletişim|die Andeutung|die Andeutungen|ima|Sie machte nur Andeutungen.|Sadece imalarda bulundu.
+B2|Medya ve iletişim|die Anspielung|die Anspielungen|gönderme, ima|Das war eine Anspielung auf seinen Fehler.|Bu onun hatasına bir göndermeydi.
+B2|Medya ve iletişim|übertreiben|übertreibt, übertrieb, hat übertrieben|abartmak|Du übertreibst!|Abartıyorsun!
+B2|Medya ve iletişim|die Übertreibung|die Übertreibungen|abartı|Das ist eine maßlose Übertreibung.|Bu ölçüsüz bir abartı.
+B2|Medya ve iletişim|untertreiben|untertreibt, untertrieb, hat untertrieben|olduğundan az göstermek|Er untertreibt gern seine Leistung.|Başarısını olduğundan küçük göstermeyi sever.
+B2|Medya ve iletişim|zitieren|zitiert, zitierte, hat zitiert|alıntı yapmak|Die Zeitung zitiert den Minister.|Gazete bakandan alıntı yapıyor.
+B2|Medya ve iletişim|das Zitat|die Zitate|alıntı|Das Zitat stammt von Goethe.|Alıntı Goethe'ye ait.
+B2|Medya ve iletişim|die Ankündigung|die Ankündigungen|duyuru|Nach der Ankündigung stiegen die Aktien.|Duyurudan sonra hisseler yükseldi.
+B2|Medya ve iletişim|die Mitteilung|die Mitteilungen|bildirim, duyuru|Wir haben eine wichtige Mitteilung.|Önemli bir duyurumuz var.
+B2|Medya ve iletişim|mitteilen|teilt mit, teilte mit, hat mitgeteilt|bildirmek|Bitte teilen Sie uns Ihre Adresse mit.|Lütfen bize adresinizi bildirin.
+B2|Medya ve iletişim|die Benachrichtigung|die Benachrichtigungen|bildirim (uygulama)|Ich habe die Benachrichtigungen ausgeschaltet.|Bildirimleri kapattım.
+B2|Medya ve iletişim|benachrichtigen|benachrichtigt, benachrichtigte, hat benachrichtigt|haber vermek|Wir benachrichtigen Sie per SMS.|Size SMS ile haber veriyoruz.
+B2|Medya ve iletişim|die Umgangssprache|die Umgangssprachen|günlük konuşma dili|In der Umgangssprache sagt man das anders.|Günlük dilde bu başka türlü söylenir.
+B2|Medya ve iletişim|umgangssprachlich|(sıfat)|günlük dilde|Das Wort ist umgangssprachlich.|Kelime günlük dile ait.
+B2|Medya ve iletişim|die Fachsprache|die Fachsprachen|teknik dil|Die Fachsprache der Medizin ist schwer.|Tıbbın teknik dili zor.
+B2|Medya ve iletişim|die Ausdrucksweise|die Ausdrucksweisen|ifade tarzı|Er hat eine sehr höfliche Ausdrucksweise.|Çok kibar bir ifade tarzı var.
+B2|Medya ve iletişim|die Formulierung|die Formulierungen|ifade biçimi, formülasyon|Die Formulierung ist unklar.|İfade biçimi belirsiz.
+B2|Medya ve iletişim|formulieren|formuliert, formulierte, hat formuliert|ifade etmek, formüle etmek|Können Sie das anders formulieren?|Bunu başka türlü ifade edebilir misiniz?
+B2|Medya ve iletişim|der Wortlaut|(çoğulu nadir)|metnin tam ifadesi|Der genaue Wortlaut ist mir nicht bekannt.|Tam ifadeyi bilmiyorum.
+B2|Medya ve iletişim|wörtlich|(sıfat)|kelimesi kelimesine|Das darfst du nicht wörtlich nehmen.|Bunu kelimesi kelimesine alma.
+B2|Medya ve iletişim|sinngemäß|(sıfat)|anlamca|Er hat sinngemäß gesagt, dass …|Anlamca şunu söyledi: …
+B2|Medya ve iletişim|die Schlussfolgerung|die Schlussfolgerungen|sonuç çıkarımı|Welche Schlussfolgerung ziehen Sie daraus?|Bundan ne sonuç çıkarıyorsunuz?
+B2|Medya ve iletişim|schließen aus|schließt, schloss, hat geschlossen|-den sonuç çıkarmak|Daraus schließe ich, dass er recht hat.|Buradan onun haklı olduğu sonucuna varıyorum.
+B2|Medya ve iletişim|widersprüchlich|(sıfat)|çelişkili|Die Informationen sind widersprüchlich.|Bilgiler çelişkili.
+B2|Medya ve iletişim|die Diskussionsrunde|die Diskussionsrunden|tartışma programı|In der Diskussionsrunde saßen fünf Experten.|Tartışma programında beş uzman vardı.
+B2|Medya ve iletişim|der Moderator|die Moderatoren|sunucu, moderatör|Der Moderator stellt kritische Fragen.|Sunucu eleştirel sorular soruyor.
+B2|Medya ve iletişim|moderieren|moderiert, moderierte, hat moderiert|sunmak, yönetmek (tartışma)|Sie moderiert die Abendnachrichten.|Akşam haberlerini sunuyor.

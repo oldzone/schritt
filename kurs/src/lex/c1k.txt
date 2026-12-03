@@ -1,0 +1,92 @@
+C1|İş ve çevre (C1)|die Personalführung|(çoğulu nadir)|personel yönetimi|Gute Personalführung motiviert das Team.|İyi personel yönetimi ekibi motive eder.
+C1|İş ve çevre (C1)|die Leistungsbereitschaft|(çoğulu yok)|performans gösterme isteği|Wir erwarten hohe Leistungsbereitschaft.|Yüksek performans isteği bekliyoruz.
+C1|İş ve çevre (C1)|die Eigeninitiative|(çoğulu nadir)|inisiyatif|Er zeigt viel Eigeninitiative.|Çok inisiyatif gösteriyor.
+C1|İş ve çevre (C1)|die Entscheidungsbefugnis|die Entscheidungsbefugnisse|karar yetkisi|Sie hat keine Entscheidungsbefugnis.|Karar yetkisi yok.
+C1|İş ve çevre (C1)|die Delegation|die Delegationen|heyet; yetki devri|Eine Delegation aus Wien besucht uns.|Viyana'dan bir heyet bizi ziyaret ediyor.
+C1|İş ve çevre (C1)|die Arbeitsverdichtung|(çoğulu nadir)|iş yoğunlaşması|Die Arbeitsverdichtung führt zu Stress.|İş yoğunlaşması strese yol açıyor.
+C1|İş ve çevre (C1)|die Selbstausbeutung|(çoğulu yok)|kendini sömürme|Viele Freiberufler neigen zur Selbstausbeutung.|Birçok serbest çalışan kendini aşırı yıpratmaya eğilimli.
+C1|İş ve çevre (C1)|die Weisungsbefugnis|die Weisungsbefugnisse|talimat verme yetkisi|Der Projektleiter hat keine Weisungsbefugnis.|Proje yöneticisinin talimat verme yetkisi yok.
+C1|İş ve çevre (C1)|das Arbeitsklima|(çoğulu nadir)|çalışma ortamı|Das Arbeitsklima hat sich verbessert.|Çalışma ortamı iyileşti.
+C1|İş ve çevre (C1)|das Mobbing|(çoğulu yok)|mobbing, yıldırma|Mobbing am Arbeitsplatz ist ein ernstes Problem.|İş yerinde mobbing ciddi bir sorun.
+C1|İş ve çevre (C1)|der Arbeitsschutz|(çoğulu yok)|iş sağlığı ve güvenliği|Der Arbeitsschutz wird streng kontrolliert.|İş güvenliği sıkı denetleniyor.
+C1|İş ve çevre (C1)|die Gewinnbeteiligung|die Gewinnbeteiligungen|kâr payı|Die Mitarbeiter bekommen eine Gewinnbeteiligung.|Çalışanlar kâr payı alıyor.
+C1|İş ve çevre (C1)|die Existenzgründung|die Existenzgründungen|iş kurma|Der Staat fördert Existenzgründungen.|Devlet iş kurmayı destekliyor.
+C1|İş ve çevre (C1)|die Risikobereitschaft|(çoğulu yok)|risk alma isteği|Unternehmer brauchen Risikobereitschaft.|Girişimcilerin risk alma isteğine ihtiyacı var.
+C1|İş ve çevre (C1)|die Klimaneutralität|(çoğulu yok)|iklim nötrlüğü|Die EU strebt Klimaneutralität bis 2050 an.|AB 2050'ye kadar iklim nötrlüğünü hedefliyor.
+C1|İş ve çevre (C1)|der Kohleausstieg|(çoğulu nadir)|kömürden çıkış|Der Kohleausstieg ist beschlossen.|Kömürden çıkış kararlaştırıldı.
+C1|İş ve çevre (C1)|der CO2-Fußabdruck|die CO2-Fußabdrücke|karbon ayak izi|Wir wollen unseren CO2-Fußabdruck verringern.|Karbon ayak izimizi azaltmak istiyoruz.
+C1|İş ve çevre (C1)|die Emissionsminderung|die Emissionsminderungen|emisyon azaltımı|Die Emissionsminderung ist das Ziel.|Hedef emisyon azaltımı.
+C1|İş ve çevre (C1)|der Emissionshandel|(çoğulu nadir)|emisyon ticareti|Der Emissionshandel soll den Ausstoß senken.|Emisyon ticareti salımı azaltmalı.
+C1|İş ve çevre (C1)|die Kreislaufwirtschaft|(çoğulu nadir)|döngüsel ekonomi|Die Kreislaufwirtschaft vermeidet Abfall.|Döngüsel ekonomi atığı önler.
+C1|İş ve çevre (C1)|die Erosion|die Erosionen|erozyon|Die Erosion bedroht die Küste.|Erozyon kıyıyı tehdit ediyor.
+C1|İş ve çevre (C1)|der Kipppunkt|die Kipppunkte|devrilme noktası|Das Klima nähert sich einem Kipppunkt.|İklim bir devrilme noktasına yaklaşıyor.
+C1|İş ve çevre (C1)|die Folgekosten|(çoğul)|sonradan doğan maliyet|Die Folgekosten des Klimawandels sind enorm.|İklim değişikliğinin sonraki maliyetleri muazzam.
+C1|İş ve çevre (C1)|die Generationengerechtigkeit|(çoğulu yok)|kuşaklar arası adalet|Generationengerechtigkeit ist ein Thema der Rentenpolitik.|Kuşaklar arası adalet emeklilik politikasının bir konusu.
+C1|İş ve çevre (C1)|die Wegwerfgesellschaft|(çoğulu nadir)|tüket-at toplumu|Wir leben in einer Wegwerfgesellschaft.|Tüket-at toplumunda yaşıyoruz.
+C1|Bilim ve tıp (C1)|die Grundlagenforschung|(çoğulu nadir)|temel araştırma|Die Grundlagenforschung braucht mehr Geld.|Temel araştırmanın daha fazla paraya ihtiyacı var.
+C1|Bilim ve tıp (C1)|die Begutachtung|die Begutachtungen|hakem değerlendirmesi|Der Artikel ist noch in der Begutachtung.|Makale hâlâ hakem değerlendirmesinde.
+C1|Bilim ve tıp (C1)|die Fachwelt|(çoğulu nadir)|uzman çevreler|Die Entdeckung sorgte in der Fachwelt für Aufsehen.|Keşif uzman çevrelerde ses getirdi.
+C1|Bilim ve tıp (C1)|die Kontroverse|die Kontroversen|tartışma, ihtilaf|Das Buch löste eine Kontroverse aus.|Kitap bir tartışma başlattı.
+C1|Bilim ve tıp (C1)|die Wirksamkeit|(çoğulu nadir)|etkinlik|Die Wirksamkeit des Medikaments wurde bewiesen.|İlacın etkinliği kanıtlandı.
+C1|Bilim ve tıp (C1)|die Früherkennung|(çoğulu nadir)|erken teşhis|Früherkennung rettet Leben.|Erken teşhis hayat kurtarır.
+C1|Bilim ve tıp (C1)|die Herdenimmunität|(çoğulu yok)|sürü bağışıklığı|Für Herdenimmunität müssen viele geimpft sein.|Sürü bağışıklığı için birçok kişinin aşılanmış olması gerekir.
+C1|Bilim ve tıp (C1)|die Quarantäne|die Quarantänen|karantina|Er musste zwei Wochen in Quarantäne.|İki hafta karantinaya girmek zorunda kaldı.
+C1|Bilim ve tıp (C1)|die Erbkrankheit|die Erbkrankheiten|kalıtsal hastalık|Die Krankheit ist eine Erbkrankheit.|Hastalık kalıtsal.
+C1|Bilim ve tıp (C1)|das Erbgut|(çoğulu nadir)|genetik materyal|Das Erbgut wurde entschlüsselt.|Genetik materyalin şifresi çözüldü.
+C1|Bilim ve tıp (C1)|die Organspende|die Organspenden|organ bağışı|Die Organspende rettet Leben.|Organ bağışı hayat kurtarır.
+C1|Bilim ve tıp (C1)|die Sterbehilfe|(çoğulu yok)|ötanazi|Die Sterbehilfe ist ethisch umstritten.|Ötanazi etik açıdan tartışmalı.
+C1|Bilim ve tıp (C1)|die Palliativmedizin|(çoğulu yok)|palyatif tıp|Die Palliativmedizin lindert Schmerzen.|Palyatif tıp ağrıları hafifletir.
+C1|Bilim ve tıp (C1)|lindern|lindert, linderte, hat gelindert|hafifletmek (acı)|Tee mit Honig lindert Halsschmerzen.|Ballı çay boğaz ağrısını hafifletir.
+C1|Bilim ve tıp (C1)|der Placeboeffekt|die Placeboeffekte|plasebo etkisi|Der Placeboeffekt ist erstaunlich stark.|Plasebo etkisi şaşırtıcı derecede güçlü.
+C1|Bilim ve tıp (C1)|das Molekül|die Moleküle|molekül|Wasser besteht aus Molekülen.|Su moleküllerden oluşur.
+C1|Bilim ve tıp (C1)|das Atom|die Atome|atom|Alles besteht aus Atomen.|Her şey atomlardan oluşur.
+C1|Bilim ve tıp (C1)|die Schwerkraft|(çoğulu yok)|yerçekimi|Die Schwerkraft hält uns auf der Erde.|Yerçekimi bizi yeryüzünde tutar.
+C1|Bilim ve tıp (C1)|die Masse|die Massen|kütle; kitle|Die Masse der Erde ist riesig.|Dünyanın kütlesi devasa.
+C1|Bilim ve tıp (C1)|das Mikroskop|die Mikroskope|mikroskop|Unter dem Mikroskop sieht man die Zellen.|Mikroskop altında hücreler görünüyor.
+C1|Bilim ve tıp (C1)|das Teleskop|die Teleskope|teleskop|Mit dem Teleskop beobachten wir die Sterne.|Teleskopla yıldızları gözlemliyoruz.
+C1|Bilim ve tıp (C1)|die Rakete|die Raketen|roket|Die Rakete startet morgen.|Roket yarın fırlatılıyor.
+C1|Bilim ve tıp (C1)|der Astronaut|die Astronauten|astronot|Der Astronaut war sechs Monate im All.|Astronot altı ay uzaydaydı.
+C1|Bilim ve tıp (C1)|das Sonnensystem|die Sonnensysteme|güneş sistemi|Unser Sonnensystem hat acht Planeten.|Güneş sistemimizde sekiz gezegen var.
+C1|Bilim ve tıp (C1)|das Patent|die Patente|patent|Die Firma hat ein Patent angemeldet.|Firma patent başvurusu yaptı.
+C1|Bilim ve tıp (C1)|die Fachzeitschrift|die Fachzeitschriften|bilimsel dergi|Die Studie erschien in einer Fachzeitschrift.|Araştırma bilimsel bir dergide yayımlandı.
+C1|Bilim ve tıp (C1)|der Fachbegriff|die Fachbegriffe|teknik terim|Erklären Sie bitte die Fachbegriffe.|Lütfen teknik terimleri açıklayın.
+C1|Tarih ve kültür (C1)|die Zeitgeschichte|(çoğulu nadir)|yakın tarih|Er ist Experte für Zeitgeschichte.|Yakın tarih uzmanı.
+C1|Tarih ve kültür (C1)|die Aufarbeitung|(çoğulu nadir)|hesaplaşma, işleme (geçmiş)|Die Aufarbeitung der Vergangenheit dauert Jahrzehnte.|Geçmişle hesaplaşma on yıllar sürüyor.
+C1|Tarih ve kültür (C1)|die Erinnerungskultur|(çoğulu nadir)|hatırlama kültürü|Deutschland hat eine starke Erinnerungskultur.|Almanya'nın güçlü bir hatırlama kültürü var.
+C1|Tarih ve kültür (C1)|die Gedenkstätte|die Gedenkstätten|anma yeri|Wir besuchen die Gedenkstätte.|Anma yerini ziyaret ediyoruz.
+C1|Tarih ve kültür (C1)|der Zeitzeuge|die Zeitzeugen|tanık (tarihi)|Zeitzeugen erzählen von der Nachkriegszeit.|Tanıklar savaş sonrası dönemi anlatıyor.
+C1|Tarih ve kültür (C1)|der Mauerfall|(çoğulu nadir)|Berlin Duvarı'nın yıkılışı|Nach dem Mauerfall änderte sich alles.|Duvarın yıkılmasından sonra her şey değişti.
+C1|Tarih ve kültür (C1)|die Teilung|die Teilungen|bölünme|Die Teilung Deutschlands dauerte 41 Jahre.|Almanya'nın bölünmesi 41 yıl sürdü.
+C1|Tarih ve kültür (C1)|die Besatzung|die Besatzungen|işgal; mürettebat|Nach dem Krieg gab es eine Besatzung.|Savaştan sonra bir işgal dönemi oldu.
+C1|Tarih ve kültür (C1)|die Kolonialzeit|(çoğulu nadir)|sömürge dönemi|Die Folgen der Kolonialzeit sind noch spürbar.|Sömürge döneminin etkileri hâlâ hissediliyor.
+C1|Tarih ve kültür (C1)|die Hochkultur|die Hochkulturen|yüksek kültür, uygarlık|Ägypten war eine frühe Hochkultur.|Mısır erken bir uygarlıktı.
+C1|Tarih ve kültür (C1)|die Zivilisation|die Zivilisationen|medeniyet|Die Zivilisation entstand an Flüssen.|Medeniyet nehir kenarlarında doğdu.
+C1|Tarih ve kültür (C1)|die Überlieferung|die Überlieferungen|rivayet, gelenek|Nach der Überlieferung wurde die Stadt im 8. Jahrhundert gegründet.|Rivayete göre şehir 8. yüzyılda kuruldu.
+C1|Tarih ve kültür (C1)|der Mythos|die Mythen|mit, efsane|Das ist nur ein Mythos.|Bu sadece bir efsane.
+C1|Tarih ve kültür (C1)|die Sage|die Sagen|efsane|Die Sage erzählt von einem Drachen.|Efsane bir ejderhayı anlatıyor.
+C1|Tarih ve kültür (C1)|das Brauchtum|(çoğulu nadir)|örf ve âdetler|Das Brauchtum wird in den Dörfern gepflegt.|Örf ve âdetler köylerde yaşatılıyor.
+C1|Tarih ve kültür (C1)|das Kulturgut|die Kulturgüter|kültür varlığı|Bücher sind ein wichtiges Kulturgut.|Kitaplar önemli bir kültür varlığı.
+C1|Tarih ve kültür (C1)|die Avantgarde|(çoğulu nadir)|öncü akım|Er gehörte zur künstlerischen Avantgarde.|Sanatsal öncü akıma aitti.
+C1|Tarih ve kültür (C1)|die Moderne|(çoğulu nadir)|modernizm|Die Wiener Moderne war um 1900.|Viyana modernizmi 1900 civarındaydı.
+C1|Tarih ve kültür (C1)|die Romantik|(çoğulu nadir)|romantizm (dönem)|Die Romantik betonte das Gefühl.|Romantizm duyguyu vurguladı.
+C1|Tarih ve kültür (C1)|der Realismus|(çoğulu nadir)|gerçekçilik|Der Realismus zeigt die Welt, wie sie ist.|Gerçekçilik dünyayı olduğu gibi gösterir.
+C1|Tarih ve kültür (C1)|der Protagonist|die Protagonisten|baş kahraman|Der Protagonist ist ein junger Mann aus Wien.|Baş kahraman Viyanalı genç bir adam.
+C1|Deyimsel ifadeler|die Gelegenheit beim Schopf packen|packt, packte, hat gepackt|fırsatı kaçırmamak|Ich habe die Gelegenheit beim Schopf gepackt.|Fırsatı kaçırmadım.
+C1|Deyimsel ifadeler|auf der Kippe stehen|steht, stand, hat gestanden|pamuk ipliğine bağlı olmak|Das Projekt steht auf der Kippe.|Proje pamuk ipliğine bağlı.
+C1|Deyimsel ifadeler|etwas auf die leichte Schulter nehmen|nimmt, nahm, hat genommen|hafife almak|Nimm die Erkältung nicht auf die leichte Schulter.|Soğuk algınlığını hafife alma.
+C1|Deyimsel ifadeler|den Kürzeren ziehen|zieht, zog, hat gezogen|kaybeden taraf olmak|Am Ende zieht der Kunde den Kürzeren.|Sonunda zararlı çıkan müşteri oluyor.
+C1|Deyimsel ifadeler|ins Gewicht fallen|fällt, fiel, ist gefallen|önem taşımak|Die Kosten fallen kaum ins Gewicht.|Masrafların pek önemi yok.
+C1|Deyimsel ifadeler|zu Buche schlagen|schlägt, schlug, hat geschlagen|maliyete yansımak|Die Reparatur schlägt mit 500 Euro zu Buche.|Tamir 500 avroya mal oluyor.
+C1|Deyimsel ifadeler|etwas in die Wege leiten|leitet, leitete, hat geleitet|başlatmak, harekete geçirmek|Wir haben alles Nötige in die Wege geleitet.|Gereken her şeyi başlattık.
+C1|Deyimsel ifadeler|Abstand nehmen von|nimmt, nahm, hat genommen|-den vazgeçmek|Wir nehmen von dem Plan Abstand.|Plandan vazgeçiyoruz.
+C1|Deyimsel ifadeler|außer Frage stehen|steht, stand, hat gestanden|tartışılmaz olmak|Seine Kompetenz steht außer Frage.|Yetkinliği tartışılmaz.
+C1|Deyimsel ifadeler|im Raum stehen|steht, stand, hat gestanden|ortada durmak (soru, iddia)|Die Frage steht noch im Raum.|Soru hâlâ ortada duruyor.
+C1|Deyimsel ifadeler|ins Leere laufen|läuft, lief, ist gelaufen|boşa çıkmak|Alle Versuche liefen ins Leere.|Tüm denemeler boşa çıktı.
+C1|Deyimsel ifadeler|an Bedeutung gewinnen|gewinnt, gewann, hat gewonnen|önem kazanmak|Das Thema gewinnt an Bedeutung.|Konu önem kazanıyor.
+C1|Deyimsel ifadeler|an Bedeutung verlieren|verliert, verlor, hat verloren|önem kaybetmek|Das Fernsehen verliert an Bedeutung.|Televizyon önem kaybediyor.
+C1|Deyimsel ifadeler|Maßstäbe setzen|setzt, setzte, hat gesetzt|ölçüt belirlemek, çıtayı koymak|Die Firma setzt neue Maßstäbe.|Firma çıtayı yükseltiyor.
+C1|Deyimsel ifadeler|die Weichen stellen|stellt, stellte, hat gestellt|yolu belirlemek|Jetzt werden die Weichen für die Zukunft gestellt.|Şimdi geleceğin yolu belirleniyor.
+C1|Deyimsel ifadeler|die Notbremse ziehen|zieht, zog, hat gezogen|acil fren çekmek|Die Regierung musste die Notbremse ziehen.|Hükümet acil freni çekmek zorunda kaldı.
+C1|Deyimsel ifadeler|auf Granit beißen|beißt, biss, hat gebissen|duvara çarpmak|Mit dieser Forderung beißt er auf Granit.|Bu taleple duvara çarpıyor.
+C1|Deyimsel ifadeler|jemandem auf den Zahn fühlen|fühlt, fühlte, hat gefühlt|birini yoklamak|Im Interview fühlte man ihm auf den Zahn.|Mülakatta onu sıkıştırdılar.
+C1|Deyimsel ifadeler|den Stein ins Rollen bringen|bringt, brachte, hat gebracht|işi başlatmak|Ihr Artikel hat den Stein ins Rollen gebracht.|Makalesi süreci başlattı.

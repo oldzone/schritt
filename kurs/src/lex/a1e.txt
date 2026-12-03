@@ -1,0 +1,121 @@
+A1|Hava ve doğa|das Wetter|(çoğulu yok)|hava (durumu)|Wie ist das Wetter heute?|Bugün hava nasıl?
+A1|Hava ve doğa|die Sonne|die Sonnen|güneş|Die Sonne scheint.|Güneş parlıyor.
+A1|Hava ve doğa|der Regen|(çoğulu yok)|yağmur|Bei Regen bleiben wir zu Hause.|Yağmurda evde kalırız.
+A1|Hava ve doğa|der Schnee|(çoğulu yok)|kar|Morgen kommt Schnee.|Yarın kar geliyor.
+A1|Hava ve doğa|der Wind|die Winde|rüzgâr|Der Wind ist heute stark.|Rüzgâr bugün sert.
+A1|Hava ve doğa|die Wolke|die Wolken|bulut|Am Himmel sind keine Wolken.|Gökyüzünde hiç bulut yok.
+A1|Hava ve doğa|der Himmel|die Himmel|gökyüzü|Der Himmel ist blau.|Gökyüzü mavi.
+A1|Hava ve doğa|das Grad|die Grad|derece|Heute sind es 30 Grad.|Bugün hava 30 derece.
+A1|Hava ve doğa|der Frühling|die Frühlinge|ilkbahar|Im Frühling blühen die Bäume.|İlkbaharda ağaçlar çiçek açar.
+A1|Hava ve doğa|der Sommer|die Sommer|yaz|Der Sommer war sehr heiß.|Yaz çok sıcaktı.
+A1|Hava ve doğa|der Herbst|die Herbste|sonbahar|Im Herbst wird es kühl.|Sonbaharda hava serinler.
+A1|Hava ve doğa|der Winter|die Winter|kış|Der Winter in Wien ist kalt.|Viyana'da kış soğuktur.
+A1|Hava ve doğa|regnen|regnet, regnete, hat geregnet|yağmur yağmak|Es regnet schon den ganzen Tag.|Bütün gün yağmur yağıyor.
+A1|Hava ve doğa|schneien|schneit, schneite, hat geschneit|kar yağmak|Es schneit!|Kar yağıyor!
+A1|Hava ve doğa|scheinen|scheint, schien, hat geschienen|parlamak; görünmek|Heute scheint die Sonne.|Bugün güneş açık.
+A1|Hava ve doğa|sonnig|(sıfat)|güneşli|Morgen wird es sonnig.|Yarın güneşli olacak.
+A1|Hava ve doğa|bewölkt|(sıfat)|bulutlu|Es ist bewölkt, aber trocken.|Hava bulutlu ama kuru.
+A1|Hava ve doğa|das Meer|die Meere|deniz|Wir wohnen am Meer.|Deniz kenarında oturuyoruz.
+A1|Hava ve doğa|der See|die Seen|göl|Der See ist sehr tief.|Göl çok derin.
+A1|Hava ve doğa|der Fluss|die Flüsse|nehir|Die Donau ist ein langer Fluss.|Tuna uzun bir nehir.
+A1|Hava ve doğa|der Berg|die Berge|dağ|Wir fahren in die Berge.|Dağlara gidiyoruz.
+A1|Hava ve doğa|der Wald|die Wälder|orman|Am Sonntag gehen wir im Wald spazieren.|Pazar ormanda yürüyüş yaparız.
+A1|Hava ve doğa|der Baum|die Bäume|ağaç|Vor dem Haus steht ein großer Baum.|Evin önünde büyük bir ağaç var.
+A1|Hava ve doğa|die Blume|die Blumen|çiçek|Ich schenke dir Blumen.|Sana çiçek hediye ediyorum.
+A1|Hava ve doğa|der Garten|die Gärten|bahçe|Die Kinder spielen im Garten.|Çocuklar bahçede oynuyor.
+A1|Hava ve doğa|das Tier|die Tiere|hayvan|Hast du ein Tier zu Hause?|Evde hayvanın var mı?
+A1|Hava ve doğa|der Hund|die Hunde|köpek|Der Hund bellt laut.|Köpek yüksek sesle havlıyor.
+A1|Hava ve doğa|die Katze|die Katzen|kedi|Unsere Katze heißt Minka.|Kedimizin adı Minka.
+A1|Hava ve doğa|der Vogel|die Vögel|kuş|Die Vögel singen am Morgen.|Kuşlar sabah ötüyor.
+A1|Hava ve doğa|das Pferd|die Pferde|at|Das Kind reitet auf einem Pferd.|Çocuk ata biniyor.
+A1|Hava ve doğa|das Dorf|die Dörfer|köy|Das Dorf hat nur 500 Einwohner.|Köyün sadece 500 sakini var.
+A1|Hava ve doğa|der Strand|die Strände|plaj|Wir liegen den ganzen Tag am Strand.|Bütün gün plajda yatıyoruz.
+A1|Boş zaman|die Freizeit|(çoğulu yok)|boş zaman|Was machst du in deiner Freizeit?|Boş zamanında ne yaparsın?
+A1|Boş zaman|das Hobby|die Hobbys|hobi|Mein Hobby ist Kochen.|Hobim yemek yapmak.
+A1|Boş zaman|der Sport|(çoğulu nadir)|spor|Ich mache dreimal pro Woche Sport.|Haftada üç kez spor yapıyorum.
+A1|Boş zaman|der Fußball|die Fußbälle|futbol; futbol topu|Am Samstag spielen wir Fußball.|Cumartesi futbol oynuyoruz.
+A1|Boş zaman|die Musik|(çoğulu yok)|müzik|Welche Musik hörst du gern?|Ne tür müzik dinlemeyi seversin?
+A1|Boş zaman|das Lied|die Lieder|şarkı|Das Lied ist sehr schön.|Şarkı çok güzel.
+A1|Boş zaman|der Film|die Filme|film|Hast du den Film schon gesehen?|Filmi gördün mü?
+A1|Boş zaman|das Spiel|die Spiele|oyun; maç|Das Spiel beginnt um 20 Uhr.|Maç saat 20'de başlıyor.
+A1|Boş zaman|die Party|die Partys|parti|Kommst du zu meiner Party?|Partime gelir misin?
+A1|Boş zaman|das Fest|die Feste|bayram, şenlik|Das Fest war sehr schön.|Şenlik çok güzeldi.
+A1|Boş zaman|das Geschenk|die Geschenke|hediye|Danke für das Geschenk!|Hediye için teşekkürler!
+A1|Boş zaman|die Einladung|die Einladungen|davet|Danke für die Einladung!|Davetin için teşekkürler!
+A1|Boş zaman|das Restaurant|die Restaurants|restoran|Wir gehen heute ins Restaurant.|Bugün restorana gidiyoruz.
+A1|Boş zaman|das Café|die Cafés|kafe|Treffen wir uns im Café?|Kafede buluşalım mı?
+A1|Boş zaman|die Reise|die Reisen|yolculuk, seyahat|Gute Reise!|İyi yolculuklar!
+A1|Boş zaman|der Koffer|die Koffer|bavul|Mein Koffer ist zu schwer.|Bavulum çok ağır.
+A1|Boş zaman|das Foto|die Fotos|fotoğraf|Ich mache ein Foto von euch.|Sizin bir fotoğrafınızı çekiyorum.
+A1|Boş zaman|die Zeitung|die Zeitungen|gazete|Mein Vater liest jeden Morgen Zeitung.|Babam her sabah gazete okur.
+A1|Boş zaman|das Internet|(çoğulu yok)|internet|Ich suche das im Internet.|Bunu internette arıyorum.
+A1|Boş zaman|das Fitnessstudio|die Fitnessstudios|spor salonu|Ich gehe zweimal pro Woche ins Fitnessstudio.|Haftada iki kez spor salonuna gidiyorum.
+A1|Boş zaman|der Spaß|(çoğulu nadir)|eğlence|Viel Spaß im Urlaub!|Tatilde iyi eğlenceler!
+A1|Boş zaman|der Ausflug|die Ausflüge|gezi, gün gezisi|Am Wochenende machen wir einen Ausflug.|Hafta sonu bir geziye çıkıyoruz.
+A1|Boş zaman|spazieren gehen|geht spazieren, ging spazieren, ist spazieren gegangen|yürüyüşe çıkmak|Nach dem Essen gehen wir spazieren.|Yemekten sonra yürüyüşe çıkıyoruz.
+A1|Boş zaman|malen|malt, malte, hat gemalt|resim yapmak, boyamak|Meine Tochter malt gern.|Kızım resim yapmayı sever.
+A1|Boş zaman|gern|lieber, am liebsten|severek, memnuniyetle|Ich trinke gern Tee.|Çay içmeyi severim.
+A1|Yiyecek ve içecek|das Essen|die Essen|yemek|Das Essen ist fertig.|Yemek hazır.
+A1|Yiyecek ve içecek|das Frühstück|die Frühstücke|kahvaltı|Das Frühstück ist um acht.|Kahvaltı saat sekizde.
+A1|Yiyecek ve içecek|das Mittagessen|die Mittagessen|öğle yemeği|Was gibt es zum Mittagessen?|Öğle yemeğinde ne var?
+A1|Yiyecek ve içecek|das Abendessen|die Abendessen|akşam yemeği|Das Abendessen ist um sieben.|Akşam yemeği yedide.
+A1|Yiyecek ve içecek|die Nudel|die Nudeln|makarna|Heute gibt es Nudeln mit Tomatensoße.|Bugün domates soslu makarna var.
+A1|Yiyecek ve içecek|die Tomate|die Tomaten|domates|Die Tomaten sind sehr frisch.|Domatesler çok taze.
+A1|Yiyecek ve içecek|die Gurke|die Gurken|salatalık|Ich mache einen Salat mit Gurken.|Salatalıklı salata yapıyorum.
+A1|Yiyecek ve içecek|die Zwiebel|die Zwiebeln|soğan|Schneide bitte die Zwiebeln.|Soğanları doğra lütfen.
+A1|Yiyecek ve içecek|der Salat|die Salate|salata; marul|Als Vorspeise nehme ich einen Salat.|Başlangıç olarak salata alıyorum.
+A1|Yiyecek ve içecek|die Banane|die Bananen|muz|Die Bananen sind noch grün.|Muzlar hâlâ yeşil.
+A1|Yiyecek ve içecek|die Orange|die Orangen|portakal|Ich presse frische Orangen.|Taze portakal sıkıyorum.
+A1|Yiyecek ve içecek|die Erdbeere|die Erdbeeren|çilek|Im Juni gibt es Erdbeeren.|Haziranda çilek olur.
+A1|Yiyecek ve içecek|der Kuchen|die Kuchen|kek, pasta|Meine Mutter backt einen Kuchen.|Annem kek yapıyor.
+A1|Yiyecek ve içecek|die Schokolade|die Schokoladen|çikolata|Kinder lieben Schokolade.|Çocuklar çikolatayı sever.
+A1|Yiyecek ve içecek|das Eis|(çoğulu nadir)|dondurma; buz|Ich möchte ein Eis mit Vanille.|Vanilyalı bir dondurma istiyorum.
+A1|Yiyecek ve içecek|der Joghurt|die Joghurts|yoğurt|Zum Frühstück esse ich Joghurt mit Obst.|Kahvaltıda meyveli yoğurt yerim.
+A1|Yiyecek ve içecek|die Wurst|die Würste|sucuk, sosis, salam|In Deutschland isst man viel Wurst.|Almanya'da çok sosis yenir.
+A1|Yiyecek ve içecek|das Bier|die Biere|bira|Ein Bier, bitte.|Bir bira lütfen.
+A1|Yiyecek ve içecek|der Wein|die Weine|şarap|Trinkst du lieber Rotwein oder Weißwein?|Kırmızı şarabı mı tercih edersin beyazı mı?
+A1|Yiyecek ve içecek|das Glas|die Gläser|bardak; cam|Ein Glas Wasser, bitte.|Bir bardak su lütfen.
+A1|Yiyecek ve içecek|die Tasse|die Tassen|fincan|Möchtest du eine Tasse Tee?|Bir fincan çay ister misin?
+A1|Yiyecek ve içecek|der Teller|die Teller|tabak|Stell die Teller auf den Tisch.|Tabakları masaya koy.
+A1|Yiyecek ve içecek|das Messer|die Messer|bıçak|Das Messer ist sehr scharf.|Bıçak çok keskin.
+A1|Yiyecek ve içecek|die Gabel|die Gabeln|çatal|Kann ich bitte eine Gabel haben?|Bir çatal alabilir miyim lütfen?
+A1|Yiyecek ve içecek|der Löffel|die Löffel|kaşık|Für die Suppe brauchst du einen Löffel.|Çorba için kaşığa ihtiyacın var.
+A1|Yiyecek ve içecek|die Speisekarte|die Speisekarten|menü (yemek listesi)|Die Speisekarte, bitte.|Menüyü alabilir miyim lütfen.
+A1|Yiyecek ve içecek|der Hunger|(çoğulu yok)|açlık|Ich habe großen Hunger.|Çok acıktım.
+A1|Yiyecek ve içecek|der Durst|(çoğulu yok)|susuzluk|Hast du Durst?|Susadın mı?
+A1|Yiyecek ve içecek|frisch|frischer, am frischesten|taze|Das Brot ist frisch.|Ekmek taze.
+A1|Yiyecek ve içecek|süß|süßer, am süßesten|tatlı|Der Kuchen ist zu süß.|Kek çok tatlı.
+A1|Yiyecek ve içecek|salzig|salziger, am salzigsten|tuzlu|Die Suppe ist zu salzig.|Çorba çok tuzlu.
+A1|Yiyecek ve içecek|scharf|schärfer, am schärfsten|acı (baharat); keskin|Ich esse gern scharf.|Acı yemeyi severim.
+A1|Yiyecek ve içecek|backen|backt, backte, hat gebacken|fırında pişirmek|Am Sonntag backe ich Brot.|Pazar günü ekmek pişiririm.
+A1|Ev ve eşyalar|der Stock|die Stockwerke|kat|Ich wohne im zweiten Stock.|İkinci katta oturuyorum.
+A1|Ev ve eşyalar|der Balkon|die Balkone|balkon|Im Sommer frühstücken wir auf dem Balkon.|Yazın balkonda kahvaltı ederiz.
+A1|Ev ve eşyalar|die Treppe|die Treppen|merdiven|Die Treppe ist steil.|Merdiven dik.
+A1|Ev ve eşyalar|der Aufzug|die Aufzüge|asansör|Der Aufzug ist leider kaputt.|Asansör maalesef bozuk.
+A1|Ev ve eşyalar|die Miete|die Mieten|kira|Die Miete ist sehr hoch.|Kira çok yüksek.
+A1|Ev ve eşyalar|der Vermieter|die Vermieter|ev sahibi (kiraya veren)|Ich muss den Vermieter anrufen.|Ev sahibini aramam lazım.
+A1|Ev ve eşyalar|die Toilette|die Toiletten|tuvalet|Wo ist die Toilette, bitte?|Tuvalet nerede lütfen?
+A1|Ev ve eşyalar|der Spiegel|die Spiegel|ayna|Im Bad hängt ein großer Spiegel.|Banyoda büyük bir ayna asılı.
+A1|Ev ve eşyalar|das Regal|die Regale|raf|Die Bücher stehen im Regal.|Kitaplar rafta.
+A1|Ev ve eşyalar|der Teppich|die Teppiche|halı|Der Teppich ist aus der Türkei.|Halı Türkiye'den.
+A1|Ev ve eşyalar|das Bild|die Bilder|resim|Das Bild hängt an der Wand.|Resim duvarda asılı.
+A1|Ev ve eşyalar|der Fernseher|die Fernseher|televizyon (cihaz)|Der Fernseher ist zu laut.|Televizyonun sesi çok yüksek.
+A1|Ev ve eşyalar|die Heizung|die Heizungen|kalorifer|Mach bitte die Heizung an.|Lütfen kaloriferi aç.
+A1|Ev ve eşyalar|das Licht|die Lichter|ışık|Mach das Licht aus!|Işığı kapat!
+A1|Ev ve eşyalar|die Dusche|die Duschen|duş|Die Dusche ist kaputt.|Duş bozuk.
+A1|Ev ve eşyalar|der Müll|(çoğulu yok)|çöp|Bring bitte den Müll raus.|Lütfen çöpü çıkar.
+A1|Ev ve eşyalar|stellen|stellt, stellte, hat gestellt|(dik) koymak|Stell die Flasche in den Kühlschrank.|Şişeyi buzdolabına koy.
+A1|Ev ve eşyalar|legen|legt, legte, hat gelegt|(yatay) koymak|Leg das Buch auf den Tisch.|Kitabı masaya koy.
+A1|Ev ve eşyalar|hängen|hängt, hängte/hing, hat gehängt/gehangen|asmak; asılı durmak|Ich hänge das Bild an die Wand.|Resmi duvara asıyorum.
+A1|Ev ve eşyalar|umziehen|zieht um, zog um, ist umgezogen|taşınmak|Wir ziehen nächsten Monat um.|Gelecek ay taşınıyoruz.
+A1|Ev ve eşyalar|mieten|mietet, mietete, hat gemietet|kiralamak|Wir mieten eine Wohnung in Wien.|Viyana'da bir daire kiralıyoruz.
+A1|Tanışma ve kişiler|die Person|die Personen|kişi|Wir sind vier Personen.|Dört kişiyiz.
+A1|Tanışma ve kişiler|die Leute|(sadece çoğul)|insanlar|Hier sind viele Leute.|Burada çok insan var.
+A1|Tanışma ve kişiler|der Mensch|die Menschen|insan|Er ist ein guter Mensch.|O iyi bir insan.
+A1|Tanışma ve kişiler|das Formular|die Formulare|form|Füllen Sie bitte das Formular aus.|Lütfen formu doldurun.
+A1|Tanışma ve kişiler|ausfüllen|füllt aus, füllte aus, hat ausgefüllt|doldurmak (form)|Ich fülle den Antrag aus.|Başvuruyu dolduruyorum.
+A1|Tanışma ve kişiler|der Pass|die Pässe|pasaport|Haben Sie Ihren Pass dabei?|Pasaportunuz yanınızda mı?
+A1|Tanışma ve kişiler|die Unterschrift|die Unterschriften|imza|Hier fehlt noch Ihre Unterschrift.|Burada imzanız eksik.
+A1|Tanışma ve kişiler|unterschreiben|unterschreibt, unterschrieb, hat unterschrieben|imzalamak|Bitte unterschreiben Sie hier.|Lütfen buraya imza atın.
+A1|Tanışma ve kişiler|der Ausländer|die Ausländer|yabancı (uyruk)|In Wien leben viele Ausländer.|Viyana'da birçok yabancı yaşıyor.
+A1|Tanışma ve kişiler|die Heimat|(çoğulu nadir)|memleket, vatan|Meine Heimat ist die Türkei.|Memleketim Türkiye.

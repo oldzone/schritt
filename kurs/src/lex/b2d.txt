@@ -1,0 +1,66 @@
+B2|Psikoloji ve davranış|das Verhaltensmuster|die Verhaltensmuster|davranış kalıbı|Alte Verhaltensmuster lassen sich schwer ändern.|Eski davranış kalıpları zor değişir.
+B2|Psikoloji ve davranış|die Wahrnehmung|die Wahrnehmungen|algı|Jeder hat eine andere Wahrnehmung.|Herkesin algısı farklıdır.
+B2|Psikoloji ve davranış|die Belastbarkeit|(çoğulu yok)|dayanıklılık (stres)|Die Belastbarkeit der Mitarbeiter hat Grenzen.|Çalışanların dayanıklılığının sınırları var.
+B2|Psikoloji ve davranış|der Burnout|die Burnouts|tükenmişlik|Zu viel Arbeit kann zu einem Burnout führen.|Fazla çalışma tükenmişliğe yol açabilir.
+B2|Psikoloji ve davranış|die Depression|die Depressionen|depresyon|Depressionen sind eine ernste Krankheit.|Depresyon ciddi bir hastalık.
+B2|Psikoloji ve davranış|die Angststörung|die Angststörungen|anksiyete bozukluğu|Eine Angststörung kann man gut behandeln.|Anksiyete bozukluğu iyi tedavi edilebilir.
+B2|Psikoloji ve davranış|die Bewältigung|(çoğulu nadir)|başa çıkma|Sport hilft bei der Bewältigung von Stress.|Spor stresle başa çıkmaya yardımcı olur.
+B2|Psikoloji ve davranış|verarbeiten|verarbeitet, verarbeitete, hat verarbeitet|(duygusal olarak) işlemek; işlemek (madde)|Sie muss die Trennung erst verarbeiten.|Önce ayrılığı sindirmesi gerekiyor.
+B2|Psikoloji ve davranış|verdrängen|verdrängt, verdrängte, hat verdrängt|bastırmak; yerinden etmek|Er verdrängt seine Probleme.|Sorunlarını bastırıyor.
+B2|Psikoloji ve davranış|das Selbstwertgefühl|(çoğulu nadir)|öz değer duygusu|Lob stärkt das Selbstwertgefühl.|Övgü öz değer duygusunu güçlendirir.
+B2|Psikoloji ve davranış|stärken|stärkt, stärkte, hat gestärkt|güçlendirmek|Das Training stärkt die Muskeln.|Antrenman kasları güçlendiriyor.
+B2|Psikoloji ve davranış|schwächen|schwächt, schwächte, hat geschwächt|zayıflatmak|Die Krankheit hat ihn geschwächt.|Hastalık onu zayıflattı.
+B2|Psikoloji ve davranış|die Unsicherheit|die Unsicherheiten|belirsizlik; güvensizlik|Die Unsicherheit macht vielen Angst.|Belirsizlik birçok kişiyi korkutuyor.
+B2|Psikoloji ve davranış|unsicher|unsicherer, am unsichersten|emin olmayan; güvensiz|Ich bin mir unsicher.|Emin değilim.
+B2|Psikoloji ve davranış|die Gelassenheit|(çoğulu yok)|soğukkanlılık, sükûnet|Mit Gelassenheit geht alles besser.|Soğukkanlılıkla her şey daha iyi gider.
+B2|Psikoloji ve davranış|gelassen|gelassener, am gelassensten|sakin, soğukkanlı|Sie bleibt immer gelassen.|Her zaman sakin kalır.
+B2|Psikoloji ve davranış|die Achtsamkeit|(çoğulu yok)|farkındalık|Achtsamkeit hilft gegen Stress.|Farkındalık strese karşı yardımcı olur.
+B2|Psikoloji ve davranış|ablegen|legt ab, legte ab, hat abgelegt|çıkarmak; bırakmak; vermek (sınav)|Sie hat die Prüfung erfolgreich abgelegt.|Sınavı başarıyla verdi.
+B2|Psikoloji ve davranış|die Neigung|die Neigungen|eğilim|Er hat eine Neigung zur Ungeduld.|Sabırsızlığa eğilimi var.
+B2|Psikoloji ve davranış|die Veranlagung|die Veranlagungen|yatkınlık|Das ist eine genetische Veranlagung.|Bu genetik bir yatkınlık.
+B2|Psikoloji ve davranış|die Prägung|die Prägungen|şekillenme, iz|Die Kindheit hinterlässt eine starke Prägung.|Çocukluk güçlü bir iz bırakır.
+B2|Psikoloji ve davranış|prägen|prägt, prägte, hat geprägt|şekillendirmek, damgasını vurmak|Die Zeit in Wien hat mich geprägt.|Viyana'daki zaman beni şekillendirdi.
+B2|Psikoloji ve davranış|das Vorbild|die Vorbilder|örnek alınan kişi, rol model|Mein Vater ist mein Vorbild.|Babam benim rol modelim.
+B2|Psikoloji ve davranış|die Bezugsperson|die Bezugspersonen|bağlanılan kişi|Kinder brauchen feste Bezugspersonen.|Çocukların sabit bağlanacağı kişilere ihtiyacı var.
+B2|Psikoloji ve davranış|die Bindung|die Bindungen|bağ, bağlılık|Die Bindung zwischen Mutter und Kind ist stark.|Anne ile çocuk arasındaki bağ güçlü.
+B2|Psikoloji ve davranış|die Abhängigkeit|die Abhängigkeiten|bağımlılık|Die Abhängigkeit vom Handy wächst.|Telefona bağımlılık artıyor.
+B2|Psikoloji ve davranış|der Druck|(çoğulu nadir)|baskı|Er steht unter großem Druck.|Büyük bir baskı altında.
+B2|Psikoloji ve davranış|der Leistungsdruck|(çoğulu nadir)|başarı baskısı|Schüler leiden unter Leistungsdruck.|Öğrenciler başarı baskısından muzdarip.
+B2|Psikoloji ve davranış|überfordert|(sıfat)|aşırı yüklenmiş, bunalmış|Ich fühle mich überfordert.|Kendimi bunalmış hissediyorum.
+B2|Psikoloji ve davranış|unterfordert|(sıfat)|kapasitesinin altında çalışan|Im alten Job war ich unterfordert.|Eski işimde kapasitemin altında çalışıyordum.
+B2|Psikoloji ve davranış|der Antrieb|die Antriebe|itici güç, şevk|Mir fehlt der Antrieb.|Şevkim yok.
+B2|Psikoloji ve davranış|die Frustration|die Frustrationen|hüsran|Die Frustration im Team ist groß.|Ekipteki hüsran büyük.
+B2|Psikoloji ve davranış|frustriert|(sıfat)|hüsrana uğramış|Er ist frustriert, weil nichts klappt.|Hiçbir şey yolunda gitmediği için hüsran içinde.
+B2|Psikoloji ve davranış|die Erleichterung|die Erleichterungen|rahatlama|Zu meiner Erleichterung war alles in Ordnung.|Rahatlayarak gördüm ki her şey yolundaydı.
+B2|Psikoloji ve davranış|erleichtert|(sıfat)|rahatlamış|Ich bin erleichtert, dass du da bist.|Burada olduğun için rahatladım.
+B2|Psikoloji ve davranış|erleichtern|erleichtert, erleichterte, hat erleichtert|kolaylaştırmak|Die App erleichtert das Lernen.|Uygulama öğrenmeyi kolaylaştırıyor.
+B2|Psikoloji ve davranış|die Reue|(çoğulu yok)|pişmanlık|Er zeigt keine Reue.|Hiç pişmanlık göstermiyor.
+B2|Psikoloji ve davranış|bereuen|bereut, bereute, hat bereut|pişman olmak|Ich bereue nichts.|Hiçbir şeyden pişman değilim.
+B2|Psikoloji ve davranış|das schlechte Gewissen|(çoğulu nadir)|vicdan azabı|Ich habe ein schlechtes Gewissen.|Vicdan azabı çekiyorum.
+B2|Psikoloji ve davranış|das Gewissen|die Gewissen|vicdan|Er hat kein Gewissen.|Vicdanı yok.
+B2|Psikoloji ve davranış|der Neid|(çoğulu yok)|haset|Neid ist ein schlechtes Gefühl.|Haset kötü bir duygu.
+B2|Psikoloji ve davranış|die Gier|(çoğulu yok)|açgözlülük|Gier zerstört Freundschaften.|Açgözlülük dostlukları yok eder.
+B2|Psikoloji ve davranış|der Stolz|(çoğulu yok)|gurur|Sein Stolz verbietet ihm, um Hilfe zu bitten.|Gururu yardım istemesine engel oluyor.
+B2|Psikoloji ve davranış|die Demut|(çoğulu yok)|alçakgönüllülük|Er nahm den Preis mit Demut an.|Ödülü alçakgönüllülükle kabul etti.
+B2|Psikoloji ve davranış|bescheiden|bescheidener, am bescheidensten|alçakgönüllü; mütevazı|Er ist trotz seines Erfolgs bescheiden geblieben.|Başarısına rağmen mütevazı kaldı.
+B2|Psikoloji ve davranış|arrogant|arroganter, am arrogantesten|kibirli|Sein arrogantes Verhalten stört alle.|Kibirli davranışı herkesi rahatsız ediyor.
+B2|Psikoloji ve davranış|rücksichtsvoll|rücksichtsvoller, am rücksichtsvollsten|düşünceli, saygılı|Sei rücksichtsvoll gegenüber den Nachbarn!|Komşulara karşı düşünceli ol!
+B2|Psikoloji ve davranış|rücksichtslos|(sıfat)|saygısız, pervasız|Er fährt rücksichtslos.|Pervasızca araba kullanıyor.
+B2|Psikoloji ve davranış|die Rücksicht|(çoğulu yok)|saygı, özen|Nimm bitte Rücksicht auf die anderen.|Lütfen diğerlerini düşün.
+B2|Psikoloji ve davranış|einfühlsam|einfühlsamer, am einfühlsamsten|empatik|Die Ärztin ist sehr einfühlsam.|Doktor çok empatik.
+B2|Psikoloji ve davranış|das Einfühlungsvermögen|(çoğulu yok)|empati yeteneği|Für den Beruf braucht man Einfühlungsvermögen.|Bu meslek için empati yeteneği gerekir.
+B2|Psikoloji ve davranış|die Empathie|(çoğulu yok)|empati|Empathie ist wichtig in der Pflege.|Bakımda empati önemlidir.
+B2|Psikoloji ve davranış|die Kritikfähigkeit|(çoğulu yok)|eleştiriye açıklık|Kritikfähigkeit ist eine wichtige Eigenschaft.|Eleştiriye açık olmak önemli bir özellik.
+B2|Psikoloji ve davranış|die Durchsetzungsfähigkeit|(çoğulu yok)|kendini kabul ettirme gücü|Als Chefin braucht man Durchsetzungsfähigkeit.|Şef olarak kendini kabul ettirme gücü gerekir.
+B2|Psikoloji ve davranış|sich durchsetzen|setzt sich durch, setzte sich durch, hat sich durchgesetzt|kabul ettirmek, galip gelmek|Die neue Technik hat sich durchgesetzt.|Yeni teknoloji kabul gördü.
+B2|Psikoloji ve davranış|eskalieren|eskaliert, eskalierte, ist eskaliert|tırmanmak (çatışma)|Der Streit ist eskaliert.|Kavga tırmandı.
+B2|Psikoloji ve davranış|schlichten|schlichtet, schlichtete, hat geschlichtet|arabuluculuk yapmak|Der Lehrer schlichtet den Streit.|Öğretmen kavgayı yatıştırıyor.
+B2|Psikoloji ve davranış|die Auseinandersetzung|die Auseinandersetzungen|tartışma; ele alma|Es kam zu einer heftigen Auseinandersetzung.|Sert bir tartışma çıktı.
+B2|Psikoloji ve davranış|sich auseinandersetzen mit|setzt sich auseinander, setzte sich auseinander, hat sich auseinandergesetzt|ile hesaplaşmak, ele almak|Man muss sich mit dem Problem auseinandersetzen.|Sorunu ele almak gerekiyor.
+B2|Psikoloji ve davranış|die Kommunikation|(çoğulu nadir)|iletişim|Gute Kommunikation verhindert Missverständnisse.|İyi iletişim yanlış anlamaları önler.
+B2|Psikoloji ve davranış|die Körpersprache|(çoğulu nadir)|beden dili|Seine Körpersprache verrät Nervosität.|Beden dili gerginliğini ele veriyor.
+B2|Psikoloji ve davranış|verraten|verrät, verriet, hat verraten|ele vermek; ihanet etmek|Verrate niemandem mein Geheimnis!|Sırrımı kimseye söyleme!
+B2|Psikoloji ve davranış|das Geheimnis|die Geheimnisse|sır|Kannst du ein Geheimnis behalten?|Sır tutabilir misin?
+B2|Psikoloji ve davranış|die Intuition|die Intuitionen|sezgi|Ich verlasse mich auf meine Intuition.|Sezgilerime güvenirim.
+B2|Psikoloji ve davranış|das Bauchgefühl|die Bauchgefühle|iç ses, sezgi|Mein Bauchgefühl sagt Nein.|İçimden bir ses hayır diyor.
+B2|Psikoloji ve davranış|der Zwang|die Zwänge|zorlama, baskı|Er handelt aus einem inneren Zwang.|İçsel bir zorlamayla hareket ediyor.

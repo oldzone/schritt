@@ -1,0 +1,88 @@
+B1|İş dünyası|das Unternehmen|die Unternehmen|şirket, işletme|Das Unternehmen hat 500 Mitarbeiter.|Şirketin 500 çalışanı var.
+B1|İş dünyası|der Betrieb|die Betriebe|işletme, fabrika|Er arbeitet in einem kleinen Betrieb.|Küçük bir işletmede çalışıyor.
+B1|İş dünyası|der Mitarbeiter|die Mitarbeiter|çalışan, personel|Alle Mitarbeiter bekommen einen Bonus.|Tüm çalışanlar prim alıyor.
+B1|İş dünyası|die Geschäftsführung|die Geschäftsführungen|yönetim|Die Geschäftsführung hat das Projekt genehmigt.|Yönetim projeyi onayladı.
+B1|İş dünyası|der Vorgesetzte|die Vorgesetzten|amir|Mein Vorgesetzter ist sehr fair.|Amirim çok adil.
+B1|İş dünyası|die Leitung|die Leitungen|yönetim; hat (telefon/boru)|Sie übernimmt die Leitung des Teams.|Ekibin yönetimini devralıyor.
+B1|İş dünyası|die Verantwortung|die Verantwortungen|sorumluluk|Ich übernehme die Verantwortung dafür.|Bunun sorumluluğunu üstleniyorum.
+B1|İş dünyası|übernehmen|übernimmt, übernahm, hat übernommen|üstlenmek, devralmak|Kannst du meine Aufgaben übernehmen?|Görevlerimi devralabilir misin?
+B1|İş dünyası|die Tätigkeit|die Tätigkeiten|faaliyet, iş|Beschreiben Sie Ihre bisherige Tätigkeit.|Şimdiye kadarki işinizi anlatın.
+B1|İş dünyası|die Karriere|die Karrieren|kariyer|Sie hat Karriere gemacht.|Kariyer yaptı.
+B1|İş dünyası|die Beförderung|die Beförderungen|terfi|Er hat eine Beförderung bekommen.|Terfi aldı.
+B1|İş dünyası|die Gehaltserhöhung|die Gehaltserhöhungen|zam|Ich möchte um eine Gehaltserhöhung bitten.|Zam istemek istiyorum.
+B1|İş dünyası|die Weiterbildung|die Weiterbildungen|mesleki gelişim eğitimi|Die Firma bezahlt die Weiterbildung.|Firma eğitimi ödüyor.
+B1|İş dünyası|die Qualifikation|die Qualifikationen|nitelik, yeterlilik|Welche Qualifikationen haben Sie?|Hangi niteliklere sahipsiniz?
+B1|İş dünyası|qualifiziert|(sıfat)|nitelikli|Wir suchen qualifizierte Mitarbeiter.|Nitelikli çalışanlar arıyoruz.
+B1|İş dünyası|die Voraussetzung|die Voraussetzungen|ön koşul|Gute Deutschkenntnisse sind Voraussetzung.|İyi Almanca bilgisi ön koşul.
+B1|İş dünyası|die Anforderung|die Anforderungen|gereklilik|Die Anforderungen sind hoch.|Gereklilikler yüksek.
+B1|İş dünyası|die Stellenanzeige|die Stellenanzeigen|iş ilanı|Ich habe Ihre Stellenanzeige im Internet gelesen.|İş ilanınızı internette okudum.
+B1|İş dünyası|die Probezeit|die Probezeiten|deneme süresi|Die Probezeit dauert sechs Monate.|Deneme süresi altı ay.
+B1|İş dünyası|befristet|(sıfat)|süreli|Ich habe einen befristeten Vertrag.|Süreli bir sözleşmem var.
+B1|İş dünyası|unbefristet|(sıfat)|süresiz|Der Vertrag ist unbefristet.|Sözleşme süresiz.
+B1|İş dünyası|die Kündigungsfrist|die Kündigungsfristen|ihbar süresi|Die Kündigungsfrist beträgt drei Monate.|İhbar süresi üç ay.
+B1|İş dünyası|die Gewerkschaft|die Gewerkschaften|sendika|Die Gewerkschaft fordert mehr Lohn.|Sendika daha fazla ücret talep ediyor.
+B1|İş dünyası|der Streik|die Streiks|grev|Wegen des Streiks fahren keine Züge.|Grev yüzünden tren işlemiyor.
+B1|İş dünyası|streiken|streikt, streikte, hat gestreikt|grev yapmak|Die Piloten streiken morgen.|Pilotlar yarın grev yapıyor.
+B1|İş dünyası|der Umsatz|die Umsätze|ciro|Der Umsatz ist um zehn Prozent gestiegen.|Ciro yüzde on arttı.
+B1|İş dünyası|der Gewinn|die Gewinne|kâr; ikramiye|Die Firma macht hohen Gewinn.|Firma yüksek kâr ediyor.
+B1|İş dünyası|der Verlust|die Verluste|zarar, kayıp|Dieses Jahr gab es Verluste.|Bu yıl zarar vardı.
+B1|İş dünyası|die Kosten|(çoğul)|maliyet, masraf|Die Kosten sind zu hoch.|Masraflar çok yüksek.
+B1|İş dünyası|das Budget|die Budgets|bütçe|Das Budget für das Projekt ist knapp.|Projenin bütçesi kısıtlı.
+B1|İş dünyası|die Konkurrenz|(çoğulu nadir)|rekabet; rakipler|Die Konkurrenz ist groß.|Rekabet büyük.
+B1|İş dünyası|das Produkt|die Produkte|ürün|Unsere Produkte sind von hoher Qualität.|Ürünlerimiz yüksek kalitede.
+B1|İş dünyası|herstellen|stellt her, stellte her, hat hergestellt|üretmek|Die Firma stellt Autoteile her.|Firma araba parçası üretiyor.
+B1|İş dünyası|die Herstellung|(çoğulu nadir)|üretim|Die Herstellung ist sehr teuer.|Üretim çok pahalı.
+B1|İş dünyası|die Produktion|die Produktionen|üretim|Die Produktion läuft rund um die Uhr.|Üretim günün her saati devam ediyor.
+B1|İş dünyası|die Dienstleistung|die Dienstleistungen|hizmet|Wir bieten IT-Dienstleistungen an.|Bilişim hizmetleri sunuyoruz.
+B1|İş dünyası|der Auftrag|die Aufträge|sipariş, iş, görev|Wir haben einen großen Auftrag bekommen.|Büyük bir iş aldık.
+B1|İş dünyası|der Lieferant|die Lieferanten|tedarikçi|Der Lieferant hat sich verspätet.|Tedarikçi gecikti.
+B1|İş dünyası|die Verhandlung|die Verhandlungen|müzakere|Die Verhandlungen dauern noch.|Müzakereler hâlâ sürüyor.
+B1|İş dünyası|verhandeln|verhandelt, verhandelte, hat verhandelt|pazarlık etmek, müzakere etmek|Wir verhandeln über den Preis.|Fiyat üzerine pazarlık ediyoruz.
+B1|İş dünyası|die Anfrage|die Anfragen|talep, sorgu|Vielen Dank für Ihre Anfrage.|Talebiniz için teşekkürler.
+B1|İş dünyası|anfragen|fragt an, fragte an, hat angefragt|sormak, talep etmek|Ich frage beim Hotel an, ob ein Zimmer frei ist.|Otele boş oda olup olmadığını soruyorum.
+B1|İş dünyası|bestätigen|bestätigt, bestätigte, hat bestätigt|onaylamak|Bitte bestätigen Sie den Termin.|Lütfen randevuyu onaylayın.
+B1|İş dünyası|die Bestätigung|die Bestätigungen|onay|Sie bekommen eine Bestätigung per E-Mail.|E-postayla bir onay alacaksınız.
+B1|İş dünyası|genehmigen|genehmigt, genehmigte, hat genehmigt|onaylamak (yetkili)|Der Chef hat meinen Urlaub genehmigt.|Şef iznimi onayladı.
+B1|İş dünyası|die Sitzung|die Sitzungen|toplantı, oturum|Die Sitzung wurde verschoben.|Toplantı ertelendi.
+B1|İş dünyası|das Protokoll|die Protokolle|tutanak|Wer schreibt heute das Protokoll?|Bugün tutanağı kim yazıyor?
+B1|İş dünyası|die Tagesordnung|die Tagesordnungen|gündem|Was steht heute auf der Tagesordnung?|Bugün gündemde ne var?
+B1|İş dünyası|der Termindruck|(çoğulu yok)|zaman baskısı|Wir arbeiten unter Termindruck.|Zaman baskısı altında çalışıyoruz.
+B1|İş dünyası|die Zusammenarbeit|(çoğulu nadir)|iş birliği|Vielen Dank für die gute Zusammenarbeit.|İyi iş birliği için çok teşekkürler.
+B1|İş dünyası|zusammenarbeiten|arbeitet zusammen, arbeitete zusammen, hat zusammengearbeitet|birlikte çalışmak|Wir arbeiten seit Jahren zusammen.|Yıllardır birlikte çalışıyoruz.
+B1|İş dünyası|die Ausnahme|die Ausnahmen|istisna|Das ist eine Ausnahme.|Bu bir istisna.
+B1|İş dünyası|die Regelung|die Regelungen|düzenleme, kural|Für Teilzeit gibt es eine neue Regelung.|Yarı zamanlı için yeni bir düzenleme var.
+B1|İş dünyası|das Homeoffice|die Homeoffices|evden çalışma|Montags arbeite ich im Homeoffice.|Pazartesileri evden çalışıyorum.
+B1|İş dünyası|die Schicht|die Schichten|vardiya|Sie arbeitet in der Nachtschicht.|Gece vardiyasında çalışıyor.
+B1|İş dünyası|der Arbeitsvertrag|die Arbeitsverträge|iş sözleşmesi|Lesen Sie den Arbeitsvertrag genau.|İş sözleşmesini dikkatlice okuyun.
+B1|İş dünyası|der Urlaubsanspruch|die Urlaubsansprüche|izin hakkı|Ich habe 25 Tage Urlaubsanspruch.|25 gün izin hakkım var.
+B1|İş dünyası|die Krankenversicherung|die Krankenversicherungen|sağlık sigortası|Die Krankenversicherung zahlt der Arbeitgeber mit.|Sağlık sigortasına işveren de katkı yapıyor.
+B1|İş dünyası|die Rentenversicherung|die Rentenversicherungen|emeklilik sigortası|Ein Teil des Lohns geht an die Rentenversicherung.|Ücretin bir kısmı emeklilik sigortasına gidiyor.
+B1|İş dünyası|brutto|(zarf)|brüt|Das Gehalt beträgt 4000 Euro brutto.|Maaş brüt 4000 avro.
+B1|İş dünyası|netto|(zarf)|net|Netto bleiben etwa 2600 Euro.|Net yaklaşık 2600 avro kalıyor.
+B1|İş dünyası|die Lohnabrechnung|die Lohnabrechnungen|maaş bordrosu|Auf der Lohnabrechnung steht alles.|Maaş bordrosunda her şey yazıyor.
+B1|İş dünyası|das Anschreiben|die Anschreiben|ön yazı (başvuru)|Das Anschreiben sollte kurz sein.|Ön yazı kısa olmalı.
+B1|İş dünyası|die Stärke|die Stärken|güçlü yön|Was sind Ihre Stärken?|Güçlü yönleriniz neler?
+B1|İş dünyası|die Schwäche|die Schwächen|zayıf yön|Jeder hat Schwächen.|Herkesin zayıf yönleri vardır.
+B1|İş dünyası|belastbar|(sıfat)|strese dayanıklı|Sie sind teamfähig und belastbar.|Takım çalışmasına yatkın ve strese dayanıklısınız.
+B1|İş dünyası|teamfähig|(sıfat)|takım çalışmasına yatkın|Wir suchen teamfähige Mitarbeiter.|Takım çalışmasına yatkın çalışanlar arıyoruz.
+B1|İş dünyası|flexibel|flexibler, am flexibelsten|esnek|Ich bin zeitlich flexibel.|Zaman açısından esneğim.
+B1|İş dünyası|gründen|gründet, gründete, hat gegründet|kurmak (şirket)|Die Firma wurde 1990 gegründet.|Firma 1990'da kuruldu.
+B1|İş dünyası|der Freiberufler|die Freiberufler|serbest meslek sahibi|Viele Berater arbeiten als Freiberufler.|Birçok danışman serbest çalışıyor.
+B1|İş dünyası|die Wirtschaft|(çoğulu nadir)|ekonomi|Die Wirtschaft wächst langsam.|Ekonomi yavaş büyüyor.
+B1|İş dünyası|wirtschaftlich|(sıfat)|ekonomik|Die wirtschaftliche Lage ist schwierig.|Ekonomik durum zor.
+B1|İş dünyası|die Industrie|die Industrien|sanayi|Die Autoindustrie ist sehr wichtig für Deutschland.|Otomotiv sanayi Almanya için çok önemli.
+B1|İş dünyası|der Handel|(çoğulu yok)|ticaret|Der Handel mit China wächst.|Çin ile ticaret büyüyor.
+B1|İş dünyası|exportieren|exportiert, exportierte, hat exportiert|ihraç etmek|Deutschland exportiert viele Autos.|Almanya çok araba ihraç ediyor.
+B1|İş dünyası|importieren|importiert, importierte, hat importiert|ithal etmek|Wir importieren Obst aus Spanien.|İspanya'dan meyve ithal ediyoruz.
+B1|İş dünyası|die Messe|die Messen|fuar|Nächste Woche sind wir auf der Messe in Hannover.|Gelecek hafta Hannover'deki fuardayız.
+B1|İş dünyası|die Zielgruppe|die Zielgruppen|hedef kitle|Die Zielgruppe sind junge Leute.|Hedef kitle gençler.
+B1|İş dünyası|die Umfrage|die Umfragen|anket|Laut einer Umfrage sind die Kunden zufrieden.|Bir ankete göre müşteriler memnun.
+B1|İş dünyası|die Statistik|die Statistiken|istatistik|Die Statistik zeigt einen klaren Trend.|İstatistik net bir eğilim gösteriyor.
+B1|İş dünyası|steigen|steigt, stieg, ist gestiegen|yükselmek, artmak|Die Preise steigen jedes Jahr.|Fiyatlar her yıl artıyor.
+B1|İş dünyası|sinken|sinkt, sank, ist gesunken|düşmek, azalmak|Die Arbeitslosigkeit ist gesunken.|İşsizlik azaldı.
+B1|İş dünyası|die Arbeitslosigkeit|(çoğulu yok)|işsizlik|Die Arbeitslosigkeit ist hoch.|İşsizlik yüksek.
+B1|İş dünyası|der Fachkräftemangel|(çoğulu yok)|nitelikli eleman açığı|Viele Firmen leiden unter Fachkräftemangel.|Birçok firma nitelikli eleman açığı çekiyor.
+B1|İş dünyası|die Fachkraft|die Fachkräfte|uzman eleman|Österreich sucht Fachkräfte aus dem Ausland.|Avusturya yurt dışından uzman eleman arıyor.
+B1|İş dünyası|die Anerkennung|die Anerkennungen|tanınma, denklik; takdir|Für die Anerkennung des Diploms braucht man viele Unterlagen.|Diploma denkliği için çok belge gerekiyor.
+B1|İş dünyası|anerkennen|erkennt an, erkannte an, hat anerkannt|tanımak (resmi), takdir etmek|Ihr Abschluss wird in Österreich anerkannt.|Diplomanız Avusturya'da tanınıyor.
+B1|İş dünyası|der Abschluss|die Abschlüsse|diploma; bitiş; anlaşma|Sie hat einen Abschluss in Informatik.|Bilgisayar bilimlerinde diploması var.

@@ -1,0 +1,126 @@
+B1|Fiiller|ablaufen|läuft ab, lief ab, ist abgelaufen|(süre) dolmak; geçmek|Mein Pass läuft bald ab.|Pasaportumun süresi yakında doluyor.
+B1|Fiiller|abschaffen|schafft ab, schaffte ab, hat abgeschafft|kaldırmak (yasa vb.)|Die Regierung will die Gebühr abschaffen.|Hükümet harcı kaldırmak istiyor.
+B1|Fiiller|abwaschen|wäscht ab, wusch ab, hat abgewaschen|bulaşık yıkamak|Nach dem Essen wasche ich ab.|Yemekten sonra bulaşık yıkarım.
+B1|Fiiller|anbauen|baut an, baute an, hat angebaut|yetiştirmek (tarım)|In der Region baut man Wein an.|Bölgede üzüm yetiştiriliyor.
+B1|Fiiller|ankündigen|kündigt an, kündigte an, hat angekündigt|duyurmak|Die Firma hat neue Produkte angekündigt.|Firma yeni ürünler duyurdu.
+B1|Fiiller|anpassen|passt an, passte an, hat angepasst|uyarlamak|Wir müssen den Plan anpassen.|Planı uyarlamalıyız.
+B1|Fiiller|sich anpassen|passt sich an, passte sich an, hat sich angepasst|uyum sağlamak|Kinder passen sich schnell an.|Çocuklar çabuk uyum sağlar.
+B1|Fiiller|anschauen|schaut an, schaute an, hat angeschaut|bakmak, izlemek|Schau dir das mal an!|Şuna bir bak!
+B1|Fiiller|ansprechen|spricht an, sprach an, hat angesprochen|hitap etmek; konuyu açmak|Ein Fremder hat mich angesprochen.|Bir yabancı benimle konuştu.
+B1|Fiiller|sich anstrengen|strengt sich an, strengte sich an, hat sich angestrengt|çabalamak|Du musst dich mehr anstrengen.|Daha çok çabalamalısın.
+B1|Fiiller|aufbauen|baut auf, baute auf, hat aufgebaut|kurmak|Wir bauen das Zelt auf.|Çadırı kuruyoruz.
+B1|Fiiller|auffallen|fällt auf, fiel auf, ist aufgefallen|göze çarpmak|Mir ist aufgefallen, dass er nervös war.|Gergin olduğu dikkatimi çekti.
+B1|Fiiller|auffordern|fordert auf, forderte auf, hat aufgefordert|davet etmek, istemek|Er forderte mich auf, Platz zu nehmen.|Oturmamı rica etti.
+B1|Fiiller|aufnehmen|nimmt auf, nahm auf, hat aufgenommen|kaydetmek; kabul etmek|Ich nehme das Gespräch auf.|Konuşmayı kaydediyorum.
+B1|Fiiller|aufregen|regt auf, regte auf, hat aufgeregt|sinirlendirmek|Das regt mich auf!|Bu beni sinirlendiriyor!
+B1|Fiiller|sich aufregen|regt sich auf, regte sich auf, hat sich aufgeregt|sinirlenmek|Reg dich nicht auf!|Sinirlenme!
+B1|Fiiller|aufteilen|teilt auf, teilte auf, hat aufgeteilt|bölüştürmek|Wir teilen die Kosten auf.|Masrafları bölüşüyoruz.
+B1|Fiiller|ausdrucken|druckt aus, druckte aus, hat ausgedruckt|çıktı almak|Ich drucke die Tickets aus.|Biletlerin çıktısını alıyorum.
+B1|Fiiller|ausgleichen|gleicht aus, glich aus, hat ausgeglichen|dengelemek, telafi etmek|Sport gleicht den Stress aus.|Spor stresi dengeler.
+B1|Fiiller|auskommen|kommt aus, kam aus, ist ausgekommen|geçinmek|Mit meinen Nachbarn komme ich gut aus.|Komşularımla iyi geçiniyorum.
+B1|Fiiller|ausnutzen|nutzt aus, nutzte aus, hat ausgenutzt|faydalanmak; istismar etmek|Er nutzt ihre Gutmütigkeit aus.|Onun iyi niyetini istismar ediyor.
+B1|Fiiller|ausprobieren|probiert aus, probierte aus, hat ausprobiert|denemek|Ich probiere das neue Rezept aus.|Yeni tarifi deniyorum.
+B1|Fiiller|ausrichten|richtet aus, richtete aus, hat ausgerichtet|iletmek (mesaj)|Kannst du ihm etwas ausrichten?|Ona bir şey iletebilir misin?
+B1|Fiiller|austauschen|tauscht aus, tauschte aus, hat ausgetauscht|değiş tokuş etmek|Wir tauschen unsere Erfahrungen aus.|Deneyimlerimizi paylaşıyoruz.
+B1|Fiiller|auswählen|wählt aus, wählte aus, hat ausgewählt|seçmek|Wählen Sie ein Produkt aus.|Bir ürün seçin.
+B1|Fiiller|beantworten|beantwortet, beantwortete, hat beantwortet|cevaplamak|Bitte beantworten Sie alle Fragen.|Lütfen tüm soruları cevaplayın.
+B1|Fiiller|bedienen|bedient, bediente, hat bedient|hizmet etmek; kullanmak (cihaz)|Werden Sie schon bedient?|Size bakılıyor mu?
+B1|Fiiller|befürchten|befürchtet, befürchtete, hat befürchtet|endişe etmek, korkmak|Ich befürchte, dass es zu spät ist.|Korkarım çok geç.
+B1|Fiiller|begleiten|begleitet, begleitete, hat begleitet|eşlik etmek|Ich begleite dich zum Bahnhof.|Seni istasyona kadar götürürüm.
+B1|Fiiller|behalten|behält, behielt, hat behalten|saklamak, tutmak|Behalten Sie das Wechselgeld.|Para üstü kalsın.
+B1|Fiiller|behaupten|behauptet, behauptete, hat behauptet|iddia etmek|Er behauptet, dass er nichts wusste.|Hiçbir şey bilmediğini iddia ediyor.
+B1|Fiiller|beraten|berät, beriet, hat beraten|danışmanlık yapmak|Die Verkäuferin hat mich gut beraten.|Satıcı bana iyi tavsiyede bulundu.
+B1|Fiiller|beruhigen|beruhigt, beruhigte, hat beruhigt|sakinleştirmek|Die Mutter beruhigt das Baby.|Anne bebeği sakinleştiriyor.
+B1|Fiiller|sich beruhigen|beruhigt sich, beruhigte sich, hat sich beruhigt|sakinleşmek|Beruhige dich doch!|Sakin ol ama!
+B1|Fiiller|beschließen|beschließt, beschloss, hat beschlossen|karar vermek|Wir haben beschlossen, nach Wien zu ziehen.|Viyana'ya taşınmaya karar verdik.
+B1|Fiiller|besorgen|besorgt, besorgte, hat besorgt|tedarik etmek, almak|Ich besorge die Getränke.|İçecekleri ben alıyorum.
+B1|Fiiller|bestimmen|bestimmt, bestimmte, hat bestimmt|belirlemek|Wer bestimmt die Regeln?|Kuralları kim belirliyor?
+B1|Fiiller|betreffen|betrifft, betraf, hat betroffen|ilgilendirmek|Das betrifft uns alle.|Bu hepimizi ilgilendiriyor.
+B1|Fiiller|beurteilen|beurteilt, beurteilte, hat beurteilt|değerlendirmek|Das kann ich nicht beurteilen.|Bunu değerlendiremem.
+B1|Fiiller|bewältigen|bewältigt, bewältigte, hat bewältigt|üstesinden gelmek|Wir haben die Krise bewältigt.|Krizin üstesinden geldik.
+B1|Fiiller|bezeichnen|bezeichnet, bezeichnete, hat bezeichnet|adlandırmak|Man bezeichnet ihn als Genie.|Ona dâhi deniyor.
+B1|Fiiller|bilden|bildet, bildete, hat gebildet|oluşturmak|Bilden Sie Gruppen!|Gruplar oluşturun!
+B1|Fiiller|blicken|blickt, blickte, hat geblickt|bakmak|Sie blickt aus dem Fenster.|Pencereden bakıyor.
+B1|Fiiller|drehen|dreht, drehte, hat gedreht|çevirmek; döndürmek; çekmek (film)|Dreh die Musik leiser!|Müziği kıs!
+B1|Fiiller|einfallen|fällt ein, fiel ein, ist eingefallen|aklına gelmek|Mir fällt sein Name nicht ein.|Adı aklıma gelmiyor.
+B1|Fiiller|einführen|führt ein, führte ein, hat eingeführt|getirmek (yürürlüğe); ithal etmek|Die Stadt führt neue Regeln ein.|Şehir yeni kurallar getiriyor.
+B1|Fiiller|einhalten|hält ein, hielt ein, hat eingehalten|uymak (kural, süre)|Bitte halten Sie die Frist ein.|Lütfen süreye uyun.
+B1|Fiiller|sich einigen|einigt sich, einigte sich, hat sich geeinigt|anlaşmaya varmak|Wir haben uns auf einen Preis geeinigt.|Bir fiyatta anlaştık.
+B1|Fiiller|einschränken|schränkt ein, schränkte ein, hat eingeschränkt|kısıtlamak|Wir müssen den Verbrauch einschränken.|Tüketimi kısıtlamalıyız.
+B1|Fiiller|einsetzen|setzt ein, setzte ein, hat eingesetzt|kullanmak, yerleştirmek|Setzen Sie die richtigen Wörter ein.|Doğru kelimeleri yerleştirin.
+B1|Fiiller|sich einsetzen für|setzt sich ein, setzte sich ein, hat sich eingesetzt|için çaba göstermek|Sie setzt sich für Kinder ein.|Çocuklar için çaba gösteriyor.
+B1|Fiiller|eintragen|trägt ein, trug ein, hat eingetragen|kaydetmek (listeye)|Tragen Sie Ihren Namen in die Liste ein.|Adınızı listeye yazın.
+B1|Fiiller|eintreten|tritt ein, trat ein, ist eingetreten|girmek; meydana gelmek|Bitte treten Sie ein!|Lütfen içeri buyurun!
+B1|Fiiller|empfangen|empfängt, empfing, hat empfangen|karşılamak; almak (sinyal)|Wir empfangen die Gäste am Eingang.|Misafirleri girişte karşılıyoruz.
+B1|Fiiller|entfernen|entfernt, entfernte, hat entfernt|çıkarmak, gidermek|Wie entferne ich diesen Fleck?|Bu lekeyi nasıl çıkarırım?
+B1|Fiiller|entlasten|entlastet, entlastete, hat entlastet|yükünü hafifletmek|Die neue Kollegin entlastet mich sehr.|Yeni iş arkadaşı yükümü çok hafifletiyor.
+B1|Fiiller|sich entspannen|entspannt sich, entspannte sich, hat sich entspannt|rahatlamak|Am Wochenende entspanne ich mich.|Hafta sonu rahatlıyorum.
+B1|Fiiller|entstehen|entsteht, entstand, ist entstanden|oluşmak, ortaya çıkmak|Hier entsteht ein neues Hotel.|Burada yeni bir otel yapılıyor.
+B1|Fiiller|enttäuschen|enttäuscht, enttäuschte, hat enttäuscht|hayal kırıklığına uğratmak|Ich will dich nicht enttäuschen.|Seni hayal kırıklığına uğratmak istemiyorum.
+B1|Fiiller|erfahren|erfährt, erfuhr, hat erfahren|öğrenmek (haber)|Ich habe es aus der Zeitung erfahren.|Bunu gazeteden öğrendim.
+B1|Fiiller|erfüllen|erfüllt, erfüllte, hat erfüllt|yerine getirmek|Er hat sich einen Traum erfüllt.|Bir hayalini gerçekleştirdi.
+B1|Fiiller|ergeben|ergibt, ergab, hat ergeben|sonuç vermek|Die Untersuchung ergab nichts.|İnceleme bir şey ortaya çıkarmadı.
+B1|Fiiller|erhalten|erhält, erhielt, hat erhalten|almak (resmi)|Sie erhalten die Unterlagen per Post.|Belgeleri postayla alacaksınız.
+B1|Fiiller|erhöhen|erhöht, erhöhte, hat erhöht|artırmak|Die Miete wurde erhöht.|Kira artırıldı.
+B1|Fiiller|erkennen|erkennt, erkannte, hat erkannt|tanımak, fark etmek|Ich habe dich fast nicht erkannt.|Seni neredeyse tanıyamadım.
+B1|Fiiller|ermöglichen|ermöglicht, ermöglichte, hat ermöglicht|mümkün kılmak|Das Stipendium ermöglicht ihm das Studium.|Burs ona okumayı mümkün kılıyor.
+B1|Fiiller|erschrecken|erschrickt, erschrak, ist erschrocken|korkmak, ürkmek|Ich bin furchtbar erschrocken.|Çok korktum.
+B1|Fiiller|erwähnen|erwähnt, erwähnte, hat erwähnt|bahsetmek|Er hat das Problem nicht erwähnt.|Sorundan bahsetmedi.
+B1|Fiiller|erzeugen|erzeugt, erzeugte, hat erzeugt|üretmek|Die Anlage erzeugt Strom.|Tesis elektrik üretiyor.
+B1|Fiiller|fangen|fängt, fing, hat gefangen|yakalamak|Der Hund fängt den Ball.|Köpek topu yakalıyor.
+B1|Fiiller|fassen|fasst, fasste, hat gefasst|kavramak; tutmak|Ich kann es nicht fassen!|İnanamıyorum!
+B1|Fiiller|feststellen|stellt fest, stellte fest, hat festgestellt|saptamak|Der Arzt hat nichts festgestellt.|Doktor bir şey saptamadı.
+B1|Fiiller|fliehen|flieht, floh, ist geflohen|kaçmak|Sie sind vor dem Krieg geflohen.|Savaştan kaçtılar.
+B1|Fiiller|folgen|folgt, folgte, ist gefolgt|takip etmek, izlemek|Folgen Sie mir bitte!|Lütfen beni takip edin!
+B1|Fiiller|fördern|fördert, förderte, hat gefördert|desteklemek, teşvik etmek|Der Staat fördert erneuerbare Energien.|Devlet yenilenebilir enerjiyi destekliyor.
+B1|Fiiller|führen|führt, führte, hat geführt|yönetmek; götürmek; yürütmek|Sie führt ein kleines Hotel.|Küçük bir otel işletiyor.
+B1|Fiiller|garantieren|garantiert, garantierte, hat garantiert|garanti etmek|Ich garantiere dir, das klappt.|Sana garanti ederim, olacak.
+B1|Fiiller|genießen|genießt, genoss, hat genossen|tadını çıkarmak|Wir genießen die Sonne.|Güneşin tadını çıkarıyoruz.
+B1|Fiiller|gestalten|gestaltet, gestaltete, hat gestaltet|tasarlamak, şekillendirmek|Wir gestalten den Garten neu.|Bahçeyi yeniden düzenliyoruz.
+B1|Fiiller|gewährleisten|gewährleistet, gewährleistete, hat gewährleistet|güvence altına almak|Die Sicherheit muss gewährleistet sein.|Güvenlik sağlanmalı.
+B1|Fiiller|hassen|hasst, hasste, hat gehasst|nefret etmek|Ich hasse es, früh aufzustehen.|Erken kalkmaktan nefret ediyorum.
+B1|Fiiller|herausfinden|findet heraus, fand heraus, hat herausgefunden|bulup çıkarmak|Ich muss herausfinden, wo er wohnt.|Nerede oturduğunu bulmam lazım.
+B1|Fiiller|hinzufügen|fügt hinzu, fügte hinzu, hat hinzugefügt|eklemek|Fügen Sie noch etwas Salz hinzu.|Biraz daha tuz ekleyin.
+B1|Fiiller|klären|klärt, klärte, hat geklärt|açıklığa kavuşturmak|Das müssen wir noch klären.|Bunu daha netleştirmeliyiz.
+B1|Fiiller|kommunizieren|kommuniziert, kommunizierte, hat kommuniziert|iletişim kurmak|Wir kommunizieren per E-Mail.|E-postayla iletişim kuruyoruz.
+B1|Fiiller|leisten|leistet, leistete, hat geleistet|yapmak, başarmak|Sie hat viel geleistet.|Çok iş başardı.
+B1|Fiiller|liegen an|liegt, lag, hat gelegen|-den kaynaklanmak|Woran liegt das?|Bu neden kaynaklanıyor?
+B1|Fiiller|nachfragen|fragt nach, fragte nach, hat nachgefragt|sorup öğrenmek|Ich frage beim Arzt nach.|Doktora sorup öğreniyorum.
+B1|Fiiller|nachholen|holt nach, holte nach, hat nachgeholt|telafi etmek|Wir holen das Treffen nächste Woche nach.|Toplantıyı gelecek hafta telafi ediyoruz.
+B1|Fiiller|nennen|nennt, nannte, hat genannt|adlandırmak; söylemek|Nennen Sie drei Beispiele.|Üç örnek verin.
+B1|Fiiller|prüfen|prüft, prüfte, hat geprüft|kontrol etmek, sınamak|Wir prüfen Ihren Antrag.|Başvurunuzu inceliyoruz.
+B1|Fiiller|rechnen|rechnet, rechnete, hat gerechnet|hesaplamak|Ich kann gut rechnen.|İyi hesap yaparım.
+B1|Fiiller|regeln|regelt, regelte, hat geregelt|düzenlemek, halletmek|Das Gesetz regelt die Arbeitszeit.|Yasa çalışma süresini düzenliyor.
+B1|Fiiller|schweigen|schweigt, schwieg, hat geschwiegen|susmak|Er hat die ganze Zeit geschwiegen.|Bütün zaman sustu.
+B1|Fiiller|senken|senkt, senkte, hat gesenkt|düşürmek|Die Bank senkt die Zinsen.|Banka faizleri düşürüyor.
+B1|Fiiller|steigern|steigert, steigerte, hat gesteigert|artırmak|Wir wollen den Umsatz steigern.|Ciroyu artırmak istiyoruz.
+B1|Fiiller|treiben|treibt, trieb, hat getrieben|yapmak (spor); sürmek|Treibst du Sport?|Spor yapıyor musun?
+B1|Fiiller|überlegen|überlegt, überlegte, hat überlegt|düşünüp taşınmak|Ich überlege, ob ich mitkomme.|Gelip gelmemeyi düşünüyorum.
+B1|Fiiller|überprüfen|überprüft, überprüfte, hat überprüft|gözden geçirmek|Bitte überprüfen Sie Ihre Daten.|Lütfen bilgilerinizi kontrol edin.
+B1|Fiiller|überreden|überredet, überredete, hat überredet|ikna etmek|Sie hat mich überredet mitzukommen.|Beni gelmeye ikna etti.
+B1|Fiiller|umgehen mit|geht um, ging um, ist umgegangen|ile başa çıkmak, davranmak|Er kann gut mit Kindern umgehen.|Çocuklarla iyi geçinir.
+B1|Fiiller|unterbrechen|unterbricht, unterbrach, hat unterbrochen|sözünü kesmek; ara vermek|Bitte unterbrich mich nicht!|Lütfen sözümü kesme!
+B1|Fiiller|unterhalten|unterhält, unterhielt, hat unterhalten|eğlendirmek; geçindirmek|Der Clown unterhält die Kinder.|Palyaço çocukları eğlendiriyor.
+B1|Fiiller|unterrichten|unterrichtet, unterrichtete, hat unterrichtet|ders vermek|Sie unterrichtet Deutsch an einer Schule.|Bir okulda Almanca öğretiyor.
+B1|Fiiller|unterscheiden|unterscheidet, unterschied, hat unterschieden|ayırt etmek|Die Zwillinge kann man kaum unterscheiden.|İkizleri ayırt etmek çok zor.
+B1|Fiiller|sich unterscheiden|unterscheidet sich, unterschied sich, hat sich unterschieden|farklı olmak|Die beiden Produkte unterscheiden sich im Preis.|İki ürün fiyatta farklı.
+B1|Fiiller|unternehmen|unternimmt, unternahm, hat unternommen|girişmek, yapmak|Was unternehmen wir am Wochenende?|Hafta sonu ne yapıyoruz?
+B1|Fiiller|verbessern|verbessert, verbesserte, hat verbessert|iyileştirmek, düzeltmek|Ich möchte mein Deutsch verbessern.|Almancamı geliştirmek istiyorum.
+B1|Fiiller|verbinden|verbindet, verband, hat verbunden|bağlamak|Die Brücke verbindet die beiden Städte.|Köprü iki şehri birbirine bağlıyor.
+B1|Fiiller|verbringen|verbringt, verbrachte, hat verbracht|geçirmek (zaman)|Wir verbringen den Urlaub am Meer.|Tatili deniz kenarında geçiriyoruz.
+B1|Fiiller|verhindern|verhindert, verhinderte, hat verhindert|önlemek|Wir müssen einen Unfall verhindern.|Bir kazayı önlemeliyiz.
+B1|Fiiller|verlangen|verlangt, verlangte, hat verlangt|talep etmek|Der Vermieter verlangt eine Kaution.|Ev sahibi depozito istiyor.
+B1|Fiiller|verlassen|verlässt, verließ, hat verlassen|terk etmek, ayrılmak|Er hat das Büro um sechs verlassen.|Ofisten altıda çıktı.
+B1|Fiiller|vermuten|vermutet, vermutete, hat vermutet|tahmin etmek|Ich vermute, dass er krank ist.|Hasta olduğunu tahmin ediyorum.
+B1|Fiiller|versprechen|verspricht, versprach, hat versprochen|söz vermek|Ich verspreche dir, ich komme pünktlich.|Söz veriyorum, zamanında geleceğim.
+B1|Fiiller|vertreten|vertritt, vertrat, hat vertreten|temsil etmek; vekâlet etmek|Meine Kollegin vertritt mich im Urlaub.|İzindeyken iş arkadaşım bana vekâlet ediyor.
+B1|Fiiller|verwenden|verwendet, verwendete, hat verwendet|kullanmak|Verwenden Sie nur frische Zutaten.|Sadece taze malzeme kullanın.
+B1|Fiiller|vorkommen|kommt vor, kam vor, ist vorgekommen|olmak; gibi gelmek|Das kommt oft vor.|Bu sık olur.
+B1|Fiiller|vorziehen|zieht vor, zog vor, hat vorgezogen|tercih etmek|Ich ziehe Tee dem Kaffee vor.|Çayı kahveye tercih ederim.
+B1|Fiiller|wahrnehmen|nimmt wahr, nahm wahr, hat wahrgenommen|algılamak; değerlendirmek|Er nimmt seine Umgebung kaum wahr.|Çevresini neredeyse algılamıyor.
+B1|Fiiller|sich wehren|wehrt sich, wehrte sich, hat sich gewehrt|karşı koymak|Sie hat sich gegen den Vorwurf gewehrt.|Suçlamaya karşı kendini savundu.
+B1|Fiiller|widersprechen|widerspricht, widersprach, hat widersprochen|itiraz etmek|Ich muss dir widersprechen.|Sana itiraz etmem lazım.
+B1|Fiiller|zugeben|gibt zu, gab zu, hat zugegeben|itiraf etmek|Er gibt seinen Fehler zu.|Hatasını kabul ediyor.
+B1|Fiiller|zulassen|lässt zu, ließ zu, hat zugelassen|izin vermek|Das lasse ich nicht zu.|Buna izin vermem.
+B1|Fiiller|zustimmen|stimmt zu, stimmte zu, hat zugestimmt|onaylamak, katılmak|Ich stimme dir zu.|Sana katılıyorum.
+B1|Fiiller|zwingen|zwingt, zwang, hat gezwungen|zorlamak|Niemand zwingt dich.|Kimse seni zorlamıyor.

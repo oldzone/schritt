@@ -1,0 +1,86 @@
+B2|Günlük hayat (ileri)|die Haushaltskasse|die Haushaltskassen|ev bütçesi|Das Geld kommt in die Haushaltskasse.|Para ev bütçesine giriyor.
+B2|Günlük hayat (ileri)|die Anschaffung|die Anschaffungen|satın alınan şey, edinim|Das Auto war eine teure Anschaffung.|Araba pahalı bir alımdı.
+B2|Günlük hayat (ileri)|das Schnäppchen|die Schnäppchen|kelepir|Die Jacke war ein echtes Schnäppchen.|Ceket gerçek bir kelepirdi.
+B2|Günlük hayat (ileri)|der Fehlkauf|die Fehlkäufe|yanlış alışveriş|Das Handy war ein Fehlkauf.|Telefon yanlış bir alışverişti.
+B2|Günlük hayat (ileri)|die Kundenkarte|die Kundenkarten|müşteri kartı|Mit der Kundenkarte sammelt man Punkte.|Müşteri kartıyla puan toplanıyor.
+B2|Günlük hayat (ileri)|die Umtauschfrist|die Umtauschfristen|değişim süresi|Die Umtauschfrist beträgt 14 Tage.|Değişim süresi 14 gün.
+B2|Günlük hayat (ileri)|das Widerrufsrecht|(çoğulu nadir)|cayma hakkı|Bei Online-Käufen haben Sie ein Widerrufsrecht.|İnternet alışverişlerinde cayma hakkınız var.
+B2|Günlük hayat (ileri)|widerrufen|widerruft, widerrief, hat widerrufen|geri almak, cayma hakkını kullanmak|Ich möchte den Vertrag widerrufen.|Sözleşmeden caymak istiyorum.
+B2|Günlük hayat (ileri)|die Lieferzeit|die Lieferzeiten|teslim süresi|Die Lieferzeit beträgt drei Wochen.|Teslim süresi üç hafta.
+B2|Günlük hayat (ileri)|die Sendungsverfolgung|(çoğulu nadir)|kargo takibi|Mit der Sendungsverfolgung sehen Sie, wo das Paket ist.|Kargo takibiyle paketin nerede olduğunu görürsünüz.
+B2|Günlük hayat (ileri)|die Packstation|die Packstationen|paket teslim dolabı|Ich hole das Paket an der Packstation ab.|Paketi teslim dolabından alıyorum.
+B2|Günlük hayat (ileri)|der Hausrat|(çoğulu yok)|ev eşyası|Die Versicherung zahlt für den Hausrat.|Sigorta ev eşyası için ödeme yapıyor.
+B2|Günlük hayat (ileri)|die Hausratversicherung|die Hausratversicherungen|konut eşya sigortası|Eine Hausratversicherung schützt bei Einbruch.|Konut sigortası hırsızlıkta korur.
+B2|Günlük hayat (ileri)|der Einbruch|die Einbrüche|ev soygunu|Bei uns gab es einen Einbruch.|Bize hırsız girdi.
+B2|Günlük hayat (ileri)|einbrechen|bricht ein, brach ein, ist eingebrochen|(eve) zorla girmek|Jemand ist in unsere Wohnung eingebrochen.|Biri dairemize zorla girdi.
+B2|Günlük hayat (ileri)|der Rohrbruch|die Rohrbrüche|boru patlaması|Wegen eines Rohrbruchs ist der Keller nass.|Boru patlaması nedeniyle bodrum ıslak.
+B2|Günlük hayat (ileri)|der Klempner|die Klempner|tesisatçı|Wir müssen einen Klempner rufen.|Bir tesisatçı çağırmalıyız.
+B2|Günlük hayat (ileri)|verstopft|(sıfat)|tıkalı|Das Waschbecken ist verstopft.|Lavabo tıkalı.
+B2|Günlük hayat (ileri)|tropfen|tropft, tropfte, hat getropft|damlamak|Der Wasserhahn tropft die ganze Nacht.|Musluk bütün gece damlıyor.
+B2|Günlük hayat (ileri)|der Fleck|die Flecken|leke|Auf dem Hemd ist ein Fleck.|Gömlekte bir leke var.
+B2|Günlük hayat (ileri)|das Waschmittel|die Waschmittel|çamaşır deterjanı|Das Waschmittel ist alle.|Çamaşır deterjanı bitti.
+B2|Günlük hayat (ileri)|der Weichspüler|die Weichspüler|yumuşatıcı|Ich benutze keinen Weichspüler.|Yumuşatıcı kullanmıyorum.
+B2|Günlük hayat (ileri)|der Trockner|die Trockner|kurutma makinesi|Die Wäsche ist im Trockner.|Çamaşırlar kurutma makinesinde.
+B2|Günlük hayat (ileri)|aufhängen|hängt auf, hängte auf, hat aufgehängt|asmak (çamaşır); telefonu kapatmak|Ich hänge die Wäsche auf.|Çamaşırları asıyorum.
+B2|Günlük hayat (ileri)|falten|faltet, faltete, hat gefaltet|katlamak|Kannst du die Handtücher falten?|Havluları katlayabilir misin?
+B2|Günlük hayat (ileri)|der Abfalleimer|die Abfalleimer|çöp kovası|Der Abfalleimer ist voll.|Çöp kovası dolu.
+B2|Günlük hayat (ileri)|der Biomüll|(çoğulu yok)|organik atık|Kartoffelschalen gehören in den Biomüll.|Patates kabukları organik atığa gider.
+B2|Günlük hayat (ileri)|der Sperrmüll|(çoğulu yok)|hacimli atık (mobilya)|Das alte Sofa kommt zum Sperrmüll.|Eski kanepe hacimli atığa gidiyor.
+B2|Günlük hayat (ileri)|die Hausverwaltung|die Hausverwaltungen|apartman yönetimi|Die Hausverwaltung schickt die Abrechnung.|Apartman yönetimi hesap dökümünü gönderiyor.
+B2|Günlük hayat (ileri)|die Nebenkostenabrechnung|die Nebenkostenabrechnungen|yan gider hesap dökümü|Laut Nebenkostenabrechnung müssen wir nachzahlen.|Yan gider dökümüne göre ek ödeme yapmalıyız.
+B2|Günlük hayat (ileri)|nachzahlen|zahlt nach, zahlte nach, hat nachgezahlt|ek ödeme yapmak|Wir müssen 200 Euro nachzahlen.|200 avro ek ödeme yapmalıyız.
+B2|Günlük hayat (ileri)|die Mieterhöhung|die Mieterhöhungen|kira artışı|Der Vermieter hat eine Mieterhöhung angekündigt.|Ev sahibi kira artışı duyurdu.
+B2|Günlük hayat (ileri)|die Untermiete|(çoğulu nadir)|alt kiralama|Ich wohne zur Untermiete.|Alt kiracı olarak oturuyorum.
+B2|Günlük hayat (ileri)|der Nachmieter|die Nachmieter|sonraki kiracı|Wir suchen einen Nachmieter.|Bir sonraki kiracıyı arıyoruz.
+B2|Günlük hayat (ileri)|die Wohnungsübergabe|die Wohnungsübergaben|daire teslimi|Bei der Wohnungsübergabe wird alles geprüft.|Daire tesliminde her şey kontrol ediliyor.
+B2|Günlük hayat (ileri)|das Übergabeprotokoll|die Übergabeprotokolle|teslim tutanağı|Im Übergabeprotokoll stehen alle Mängel.|Teslim tutanağında tüm eksiklikler yazıyor.
+B2|Günlük hayat (ileri)|die Schönheitsreparatur|die Schönheitsreparaturen|boya badana (kiracı)|Beim Auszug müssen Sie Schönheitsreparaturen machen.|Taşınırken boya badana yapmalısınız.
+B2|Günlük hayat (ileri)|der Auszug|die Auszüge|evden çıkış; döküm; alıntı|Der Auszug ist Ende Juni.|Evden çıkış haziran sonunda.
+B2|Günlük hayat (ileri)|der Umzugskarton|die Umzugskartons|taşınma kolisi|Wir brauchen noch zwanzig Umzugskartons.|Daha yirmi taşınma kolisine ihtiyacımız var.
+B2|Günlük hayat (ileri)|das Umzugsunternehmen|die Umzugsunternehmen|nakliye şirketi|Wir haben ein Umzugsunternehmen beauftragt.|Bir nakliye şirketi tuttuk.
+B2|Günlük hayat (ileri)|beauftragen|beauftragt, beauftragte, hat beauftragt|görevlendirmek|Wir beauftragen einen Anwalt.|Bir avukat tutuyoruz.
+B2|Günlük hayat (ileri)|die Ummeldung|die Ummeldungen|adres değişikliği kaydı|Nach dem Umzug ist eine Ummeldung nötig.|Taşınmadan sonra adres değişikliği kaydı gerekiyor.
+B2|Günlük hayat (ileri)|der Nachsendeauftrag|die Nachsendeaufträge|posta yönlendirme talebi|Ich stelle einen Nachsendeauftrag bei der Post.|Postaneye yönlendirme talebi veriyorum.
+B2|Günlük hayat (ileri)|die Kinderkrippe|die Kinderkrippen|kreş|Unser Sohn geht in die Kinderkrippe.|Oğlumuz kreşe gidiyor.
+B2|Günlük hayat (ileri)|die Elternzeit|(çoğulu nadir)|ebeveyn izni|Er nimmt sechs Monate Elternzeit.|Altı ay ebeveyn izni alıyor.
+B2|Günlük hayat (ileri)|der Mutterschutz|(çoğulu yok)|doğum izni|Während des Mutterschutzes darf sie nicht arbeiten.|Doğum izni sırasında çalışamaz.
+B2|Günlük hayat (ileri)|die Tagesmutter|die Tagesmütter|gündüz bakıcısı|Die Tagesmutter betreut drei Kinder.|Gündüz bakıcısı üç çocuğa bakıyor.
+B2|Günlük hayat (ileri)|der Elternabend|die Elternabende|veli toplantısı|Heute Abend ist Elternabend in der Schule.|Bu akşam okulda veli toplantısı var.
+B2|Günlük hayat (ileri)|die Nachhilfe|(çoğulu yok)|özel ders|Mein Sohn bekommt Nachhilfe in Mathe.|Oğlum matematikten özel ders alıyor.
+B2|Günlük hayat (ileri)|die Freizeitgestaltung|(çoğulu nadir)|boş zaman değerlendirme|Die Freizeitgestaltung ist wichtig für Kinder.|Boş zamanın değerlendirilmesi çocuklar için önemli.
+B2|Günlük hayat (ileri)|der Ausgleich|(çoğulu nadir)|denge, telafi|Sport ist ein guter Ausgleich zur Arbeit.|Spor iş için iyi bir denge unsuru.
+B2|Günlük hayat (ileri)|die Work-Life-Balance|(çoğulu yok)|iş-yaşam dengesi|Eine gute Work-Life-Balance ist mir wichtig.|İyi bir iş-yaşam dengesi benim için önemli.
+B2|Günlük hayat (ileri)|der Feierabendverkehr|(çoğulu yok)|akşam trafiği|Im Feierabendverkehr steht man oft im Stau.|Akşam trafiğinde çoğu zaman sıkışılıyor.
+B2|Günlük hayat (ileri)|die Rushhour|die Rushhours|yoğun saat|In der Rushhour ist die U-Bahn voll.|Yoğun saatte metro dolu.
+B2|Günlük hayat (ileri)|das Gedränge|(çoğulu yok)|kalabalık, itiş kakış|Im Gedränge wurde mir das Handy gestohlen.|Kalabalıkta telefonum çalındı.
+B2|Günlük hayat (ileri)|der Taschendieb|die Taschendiebe|yankesici|Achtung vor Taschendieben!|Yankesicilere dikkat!
+B2|Günlük hayat (ileri)|der Fundort|die Fundorte|bulunduğu yer|Melden Sie den Fundort der Tasche.|Çantanın bulunduğu yeri bildirin.
+B2|Günlük hayat (ileri)|das Fundbüro|die Fundbüros|kayıp eşya bürosu|Vielleicht ist die Tasche im Fundbüro.|Belki çanta kayıp eşya bürosundadır.
+B2|Günlük hayat (ileri)|der Finderlohn|die Finderlöhne|bulana verilen ödül|Der Finder bekommt einen Finderlohn.|Bulan kişi bir ödül alıyor.
+B2|Günlük hayat (ileri)|der Schlüsseldienst|die Schlüsseldienste|çilingir|Ich habe mich ausgesperrt und rufe den Schlüsseldienst.|Kapıda kaldım ve çilingir çağırıyorum.
+B2|Günlük hayat (ileri)|sich aussperren|sperrt sich aus, sperrte sich aus, hat sich ausgesperrt|kapıda kalmak|Ich habe mich ausgesperrt.|Kapıda kaldım.
+B2|Günlük hayat (ileri)|der Ersatzschlüssel|die Ersatzschlüssel|yedek anahtar|Die Nachbarin hat einen Ersatzschlüssel.|Komşunun yedek anahtarı var.
+B2|Günlük hayat (ileri)|die Kurzwahl|die Kurzwahlen|hızlı arama|Die Nummer ist unter Kurzwahl gespeichert.|Numara hızlı aramaya kayıtlı.
+B2|Günlük hayat (ileri)|der Notruf|die Notrufe|acil çağrı|Den Notruf erreicht man unter 112.|Acil çağrıya 112'den ulaşılır.
+B2|Günlük hayat (ileri)|die Rufbereitschaft|die Rufbereitschaften|çağrı üzerine hazır bekleme|Am Wochenende habe ich Rufbereitschaft.|Hafta sonu nöbetçiyim.
+B2|Günlük hayat (ileri)|der Bereitschaftsdienst|die Bereitschaftsdienste|nöbet hizmeti|Der Arzt hat heute Bereitschaftsdienst.|Doktor bugün nöbetçi.
+B2|Günlük hayat (ileri)|die Terminerinnerung|die Terminerinnerungen|randevu hatırlatması|Sie bekommen eine Terminerinnerung per SMS.|SMS ile randevu hatırlatması alacaksınız.
+B2|Günlük hayat (ileri)|die Warteschlange|die Warteschlangen|bekleme kuyruğu|Sie befinden sich in der Warteschlange.|Bekleme kuyruğundasınız.
+B2|Günlük hayat (ileri)|sich anstellen|stellt sich an, stellte sich an, hat sich angestellt|sıraya girmek; nazlanmak|Wir müssen uns lange anstellen.|Uzun süre sıra beklememiz gerekiyor.
+B2|Günlük hayat (ileri)|vordrängeln|drängelt vor, drängelte vor, hat vorgedrängelt|sırayı kaynatmak|Bitte nicht vordrängeln!|Lütfen sırayı kaynatmayın!
+B2|Günlük hayat (ileri)|die Selbstbedienung|(çoğulu yok)|self servis|Hier ist Selbstbedienung.|Burası self servis.
+B2|Günlük hayat (ileri)|der Imbiss|die Imbisse|büfe|Am Imbiss gibt es Würstchen.|Büfede sosis var.
+B2|Günlük hayat (ileri)|zum Mitnehmen|(kalıp)|paket (götürmek için)|Einen Kaffee zum Mitnehmen, bitte.|Bir paket kahve lütfen.
+B2|Günlük hayat (ileri)|der Lieferdienst|die Lieferdienste|kurye/eve servis|Wir bestellen beim Lieferdienst.|Eve servisten sipariş veriyoruz.
+B2|Günlük hayat (ileri)|die Stammkneipe|die Stammkneipen|müdavimi olunan bar|Freitags gehen wir in unsere Stammkneipe.|Cumaları müdavimi olduğumuz bara gideriz.
+B2|Günlük hayat (ileri)|der Stammgast|die Stammgäste|müdavim|Er ist Stammgast in dem Café.|O kafenin müdavimi.
+B2|Günlük hayat (ileri)|die Verabredung|die Verabredungen|buluşma, randevu (özel)|Ich habe heute Abend eine Verabredung.|Bu akşam bir buluşmam var.
+B2|Günlük hayat (ileri)|kurzfristig absagen|(kalıp)|son dakika iptal etmek|Er hat kurzfristig abgesagt.|Son dakika iptal etti.
+B2|Günlük hayat (ileri)|die Ausrede|die Ausreden|bahane|Das ist doch nur eine Ausrede!|Bu sadece bir bahane!
+B2|Günlük hayat (ileri)|der Vorwand|die Vorwände|bahane, gerekçe|Unter einem Vorwand verließ er die Party.|Bir bahaneyle partiden ayrıldı.
+B2|Günlük hayat (ileri)|die Gastgeberin|die Gastgeberinnen|ev sahibesi (davet)|Wir bringen der Gastgeberin Blumen mit.|Ev sahibesine çiçek götürüyoruz.
+B2|Günlük hayat (ileri)|das Mitbringsel|die Mitbringsel|küçük hediye|Ich bringe ein kleines Mitbringsel aus der Türkei mit.|Türkiye'den küçük bir hediye getiriyorum.
+B2|Günlük hayat (ileri)|die Tischmanieren|(çoğul)|sofra adabı|Gute Tischmanieren sind wichtig.|İyi sofra adabı önemli.
+B2|Günlük hayat (ileri)|der Small Talk|(çoğulu nadir)|havadan sudan sohbet|Beim Small Talk spricht man über das Wetter.|Havadan sudan sohbette hava durumundan konuşulur.
+B2|Günlük hayat (ileri)|das Fettnäpfchen|die Fettnäpfchen|pot kırma (deyim)|Ich bin ins Fettnäpfchen getreten.|Pot kırdım.
+B2|Günlük hayat (ileri)|die Höflichkeitsform|die Höflichkeitsformen|nezaket biçimi (Sie)|Im Büro benutzt man die Höflichkeitsform.|Ofiste nezaket biçimi kullanılır.

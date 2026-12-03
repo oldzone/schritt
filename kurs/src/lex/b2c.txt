@@ -1,0 +1,83 @@
+B2|Toplum ve siyaset|die Gesellschaftsschicht|die Gesellschaftsschichten|toplumsal katman|Die Mittelschicht wird kleiner.|Orta sınıf küçülüyor.
+B2|Toplum ve siyaset|die Mittelschicht|die Mittelschichten|orta sınıf|Die Mittelschicht trägt die meisten Steuern.|Vergilerin çoğunu orta sınıf ödüyor.
+B2|Toplum ve siyaset|die Ungleichheit|die Ungleichheiten|eşitsizlik|Die soziale Ungleichheit wächst.|Sosyal eşitsizlik büyüyor.
+B2|Toplum ve siyaset|die Chancengleichheit|(çoğulu yok)|fırsat eşitliği|Bildung schafft Chancengleichheit.|Eğitim fırsat eşitliği yaratır.
+B2|Toplum ve siyaset|benachteiligt|(sıfat)|dezavantajlı|Benachteiligte Kinder brauchen mehr Unterstützung.|Dezavantajlı çocuklar daha fazla desteğe ihtiyaç duyar.
+B2|Toplum ve siyaset|die Benachteiligung|die Benachteiligungen|dezavantaj, ayrımcılık|Die Benachteiligung von Frauen ist verboten.|Kadınlara ayrımcılık yasak.
+B2|Toplum ve siyaset|die Gleichstellung|(çoğulu yok)|eşitlik (statü)|Die Gleichstellung von Mann und Frau ist ein Ziel.|Kadın erkek eşitliği bir hedef.
+B2|Toplum ve siyaset|die Vielfalt|(çoğulu yok)|çeşitlilik|Die kulturelle Vielfalt bereichert die Stadt.|Kültürel çeşitlilik şehri zenginleştiriyor.
+B2|Toplum ve siyaset|bereichern|bereichert, bereicherte, hat bereichert|zenginleştirmek|Reisen bereichert das Leben.|Seyahat hayatı zenginleştirir.
+B2|Toplum ve siyaset|der Zusammenhalt|(çoğulu yok)|dayanışma, birlik|Der gesellschaftliche Zusammenhalt ist wichtig.|Toplumsal dayanışma önemli.
+B2|Toplum ve siyaset|die Solidarität|(çoğulu yok)|dayanışma|In der Krise zeigten viele Solidarität.|Krizde birçok kişi dayanışma gösterdi.
+B2|Toplum ve siyaset|die Wertvorstellung|die Wertvorstellungen|değer anlayışı|Die Wertvorstellungen ändern sich.|Değer anlayışları değişiyor.
+B2|Toplum ve siyaset|der Wandel|(çoğulu nadir)|değişim, dönüşüm|Die Gesellschaft ist im Wandel.|Toplum dönüşüm içinde.
+B2|Toplum ve siyaset|der demografische Wandel|(çoğulu yok)|demografik değişim|Der demografische Wandel stellt die Rente vor Probleme.|Demografik değişim emeklilik sistemini zorluyor.
+B2|Toplum ve siyaset|die Überalterung|(çoğulu yok)|yaşlanma (nüfus)|Die Überalterung der Gesellschaft ist ein Problem.|Toplumun yaşlanması bir sorun.
+B2|Toplum ve siyaset|die Geburtenrate|die Geburtenraten|doğum oranı|Die Geburtenrate ist niedrig.|Doğum oranı düşük.
+B2|Toplum ve siyaset|die Lebenserwartung|(çoğulu nadir)|yaşam beklentisi|Die Lebenserwartung steigt.|Yaşam beklentisi artıyor.
+B2|Toplum ve siyaset|der Migrationshintergrund|die Migrationshintergründe|göçmen kökeni|Viele Kinder haben einen Migrationshintergrund.|Birçok çocuğun göçmen kökeni var.
+B2|Toplum ve siyaset|das Asyl|(çoğulu nadir)|sığınma|Er hat Asyl beantragt.|Sığınma başvurusu yaptı.
+B2|Toplum ve siyaset|die Abschiebung|die Abschiebungen|sınır dışı etme|Die Abschiebung wurde gestoppt.|Sınır dışı etme durduruldu.
+B2|Toplum ve siyaset|die Einbürgerung|die Einbürgerungen|vatandaşlığa alma|Für die Einbürgerung braucht man B1-Deutsch.|Vatandaşlık için B1 Almanca gerekiyor.
+B2|Toplum ve siyaset|die Wahlbeteiligung|(çoğulu nadir)|seçime katılım|Die Wahlbeteiligung lag bei 70 Prozent.|Seçime katılım yüzde 70'ti.
+B2|Toplum ve siyaset|das Wahlrecht|(çoğulu nadir)|seçme hakkı|Ab 16 hat man in Österreich das Wahlrecht.|Avusturya'da 16 yaşından itibaren seçme hakkı var.
+B2|Toplum ve siyaset|der Kandidat|die Kandidaten|aday|Welcher Kandidat hat gewonnen?|Hangi aday kazandı?
+B2|Toplum ve siyaset|kandidieren|kandidiert, kandidierte, hat kandidiert|aday olmak|Sie kandidiert für das Amt der Bürgermeisterin.|Belediye başkanlığına aday oluyor.
+B2|Toplum ve siyaset|der Bürgermeister|die Bürgermeister|belediye başkanı|Der Bürgermeister eröffnet das Fest.|Belediye başkanı şenliği açıyor.
+B2|Toplum ve siyaset|der Wahlkampf|die Wahlkämpfe|seçim kampanyası|Im Wahlkampf versprechen alle viel.|Seçim kampanyasında herkes çok şey vaat eder.
+B2|Toplum ve siyaset|das Wahlprogramm|die Wahlprogramme|seçim programı|Die Partei stellt ihr Wahlprogramm vor.|Parti seçim programını tanıtıyor.
+B2|Toplum ve siyaset|die Koalition|die Koalitionen|koalisyon|Die Parteien bilden eine Koalition.|Partiler koalisyon kuruyor.
+B2|Toplum ve siyaset|die Regierungspartei|die Regierungsparteien|iktidar partisi|Die Regierungspartei hat Stimmen verloren.|İktidar partisi oy kaybetti.
+B2|Toplum ve siyaset|der Abgeordnete|die Abgeordneten|milletvekili|Die Abgeordneten debattieren im Parlament.|Milletvekilleri mecliste tartışıyor.
+B2|Toplum ve siyaset|die Debatte|die Debatten|tartışma (resmi)|Die Debatte über die Reform war heftig.|Reform tartışması sert geçti.
+B2|Toplum ve siyaset|die Reform|die Reformen|reform|Die Regierung plant eine Rentenreform.|Hükümet bir emeklilik reformu planlıyor.
+B2|Toplum ve siyaset|der Gesetzentwurf|die Gesetzentwürfe|yasa tasarısı|Der Gesetzentwurf wird diskutiert.|Yasa tasarısı tartışılıyor.
+B2|Toplum ve siyaset|in Kraft treten|tritt in Kraft, trat in Kraft, ist in Kraft getreten|yürürlüğe girmek|Das Gesetz tritt im Januar in Kraft.|Yasa ocakta yürürlüğe giriyor.
+B2|Toplum ve siyaset|die Verfassung|die Verfassungen|anayasa|Die Verfassung garantiert die Pressefreiheit.|Anayasa basın özgürlüğünü güvence altına alıyor.
+B2|Toplum ve siyaset|die Pressefreiheit|(çoğulu yok)|basın özgürlüğü|Die Pressefreiheit ist bedroht.|Basın özgürlüğü tehdit altında.
+B2|Toplum ve siyaset|die Zensur|(çoğulu nadir)|sansür|In manchen Ländern gibt es Zensur.|Bazı ülkelerde sansür var.
+B2|Toplum ve siyaset|die Menschenrechte|(çoğul)|insan hakları|Menschenrechte gelten für alle.|İnsan hakları herkes için geçerli.
+B2|Toplum ve siyaset|der Rechtsstaat|die Rechtsstaaten|hukuk devleti|Im Rechtsstaat gilt das Gesetz für alle.|Hukuk devletinde yasa herkes için geçerlidir.
+B2|Toplum ve siyaset|die Gewaltenteilung|(çoğulu yok)|kuvvetler ayrılığı|Die Gewaltenteilung ist Grundlage der Demokratie.|Kuvvetler ayrılığı demokrasinin temelidir.
+B2|Toplum ve siyaset|die Korruption|(çoğulu nadir)|yolsuzluk|Korruption schadet der Wirtschaft.|Yolsuzluk ekonomiye zarar verir.
+B2|Toplum ve siyaset|der Skandal|die Skandale|skandal|Der Skandal kostete den Minister sein Amt.|Skandal bakana görevine mal oldu.
+B2|Toplum ve siyaset|zurücktreten|tritt zurück, trat zurück, ist zurückgetreten|istifa etmek (görevden)|Der Minister ist zurückgetreten.|Bakan istifa etti.
+B2|Toplum ve siyaset|der Rücktritt|die Rücktritte|istifa|Die Opposition fordert seinen Rücktritt.|Muhalefet istifasını talep ediyor.
+B2|Toplum ve siyaset|die Diktatur|die Diktaturen|diktatörlük|Das Land war lange eine Diktatur.|Ülke uzun süre diktatörlüktü.
+B2|Toplum ve siyaset|andauern|dauert an, dauerte an, hat angedauert|sürmek, devam etmek|Die Hitze dauert noch an.|Sıcaklar hâlâ sürüyor.
+B2|Toplum ve siyaset|der Kompromiss|die Kompromisse|uzlaşma|Wir müssen einen Kompromiss finden.|Bir uzlaşma bulmalıyız.
+B2|Toplum ve siyaset|die Einigung|die Einigungen|anlaşma, uzlaşı|Es gab keine Einigung.|Uzlaşı sağlanamadı.
+B2|Toplum ve siyaset|die Sanktion|die Sanktionen|yaptırım|Die EU verhängt Sanktionen.|AB yaptırım uyguluyor.
+B2|Toplum ve siyaset|das Abkommen|die Abkommen|anlaşma (devletler)|Die Länder unterzeichnen ein Abkommen.|Ülkeler bir anlaşma imzalıyor.
+B2|Toplum ve siyaset|unterzeichnen|unterzeichnet, unterzeichnete, hat unterzeichnet|imzalamak (resmi)|Der Vertrag wurde gestern unterzeichnet.|Antlaşma dün imzalandı.
+B2|Toplum ve siyaset|die Außenpolitik|(çoğulu nadir)|dış politika|Die Außenpolitik des Landes ist neutral.|Ülkenin dış politikası tarafsız.
+B2|Toplum ve siyaset|die Innenpolitik|(çoğulu nadir)|iç politika|Innenpolitisch gibt es viele Probleme.|İç politikada birçok sorun var.
+B2|Toplum ve siyaset|der Staatsbürger|die Staatsbürger|vatandaş|Als Staatsbürger hat man Rechte und Pflichten.|Vatandaş olarak hak ve yükümlülükler vardır.
+B2|Toplum ve siyaset|die Bürokratie|(çoğulu nadir)|bürokrasi|Die Bürokratie in Deutschland ist kompliziert.|Almanya'da bürokrasi karmaşık.
+B2|Toplum ve siyaset|bürokratisch|(sıfat)|bürokratik|Das Verfahren ist sehr bürokratisch.|İşlem çok bürokratik.
+B2|Toplum ve siyaset|das Verfahren|die Verfahren|işlem, prosedür; dava|Das Verfahren dauert mehrere Monate.|İşlem birkaç ay sürüyor.
+B2|Toplum ve siyaset|der Antragsteller|die Antragsteller|başvuru sahibi|Der Antragsteller muss persönlich erscheinen.|Başvuru sahibi şahsen gelmeli.
+B2|Toplum ve siyaset|die Gewalt|die Gewalten|şiddet; güç|Gewalt ist keine Lösung.|Şiddet çözüm değildir.
+B2|Toplum ve siyaset|gewalttätig|(sıfat)|şiddet uygulayan|Die Demonstration wurde gewalttätig.|Gösteri şiddete dönüştü.
+B2|Toplum ve siyaset|der Terrorismus|(çoğulu yok)|terörizm|Der Kampf gegen den Terrorismus geht weiter.|Terörle mücadele sürüyor.
+B2|Toplum ve siyaset|die Bedrohung|die Bedrohungen|tehdit|Der Klimawandel ist eine Bedrohung für alle.|İklim değişikliği herkes için bir tehdit.
+B2|Toplum ve siyaset|bedrohen|bedroht, bedrohte, hat bedroht|tehdit etmek|Viele Tierarten sind vom Aussterben bedroht.|Birçok hayvan türü yok olma tehdidi altında.
+B2|Toplum ve siyaset|die Sicherheitslage|(çoğulu nadir)|güvenlik durumu|Die Sicherheitslage hat sich verbessert.|Güvenlik durumu iyileşti.
+B2|Toplum ve siyaset|die Bürgerinitiative|die Bürgerinitiativen|vatandaş girişimi|Eine Bürgerinitiative kämpft gegen den Bau.|Bir vatandaş girişimi inşaata karşı mücadele ediyor.
+B2|Toplum ve siyaset|die Petition|die Petitionen|dilekçe kampanyası|Über 10.000 Menschen haben die Petition unterschrieben.|10.000'den fazla kişi dilekçeyi imzaladı.
+B2|Toplum ve siyaset|die Meinungsumfrage|die Meinungsumfragen|kamuoyu yoklaması|Laut Meinungsumfrage liegt die Partei vorn.|Kamuoyu yoklamasına göre parti önde.
+B2|Toplum ve siyaset|die öffentliche Meinung|(çoğulu nadir)|kamuoyu|Die öffentliche Meinung hat sich geändert.|Kamuoyu değişti.
+B2|Toplum ve siyaset|die Lobby|die Lobbys|lobi|Die Autolobby ist sehr einflussreich.|Otomotiv lobisi çok etkili.
+B2|Toplum ve siyaset|einflussreich|einflussreicher, am einflussreichsten|nüfuzlu, etkili|Er ist ein einflussreicher Politiker.|Nüfuzlu bir politikacı.
+B2|Toplum ve siyaset|die Ideologie|die Ideologien|ideoloji|Die Partei hat keine klare Ideologie.|Partinin net bir ideolojisi yok.
+B2|Toplum ve siyaset|konservativ|konservativer, am konservativsten|muhafazakâr|Die Partei ist eher konservativ.|Parti daha çok muhafazakâr.
+B2|Toplum ve siyaset|liberal|liberaler, am liberalsten|liberal|Er vertritt liberale Ansichten.|Liberal görüşleri savunuyor.
+B2|Toplum ve siyaset|radikal|radikaler, am radikalsten|radikal|Radikale Gruppen sind gefährlich.|Radikal gruplar tehlikeli.
+B2|Toplum ve siyaset|der Extremismus|(çoğulu yok)|aşırıcılık|Extremismus bedroht die Demokratie.|Aşırıcılık demokrasiyi tehdit eder.
+B2|Toplum ve siyaset|die Gesellschaftskritik|(çoğulu nadir)|toplum eleştirisi|Der Film enthält viel Gesellschaftskritik.|Film çok toplum eleştirisi içeriyor.
+B2|Toplum ve siyaset|der Sozialstaat|die Sozialstaaten|sosyal devlet|Der Sozialstaat hilft Bedürftigen.|Sosyal devlet muhtaçlara yardım eder.
+B2|Toplum ve siyaset|bedürftig|(sıfat)|muhtaç|Bedürftige Familien bekommen Unterstützung.|Muhtaç aileler destek alıyor.
+B2|Toplum ve siyaset|die Obdachlosigkeit|(çoğulu yok)|evsizlik|Obdachlosigkeit ist in Großstädten ein Problem.|Evsizlik büyük şehirlerde bir sorun.
+B2|Toplum ve siyaset|obdachlos|(sıfat)|evsiz|Im Winter brauchen Obdachlose Hilfe.|Kışın evsizlerin yardıma ihtiyacı var.
+B2|Toplum ve siyaset|die Kinderbetreuung|(çoğulu nadir)|çocuk bakımı|Die Kinderbetreuung ist in Wien kostenlos.|Viyana'da çocuk bakımı ücretsiz.
+B2|Toplum ve siyaset|die Vereinbarkeit|(çoğulu yok)|bağdaşabilirlik, uyum|Die Vereinbarkeit von Familie und Beruf ist schwierig.|Aile ve işi bir arada yürütmek zor.

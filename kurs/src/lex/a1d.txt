@@ -1,0 +1,123 @@
+A1|Günlük fiiller|sein|ist, war, ist gewesen|olmak|Ich bin müde.|Yorgunum.
+A1|Günlük fiiller|haben|hat, hatte, hat gehabt|sahip olmak|Ich habe ein Auto.|Bir arabam var.
+A1|Günlük fiiller|machen|macht, machte, hat gemacht|yapmak|Was machst du heute?|Bugün ne yapıyorsun?
+A1|Günlük fiiller|tun|tut, tat, hat getan|yapmak, etmek|Was kann ich für Sie tun?|Sizin için ne yapabilirim?
+A1|Günlük fiiller|sagen|sagt, sagte, hat gesagt|söylemek|Was hast du gesagt?|Ne dedin?
+A1|Günlük fiiller|fragen|fragt, fragte, hat gefragt|sormak|Darf ich etwas fragen?|Bir şey sorabilir miyim?
+A1|Günlük fiiller|antworten|antwortet, antwortete, hat geantwortet|cevap vermek|Bitte antworten Sie schnell.|Lütfen çabuk cevap verin.
+A1|Günlük fiiller|sehen|sieht, sah, hat gesehen|görmek|Siehst du das Haus dort?|Oradaki evi görüyor musun?
+A1|Günlük fiiller|hören|hört, hörte, hat gehört|duymak, dinlemek|Ich höre gern Musik.|Müzik dinlemeyi severim.
+A1|Günlük fiiller|lesen|liest, las, hat gelesen|okumak|Ich lese jeden Abend.|Her akşam kitap okurum.
+A1|Günlük fiiller|schreiben|schreibt, schrieb, hat geschrieben|yazmak|Schreib mir eine Nachricht!|Bana mesaj yaz!
+A1|Günlük fiiller|lernen|lernt, lernte, hat gelernt|öğrenmek, ders çalışmak|Ich lerne jeden Tag Deutsch.|Her gün Almanca çalışıyorum.
+A1|Günlük fiiller|verstehen|versteht, verstand, hat verstanden|anlamak|Ich verstehe das nicht.|Bunu anlamıyorum.
+A1|Günlük fiiller|wissen|weiß, wusste, hat gewusst|bilmek (bilgi)|Ich weiß es nicht.|Bilmiyorum.
+A1|Günlük fiiller|kennen|kennt, kannte, hat gekannt|tanımak, bilmek|Kennst du diesen Mann?|Bu adamı tanıyor musun?
+A1|Günlük fiiller|denken|denkt, dachte, hat gedacht|düşünmek|Ich denke, das ist richtig.|Bence bu doğru.
+A1|Günlük fiiller|glauben|glaubt, glaubte, hat geglaubt|inanmak, sanmak|Ich glaube, er kommt nicht.|Sanırım gelmiyor.
+A1|Günlük fiiller|mögen|mag, mochte, hat gemocht|sevmek, hoşlanmak|Ich mag keinen Fisch.|Balık sevmem.
+A1|Günlük fiiller|lieben|liebt, liebte, hat geliebt|sevmek (aşk)|Ich liebe dich.|Seni seviyorum.
+A1|Günlük fiiller|spielen|spielt, spielte, hat gespielt|oynamak; çalmak (enstrüman)|Er spielt Gitarre.|Gitar çalıyor.
+A1|Günlük fiiller|arbeiten|arbeitet, arbeitete, hat gearbeitet|çalışmak|Ich arbeite von neun bis fünf.|Dokuzdan beşe çalışıyorum.
+A1|Günlük fiiller|leben|lebt, lebte, hat gelebt|yaşamak|Wir leben seit zehn Jahren hier.|On yıldır burada yaşıyoruz.
+A1|Günlük fiiller|schlafen|schläft, schlief, hat geschlafen|uyumak|Hast du gut geschlafen?|İyi uyudun mu?
+A1|Günlük fiiller|aufstehen|steht auf, stand auf, ist aufgestanden|kalkmak (yataktan)|Ich stehe um sieben auf.|Saat yedide kalkarım.
+A1|Günlük fiiller|frühstücken|frühstückt, frühstückte, hat gefrühstückt|kahvaltı etmek|Wir frühstücken zusammen.|Birlikte kahvaltı ediyoruz.
+A1|Günlük fiiller|duschen|duscht, duschte, hat geduscht|duş almak|Ich dusche morgens.|Sabahları duş alırım.
+A1|Günlük fiiller|warten|wartet, wartete, hat gewartet|beklemek|Ich warte auf den Bus.|Otobüsü bekliyorum.
+A1|Günlük fiiller|bleiben|bleibt, blieb, ist geblieben|kalmak|Heute bleibe ich zu Hause.|Bugün evde kalıyorum.
+A1|Günlük fiiller|öffnen|öffnet, öffnete, hat geöffnet|açmak|Öffnen Sie bitte die Tür.|Kapıyı açın lütfen.
+A1|Günlük fiiller|schließen|schließt, schloss, hat geschlossen|kapatmak|Das Geschäft schließt um acht.|Dükkân sekizde kapanıyor.
+A1|Günlük fiiller|aufmachen|macht auf, machte auf, hat aufgemacht|açmak (konuşma)|Mach mal das Fenster auf!|Pencereyi aç bir!
+A1|Günlük fiiller|zumachen|macht zu, machte zu, hat zugemacht|kapatmak (konuşma)|Mach die Tür zu, es zieht.|Kapıyı kapat, cereyan yapıyor.
+A1|Günlük fiiller|geben|gibt, gab, hat gegeben|vermek|Gib mir bitte das Buch.|Lütfen bana kitabı ver.
+A1|Günlük fiiller|bringen|bringt, brachte, hat gebracht|getirmek, götürmek|Ich bringe die Kinder zur Schule.|Çocukları okula götürüyorum.
+A1|Günlük fiiller|holen|holt, holte, hat geholt|gidip almak, getirmek|Ich hole dich vom Bahnhof ab.|Seni istasyondan alıyorum.
+A1|Günlük fiiller|abholen|holt ab, holte ab, hat abgeholt|gidip almak (birini)|Kannst du mich um sechs abholen?|Beni saat altıda alabilir misin?
+A1|Günlük fiiller|helfen|hilft, half, hat geholfen|yardım etmek|Kannst du mir helfen?|Bana yardım edebilir misin?
+A1|Günlük fiiller|zeigen|zeigt, zeigte, hat gezeigt|göstermek|Zeig mir deine Fotos!|Fotoğraflarını göster bana!
+A1|Günlük fiiller|stehen|steht, stand, hat gestanden|ayakta durmak; (dik) durmak|Die Flasche steht auf dem Tisch.|Şişe masanın üstünde duruyor.
+A1|Günlük fiiller|sitzen|sitzt, saß, hat gesessen|oturmak (durum)|Wir sitzen im Garten.|Bahçede oturuyoruz.
+A1|Günlük fiiller|laufen|läuft, lief, ist gelaufen|koşmak; yürümek|Ich laufe jeden Morgen fünf Kilometer.|Her sabah beş kilometre koşarım.
+A1|Günlük fiiller|anrufen|ruft an, rief an, hat angerufen|telefonla aramak|Ich rufe dich heute Abend an.|Bu akşam seni ararım.
+A1|Günlük fiiller|telefonieren|telefoniert, telefonierte, hat telefoniert|telefonla konuşmak|Er telefoniert gerade mit seiner Mutter.|Şu an annesiyle telefonda konuşuyor.
+A1|Günlük fiiller|besuchen|besucht, besuchte, hat besucht|ziyaret etmek|Wir besuchen unsere Freunde.|Arkadaşlarımızı ziyaret ediyoruz.
+A1|Günlük fiiller|treffen|trifft, traf, hat getroffen|buluşmak, rastlamak|Ich treffe mich mit Ali im Café.|Ali'yle kafede buluşuyorum.
+A1|Günlük fiiller|beginnen|beginnt, begann, hat begonnen|başlamak|Der Film beginnt um acht.|Film sekizde başlıyor.
+A1|Günlük fiiller|anfangen|fängt an, fing an, hat angefangen|başlamak|Wann fängst du mit der Arbeit an?|İşe ne zaman başlıyorsun?
+A1|Günlük fiiller|aufhören|hört auf, hörte auf, hat aufgehört|bırakmak, sona ermek|Hör auf zu rauchen!|Sigarayı bırak!
+A1|Günlük fiiller|erklären|erklärt, erklärte, hat erklärt|açıklamak|Kannst du mir das erklären?|Bunu bana açıklayabilir misin?
+A1|Günlük fiiller|wiederholen|wiederholt, wiederholte, hat wiederholt|tekrarlamak|Können Sie das bitte wiederholen?|Bunu tekrarlayabilir misiniz lütfen?
+A1|Günlük fiiller|üben|übt, übte, hat geübt|alıştırma yapmak|Ich übe jeden Tag Vokabeln.|Her gün kelime çalışıyorum.
+A1|Günlük fiiller|benutzen|benutzt, benutzte, hat benutzt|kullanmak|Darf ich dein Handy benutzen?|Telefonunu kullanabilir miyim?
+A1|Günlük fiiller|mitkommen|kommt mit, kam mit, ist mitgekommen|birlikte gelmek|Kommst du mit ins Kino?|Sinemaya benimle gelir misin?
+A1|Günlük fiiller|mitnehmen|nimmt mit, nahm mit, hat mitgenommen|yanına almak|Nimm einen Regenschirm mit!|Yanına bir şemsiye al!
+A1|Günlük fiiller|vergessen|vergisst, vergaß, hat vergessen|unutmak|Ich habe meinen Schlüssel vergessen.|Anahtarımı unuttum.
+A1|Günlük fiiller|bekommen|bekommt, bekam, hat bekommen|almak, elde etmek|Ich habe ein Geschenk bekommen.|Bir hediye aldım.
+A1|Günlük fiiller|schicken|schickt, schickte, hat geschickt|göndermek|Schick mir die Adresse per SMS.|Adresi bana SMS'le gönder.
+A1|Günlük fiiller|bestellen|bestellt, bestellte, hat bestellt|sipariş vermek|Wir möchten bestellen.|Sipariş vermek istiyoruz.
+A1|Günlük fiiller|reservieren|reserviert, reservierte, hat reserviert|rezervasyon yapmak|Ich möchte einen Tisch für zwei reservieren.|İki kişilik masa ayırtmak istiyorum.
+A1|Günlük fiiller|feiern|feiert, feierte, hat gefeiert|kutlamak|Wir feiern meinen Geburtstag.|Doğum günümü kutluyoruz.
+A1|Günlük fiiller|tanzen|tanzt, tanzte, hat getanzt|dans etmek|Tanzt du gern?|Dans etmeyi sever misin?
+A1|Günlük fiiller|singen|singt, sang, hat gesungen|şarkı söylemek|Die Kinder singen ein Lied.|Çocuklar bir şarkı söylüyor.
+A1|Günlük fiiller|schwimmen|schwimmt, schwamm, ist geschwommen|yüzmek|Im Sommer schwimmen wir im Meer.|Yazın denizde yüzeriz.
+A1|Günlük fiiller|reisen|reist, reiste, ist gereist|seyahat etmek|Ich reise gern.|Seyahat etmeyi severim.
+A1|Günlük fiiller|wandern|wandert, wanderte, ist gewandert|yürüyüş yapmak (doğada)|Am Sonntag wandern wir in den Bergen.|Pazar dağlarda yürüyüş yapıyoruz.
+A1|Günlük fiiller|fotografieren|fotografiert, fotografierte, hat fotografiert|fotoğraf çekmek|Darf man hier fotografieren?|Burada fotoğraf çekilebilir mi?
+A1|Günlük fiiller|fernsehen|sieht fern, sah fern, hat ferngesehen|televizyon izlemek|Abends sehen wir fern.|Akşamları televizyon izleriz.
+A1|Günlük fiiller|studieren|studiert, studierte, hat studiert|üniversitede okumak|Sie studiert Medizin.|Tıp okuyor.
+A1|Günlük fiiller|bitten|bittet, bat, hat gebeten|rica etmek|Ich bitte Sie um Hilfe.|Sizden yardım rica ediyorum.
+A1|Günlük fiiller|danken|dankt, dankte, hat gedankt|teşekkür etmek|Ich danke dir für alles.|Her şey için sana teşekkür ederim.
+A1|Günlük fiiller|entschuldigen|entschuldigt, entschuldigte, hat entschuldigt|affetmek; özür dilemek (sich)|Entschuldigen Sie, wo ist der Bahnhof?|Affedersiniz, istasyon nerede?
+A1|Günlük fiiller|stimmen|stimmt, stimmte, hat gestimmt|doğru olmak|Das stimmt nicht.|Bu doğru değil.
+A1|Günlük fiiller|gehören|gehört, gehörte, hat gehört|ait olmak|Wem gehört die Tasche?|Çanta kimin?
+A1|Günlük fiiller|schmecken|schmeckt, schmeckte, hat geschmeckt|tadı … olmak|Schmeckt dir die Suppe?|Çorbayı beğendin mi?
+A1|Günlük fiiller|möchten|möchte, wollte, hat gewollt|istemek (kibar)|Ich möchte einen Kaffee.|Bir kahve istiyorum.
+A1|Günlük fiiller|können|kann, konnte, hat gekonnt|-ebilmek|Ich kann gut schwimmen.|İyi yüzebilirim.
+A1|Günlük fiiller|müssen|muss, musste, hat gemusst|zorunda olmak|Ich muss morgen früh aufstehen.|Yarın erken kalkmam lazım.
+A1|Günlük fiiller|dürfen|darf, durfte, hat gedurft|izinli olmak|Darf ich hier parken?|Buraya park edebilir miyim?
+A1|Günlük fiiller|wollen|will, wollte, hat gewollt|istemek|Ich will Deutsch lernen.|Almanca öğrenmek istiyorum.
+A1|Günlük fiiller|sollen|soll, sollte, hat gesollt|-meli (başkasının isteği)|Der Arzt sagt, ich soll mehr schlafen.|Doktor daha çok uyumam gerektiğini söylüyor.
+A1|Günlük fiiller|werden|wird, wurde, ist geworden|olmak; -ecek|Es wird kalt.|Hava soğuyor.
+A1|Günlük fiiller|gibt es|gab es, hat es gegeben|var (es gibt + Akk)|Gibt es hier ein Restaurant?|Burada restoran var mı?
+A1|İş ve okul|die Arbeit|die Arbeiten|iş|Ich gehe jetzt zur Arbeit.|Şimdi işe gidiyorum.
+A1|İş ve okul|der Beruf|die Berufe|meslek|Was sind Sie von Beruf?|Mesleğiniz ne?
+A1|İş ve okul|die Firma|die Firmen|firma|Ich arbeite bei einer IT-Firma.|Bir bilişim firmasında çalışıyorum.
+A1|İş ve okul|das Büro|die Büros|ofis, büro|Das Büro ist im fünften Stock.|Ofis beşinci katta.
+A1|İş ve okul|der Chef|die Chefs|şef, patron|Mein Chef ist heute nicht da.|Patronum bugün yok.
+A1|İş ve okul|der Kollege|die Kollegen|iş arkadaşı|Meine Kollegen sind sehr nett.|İş arkadaşlarım çok kibar.
+A1|İş ve okul|die Kollegin|die Kolleginnen|iş arkadaşı (kadın)|Meine Kollegin hilft mir.|İş arkadaşım bana yardım ediyor.
+A1|İş ve okul|der Lehrer|die Lehrer|öğretmen|Unser Lehrer kommt aus Hamburg.|Öğretmenimiz Hamburg'lu.
+A1|İş ve okul|die Lehrerin|die Lehrerinnen|öğretmen (kadın)|Die Lehrerin erklärt die Grammatik.|Öğretmen dilbilgisini açıklıyor.
+A1|İş ve okul|der Schüler|die Schüler|öğrenci (okul)|Die Schüler haben Pause.|Öğrencilerin teneffüsü var.
+A1|İş ve okul|der Student|die Studenten|üniversite öğrencisi|Er ist Student in Berlin.|Berlin'de üniversite öğrencisi.
+A1|İş ve okul|die Schule|die Schulen|okul|Die Schule beginnt um acht.|Okul sekizde başlıyor.
+A1|İş ve okul|die Universität|die Universitäten|üniversite|Sie studiert an der Universität Wien.|Viyana Üniversitesinde okuyor.
+A1|İş ve okul|der Kurs|die Kurse|kurs|Der Deutschkurs ist am Abend.|Almanca kursu akşam.
+A1|İş ve okul|die Klasse|die Klassen|sınıf|In meiner Klasse sind 20 Schüler.|Sınıfımda 20 öğrenci var.
+A1|İş ve okul|die Prüfung|die Prüfungen|sınav|Morgen habe ich eine Prüfung.|Yarın sınavım var.
+A1|İş ve okul|die Hausaufgabe|die Hausaufgaben|ev ödevi|Hast du deine Hausaufgaben gemacht?|Ödevlerini yaptın mı?
+A1|İş ve okul|die Aufgabe|die Aufgaben|görev, alıştırma|Lesen Sie die Aufgabe genau.|Görevi dikkatlice okuyun.
+A1|İş ve okul|das Wort|die Wörter|kelime|Was bedeutet dieses Wort?|Bu kelime ne demek?
+A1|İş ve okul|der Satz|die Sätze|cümle|Bilden Sie einen Satz.|Bir cümle kurun.
+A1|İş ve okul|die Frage|die Fragen|soru|Haben Sie noch Fragen?|Başka sorunuz var mı?
+A1|İş ve okul|die Antwort|die Antworten|cevap|Ich warte auf deine Antwort.|Cevabını bekliyorum.
+A1|İş ve okul|das Buch|die Bücher|kitap|Das Buch liegt auf dem Tisch.|Kitap masanın üstünde.
+A1|İş ve okul|das Heft|die Hefte|defter|Schreibt die Wörter ins Heft.|Kelimeleri deftere yazın.
+A1|İş ve okul|der Kugelschreiber|die Kugelschreiber|tükenmez kalem|Hast du einen Kugelschreiber?|Tükenmez kalemin var mı?
+A1|İş ve okul|der Bleistift|die Bleistifte|kurşun kalem|Schreib mit Bleistift.|Kurşun kalemle yaz.
+A1|İş ve okul|das Papier|die Papiere|kâğıt|Ich brauche ein Blatt Papier.|Bir yaprak kâğıda ihtiyacım var.
+A1|İş ve okul|der Computer|die Computer|bilgisayar|Mein Computer ist zu langsam.|Bilgisayarım çok yavaş.
+A1|İş ve okul|das Handy|die Handys|cep telefonu|Mach bitte dein Handy aus.|Lütfen telefonunu kapat.
+A1|İş ve okul|die Pause|die Pausen|mola, teneffüs|Wir machen zehn Minuten Pause.|On dakika mola veriyoruz.
+A1|İş ve okul|der Urlaub|die Urlaube|izin, tatil|Ich nehme im August Urlaub.|Ağustosta izin alıyorum.
+A1|İş ve okul|die Ferien|(sadece çoğul)|okul tatili|In den Ferien fahren wir ans Meer.|Tatilde denize gidiyoruz.
+A1|İş ve okul|der Ingenieur|die Ingenieure|mühendis|Er arbeitet als Ingenieur.|Mühendis olarak çalışıyor.
+A1|İş ve okul|der Verkäufer|die Verkäufer|satıcı|Der Verkäufer hilft mir.|Satıcı bana yardım ediyor.
+A1|İş ve okul|der Kellner|die Kellner|garson|Der Kellner bringt die Karte.|Garson menüyü getiriyor.
+A1|İş ve okul|der Koch|die Köche|aşçı|Der Koch kommt aus Italien.|Aşçı İtalyan.
+A1|İş ve okul|die Krankenschwester|die Krankenschwestern|hemşire|Meine Frau ist Krankenschwester.|Eşim hemşire.
+A1|İş ve okul|der Polizist|die Polizisten|polis memuru|Fragen Sie den Polizisten.|Polise sorun.
+A1|İş ve okul|der Fahrer|die Fahrer|şoför|Der Fahrer wartet unten.|Şoför aşağıda bekliyor.
+A1|İş ve okul|der Job|die Jobs|iş (konuşma)|Ich suche einen neuen Job.|Yeni bir iş arıyorum.
+A1|İş ve okul|verdienen|verdient, verdiente, hat verdient|kazanmak (para)|Er verdient gut.|İyi para kazanıyor.

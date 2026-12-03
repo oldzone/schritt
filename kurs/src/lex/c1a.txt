@@ -1,0 +1,74 @@
+C1|Akademik dil|die Abhandlung|die Abhandlungen|inceleme yazısı, makale|Er veröffentlichte eine Abhandlung über Sprache.|Dil üzerine bir inceleme yayımladı.
+C1|Akademik dil|die Ausführung|die Ausführungen|açıklama, sunum; uygulama|Ihre Ausführungen waren sehr überzeugend.|Açıklamalarınız çok ikna ediciydi.
+C1|Akademik dil|die Auslegung|die Auslegungen|yorum|Die Auslegung des Gesetzes ist umstritten.|Yasanın yorumu tartışmalı.
+C1|Akademik dil|auslegen|legt aus, legte aus, hat ausgelegt|yorumlamak; sermek|Man kann den Text unterschiedlich auslegen.|Metin farklı yorumlanabilir.
+C1|Akademik dil|die Befragung|die Befragungen|anket, sorgulama|Die Befragung ergab interessante Ergebnisse.|Anket ilginç sonuçlar verdi.
+C1|Akademik dil|die Darlegung|die Darlegungen|açıklama, ortaya koyma|Die Darlegung der Argumente ist klar.|Argümanların ortaya konuşu net.
+C1|Akademik dil|die Erhebung|die Erhebungen|veri toplama, anket; ayaklanma|Die Erhebung der Daten dauerte ein Jahr.|Verilerin toplanması bir yıl sürdü.
+C1|Akademik dil|präzise|präziser, am präzisesten|kesin, net|Formulieren Sie Ihre Antwort präzise.|Cevabınızı net ifade edin.
+C1|Akademik dil|gliedern|gliedert, gliederte, hat gegliedert|bölümlere ayırmak|Der Text ist in drei Teile gegliedert.|Metin üç bölüme ayrılmış.
+C1|Akademik dil|die Herangehensweise|die Herangehensweisen|yaklaşım biçimi|Ihre Herangehensweise ist ungewöhnlich.|Yaklaşım biçimi alışılmadık.
+C1|Akademik dil|aufstellen|stellt auf, stellte auf, hat aufgestellt|kurmak, ortaya koymak; dikmek|Er stellt eine neue These auf.|Yeni bir sav ortaya koyuyor.
+C1|Akademik dil|die Kernaussage|die Kernaussagen|ana mesaj|Was ist die Kernaussage des Textes?|Metnin ana mesajı nedir?
+C1|Akademik dil|der Kerngedanke|die Kerngedanken|temel düşünce|Der Kerngedanke ist einfach.|Temel düşünce basit.
+C1|Akademik dil|die Quellenangabe|die Quellenangaben|kaynak gösterme|Bitte vergessen Sie die Quellenangaben nicht.|Lütfen kaynak göstermeyi unutmayın.
+C1|Akademik dil|das Literaturverzeichnis|die Literaturverzeichnisse|kaynakça|Das Literaturverzeichnis ist am Ende.|Kaynakça sonda.
+C1|Akademik dil|die Fußnote|die Fußnoten|dipnot|Die Erklärung steht in der Fußnote.|Açıklama dipnotta.
+C1|Akademik dil|der Gegenstand|die Gegenstände|konu; nesne|Gegenstand der Untersuchung ist das Wahlverhalten.|İncelemenin konusu seçmen davranışı.
+C1|Akademik dil|die Erörterung|die Erörterungen|tartışmalı kompozisyon|Schreiben Sie eine Erörterung zum Thema Homeoffice.|Evden çalışma konusunda tartışmacı bir kompozisyon yazın.
+C1|Akademik dil|erörtern|erörtert, erörterte, hat erörtert|tartışmak, ele almak|Wir erörtern die Vor- und Nachteile.|Avantaj ve dezavantajları ele alıyoruz.
+C1|Akademik dil|die Antithese|die Antithesen|karşı sav|Der These folgt die Antithese.|Savı karşı sav izliyor.
+C1|Akademik dil|die Synthese|die Synthesen|sentez|Am Ende steht eine Synthese.|Sonunda bir sentez var.
+C1|Akademik dil|einordnen|ordnet ein, ordnete ein, hat eingeordnet|yerleştirmek, sınıflandırmak|Wie kann man das historisch einordnen?|Bunu tarihsel olarak nasıl konumlandırabiliriz?
+C1|Akademik dil|die Einordnung|die Einordnungen|sınıflandırma, bağlama oturtma|Die Einordnung in den Kontext ist wichtig.|Bağlama oturtmak önemli.
+C1|Akademik dil|der Kontext|die Kontexte|bağlam|Im Kontext ergibt das Wort Sinn.|Bağlam içinde kelime anlamlı.
+C1|Akademik dil|herleiten|leitet her, leitete her, hat hergeleitet|türetmek|Die Formel lässt sich leicht herleiten.|Formül kolayca türetilebilir.
+C1|Akademik dil|ableiten|leitet ab, leitete ab, hat abgeleitet|çıkarmak, türetmek|Daraus lässt sich ableiten, dass …|Buradan … sonucu çıkarılabilir.
+C1|Akademik dil|widerlegen|widerlegt, widerlegte, hat widerlegt|çürütmek|Die These wurde widerlegt.|Sav çürütüldü.
+C1|Akademik dil|untermauern|untermauert, untermauerte, hat untermauert|desteklemek (kanıtla)|Er untermauert seine These mit Zahlen.|Savını rakamlarla destekliyor.
+C1|Akademik dil|veranschaulichen|veranschaulicht, veranschaulichte, hat veranschaulicht|somutlaştırmak|Die Grafik veranschaulicht die Entwicklung.|Grafik gelişimi somutlaştırıyor.
+C1|Akademik dil|verdeutlichen|verdeutlicht, verdeutlichte, hat verdeutlicht|açıklığa kavuşturmak|Ein Beispiel soll das verdeutlichen.|Bir örnek bunu açıklığa kavuşturacak.
+C1|Akademik dil|aufzeigen|zeigt auf, zeigte auf, hat aufgezeigt|göstermek, ortaya koymak|Die Studie zeigt neue Wege auf.|Araştırma yeni yollar ortaya koyuyor.
+C1|Akademik dil|beleuchten|beleuchtet, beleuchtete, hat beleuchtet|aydınlatmak, irdelemek|Der Artikel beleuchtet das Thema von allen Seiten.|Makale konuyu her yönüyle irdeliyor.
+C1|Akademik dil|thematisieren|thematisiert, thematisierte, hat thematisiert|konu edinmek|Der Film thematisiert Einsamkeit.|Film yalnızlığı konu ediniyor.
+C1|Akademik dil|problematisieren|problematisiert, problematisierte, hat problematisiert|sorunsallaştırmak|Die Autorin problematisiert den Begriff.|Yazar kavramı sorunsallaştırıyor.
+C1|Akademik dil|differenzieren|differenziert, differenzierte, hat differenziert|ayrım yapmak|Man muss hier differenzieren.|Burada ayrım yapmak gerekir.
+C1|Akademik dil|differenziert|(sıfat)|nüanslı, ayrıntılı|Er hat eine differenzierte Meinung.|Nüanslı bir görüşü var.
+C1|Akademik dil|pauschal|(sıfat)|genelleyici, toptan|Man kann das nicht pauschal sagen.|Bunu genelleyerek söyleyemeyiz.
+C1|Akademik dil|verallgemeinern|verallgemeinert, verallgemeinerte, hat verallgemeinert|genellemek|Man sollte nicht verallgemeinern.|Genelleme yapılmamalı.
+C1|Akademik dil|die Verallgemeinerung|die Verallgemeinerungen|genelleme|Das ist eine unzulässige Verallgemeinerung.|Bu kabul edilemez bir genelleme.
+C1|Akademik dil|zutreffen|trifft zu, traf zu, hat zugetroffen|doğru olmak, geçerli olmak|Das trifft nicht auf alle zu.|Bu herkes için geçerli değil.
+C1|Akademik dil|gegenüberstellen|stellt gegenüber, stellte gegenüber, hat gegenübergestellt|karşılaştırmak|Wir stellen die beiden Modelle gegenüber.|İki modeli karşılaştırıyoruz.
+C1|Akademik dil|die Gegenüberstellung|die Gegenüberstellungen|karşılaştırma|Die Gegenüberstellung zeigt große Unterschiede.|Karşılaştırma büyük farklar gösteriyor.
+C1|Akademik dil|die Korrelation|die Korrelationen|korelasyon|Es gibt eine Korrelation zwischen Bildung und Einkommen.|Eğitim ile gelir arasında korelasyon var.
+C1|Akademik dil|die Kausalität|die Kausalitäten|nedensellik|Korrelation bedeutet nicht Kausalität.|Korelasyon nedensellik demek değildir.
+C1|Akademik dil|die Variable|die Variablen|değişken|Die Studie berücksichtigt mehrere Variablen.|Araştırma birkaç değişkeni dikkate alıyor.
+C1|Akademik dil|die Stichprobe|die Stichproben|örneklem|Die Stichprobe umfasst 1000 Personen.|Örneklem 1000 kişiyi kapsıyor.
+C1|Akademik dil|signifikant|(sıfat)|anlamlı (istatistik)|Der Unterschied ist signifikant.|Fark anlamlı.
+C1|Akademik dil|die Aussagekraft|(çoğulu yok)|ifade gücü, kanıt değeri|Die Zahlen haben wenig Aussagekraft.|Rakamların kanıt değeri az.
+C1|Akademik dil|aussagekräftig|(sıfat)|anlamlı, açıklayıcı|Die Ergebnisse sind aussagekräftig.|Sonuçlar açıklayıcı.
+C1|Akademik dil|der Forschungsstand|(çoğulu nadir)|araştırmaların mevcut durumu|Der aktuelle Forschungsstand ist unklar.|Araştırmaların mevcut durumu belirsiz.
+C1|Akademik dil|die Forschungslücke|die Forschungslücken|araştırma boşluğu|Die Arbeit schließt eine Forschungslücke.|Çalışma bir araştırma boşluğunu dolduruyor.
+C1|Akademik dil|empirisch|(sıfat)|ampirik|Es gibt kaum empirische Daten.|Neredeyse hiç ampirik veri yok.
+C1|Akademik dil|theoretisch|(sıfat)|teorik|Theoretisch ist das möglich.|Teorik olarak mümkün.
+C1|Akademik dil|fundiert|(sıfat)|sağlam temelli|Er hat ein fundiertes Wissen.|Sağlam temelli bir bilgisi var.
+C1|Akademik dil|stichhaltig|(sıfat)|geçerli, sağlam (argüman)|Die Argumente sind nicht stichhaltig.|Argümanlar sağlam değil.
+C1|Akademik dil|schlüssig|(sıfat)|tutarlı, mantıklı|Die Argumentation ist schlüssig.|Argümantasyon tutarlı.
+C1|Akademik dil|einleuchtend|(sıfat)|açık, makul|Die Erklärung ist einleuchtend.|Açıklama makul.
+C1|Akademik dil|unbestritten|(sıfat)|tartışmasız|Es ist unbestritten, dass das Klima sich ändert.|İklimin değiştiği tartışmasız.
+C1|Akademik dil|zweifellos|(zarf)|şüphesiz|Das ist zweifellos richtig.|Bu şüphesiz doğru.
+C1|Akademik dil|zweifelsohne|(zarf)|kuşkusuz|Er ist zweifelsohne der Beste.|O kuşkusuz en iyisi.
+C1|Akademik dil|diesbezüglich|(zarf)|bununla ilgili olarak|Diesbezüglich gibt es keine Daten.|Bununla ilgili veri yok.
+C1|Akademik dil|dahingehend|(zarf)|bu yönde|Die Regel wurde dahingehend geändert, dass …|Kural … yönünde değiştirildi.
+C1|Akademik dil|eingangs|(zarf)|başta|Wie eingangs erwähnt, …|Başta belirtildiği gibi …
+C1|Akademik dil|abschließend|(zarf)|son olarak|Abschließend lässt sich sagen, dass …|Son olarak söylenebilir ki …
+C1|Akademik dil|zusammenfassend|(zarf)|özetle|Zusammenfassend kann man sagen, dass …|Özetle şunu söyleyebiliriz: …
+C1|Akademik dil|folgendermaßen|(zarf)|şu şekilde|Das funktioniert folgendermaßen.|Bu şu şekilde çalışıyor.
+C1|Akademik dil|gleichermaßen|(zarf)|eşit derecede|Das gilt für Männer und Frauen gleichermaßen.|Bu kadın ve erkek için eşit derecede geçerli.
+C1|Akademik dil|bekanntermaßen|(zarf)|bilindiği gibi|Bekanntermaßen ist Wien teuer.|Bilindiği gibi Viyana pahalı.
+C1|Akademik dil|erwiesenermaßen|(zarf)|kanıtlandığı üzere|Rauchen ist erwiesenermaßen schädlich.|Sigaranın zararlı olduğu kanıtlanmıştır.
+C1|Akademik dil|nachweislich|(zarf)|kanıtlanabilir biçimde|Das ist nachweislich falsch.|Bunun yanlış olduğu kanıtlanabilir.
+C1|Akademik dil|vermeintlich|(sıfat)|sözde, sanılan|Der vermeintliche Experte hatte keine Ahnung.|Sözde uzmanın hiçbir fikri yoktu.
+C1|Akademik dil|mutmaßlich|(sıfat)|şüpheli, tahmin edilen|Der mutmaßliche Täter wurde festgenommen.|Şüpheli fail gözaltına alındı.
+C1|Akademik dil|sogenannt|(sıfat)|sözde, ... denilen|Das ist der sogenannte Treibhauseffekt.|Bu sera etkisi denilen şey.
+C1|Akademik dil|ebenda|(zarf)|aynı yerde (ebd.)|Ebenda, Seite 45.|Aynı yer, sayfa 45.

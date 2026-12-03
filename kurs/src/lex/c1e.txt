@@ -1,0 +1,61 @@
+C1|Hukuk ve siyaset (C1)|die Gesetzgebung|(çoğulu nadir)|yasama|Die Gesetzgebung liegt beim Parlament.|Yasama meclise aittir.
+C1|Hukuk ve siyaset (C1)|die Rechtsprechung|(çoğulu nadir)|yargı, içtihat|Die Rechtsprechung ist unabhängig.|Yargı bağımsızdır.
+C1|Hukuk ve siyaset (C1)|die Exekutive|die Exekutiven|yürütme|Die Exekutive setzt die Gesetze um.|Yürütme yasaları uygular.
+C1|Hukuk ve siyaset (C1)|die Legislative|die Legislativen|yasama organı|Die Legislative beschließt die Gesetze.|Yasama organı yasaları kabul eder.
+C1|Hukuk ve siyaset (C1)|die Judikative|die Judikativen|yargı erki|Die Judikative kontrolliert die Regierung.|Yargı hükümeti denetler.
+C1|Hukuk ve siyaset (C1)|das Verfassungsgericht|die Verfassungsgerichte|anayasa mahkemesi|Das Verfassungsgericht hat das Gesetz gekippt.|Anayasa mahkemesi yasayı iptal etti.
+C1|Hukuk ve siyaset (C1)|kippen|kippt, kippte, hat gekippt|iptal etmek (konuşma); devirmek|Das Gericht hat das Verbot gekippt.|Mahkeme yasağı iptal etti.
+C1|Hukuk ve siyaset (C1)|verfassungswidrig|(sıfat)|anayasaya aykırı|Das Gesetz ist verfassungswidrig.|Yasa anayasaya aykırı.
+C1|Hukuk ve siyaset (C1)|der Kläger|die Kläger|davacı|Der Kläger fordert Schadenersatz.|Davacı tazminat talep ediyor.
+C1|Hukuk ve siyaset (C1)|der Beklagte|die Beklagten|davalı|Der Beklagte bestreitet alles.|Davalı her şeyi reddediyor.
+C1|Hukuk ve siyaset (C1)|anklagen|klagt an, klagte an, hat angeklagt|suçlamak (resmen)|Er wurde wegen Betrugs angeklagt.|Dolandırıcılıkla suçlandı.
+C1|Hukuk ve siyaset (C1)|der Verteidiger|die Verteidiger|savunma avukatı|Der Verteidiger plädiert auf Freispruch.|Savunma avukatı beraat talep ediyor.
+C1|Hukuk ve siyaset (C1)|der Freispruch|die Freisprüche|beraat|Das Verfahren endete mit einem Freispruch.|Dava beraatla sonuçlandı.
+C1|Hukuk ve siyaset (C1)|die Revision|die Revisionen|temyiz; revizyon|Die Revision wurde zugelassen.|Temyiz kabul edildi.
+C1|Hukuk ve siyaset (C1)|rechtskräftig|(sıfat)|kesinleşmiş (karar)|Das Urteil ist rechtskräftig.|Karar kesinleşti.
+C1|Hukuk ve siyaset (C1)|verjähren|verjährt, verjährte, ist verjährt|zamanaşımına uğramak|Die Forderung verjährt nach drei Jahren.|Alacak üç yıl sonra zamanaşımına uğrar.
+C1|Hukuk ve siyaset (C1)|die Bewährung|(çoğulu nadir)|denetimli serbestlik, erteleme|Er wurde zu einer Strafe auf Bewährung verurteilt.|Ertelenmiş cezaya çarptırıldı.
+C1|Hukuk ve siyaset (C1)|bestechen|besticht, bestach, hat bestochen|rüşvet vermek; etkilemek|Der Beamte ließ sich bestechen.|Memur rüşvet aldı.
+C1|Hukuk ve siyaset (C1)|die Fahrlässigkeit|(çoğulu nadir)|ihmal|Der Unfall geschah aus Fahrlässigkeit.|Kaza ihmalden meydana geldi.
+C1|Hukuk ve siyaset (C1)|fahrlässig|(sıfat)|ihmalkâr|Das war grob fahrlässig.|Bu ağır ihmaldi.
+C1|Hukuk ve siyaset (C1)|vorsätzlich|(sıfat)|kasıtlı|Er hat vorsätzlich gehandelt.|Kasıtlı davrandı.
+C1|Hukuk ve siyaset (C1)|der Vorsatz|die Vorsätze|kasıt; niyet|Für das neue Jahr habe ich gute Vorsätze.|Yeni yıl için iyi niyetlerim var.
+C1|Hukuk ve siyaset (C1)|verdächtig|(sıfat)|şüpheli|Das kommt mir verdächtig vor.|Bu bana şüpheli geliyor.
+C1|Hukuk ve siyaset (C1)|die Durchsuchung|die Durchsuchungen|arama (polis)|Die Polizei führte eine Durchsuchung durch.|Polis arama yaptı.
+C1|Hukuk ve siyaset (C1)|der Durchsuchungsbefehl|die Durchsuchungsbefehle|arama emri|Ohne Durchsuchungsbefehl darf die Polizei nicht rein.|Arama emri olmadan polis giremez.
+C1|Hukuk ve siyaset (C1)|das Grundgesetz|(çoğulu nadir)|Alman anayasası|Das Grundgesetz trat 1949 in Kraft.|Temel Yasa 1949'da yürürlüğe girdi.
+C1|Hukuk ve siyaset (C1)|das Grundrecht|die Grundrechte|temel hak|Meinungsfreiheit ist ein Grundrecht.|İfade özgürlüğü temel bir haktır.
+C1|Hukuk ve siyaset (C1)|die Würde|(çoğulu yok)|onur, haysiyet|Die Würde des Menschen ist unantastbar.|İnsan onuru dokunulmazdır.
+C1|Hukuk ve siyaset (C1)|unantastbar|(sıfat)|dokunulmaz|Diese Rechte sind unantastbar.|Bu haklar dokunulmazdır.
+C1|Hukuk ve siyaset (C1)|der Föderalismus|(çoğulu yok)|federalizm|Der Föderalismus gibt den Ländern viel Macht.|Federalizm eyaletlere çok yetki verir.
+C1|Hukuk ve siyaset (C1)|die Kommune|die Kommunen|belediye, yerel yönetim|Die Kommunen sind für Schulen zuständig.|Okullardan yerel yönetimler sorumlu.
+C1|Hukuk ve siyaset (C1)|kommunal|(sıfat)|yerel (yönetim)|Die Kommunalwahlen finden im März statt.|Yerel seçimler martta yapılıyor.
+C1|Hukuk ve siyaset (C1)|die Volksabstimmung|die Volksabstimmungen|referandum|Über die Frage gab es eine Volksabstimmung.|Bu konuda referandum yapıldı.
+C1|Hukuk ve siyaset (C1)|das Referendum|die Referenden|referandum|Das Referendum ging knapp aus.|Referandum az farkla sonuçlandı.
+C1|Hukuk ve siyaset (C1)|die Legislaturperiode|die Legislaturperioden|yasama dönemi|In dieser Legislaturperiode wurden viele Gesetze verabschiedet.|Bu yasama döneminde birçok yasa kabul edildi.
+C1|Hukuk ve siyaset (C1)|verabschieden|verabschiedet, verabschiedete, hat verabschiedet|kabul etmek (yasa); uğurlamak|Der Bundestag hat das Gesetz verabschiedet.|Federal Meclis yasayı kabul etti.
+C1|Hukuk ve siyaset (C1)|die Novelle|die Novellen|yasa değişikliği; novella|Die Novelle des Gesetzes tritt bald in Kraft.|Yasa değişikliği yakında yürürlüğe giriyor.
+C1|Hukuk ve siyaset (C1)|die Verordnung|die Verordnungen|yönetmelik, kararname|Die Regierung hat eine neue Verordnung erlassen.|Hükümet yeni bir yönetmelik çıkardı.
+C1|Hukuk ve siyaset (C1)|erlassen|erlässt, erließ, hat erlassen|çıkarmak (yasa); bağışlamak (borç)|Ihm wurden die Schulden erlassen.|Borçları bağışlandı.
+C1|Hukuk ve siyaset (C1)|der Erlass|die Erlasse|genelge|Ein Erlass des Ministeriums regelt das.|Bakanlığın bir genelgesi bunu düzenliyor.
+C1|Hukuk ve siyaset (C1)|das Mandat|die Mandate|vekâlet, milletvekilliği|Die Partei gewann zehn Mandate.|Parti on sandalye kazandı.
+C1|Hukuk ve siyaset (C1)|die Fraktion|die Fraktionen|meclis grubu|Die Fraktion stimmt geschlossen ab.|Grup topluca oy kullanıyor.
+C1|Hukuk ve siyaset (C1)|der Koalitionsvertrag|die Koalitionsverträge|koalisyon protokolü|Im Koalitionsvertrag steht die Reform.|Reform koalisyon protokolünde yer alıyor.
+C1|Hukuk ve siyaset (C1)|das Misstrauensvotum|die Misstrauensvoten|güvensizlik oylaması|Die Regierung überstand das Misstrauensvotum.|Hükümet güvensizlik oylamasını atlattı.
+C1|Hukuk ve siyaset (C1)|die Amtszeit|die Amtszeiten|görev süresi|Seine Amtszeit endet im Mai.|Görev süresi mayısta bitiyor.
+C1|Hukuk ve siyaset (C1)|der Amtsinhaber|die Amtsinhaber|görevdeki kişi|Der Amtsinhaber tritt erneut an.|Görevdeki kişi yeniden aday oluyor.
+C1|Hukuk ve siyaset (C1)|antreten|tritt an, trat an, ist angetreten|aday olmak; başlamak (görev)|Sie tritt ihr neues Amt im Januar an.|Yeni görevine ocakta başlıyor.
+C1|Hukuk ve siyaset (C1)|der Herausforderer|die Herausforderer|rakip (meydan okuyan)|Der Herausforderer liegt in den Umfragen vorn.|Rakip anketlerde önde.
+C1|Hukuk ve siyaset (C1)|der Populismus|(çoğulu yok)|popülizm|Populismus vereinfacht komplexe Probleme.|Popülizm karmaşık sorunları basitleştirir.
+C1|Hukuk ve siyaset (C1)|die Polarisierung|die Polarisierungen|kutuplaşma|Die Polarisierung der Gesellschaft nimmt zu.|Toplumun kutuplaşması artıyor.
+C1|Hukuk ve siyaset (C1)|die Spaltung|die Spaltungen|bölünme|Die Partei steht vor einer Spaltung.|Parti bölünmenin eşiğinde.
+C1|Hukuk ve siyaset (C1)|die Souveränität|(çoğulu nadir)|egemenlik|Das Land verteidigt seine Souveränität.|Ülke egemenliğini savunuyor.
+C1|Hukuk ve siyaset (C1)|die Annexion|die Annexionen|ilhak|Die Annexion wurde international verurteilt.|İlhak uluslararası alanda kınandı.
+C1|Hukuk ve siyaset (C1)|scharf verurteilen|verurteilt, verurteilte, hat verurteilt|kınamak|Die EU verurteilt den Angriff.|AB saldırıyı kınıyor.
+C1|Hukuk ve siyaset (C1)|der Waffenstillstand|die Waffenstillstände|ateşkes|Der Waffenstillstand wurde gebrochen.|Ateşkes bozuldu.
+C1|Hukuk ve siyaset (C1)|die Diplomatie|(çoğulu nadir)|diplomasi|Der Konflikt kann nur durch Diplomatie gelöst werden.|Çatışma ancak diplomasiyle çözülebilir.
+C1|Hukuk ve siyaset (C1)|das Gipfeltreffen|die Gipfeltreffen|zirve toplantısı|Beim Gipfeltreffen trafen sich die Regierungschefs.|Zirvede hükümet başkanları bir araya geldi.
+C1|Hukuk ve siyaset (C1)|das Bündnis|die Bündnisse|ittifak|Die NATO ist ein militärisches Bündnis.|NATO askeri bir ittifak.
+C1|Hukuk ve siyaset (C1)|die Neutralität|(çoğulu yok)|tarafsızlık|Österreich hält an seiner Neutralität fest.|Avusturya tarafsızlığını sürdürüyor.
+C1|Hukuk ve siyaset (C1)|festhalten an|hält fest, hielt fest, hat festgehalten|-e bağlı kalmak|Er hält an seinem Plan fest.|Planına bağlı kalıyor.
+C1|Hukuk ve siyaset (C1)|das Völkerrecht|(çoğulu yok)|uluslararası hukuk|Das verstößt gegen das Völkerrecht.|Bu uluslararası hukuka aykırı.

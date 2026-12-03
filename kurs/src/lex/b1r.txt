@@ -1,0 +1,74 @@
+B1|Seyahat (ek)|die Anreise|die Anreisen|geliş, varış yolculuğu|Die Anreise mit dem Zug dauert vier Stunden.|Trenle geliş dört saat sürüyor.
+B1|Seyahat (ek)|die Abreise|die Abreisen|ayrılış|Am Tag der Abreise müssen Sie um zehn auschecken.|Ayrılış günü saat onda çıkış yapmalısınız.
+B1|Seyahat (ek)|auschecken|checkt aus, checkte aus, hat ausgecheckt|çıkış yapmak (otel)|Wir checken morgen früh aus.|Yarın sabah otelden çıkış yapıyoruz.
+B1|Seyahat (ek)|der Zimmerservice|(çoğulu nadir)|oda servisi|Der Zimmerservice bringt das Frühstück.|Oda servisi kahvaltıyı getiriyor.
+B1|Seyahat (ek)|die Minibar|die Minibars|minibar|Die Getränke aus der Minibar kosten extra.|Minibardaki içecekler ekstra.
+B1|Seyahat (ek)|der Weckruf|die Weckrufe|uyandırma servisi|Ich hätte gern einen Weckruf um sechs.|Saat altıda uyandırma servisi istiyorum.
+B1|Seyahat (ek)|der Ausblick|die Ausblicke|manzara|Das Zimmer hat einen schönen Ausblick aufs Meer.|Odanın güzel bir deniz manzarası var.
+B1|Seyahat (ek)|die Meerseite|(çoğulu nadir)|deniz tarafı|Wir möchten ein Zimmer zur Meerseite.|Deniz tarafında bir oda istiyoruz.
+B1|Seyahat (ek)|das Frühstücksbuffet|die Frühstücksbuffets|açık büfe kahvaltı|Das Frühstücksbuffet ist von sieben bis zehn.|Açık büfe kahvaltı yediden ona kadar.
+B1|Seyahat (ek)|der Liegestuhl|die Liegestühle|şezlong|Am Strand mieten wir zwei Liegestühle.|Plajda iki şezlong kiralıyoruz.
+B1|Seyahat (ek)|der Sonnenschirm|die Sonnenschirme|güneş şemsiyesi|Unter dem Sonnenschirm ist es angenehm.|Güneş şemsiyesinin altı hoş.
+B1|Seyahat (ek)|die Sonnencreme|die Sonnencremes|güneş kremi|Vergiss die Sonnencreme nicht!|Güneş kremini unutma!
+B1|Seyahat (ek)|der Sonnenbrand|die Sonnenbrände|güneş yanığı|Ich habe einen Sonnenbrand.|Güneşten yandım.
+B1|Seyahat (ek)|der Sonnenuntergang|die Sonnenuntergänge|gün batımı|Der Sonnenuntergang am Meer war wunderschön.|Denizde gün batımı muhteşemdi.
+B1|Seyahat (ek)|der Sonnenaufgang|die Sonnenaufgänge|gün doğumu|Wir sind früh aufgestanden, um den Sonnenaufgang zu sehen.|Gün doğumunu görmek için erken kalktık.
+B1|Seyahat (ek)|die Bucht|die Buchten|koy|Wir schwimmen in einer kleinen Bucht.|Küçük bir koyda yüzüyoruz.
+B1|Seyahat (ek)|die Halbinsel|die Halbinseln|yarımada|Die Halbinsel ist sehr schön.|Yarımada çok güzel.
+B1|Seyahat (ek)|der Wasserfall|die Wasserfälle|şelale|Der Wasserfall ist 50 Meter hoch.|Şelale 50 metre yüksekliğinde.
+B1|Seyahat (ek)|die Seilbahn|die Seilbahnen|teleferik|Mit der Seilbahn fahren wir auf den Berg.|Teleferikle dağa çıkıyoruz.
+B1|Seyahat (ek)|der Skilift|die Skilifte|telesiyej|Der Skilift ist heute geschlossen.|Telesiyej bugün kapalı.
+B1|Seyahat (ek)|die Piste|die Pisten|pist|Die Piste ist für Anfänger.|Pist yeni başlayanlar için.
+B1|Seyahat (ek)|die Berghütte|die Berghütten|dağ evi|Wir übernachten in einer Berghütte.|Bir dağ evinde geceliyoruz.
+B1|Seyahat (ek)|der Wanderweg|die Wanderwege|yürüyüş yolu|Der Wanderweg ist gut markiert.|Yürüyüş yolu iyi işaretlenmiş.
+B1|Seyahat (ek)|die Wanderkarte|die Wanderkarten|yürüyüş haritası|Ohne Wanderkarte verlaufen wir uns.|Yürüyüş haritası olmadan kayboluruz.
+B1|Seyahat (ek)|die Wanderschuhe|(çoğul)|yürüyüş ayakkabısı|Für die Tour brauchst du gute Wanderschuhe.|Tur için iyi yürüyüş ayakkabısına ihtiyacın var.
+B1|Seyahat (ek)|der Schlafsack|die Schlafsäcke|uyku tulumu|Der Schlafsack ist warm genug.|Uyku tulumu yeterince sıcak.
+B1|Seyahat (ek)|das Reisedokument|die Reisedokumente|seyahat belgesi|Bitte halten Sie Ihre Reisedokumente bereit.|Lütfen seyahat belgelerinizi hazır bulundurun.
+B1|Seyahat (ek)|die Gepäckaufbewahrung|die Gepäckaufbewahrungen|emanet|Die Gepäckaufbewahrung ist am Bahnhof.|Emanet istasyonda.
+B1|Seyahat (ek)|das Schließfach|die Schließfächer|kilitli dolap|Ich lasse den Koffer im Schließfach.|Bavulu kilitli dolapta bırakıyorum.
+B1|Seyahat (ek)|die Gepäckausgabe|die Gepäckausgaben|bagaj alım yeri|Wir warten an der Gepäckausgabe.|Bagaj alım yerinde bekliyoruz.
+B1|Seyahat (ek)|verloren gehen|geht verloren, ging verloren, ist verloren gegangen|kaybolmak|Unterwegs ist mein Ausweis verloren gegangen.|Yolda kimliğim kayboldu.
+B1|Seyahat (ek)|das Übergepäck|(çoğulu yok)|fazla bagaj|Für Übergepäck muss man extra zahlen.|Fazla bagaj için ekstra ödemek gerekiyor.
+B1|Seyahat (ek)|der Fensterplatz|die Fensterplätze|cam kenarı koltuk|Ich hätte gern einen Fensterplatz.|Cam kenarında bir yer istiyorum.
+B1|Seyahat (ek)|der Gangplatz|die Gangplätze|koridor koltuğu|Lieber einen Gangplatz, bitte.|Koridor tarafı olsun lütfen.
+B1|Seyahat (ek)|der Notausgang|die Notausgänge|acil çıkış|Die Notausgänge sind vorne und hinten.|Acil çıkışlar önde ve arkada.
+B1|Seyahat (ek)|die Schwimmweste|die Schwimmwesten|can yeleği|Die Schwimmweste ist unter Ihrem Sitz.|Can yeleği koltuğunuzun altında.
+B1|Seyahat (ek)|die Turbulenz|die Turbulenzen|türbülans|Bitte schnallen Sie sich an, wir haben Turbulenzen.|Lütfen kemerlerinizi bağlayın, türbülans var.
+B1|Seyahat (ek)|der Flugbegleiter|die Flugbegleiter|kabin görevlisi|Die Flugbegleiterin bringt Getränke.|Kabin görevlisi içecek getiriyor.
+B1|Seyahat (ek)|der Kapitän|die Kapitäne|kaptan|Der Kapitän begrüßt die Passagiere.|Kaptan yolcuları selamlıyor.
+B1|Seyahat (ek)|der Passagier|die Passagiere|yolcu|Alle Passagiere bitte zum Ausgang B.|Tüm yolcular lütfen B çıkışına.
+B1|Seyahat (ek)|der Zielort|die Zielorte|varış yeri|Wir haben den Zielort erreicht.|Varış yerine ulaştık.
+B1|Seyahat (ek)|die Reiseroute|die Reiserouten|güzergâh|Wir planen die Reiseroute.|Güzergâhı planlıyoruz.
+B1|Seyahat (ek)|der Umweg|die Umwege|dolambaçlı yol|Wir mussten einen Umweg machen.|Dolambaçlı bir yoldan gitmek zorunda kaldık.
+B1|Seyahat (ek)|die Abkürzung|die Abkürzungen|kestirme; kısaltma|Ich kenne eine Abkürzung.|Bir kestirme biliyorum.
+B1|Seyahat (ek)|die Mautstelle|die Mautstellen|gişe (otoyol)|An der Mautstelle bezahlt man.|Gişede ödeme yapılıyor.
+B1|Seyahat (ek)|die Vignette|die Vignetten|otoyol pulu|In Österreich braucht man eine Vignette.|Avusturya'da otoyol pulu gerekiyor.
+B1|Seyahat (ek)|der Mietwagen|die Mietwagen|kiralık araba|Wir nehmen am Flughafen einen Mietwagen.|Havalimanında kiralık araba alıyoruz.
+B1|Seyahat (ek)|die Autovermietung|die Autovermietungen|araç kiralama firması|Die Autovermietung ist im Terminal 2.|Araç kiralama Terminal 2'de.
+B1|Seyahat (ek)|der Wohnwagen|die Wohnwagen|karavan|Wir fahren mit dem Wohnwagen nach Italien.|Karavanla İtalya'ya gidiyoruz.
+B1|Seyahat (ek)|die Kreuzfahrt|die Kreuzfahrten|gemi turu|Sie machen eine Kreuzfahrt im Mittelmeer.|Akdeniz'de gemi turu yapıyorlar.
+B1|Seyahat (ek)|die Bootsfahrt|die Bootsfahrten|tekne turu|Auf der Donau machen wir eine Bootsfahrt.|Tuna'da tekne turu yapıyoruz.
+B1|Seyahat (ek)|die Gruppenreise|die Gruppenreisen|grup turu|Eine Gruppenreise ist günstiger.|Grup turu daha ucuz.
+B1|Seyahat (ek)|der Individualreisende|die Individualreisenden|bireysel gezgin|Individualreisende planen alles selbst.|Bireysel gezginler her şeyi kendisi planlar.
+B1|Seyahat (ek)|der Rucksacktourist|die Rucksacktouristen|sırt çantalı gezgin|Viele Rucksacktouristen übernachten im Hostel.|Birçok sırt çantalı gezgin hostelde kalır.
+B1|Seyahat (ek)|das Hostel|die Hostels|hostel|Das Hostel ist billig und zentral.|Hostel ucuz ve merkezi.
+B1|Seyahat (ek)|die Ferienwohnung|die Ferienwohnungen|tatil evi|Wir haben eine Ferienwohnung gemietet.|Bir tatil evi kiraladık.
+B1|Seyahat (ek)|die Rundfahrt|die Rundfahrten|tur (araçla)|Die Rundfahrt dauert zwei Stunden.|Tur iki saat sürüyor.
+B1|Seyahat (ek)|die Besichtigungstour|die Besichtigungstouren|gezi turu|Morgen machen wir eine Besichtigungstour.|Yarın bir gezi turu yapıyoruz.
+B1|Seyahat (ek)|der Eintrittspreis|die Eintrittspreise|giriş ücreti|Der Eintrittspreis ist für Kinder reduziert.|Giriş ücreti çocuklar için indirimli.
+B1|Seyahat (ek)|das Souvenir|die Souvenirs|hediyelik eşya|Ich kaufe Souvenirs für meine Freunde.|Arkadaşlarım için hediyelik eşya alıyorum.
+B1|Seyahat (ek)|der Kulturschock|die Kulturschocks|kültür şoku|Am Anfang hatte ich einen Kulturschock.|Başlangıçta kültür şoku yaşadım.
+B1|Seyahat (ek)|die Verständigungsschwierigkeiten|(çoğul)|iletişim zorlukları|Es gab Verständigungsschwierigkeiten.|İletişim zorlukları oldu.
+B1|Seyahat (ek)|die Reisewarnung|die Reisewarnungen|seyahat uyarısı|Für das Land gibt es eine Reisewarnung.|O ülke için seyahat uyarısı var.
+B1|Seyahat (ek)|die Impfpflicht|(çoğulu nadir)|aşı zorunluluğu|Für die Einreise gibt es eine Impfpflicht.|Ülkeye giriş için aşı zorunluluğu var.
+B1|Seyahat (ek)|die Zeitzone|die Zeitzonen|saat dilimi|Wien und Istanbul liegen in verschiedenen Zeitzonen.|Viyana ve İstanbul farklı saat dilimlerinde.
+B1|Seyahat (ek)|die Sommerzeit|(çoğulu nadir)|yaz saati|Im März beginnt die Sommerzeit.|Yaz saati martta başlıyor.
+B1|Seyahat (ek)|die Hochsaison|(çoğulu nadir)|yüksek sezon|In der Hochsaison sind die Hotels teuer.|Yüksek sezonda oteller pahalı.
+B1|Seyahat (ek)|der Kurzurlaub|die Kurzurlaube|kısa tatil|Wir machen einen Kurzurlaub in Prag.|Prag'da kısa bir tatil yapıyoruz.
+B1|Seyahat (ek)|der Tagesausflug|die Tagesausflüge|günübirlik gezi|Von Wien aus kann man einen Tagesausflug nach Bratislava machen.|Viyana'dan Bratislava'ya günübirlik gezi yapılabilir.
+B1|Seyahat (ek)|die Städtereise|die Städtereisen|şehir gezisi|Eine Städtereise nach Rom wäre schön.|Roma'ya bir şehir gezisi güzel olurdu.
+B1|Seyahat (ek)|reiselustig|(sıfat)|gezmeyi seven|Meine Eltern sind sehr reiselustig.|Annemle babam gezmeyi çok sever.
+B1|Seyahat (ek)|unterwegs sein|ist unterwegs, war unterwegs, ist unterwegs gewesen|yolda olmak|Ich bin viel beruflich unterwegs.|İş için çok seyahat ediyorum.
+B1|Seyahat (ek)|verreisen|verreist, verreiste, ist verreist|seyahate çıkmak|Im August verreisen wir.|Ağustosta seyahate çıkıyoruz.
+B1|Seyahat (ek)|erkunden|erkundet, erkundete, hat erkundet|keşfetmek (yer)|Wir erkunden die Stadt zu Fuß.|Şehri yürüyerek keşfediyoruz.

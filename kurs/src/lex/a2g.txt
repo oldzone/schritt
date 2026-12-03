@@ -1,0 +1,133 @@
+A2|Bağlaçlar ve zarflar|weil|(bağlaç)|çünkü (fiil sonda)|Ich bleibe zu Hause, weil ich krank bin.|Evde kalıyorum çünkü hastayım.
+A2|Bağlaçlar ve zarflar|dass|(bağlaç)|-dığı(nı)|Ich weiß, dass du recht hast.|Haklı olduğunu biliyorum.
+A2|Bağlaçlar ve zarflar|wenn|(bağlaç)|-ince, eğer; her … -dığında|Wenn ich Zeit habe, komme ich.|Vaktim olursa gelirim.
+A2|Bağlaçlar ve zarflar|ob|(bağlaç)|-ip -mediği|Ich weiß nicht, ob er kommt.|Gelip gelmeyeceğini bilmiyorum.
+A2|Bağlaçlar ve zarflar|als|(bağlaç)|-dığında (geçmişte bir kez); -den (karşılaştırma)|Als ich Kind war, wohnte ich in Ankara.|Çocukken Ankara'da oturuyordum.
+A2|Bağlaçlar ve zarflar|sondern|(bağlaç)|bilakis, aksine|Nicht heute, sondern morgen.|Bugün değil, yarın.
+A2|Bağlaçlar ve zarflar|deshalb|(zarf)|bu yüzden|Es regnet, deshalb bleibe ich zu Hause.|Yağmur yağıyor, bu yüzden evde kalıyorum.
+A2|Bağlaçlar ve zarflar|deswegen|(zarf)|bu nedenle|Ich war krank, deswegen konnte ich nicht kommen.|Hastaydım, bu nedenle gelemedim.
+A2|Bağlaçlar ve zarflar|trotzdem|(zarf)|yine de|Es war kalt, trotzdem sind wir schwimmen gegangen.|Hava soğuktu, yine de yüzmeye gittik.
+A2|Bağlaçlar ve zarflar|sonst|(zarf)|yoksa|Beeil dich, sonst verpassen wir den Bus.|Acele et, yoksa otobüsü kaçırırız.
+A2|Bağlaçlar ve zarflar|also|(zarf)|yani, demek ki|Also, was machen wir jetzt?|Peki, şimdi ne yapıyoruz?
+A2|Bağlaçlar ve zarflar|danach|(zarf)|ondan sonra|Zuerst essen wir, danach gehen wir ins Kino.|Önce yemek yiyoruz, sonra sinemaya gidiyoruz.
+A2|Bağlaçlar ve zarflar|vorher|(zarf)|önceden|Ruf mich vorher an.|Önceden beni ara.
+A2|Bağlaçlar ve zarflar|zuerst|(zarf)|önce|Zuerst musst du dich anmelden.|Önce kaydolman lazım.
+A2|Bağlaçlar ve zarflar|zuletzt|(zarf)|en son|Zuletzt habe ich ihn im Mai gesehen.|Onu en son mayısta gördüm.
+A2|Bağlaçlar ve zarflar|schließlich|(zarf)|sonunda; ne de olsa|Schließlich haben wir doch ein Hotel gefunden.|Sonunda yine de bir otel bulduk.
+A2|Bağlaçlar ve zarflar|endlich|(zarf)|nihayet|Endlich ist der Winter vorbei!|Nihayet kış bitti!
+A2|Bağlaçlar ve zarflar|plötzlich|(zarf)|aniden|Plötzlich ging das Licht aus.|Birden ışık söndü.
+A2|Bağlaçlar ve zarflar|sofort|(zarf)|hemen|Komm sofort her!|Hemen buraya gel!
+A2|Bağlaçlar ve zarflar|bald|(zarf)|yakında|Wir sehen uns bald.|Yakında görüşürüz.
+A2|Bağlaçlar ve zarflar|später|(zarf)|daha sonra|Ich rufe dich später an.|Seni sonra ararım.
+A2|Bağlaçlar ve zarflar|früher|(zarf)|eskiden|Früher habe ich in Ankara gewohnt.|Eskiden Ankara'da oturuyordum.
+A2|Bağlaçlar ve zarflar|damals|(zarf)|o zamanlar|Damals war alles anders.|O zamanlar her şey farklıydı.
+A2|Bağlaçlar ve zarflar|inzwischen|(zarf)|bu arada, artık|Inzwischen spreche ich gut Deutsch.|Artık iyi Almanca konuşuyorum.
+A2|Bağlaçlar ve zarflar|neulich|(zarf)|geçenlerde|Neulich habe ich deinen Bruder getroffen.|Geçenlerde ağabeyine rastladım.
+A2|Bağlaçlar ve zarflar|gerade|(zarf)|şu anda; az önce; düz|Ich koche gerade.|Şu an yemek yapıyorum.
+A2|Bağlaçlar ve zarflar|meistens|(zarf)|çoğunlukla|Meistens fahre ich mit der U-Bahn.|Çoğunlukla metroyla giderim.
+A2|Bağlaçlar ve zarflar|selten|(zarf)|nadiren|Wir gehen selten ins Theater.|Nadiren tiyatroya gideriz.
+A2|Bağlaçlar ve zarflar|ab und zu|(kalıp)|ara sıra|Ab und zu trinke ich ein Glas Wein.|Ara sıra bir kadeh şarap içerim.
+A2|Bağlaçlar ve zarflar|wieder|(zarf)|yine, tekrar|Kommen Sie bald wieder!|Yine bekleriz!
+A2|Bağlaçlar ve zarflar|wirklich|(zarf)|gerçekten|Das ist wirklich schön.|Bu gerçekten güzel.
+A2|Bağlaçlar ve zarflar|eigentlich|(zarf)|aslında|Eigentlich habe ich keine Zeit.|Aslında vaktim yok.
+A2|Bağlaçlar ve zarflar|ziemlich|(zarf)|oldukça|Das Essen war ziemlich gut.|Yemek oldukça iyiydi.
+A2|Bağlaçlar ve zarflar|ganz|(zarf/sıfat)|tamamen; oldukça; bütün|Das ist ganz einfach.|Bu çok basit.
+A2|Bağlaçlar ve zarflar|fast|(zarf)|neredeyse|Ich bin fast fertig.|Neredeyse bitirdim.
+A2|Bağlaçlar ve zarflar|kaum|(zarf)|neredeyse hiç|Ich habe kaum geschlafen.|Neredeyse hiç uyumadım.
+A2|Bağlaçlar ve zarflar|besonders|(zarf)|özellikle|Mir gefällt besonders die Altstadt.|Özellikle eski şehri beğendim.
+A2|Bağlaçlar ve zarflar|vor allem|(kalıp)|her şeyden önce, özellikle|Ich mag Obst, vor allem Äpfel.|Meyve severim, özellikle elma.
+A2|Bağlaçlar ve zarflar|zum Beispiel|(kalıp)|örneğin|Ich mag Sport, zum Beispiel Tennis.|Spor severim, örneğin tenis.
+A2|Bağlaçlar ve zarflar|ungefähr|(zarf)|yaklaşık|Die Fahrt dauert ungefähr eine Stunde.|Yolculuk yaklaşık bir saat sürüyor.
+A2|Bağlaçlar ve zarflar|etwa|(zarf)|aşağı yukarı|Das kostet etwa 50 Euro.|Bu aşağı yukarı 50 avro.
+A2|Bağlaçlar ve zarflar|genug|(zarf)|yeterince|Hast du genug Geld?|Yeterince paran var mı?
+A2|Bağlaçlar ve zarflar|mehr|(zarf)|daha fazla|Ich möchte mehr Zeit haben.|Daha fazla vaktim olsun istiyorum.
+A2|Bağlaçlar ve zarflar|nicht mehr|(kalıp)|artık değil|Ich rauche nicht mehr.|Artık sigara içmiyorum.
+A2|Bağlaçlar ve zarflar|noch nicht|(kalıp)|henüz değil|Ich bin noch nicht fertig.|Henüz bitirmedim.
+A2|Bağlaçlar ve zarflar|erst|(zarf)|ancak, daha yeni; önce|Er kommt erst um zehn.|Ancak onda geliyor.
+A2|Bağlaçlar ve zarflar|unterwegs|(zarf)|yolda|Ich bin gerade unterwegs.|Şu an yoldayım.
+A2|Bağlaçlar ve zarflar|draußen|(zarf)|dışarıda|Die Kinder spielen draußen.|Çocuklar dışarıda oynuyor.
+A2|Bağlaçlar ve zarflar|drinnen|(zarf)|içeride|Es ist kalt, bleib drinnen.|Hava soğuk, içeride kal.
+A2|Bağlaçlar ve zarflar|oben|(zarf)|yukarıda|Das Schlafzimmer ist oben.|Yatak odası yukarıda.
+A2|Bağlaçlar ve zarflar|unten|(zarf)|aşağıda|Ich warte unten auf dich.|Seni aşağıda bekliyorum.
+A2|Bağlaçlar ve zarflar|vorne|(zarf)|önde|Im Bus sitze ich gern vorne.|Otobüste önde oturmayı severim.
+A2|Bağlaçlar ve zarflar|hinten|(zarf)|arkada|Die Toiletten sind hinten links.|Tuvaletler arkada solda.
+A2|Bağlaçlar ve zarflar|überall|(zarf)|her yerde|Ich habe überall gesucht.|Her yere baktım.
+A2|Bağlaçlar ve zarflar|nirgends|(zarf)|hiçbir yerde|Ich finde meine Brille nirgends.|Gözlüğümü hiçbir yerde bulamıyorum.
+A2|Bağlaçlar ve zarflar|irgendwo|(zarf)|bir yerde|Irgendwo muss der Schlüssel sein.|Anahtar bir yerde olmalı.
+A2|Bağlaçlar ve zarflar|jemand|(zamir)|biri|Hat jemand angerufen?|Biri aradı mı?
+A2|Bağlaçlar ve zarflar|niemand|(zamir)|hiç kimse|Niemand war zu Hause.|Evde kimse yoktu.
+A2|Bağlaçlar ve zarflar|jeder|jede, jedes|her, herkes|Jeder kann Deutsch lernen.|Herkes Almanca öğrenebilir.
+A2|Bağlaçlar ve zarflar|beide|(zamir)|ikisi de|Beide Kinder sind krank.|İki çocuk da hasta.
+A2|Bağlaçlar ve zarflar|einige|(zamir)|birkaç, bazı|Einige Freunde kommen später.|Bazı arkadaşlar sonra geliyor.
+A2|Bağlaçlar ve zarflar|ein paar|(kalıp)|birkaç|Ich bleibe ein paar Tage.|Birkaç gün kalıyorum.
+A2|Bağlaçlar ve zarflar|ein bisschen|(kalıp)|biraz|Ich spreche ein bisschen Deutsch.|Biraz Almanca konuşuyorum.
+A2|Bağlaçlar ve zarflar|selbst|(zarf)|kendisi; bile|Das habe ich selbst gemacht.|Bunu kendim yaptım.
+A2|Bağlaçlar ve zarflar|sicher|sicherer, am sichersten|kesin; güvenli|Bist du sicher?|Emin misin?
+A2|Bağlaçlar ve zarflar|bestimmt|(zarf)|kesinlikle, mutlaka|Er kommt bestimmt.|Kesin gelir.
+A2|Bağlaçlar ve zarflar|wahrscheinlich|(zarf)|muhtemelen|Wahrscheinlich regnet es morgen.|Muhtemelen yarın yağmur yağacak.
+A2|Bağlaçlar ve zarflar|hoffentlich|(zarf)|inşallah, umarım|Hoffentlich klappt es!|Umarım olur!
+A2|Bağlaçlar ve zarflar|zum Glück|(kalıp)|neyse ki|Zum Glück ist nichts passiert.|Neyse ki bir şey olmadı.
+A2|Bağlaçlar ve zarflar|übrigens|(zarf)|bu arada|Übrigens, ich habe eine neue Wohnung.|Bu arada, yeni bir dairem var.
+A2|Bağlaçlar ve zarflar|außerdem|(zarf)|ayrıca|Außerdem habe ich keine Zeit.|Ayrıca vaktim yok.
+A2|Bağlaçlar ve zarflar|dabei|(zarf)|yanında; bu sırada|Hast du deinen Ausweis dabei?|Kimliğin yanında mı?
+A2|Bağlaçlar ve zarflar|zurzeit|(zarf)|şu sıralar|Zurzeit arbeite ich viel.|Şu sıralar çok çalışıyorum.
+A2|Bağlaçlar ve zarflar|heutzutage|(zarf)|günümüzde|Heutzutage hat jeder ein Handy.|Günümüzde herkesin telefonu var.
+A2|Bağlaçlar ve zarflar|täglich|(sıfat/zarf)|günlük, her gün|Ich lese täglich die Zeitung.|Her gün gazete okurum.
+A2|Bağlaçlar ve zarflar|wöchentlich|(sıfat/zarf)|haftalık|Wir treffen uns wöchentlich.|Haftada bir buluşuyoruz.
+A2|Bağlaçlar ve zarflar|monatlich|(sıfat/zarf)|aylık|Die Miete wird monatlich bezahlt.|Kira aylık ödeniyor.
+A2|Bağlaçlar ve zarflar|jährlich|(sıfat/zarf)|yıllık|Das Fest findet jährlich statt.|Şenlik her yıl yapılıyor.
+A2|Bağlaçlar ve zarflar|pro|(edat)|başına|Das kostet zehn Euro pro Person.|Kişi başı on avro.
+A2|Bağlaçlar ve zarflar|während|(edat/bağlaç)|sırasında; -ken|Während des Essens spricht man nicht.|Yemek sırasında konuşulmaz.
+A2|Bağlaçlar ve zarflar|wegen|(edat)|yüzünden|Wegen des Regens bleiben wir zu Hause.|Yağmur yüzünden evde kalıyoruz.
+A2|Bağlaçlar ve zarflar|trotz|(edat)|-e rağmen|Trotz des Regens gehen wir spazieren.|Yağmura rağmen yürüyüşe çıkıyoruz.
+A2|Bağlaçlar ve zarflar|seit|(edat + Dat)|-den beri|Ich wohne seit 2020 hier.|2020'den beri burada oturuyorum.
+A2|Bağlaçlar ve zarflar|außer|(edat + Dat)|-den başka|Alle außer mir waren da.|Benden başka herkes oradaydı.
+A2|Bağlaçlar ve zarflar|statt|(edat)|yerine|Statt Kaffee trinke ich Tee.|Kahve yerine çay içiyorum.
+A2|Sıfatlar|unmöglich|(sıfat)|imkânsız|Das ist unmöglich!|Bu imkânsız!
+A2|Sıfatlar|nötig|(sıfat)|gerekli|Das ist nicht nötig.|Buna gerek yok.
+A2|Sıfatlar|notwendig|(sıfat)|zorunlu, gerekli|Eine Anmeldung ist notwendig.|Kayıt zorunlu.
+A2|Sıfatlar|praktisch|praktischer, am praktischsten|pratik|Die Tasche ist sehr praktisch.|Çanta çok pratik.
+A2|Sıfatlar|bequem|bequemer, am bequemsten|rahat|Die Schuhe sind bequem.|Ayakkabılar rahat.
+A2|Sıfatlar|unbequem|(sıfat)|rahatsız|Der Stuhl ist unbequem.|Sandalye rahatsız.
+A2|Sıfatlar|angenehm|angenehmer, am angenehmsten|hoş, rahat|Das Wetter ist angenehm.|Hava hoş.
+A2|Sıfatlar|unangenehm|(sıfat)|nahoş|Das ist mir unangenehm.|Bu beni rahatsız ediyor.
+A2|Sıfatlar|herrlich|(sıfat)|harika|Was für ein herrliches Wetter!|Ne harika bir hava!
+A2|Sıfatlar|wunderbar|(sıfat)|harika|Das Essen war wunderbar.|Yemek harikaydı.
+A2|Sıfatlar|schrecklich|(sıfat)|korkunç|Der Film war schrecklich.|Film berbattı.
+A2|Sıfatlar|furchtbar|(sıfat)|korkunç, berbat|Ich habe furchtbare Kopfschmerzen.|Berbat bir baş ağrım var.
+A2|Sıfatlar|komisch|komischer, am komischsten|tuhaf; komik|Das Essen schmeckt komisch.|Yemeğin tadı tuhaf.
+A2|Sıfatlar|seltsam|seltsamer, am seltsamsten|garip|Das ist seltsam.|Bu garip.
+A2|Sıfatlar|normal|(sıfat)|normal|Das ist ganz normal.|Bu çok normal.
+A2|Sıfatlar|typisch|(sıfat)|tipik|Das ist typisch deutsch.|Bu tipik Alman işi.
+A2|Sıfatlar|berühmt|berühmter, am berühmtesten|ünlü|Die Stadt ist berühmt für ihre Brücken.|Şehir köprüleriyle ünlü.
+A2|Sıfatlar|fremd|fremder, am fremdesten|yabancı|Ich bin hier fremd.|Buranın yabancısıyım.
+A2|Sıfatlar|ausländisch|(sıfat)|yabancı (uyruk)|Viele ausländische Studenten studieren hier.|Burada birçok yabancı öğrenci okuyor.
+A2|Sıfatlar|international|(sıfat)|uluslararası|Die Firma ist international.|Firma uluslararası.
+A2|Sıfatlar|privat|(sıfat)|özel|Das ist meine private Nummer.|Bu benim özel numaram.
+A2|Sıfatlar|öffentlich|(sıfat)|kamuya açık; toplu|Ich fahre mit öffentlichen Verkehrsmitteln.|Toplu taşımayla gidiyorum.
+A2|Sıfatlar|offen|(sıfat)|açık|Die Tür ist offen.|Kapı açık.
+A2|Sıfatlar|bereit|(sıfat)|hazır|Bist du bereit?|Hazır mısın?
+A2|Sıfatlar|beschäftigt|(sıfat)|meşgul|Ich bin gerade sehr beschäftigt.|Şu an çok meşgulüm.
+A2|Sıfatlar|wach|(sıfat)|uyanık|Bist du schon wach?|Uyandın mı?
+A2|Sıfatlar|ähnlich|ähnlicher, am ähnlichsten|benzer|Die beiden sehen sich ähnlich.|İkisi birbirine benziyor.
+A2|Sıfatlar|verschieden|(sıfat)|farklı, çeşitli|Die Geschwister sind sehr verschieden.|Kardeşler birbirinden çok farklı.
+A2|Sıfatlar|anders|(sıfat/zarf)|farklı, başka türlü|Das sehe ich anders.|Ben farklı düşünüyorum.
+A2|Sıfatlar|letzter|letzte, letztes|son, geçen|Letzte Woche war ich in Berlin.|Geçen hafta Berlin'deydim.
+A2|Sıfatlar|nächster|nächste, nächstes|bir sonraki, gelecek|Nächstes Jahr fahren wir nach Spanien.|Gelecek yıl İspanya'ya gidiyoruz.
+A2|Sıfatlar|halb|(sıfat)|yarım|Ich warte schon eine halbe Stunde.|Yarım saattir bekliyorum.
+A2|Sıfatlar|doppelt|(sıfat)|çift, iki kat|Das kostet das Doppelte.|Bunun fiyatı iki katı.
+A2|Sıfatlar|breit|breiter, am breitesten|geniş|Die Straße ist sehr breit.|Cadde çok geniş.
+A2|Sıfatlar|schmal|schmaler, am schmalsten|dar|Der Weg ist schmal.|Yol dar.
+A2|Sıfatlar|eng|enger, am engsten|dar, sıkı|Die Hose ist zu eng.|Pantolon çok dar.
+A2|Sıfatlar|tief|tiefer, am tiefsten|derin|Das Wasser ist hier tief.|Su burada derin.
+A2|Sıfatlar|weich|weicher, am weichsten|yumuşak|Das Bett ist sehr weich.|Yatak çok yumuşak.
+A2|Sıfatlar|hart|härter, am härtesten|sert|Das Brot ist hart.|Ekmek sert.
+A2|Sıfatlar|stark|stärker, am stärksten|güçlü|Der Kaffee ist sehr stark.|Kahve çok sert.
+A2|Sıfatlar|schwach|schwächer, am schwächsten|zayıf|Ich fühle mich schwach.|Kendimi halsiz hissediyorum.
+A2|Sıfatlar|reich|reicher, am reichsten|zengin|Er ist sehr reich.|Çok zengin.
+A2|Sıfatlar|arm|ärmer, am ärmsten|fakir|Das Land ist arm.|Ülke fakir.
+A2|Sıfatlar|modern|moderner, am modernsten|modern|Die Wohnung ist sehr modern.|Daire çok modern.
+A2|Sıfatlar|altmodisch|(sıfat)|eski moda|Das Kleid ist altmodisch.|Elbise eski moda.
+A2|Sıfatlar|bunt|bunter, am buntesten|renkli|Sie trägt gern bunte Kleider.|Renkli elbiseler giymeyi sever.
+A2|Sıfatlar|hübsch|hübscher, am hübschesten|güzel, sevimli|Das Mädchen ist sehr hübsch.|Kız çok güzel.
+A2|Sıfatlar|elegant|eleganter, am elegantesten|şık|Du siehst heute sehr elegant aus.|Bugün çok şık görünüyorsun.

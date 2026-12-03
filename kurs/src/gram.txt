@@ -1,0 +1,1180 @@
+# biçim|anlam|dilbilgisi bilgisi
+der|belirli artikel (the)|der: eril Nominativ (özne); dişil Dativ (-e); dişil Genitiv (-in); çoğul Genitiv
+die|belirli artikel|die: dişil Nominativ/Akkusativ; çoğul Nominativ/Akkusativ
+das|belirli artikel; bu, şu|das: nötr Nominativ/Akkusativ; ayrıca "bu" anlamında gösterme zamiri
+den|belirli artikel|den: eril Akkusativ (-i); çoğul Dativ (-e, isme -n eklenir)
+dem|belirli artikel|dem: eril ve nötr Dativ (-e hâli)
+des|belirli artikel|des: eril ve nötr Genitiv (-in hâli); isme -s/-es eklenir
+ein|bir|ein: eril Nominativ; nötr Nominativ/Akkusativ
+eine|bir|eine: dişil Nominativ/Akkusativ
+einen|bir|einen: eril Akkusativ (-i hâli)
+einem|bir|einem: eril ve nötr Dativ (-e hâli)
+einer|bir; biri|einer: dişil Dativ/Genitiv; tek başına "biri" (eril)
+eines|bir|eines: eril ve nötr Genitiv
+kein|hiç … yok, … değil|kein: eril Nom; nötr Nom/Akk (ein'in olumsuzu)
+keine|hiç … yok, … değil|keine: dişil Nom/Akk; çoğul Nom/Akk
+keinen|hiç … yok|keinen: eril Akkusativ; çoğul Dativ
+keinem|hiç … yok|keinem: eril ve nötr Dativ
+keiner|hiç kimse; hiç … yok|keiner: dişil Dativ/Genitiv; tek başına "hiç kimse"
+keines|hiç|keines: eril ve nötr Genitiv
+ich|ben|şahıs zamiri, Nominativ (özne)
+mich|beni|ich'in Akkusativ'i (beni); dönüşlü: kendimi
+mir|bana|ich'in Dativ'i (bana); dönüşlü: kendime
+du|sen|şahıs zamiri, Nominativ (samimi)
+dich|seni|du'nun Akkusativ'i; dönüşlü: kendini
+dir|sana|du'nun Dativ'i; dönüşlü: kendine
+er|o (eril)|şahıs zamiri, Nominativ; eril isimlerin yerine de geçer (der Tisch → er)
+ihn|onu (eril)|er'in Akkusativ'i
+ihm|ona (eril/nötr)|er ve es'in Dativ'i
+sie|o (kadın); onlar|sie: dişil "o" (Nom/Akk); çoğul "onlar" (Nom/Akk)
+Sie|siz (resmi)|resmi hitap, Nominativ/Akkusativ; fiil çoğul çekilir
+ihr|siz (samimi); ona (kadın); onun/onların|ihr: 1) siz (samimi çoğul özne) 2) sie'nin Dativ'i "ona" 3) iyelik "onun (kadın) / onların"
+es|o (nötr); boş özne|nötr şahıs zamiri; es regnet, es gibt gibi boş özne
+wir|biz|şahıs zamiri, Nominativ
+uns|bizi; bize|wir'in Akkusativ ve Dativ'i; dönüşlü: kendimizi
+euch|sizi; size|ihr'in Akkusativ ve Dativ'i; dönüşlü
+ihnen|onlara|sie (onlar)'ın Dativ'i
+Ihnen|size (resmi)|Sie'nin Dativ'i
+sich|kendini, kendine; birbirini|dönüşlü zamir: er/sie/es/sie/Sie için (Akk ve Dat)
+man|insan, (genel özne)|belirsiz özne: "insan …r, …ılır"; fiil 3. tekil
+mein|benim|iyelik (ich): eril Nom; nötr Nom/Akk
+meine|benim|iyelik: dişil Nom/Akk; çoğul Nom/Akk
+meinen|benim|iyelik: eril Akkusativ; çoğul Dativ
+meinem|benim|iyelik: eril ve nötr Dativ
+meiner|benim; benimki|iyelik: dişil Dativ/Genitiv; çoğul Genitiv
+meines|benim|iyelik: eril ve nötr Genitiv
+meins|benimki|bağımsız iyelik (nötr)
+dein|senin|iyelik (du): eril Nom; nötr Nom/Akk
+deine|senin|iyelik: dişil Nom/Akk; çoğul
+deinen|senin|iyelik: eril Akk; çoğul Dativ
+deinem|senin|iyelik: eril/nötr Dativ
+deiner|senin; seninki|iyelik: dişil Dat/Gen; bağımsız "seninki" (eril)
+deines|senin|iyelik: eril/nötr Genitiv
+sein|olmak; onun (eril)|1) fiil: olmak (mastar) 2) iyelik: onun (sahibi eril/nötr), eril Nom; nötr Nom/Akk
+seine|onun (eril sahip)|iyelik: dişil Nom/Akk; çoğul
+seinen|onun|iyelik: eril Akk; çoğul Dativ
+seinem|onun|iyelik: eril/nötr Dativ
+seiner|onun|iyelik: dişil Dat/Gen; çoğul Gen
+seines|onun|iyelik: eril/nötr Genitiv
+ihre|onun (kadın); onların; sizin (Ihre)|iyelik: dişil Nom/Akk; çoğul
+ihren|onun (kadın); onların|iyelik: eril Akk; çoğul Dativ
+ihrem|onun (kadın); onların|iyelik: eril/nötr Dativ
+ihrer|onun (kadın); onların|iyelik: dişil Dat/Gen; çoğul Gen
+ihres|onun (kadın); onların|iyelik: eril/nötr Genitiv
+unser|bizim|iyelik (wir): eril Nom; nötr Nom/Akk
+unsere|bizim|iyelik: dişil Nom/Akk; çoğul
+unseren|bizim|iyelik: eril Akk; çoğul Dativ
+unserem|bizim|iyelik: eril/nötr Dativ
+unserer|bizim|iyelik: dişil Dat/Gen; çoğul Gen
+unseres|bizim|iyelik: eril/nötr Genitiv
+euer|sizin (samimi)|iyelik (ihr): eril Nom; nötr Nom/Akk
+eure|sizin|iyelik: dişil; çoğul (euer + e → eure)
+euren|sizin|iyelik: eril Akk; çoğul Dativ
+eurem|sizin|iyelik: eril/nötr Dativ
+eurer|sizin|iyelik: dişil Dat/Gen
+dieser|bu|gösterme: eril Nom; dişil Dat/Gen; çoğul Gen
+diese|bu|gösterme: dişil Nom/Akk; çoğul Nom/Akk
+dieses|bu|gösterme: nötr Nom/Akk; eril/nötr Gen
+diesen|bu|gösterme: eril Akk; çoğul Dativ
+diesem|bu|gösterme: eril/nötr Dativ
+jeder|her|eril Nom; der gibi çekilir
+jede|her|dişil Nom/Akk
+jedes|her|nötr Nom/Akk
+jeden|her|eril Akk: jeden Tag (her gün)
+jedem|her|eril/nötr Dativ
+welcher|hangi|soru: eril Nom; dişil Dat
+welche|hangi; birkaç|soru: dişil Nom/Akk; çoğul
+welches|hangi|soru: nötr Nom/Akk
+welchen|hangi|soru: eril Akk; çoğul Dat
+welchem|hangi|soru: eril/nötr Dativ
+alle|hepsi, tüm|çoğul; sıfat -en alır: alle neuen
+allem|her şey|Dativ: trotz allem, vor allem (özellikle)
+aller|tüm|çoğul Genitiv
+alles|her şey|tekil nötr
+beide|her ikisi|çoğul
+beiden|her iki|Dativ ya da sıfattan önce
+wer|kim|soru, Nominativ (özne)
+wen|kimi|soru, Akkusativ
+wem|kime|soru, Dativ
+wessen|kimin|soru, Genitiv
+was|ne|soru; ilgi zamiri (alles, was …)
+wo|nerede|soru: -de (konum)
+wohin|nereye|soru: -e (yön)
+woher|nereden|soru: -den
+wann|ne zaman|soru (zaman); dolaylı soruda da wann
+wie|nasıl; gibi|soru: nasıl; karşılaştırma: so … wie
+warum|neden|soru
+wieso|neden|soru (konuşma)
+weshalb|neden|soru (resmi)
+wofür|ne için|wo + für
+womit|neyle|wo + mit
+woran|neyi (düşünmek vb.)|wo + r + an
+worauf|neyi (beklemek vb.)|wo + r + auf
+worüber|ne hakkında|wo + r + über
+wovon|neden, ne hakkında|wo + von
+wovor|neden (korkmak)|wo + vor
+worum|ne hakkında (es geht um)|wo + r + um
+dafür|bunun için|da + für (şeyi gösterir)
+damit|bununla; -sın diye|1) da + mit: bununla 2) bağlaç: …sın diye (fiil sonda)
+daran|buna, bunu|da + r + an
+darauf|buna, bunu|da + r + auf
+darüber|bunun hakkında|da + r + über
+davon|bundan|da + von
+dazu|buna, bunun için|da + zu
+darum|bu yüzden; bununla ilgili|da + r + um
+davor|bundan önce; bundan (korkmak)|da + vor
+im|-de, içinde|in + dem (Dativ, konum)
+ins|-e, içine|in + das (Akkusativ, yön)
+am|-de; (zaman) …'de|an + dem: am Montag, am Meer; Superlativ: am besten
+ans|-e (kenarına)|an + das (Akkusativ)
+aufs|üstüne|auf + das
+zum|-e|zu + dem (Dativ)
+zur|-e|zu + der (Dativ dişil)
+beim|-de; …ırken|bei + dem
+vom|-den|von + dem
+fürs|için|für + das
+durchs|içinden|durch + das
+ums|etrafına|um + das
+in|içinde, -de; içine, -e|iki yönlü edat: Wo? → Dativ, Wohin? → Akkusativ
+an|kenarında, -de; -e|iki yönlü edat; ayrıca ayrılabilen ön ek (anrufen → an)
+auf|üstünde; üstüne|iki yönlü edat; ön ek (aufstehen → auf)
+über|üzerinde; hakkında|iki yönlü edat; sprechen über + Akk
+unter|altında; arasında|iki yönlü edat
+vor|önünde; önce|iki yönlü edat; zaman: vor zwei Jahren (iki yıl önce, Dativ)
+hinter|arkasında|iki yönlü edat
+neben|yanında|iki yönlü edat
+zwischen|arasında|iki yönlü edat
+mit|ile|Dativ edatı
+nach|-e; sonra; -e göre|Dativ edatı: nach Berlin, nach dem Essen
+aus|-den (içinden); -den (köken)|Dativ edatı; ön ek (aussteigen)
+bei|-de, yanında; …ırken|Dativ edatı
+von|-den; -in; tarafından|Dativ edatı
+zu|-e; çok (zu teuer)|Dativ edatı; zu + mastar; zu + sıfat = fazla
+seit|-den beri, …dır|Dativ edatı / bağlaç; Präsens ile kullanılır
+ab|-den itibaren|Dativ edatı; ön ek (abholen)
+außer|-den başka, hariç|Dativ edatı
+gegenüber|karşısında|Dativ edatı
+für|için|Akkusativ edatı
+durch|içinden; aracılığıyla|Akkusativ edatı
+gegen|karşı; (saat) sularında|Akkusativ edatı
+ohne|-sız, olmadan|Akkusativ edatı
+um|etrafında; saatte|Akkusativ edatı; um … zu = …mek için
+bis|-e kadar|Akkusativ edatı / bağlaç
+entlang|boyunca|ismin arkasından gelir (Akk)
+wegen|yüzünden|Genitiv edatı
+trotz|-e rağmen|Genitiv edatı
+während|sırasında; -iken|Genitiv edatı / bağlaç (fiil sonda)
+statt|yerine|Genitiv edatı
+anstatt|yerine|Genitiv edatı; anstatt zu …
+innerhalb|içinde|Genitiv edatı
+außerhalb|dışında|Genitiv edatı
+und|ve|sıralı bağlaç (0. yer): fiil sırası değişmez
+aber|ama|sıralı bağlaç (0. yer)
+oder|veya|sıralı bağlaç (0. yer)
+denn|çünkü|sıralı bağlaç (0. yer); soruda vurgu parçacığı
+sondern|bilakis, -dir (olumsuzdan sonra)|nicht A, sondern B
+weil|çünkü, -dığı için|yan cümle bağlacı: fiil sona gider
+dass|ki, -dığını|yan cümle bağlacı: fiil sona gider
+ob|-ıp -madığını|yan cümle bağlacı (evet/hayır dolaylı soru): fiil sonda
+wenn|-ırsa; -dığında (tekrar)|yan cümle bağlacı: fiil sonda
+als|-dığında (geçmişte bir kez); -den (karşılaştırma); olarak|1) yan cümle: fiil sonda 2) größer als 3) als Arzt
+obwohl|-e rağmen|yan cümle bağlacı: fiil sonda
+nachdem|-dikten sonra|yan cümle bağlacı: fiil sonda
+bevor|-meden önce|yan cümle bağlacı: fiil sonda
+sobald|-ır -maz|yan cümle bağlacı
+falls|-ırsa (eğer)|yan cümle bağlacı
+je|ne kadar|je … desto
+desto|o kadar|je … desto: desto + karşılaştırma + fiil
+umso|o kadar|desto ile aynı
+so|öyle, o kadar; böylece|so … wie (kadar)
+trotzdem|yine de|bağlaç zarfı: 1. yerde, ardından fiil (devrik)
+deshalb|bu yüzden|bağlaç zarfı: devrik
+deswegen|bu yüzden|bağlaç zarfı: devrik
+dann|sonra|zarf: devrik
+danach|ondan sonra|zarf
+nicht|değil, -me|olumsuzluk: fiil, sıfat, belirli isim
+nichts|hiçbir şey|
+nie|asla|
+niemand|hiç kimse|fiil olumlu kalır
+doch|ama, yine de; evet (olumsuz soruya)|parçacık: yumuşatma (Komm doch!); cevap: doch!
+mal|bir (kere); haydi|parçacık: rica yumuşatma (Komm mal!)
+ja|evet; ya, işte|parçacık: bilinen şey (Das ist ja toll!)
+schon|zaten, çoktan|
+noch|hâlâ, daha|noch nicht = henüz değil
+gern|severek|gern + fiil = yapmayı sevmek
+lieber|tercihen|gern'in Komparativ'i
+am liebsten|en çok (severek)|gern'in Superlativ'i
+gerade|şu an; tam|
+bin|-im (olmak)|sein: ich bin
+bist|-sin|sein: du bist
+ist|-dir, olmak|sein: er/sie/es ist; Perfekt yardımcısı (ist gegangen)
+sind|-iz, -ler|sein: wir/sie/Sie sind
+seid|-siniz|sein: ihr seid; emir: Seid!
+war|idi|sein Präteritum: ich/er war
+warst|idin|sein Präteritum: du warst
+waren|idik, idiler|sein Präteritum: wir/sie waren
+wart|idiniz|sein Präteritum: ihr wart
+gewesen|olmuş|sein Partizip II (ist gewesen)
+sei|ol!; (Konj. I) imiş|sein: du emri; Konjunktiv I
+seien|olun|Seien Sie …! ; Konjunktiv I
+wäre|olurdu|sein Konjunktiv II
+wären|olurduk, olurlardı|sein Konjunktiv II
+wärst|olurdun|sein Konjunktiv II
+habe|-im var; (Perfekt yardımcısı)|haben: ich habe
+hast|-in var|haben: du hast
+hat|-i var|haben: er/sie/es hat
+haben|sahip olmak; -imiz var|haben: mastar; wir/sie haben
+habt|-iniz var|haben: ihr habt
+hab|(sahip) ol!|haben: du emri (Hab keine Angst!)
+hatte|-im vardı|haben Präteritum: ich/er hatte
+hattest|-in vardı|haben Präteritum: du
+hatten|-imiz vardı|haben Präteritum: wir/sie
+gehabt|sahip olmuş|haben Partizip II
+hätte|olurdu (sahip)|haben Konjunktiv II
+hätten|olurdu|haben Konjunktiv II
+werde|-eceğim; oluyorum|werden: ich werde (gelecek/olmak/Passiv)
+wirst|-eceksin|werden: du wirst
+wird|-ecek; oluyor; -ılıyor|werden: er wird (gelecek, olmak ya da Passiv)
+werden|olmak; -ecekler|werden: mastar; wir/sie werden
+werdet|-eceksiniz|werden: ihr werdet
+wurde|oldu; -ıldı|werden Präteritum (Passiv: wurde gebaut)
+wurden|oldular; -ıldılar|werden Präteritum çoğul
+geworden|olmuş|werden Partizip II
+worden|-ılmış|Passiv Perfekt: ist … worden
+würde|-ardı|werden Konjunktiv II (würde + mastar)
+würden|-ardık, -ardınız|Konjunktiv II
+würdest|-ardın|Konjunktiv II
+kann|-ebilirim, -ebilir|können: ich/er kann
+kannst|-ebilirsin|können: du kannst
+können|-ebilmek|können
+könnt|-ebilirsiniz|können: ihr könnt
+konnte|-ebildim|können Präteritum
+konntest|-ebildin|können Präteritum
+konnten|-ebildik|können Präteritum
+könnte|-ebilirdi; -ebilir misiniz (kibar)|können Konjunktiv II
+könnten|-ebilirdiniz (kibar)|Konjunktiv II
+muss|-meliyim, zorunda|müssen: ich/er muss
+musst|-melisin|müssen: du musst
+müssen|zorunda olmak|müssen
+müsst|-melisiniz|müssen: ihr
+musste|zorunda kaldım|müssen Präteritum
+mussten|zorunda kaldık|müssen Präteritum
+müsste|-mesi gerekirdi|müssen Konjunktiv II
+will|istiyorum, istiyor|wollen: ich/er will
+willst|istiyorsun|wollen: du willst
+wollen|istemek|wollen
+wollt|istiyorsunuz|wollen: ihr
+wollte|istedim; -ecektim|wollen Präteritum
+wollten|istedik|wollen Präteritum
+soll|-meli (başkası istedi); -eyim mi|sollen: ich/er soll
+sollst|-melisin|sollen: du
+sollen|-meli|sollen
+sollte|-meliydi; -meli (tavsiye)|sollen Präteritum / Konjunktiv II
+solltest|-melisin (tavsiye)|sollen Konjunktiv II
+sollten|-meliyiz (tavsiye)|sollen Konjunktiv II
+darf|-ebilir miyim (izin)|dürfen: ich/er darf
+darfst|-ebilirsin (izin)|dürfen: du
+dürfen|izinli olmak|dürfen
+durfte|izin vardı|dürfen Präteritum
+dürfte|muhtemelen|dürfen Konjunktiv II
+mag|seviyorum, seviyor|mögen: ich/er mag
+magst|seviyorsun|mögen: du
+mögen|sevmek|mögen
+mochte|severdim|mögen Präteritum
+möchte|istiyorum (kibar)|möchten: ich/er möchte
+möchtest|istiyor musun (kibar)|möchten: du
+möchten|istemek (kibar)|möchten: wir/sie/Sie
+weiß|biliyorum, biliyor|wissen: ich/er weiß
+weißt|biliyorsun|wissen: du weißt
+wusste|biliyordum|wissen Präteritum
+gewusst|bilmiş|wissen Partizip II
+gibt|veriyor; (es gibt) var|geben: er gibt; es gibt = var
+gab|verdi; (es gab) vardı|geben Präteritum
+lass|bırak; hadi|lassen: du emri; Lass uns … = hadi …elim
+lasst|bırakın; hadi|lassen: ihr emri
+lässt|bırakıyor; yaptırıyor|lassen: du/er lässt
+ließ|bıraktı|lassen Präteritum
+gefällt|hoşuna gidiyor|gefallen: es gefällt + Dativ
+mach|yap!|machen: du emri
+komm|gel!|kommen: du emri
+sag|söyle!|sagen: du emri
+gib|ver!|geben: du emri (e → i)
+nimm|al!|nehmen: du emri
+nimmst|alıyorsun|nehmen: du
+nimmt|alıyor|nehmen: er
+lies|oku!|lesen: du emri
+liest|okuyorsun, okuyor|lesen: du/er
+iss|ye!|essen: du emri
+isst|yiyorsun, yiyor|essen: du/er
+sprich|konuş!|sprechen: du emri
+sprichst|konuşuyorsun|sprechen: du
+spricht|konuşuyor|sprechen: er
+hilf|yardım et!|helfen: du emri
+hilfst|yardım ediyorsun|helfen: du
+hilft|yardım ediyor|helfen: er
+sieh|bak!|sehen: du emri
+siehst|görüyorsun|sehen: du
+sieht|görüyor|sehen: er
+fährst|gidiyorsun (araçla)|fahren: du (a → ä)
+fährt|gidiyor (araçla)|fahren: er
+fahr|sür!, git!|fahren: du emri
+schläfst|uyuyorsun|schlafen: du
+schläft|uyuyor|schlafen: er
+hör|dinle!|hören: du emri
+vergiss|unutma!|vergessen: du emri
+zieh|çek!, giy!|ziehen: du emri
+setz|otur!|setzen: du emri (setz dich)
+denk|düşün!|denken: du emri
+erzähl|anlat!|erzählen: du emri
+beeil|acele et!|sich beeilen: du emri
+schick|gönder!|schicken: du emri
+weck|uyandır!|wecken: du emri
+wirf|at!|werfen: du emri
+ruf|ara!|rufen/anrufen: du emri
+hab|sahip ol!|haben: du emri
+tun|yapmak|tun
+tat|yaptı|tun Präteritum
+weh|acı|wehtun = acıtmak (tut weh)
+leid|üzgün|es tut mir leid = üzgünüm
+weg|gitmiş, yok; uzağa|zarf / ayrılabilen ön ek (weggehen)
+hin|oraya|yön ön eki (hingehen)
+her|buraya|yön ön eki (herkommen)
+herein|içeri (buraya)|
+zurück|geri|ön ek (zurückkommen)
+vorbei|uğrayarak, geçerek|ön ek (vorbeikommen)
+fern|uzak|fernsehen = TV izlemek (sieht … fern)
+teil|parça|teilnehmen = katılmak (nimmt … teil)
+statt|yerine|stattfinden = gerçekleşmek (findet … statt)
+kennen|tanımak|kennenlernen = tanışmak
+spazieren|gezmek|spazieren gehen = yürüyüşe çıkmak
+allein|yalnız|
+bisschen|biraz|ein bisschen
+ganz|bütün, tamamen|
+ganze|bütün|ganz + -e
+ganzen|bütün|ganz + -en
+eben|tam; işte|parçacık
+etwa|yaklaşık|
+etwas|bir şey; biraz|
+viel|çok|
+viele|birçok|çoğul
+vielen|çok|Vielen Dank
+mehr|daha çok|viel'in Komparativ'i
+meisten|en çok|am meisten / die meisten
+wenig|az|
+weniger|daha az|
+kaum|neredeyse hiç; -ır -maz|
+ganz|tamamen|
+pro|başına|pro Monat = ayda
+herzlich|içten|
+willkommen|hoş geldin(iz)|
+dank|sayesinde; teşekkür|Vielen Dank
+moment|an|Einen Moment!
+ende|son|das Ende
+anfang|başlangıç|der Anfang
+arbeit|iş|die Arbeit
+spaß|eğlence|Spaß machen/haben
+ahnung|fikir, bilgi|keine Ahnung = hiç bilmiyorum
+besuch|ziyaret; misafir|der Besuch
+hilfe|yardım|die Hilfe
+wort|kelime; söz|das Wort, çoğul Wörter/Worte
+wörter|kelimeler|das Wort'un çoğulu
+hände|eller|die Hand'ın çoğulu
+zähne|dişler|der Zahn'ın çoğulu
+bücher|kitaplar|das Buch'un çoğulu
+busse|otobüsler|der Bus'un çoğulu
+gäste|misafirler|der Gast'ın çoğulu
+personen|kişiler|die Person'un çoğulu
+museen|müzeler|das Museum'un çoğulu
+polizisten|polis|der Polizist (n-Dekl.)
+brief|mektup|der Brief
+job|iş|der Job
+pizza|pizza|die Pizza
+café|kafe|das Café
+text|metin|der Text
+ball|top|der Ball
+pass|pasaport|der Pass
+party|parti|die Party
+vase|vazo|die Vase
+mauer|duvar|die Mauer
+zettel|kâğıt parçası|der Zettel
+schublade|çekmece|die Schublade
+schokolade|çikolata|die Schokolade
+telefon|telefon|das Telefon
+dokument|belge|das Dokument
+haustür|ev kapısı|die Haustür
+hauptbahnhof|merkez gar|der Hauptbahnhof
+könig|kral|der König
+lehrerin|kadın öğretmen|die Lehrerin
+ärztin|kadın doktor|die Ärztin
+informatik|bilgisayar bilimi|die Informatik
+diabetes|şeker hastalığı|der Diabetes
+niveau|seviye|das Niveau
+bestes|en iyisi|sein Bestes geben
+träume|rüyalar; hayal ediyorum|der Traum çoğul; träumen: ich träume
+länger|daha uzun|lang'ın Komparativ'i
+kürzer|daha kısa|kurz'un Komparativ'i
+größte|en büyük|groß'un Superlativ'i
+liebsten|en çok (severek)|am liebsten
+schlafende|uyuyan|Partizip I: schlafend + e
+lächelnde|gülümseyen|Partizip I
+zerbrochene|kırık|Partizip II + e
+berlin|Berlin|şehir adı (artikelsiz)
+münchen|Münih|şehir
+köln|Köln|şehir
+hamburg|Hamburg|şehir
+istanbul|İstanbul|şehir
+ankara|Ankara|şehir
+izmir|İzmir|şehir
+bonn|Bonn|şehir
+paris|Paris|şehir
+wien|Viyana|şehir
+italien|İtalya|ülke (artikelsiz)
+weber|Weber|soyadı
+kaya|Kaya|soyadı
+mahsun|Mahsun|isim
+ali|Ali|isim
+ayşe|Ayşe|isim
+can|Can|isim
+siemens|Siemens|şirket adı
+c1|C1|dil seviyesi
+angerufen|aramış|anrufen Partizip II (an-ge-rufen)
+verstanden|anlamış|verstehen Partizip II (ver- → ge- yok)
+lege|koyuyorum (yatay)|legen: ich lege
+angefangen|başlamış|anfangen Partizip II
+gewartet|beklemiş|warten Partizip II (-et)
+mitkommen|birlikte gelmek|ayrılabilen: mit + kommen
+anzurufen|aramayı|anrufen zu-mastar (an-zu-rufen)
+eingeschlafen|uyuyakalmış|einschlafen Partizip II (sein)
+ankam|vardı|ankommen Präteritum (kam … an)
+wiedersehen|yeniden görüşmek|Auf Wiedersehen = hoşça kalın
+eingekauft|alışveriş yapmış|einkaufen Partizip II
+aufzustehen|kalkmayı|aufstehen zu-mastar
+fangen|başlıyoruz (anfangen)|anfangen: wir fangen … an
+beantworte|cevaplıyorum|beantworten: ich beantworte (+ Akk)
+abzuschließen|kilitlemeyi|abschließen zu-mastar
+aufgehört|bırakmış, durmuş|aufhören Partizip II
+versprochen|söz vermiş|versprechen Partizip II
+geregnet|yağmur yağmış|regnen Partizip II (es hat geregnet)
+verstand|anladı|verstehen Präteritum
+aufgewacht|uyanmış|aufwachen Partizip II (sein)
+gefeiert|kutlamış|feiern Partizip II
+abgefahren|kalkmış (araç)|abfahren Partizip II (sein)
+dahin|oraya; o zamana|bis dahin = o zamana kadar
+gibst|veriyorsun|geben: du gibst (e → i)
+empfiehlst|öneriyorsun|empfehlen: du (e → ie)
+triffst|buluşuyorsun|treffen: du triffst
+lieblingstag|en sevdiğim gün|der Lieblingstag (Liebling + Tag)
+information|bilgi|die Information (-ion → die)
+informationen|bilgiler|die Information çoğul
+elif|Elif|isim
+gebäude|bina|das Gebäude
+handynummer|cep numarası|die Handynummer
+stühle|sandalyeler|der Stuhl çoğul
+städte|şehirler|die Stadt çoğul
+brüder|erkek kardeşler|der Bruder çoğul
+bursa|Bursa|şehir
+lehrerinnen|kadın öğretmenler|die Lehrerin çoğul
+freundinnen|kız arkadaşlar|die Freundin çoğul
+väter|babalar|der Vater çoğul
+mütter|anneler|die Mutter çoğul
+häuser|evler|das Haus çoğul
+männer|adamlar|der Mann çoğul
+länder|ülkeler|das Land çoğul
+europa|Avrupa|kıta adı
+äpfel|elmalar|der Apfel çoğul
+vergehen|geçmek (zaman)|vergehen
+nächte|geceler|die Nacht çoğul
+füße|ayaklar|der Fuß çoğul
+ärzte|doktorlar|der Arzt çoğul
+züge|trenler|der Zug çoğul
+nirgends|hiçbir yerde|
+gar|hiç (gar nicht)|gar nicht = hiç de değil
+überhaupt|hiç; genel olarak|überhaupt kein = hiç yok
+wunder|mucize|das Wunder; kein Wunder = şaşılacak şey yok
+los|olan (Was ist los?)|los sein = olmak; los! = haydi
+einunddreißig|otuz bir|31 (bir + ve + otuz)
+siebenundsechzig|altmış yedi|67
+neunundneunzig|doksan dokuz|99
+dreiundzwanzig|yirmi üç|23
+dreiundvierzig|kırk üç|43
+dreiundzwanzigsten|yirmi üçüncü|sıra sayısı + -en (am …)
+zwanzigsten|yirminci|sıra sayısı + -en
+hausnummer|kapı numarası|die Hausnummer
+neunzehnhundertneunzig|bin dokuz yüz doksan|1990 (yüzlerle okunur)
+zweitausendsechsundzwanzig|iki bin yirmi altı|2026
+dreihunderttausend|üç yüz bin|300.000
+einwohner|nüfus, sakinler|der Einwohner (çoğul aynı)
+mitternacht|gece yarısı|die Mitternacht
+datum|tarih|das Datum
+komma|virgül|das Komma (ondalık)
+thomas|Thomas|isim
+sache|şey, mesele|die Sache
+grüß|selamla!|grüßen: du emri
+geändert|değiştirmiş|ändern Partizip II
+wunderschön|harika|sıfat
+stift|kalem|der Stift
+babysitter|bebek bakıcısı|der Babysitter
+erklär|açıkla!|erklären: du emri
+eingefallen|aklına gelmiş|einfallen Partizip II (sein + Dativ)
+fernbedienung|kumanda|die Fernbedienung
+bieten|sunuyoruz|anbieten: wir bieten … an
+biete|sunuyorum|anbieten: ich biete … an
+experten|uzmanlar|der Experte çoğul (n-Dekl.)
+klar|net, açık|
+qualität|kalite|die Qualität
+annas|Anna'nın|özel isim + s (Genitiv)
+mahsuns|Mahsun'un|özel isim + s (Genitiv)
+peters|Peter'in|özel isim + s (Genitiv)
+hauptstadt|başkent|die Hauptstadt
+ergebnisse|sonuçlar|das Ergebnis çoğul
+wände|duvarlar|die Wand çoğul
+direktor|müdür|der Direktor
+tunnel|tünel|der Tunnel
+schaut|bakıyor|schauen: er schaut
+bayern|Bayern (takım/eyalet)|özel isim
+rad|bisiklet; tekerlek|das Rad
+kämpft|mücadele ediyor|kämpfen: sie kämpft
+dreht|dönüyor|sich drehen: dreht sich
+holz|tahta, odun|das Holz
+raus|dışarı|heraus'un kısası
+picasso|Picasso|ressam
+geklappt|işe yaramış|klappen Partizip II
+klappt|işe yarıyor|klappen: es klappt
+nächster|sonraki|nah Superlativ + -er
+nah|yakın|
+übernachtet|geceliyor, kalıyor|übernachten: er übernachtet
+übernachten|geceyi geçirmek|
+steckt|sokulu duruyor|stecken: es steckt (Wo? Dativ)
+stecke|sokuyorum|stecken: ich stecke (Wohin? Akk)
+gelegt|koymuş (yatay)|legen Partizip II
+bau|inşaat|der Bau
+usa|ABD|die USA (çoğul ülke)
+stell|koy (dik)!|stellen: du emri
+leg|koy (yatay)!|legen: du emri
+altstadt|eski şehir|die Altstadt
+deinetwegen|senin için / yüzünden|wegen + du
+meinetwegen|bana kalırsa; benim yüzümden|wegen + ich
+kälte|soğuk|die Kälte
+müdigkeit|yorgunluk|die Müdigkeit
+lächelt|gülümsüyor|lächeln: er lächelt
+öffnungszeiten|çalışma saatleri|die Öffnungszeit çoğul
+hohen|yüksek|hoch + -en (h düşer: hohe)
+gestoppt|durdurulmuş|stoppen Partizip II
+gesperrt|kapatılmış|sperren Partizip II
+wetterberichts|hava raporunun|der Wetterbericht Genitiv
+system|sistem|das System
+bauarbeiten|inşaat çalışmaları|die Bauarbeiten (çoğul)
+berät|danışmanlık yapıyor|beraten: er berät
+volk|halk|das Volk
+zoo|hayvanat bahçesi|der Zoo
+elefanten|fil|der Elefant (n-Dekl.)
+geehrter|sayın|geehrt + -er (Sehr geehrter Herr)
+soldat|asker|der Soldat
+soldaten|asker(i)|n-Dekl.
+fotografen|fotoğrafçı|der Fotograf (n-Dekl.)
+biologen|biyolog|der Biologe (n-Dekl.)
+held|kahraman|der Held
+helden|kahraman(ı)|n-Dekl.
+namens|ismin|der Name Genitiv (-ns)
+ganzem|bütün|von ganzem Herzen (Dat)
+kandidat|aday|der Kandidat
+kandidaten|aday(ı)|n-Dekl.
+patient|hasta|der Patient
+patienten|hasta(yı)|n-Dekl.
+reinkommen|içeri girmek|herein + kommen
+alkohol|alkol|der Alkohol
+speisen|yemekler|die Speise çoğul
+schwierig|zor|
+losfahren|yola çıkmak|ayrılabilen: fährt … los
+räume|topluyorum|aufräumen: ich räume … auf
+tafel|tahta|die Tafel
+wache|uyanıyorum|aufwachen: ich wache … auf
+verschlafen|uyuyakalmak|ver- + schlafen
+kolumbus|Kolomb|tarihî kişi
+amerika|Amerika|kıta
+entlassen|işten çıkarmış|entlassen Partizip II (aynı)
+empfängt|ağırlıyor|empfangen: er empfängt
+missverstanden|yanlış anlamış|missverstehen Partizip II
+versuch|deneme|der Versuch
+misslungen|başarısız olmuş|misslingen Partizip II
+zerbrochen|kırılmış|zerbrechen Partizip II
+schild|tabela|das Schild
+beschließen|karar vermek|
+beschlossen|karar vermiş|beschließen Partizip II
+verspricht|söz veriyor|versprechen: er verspricht
+schlaf|uyu!|schlafen: du emri
+lauf|koş!|laufen: du emri
+freu|sevin!|sich freuen: du emri
+steh|kalk!|aufstehen: du emri (Steh auf!)
+leiser|daha sessiz|leise Komparativ
+bleib|kal!|bleiben: du emri
+glaub|inan!|glauben: du emri
+geht's|nasıl gidiyor|geht es kısaltması
+anschnallen|kemer bağlamak|
+rasiert|tıraş oluyor|sich rasieren: er rasiert sich
+kämm|tara!|kämmen: du emri
+entschieden|karar vermiş|entscheiden Partizip II
+ruh|dinlen!|sich ausruhen: du emri (Ruh dich aus)
+bewirbt|başvuruyor|sich bewerben: sie bewirbt sich
+langweile|sıkılıyorum|sich langweilen: ich langweile mich
+ferien|tatil|die Ferien (çoğul)
+träumst|hayal ediyorsun|träumen: du
+gott|Tanrı|der Gott
+verkehr|trafik|der Verkehr
+diskutieren|tartışmak|
+geärgert|sinirlenmiş|sich ärgern Partizip II
+nachgedacht|düşünmüş|nachdenken Partizip II
+gerechnet|hesaplamış; beklemiş|rechnen Partizip II (rechnen mit)
+hältst|düşünüyorsun|halten: du hältst (halten von = hakkında düşünmek)
+renovieren|yenilemek|
+färben|boyamak|
+ausgehen|dışarı çıkmak|
+lösen|çözmek|
+bauen|inşa etmek|
+schirm|şemsiye|der Schirm
+kennenzulernen|tanışmayı|kennenlernen zu-mastar
+einzukaufen|alışveriş yapmayı|einkaufen zu-mastar
+aßen|yedik|essen Präteritum (wir aßen)
+kamst|geldin|kommen Präteritum (du kamst)
+rom|Roma|şehir
+mitgebracht|getirmiş (yanında)|mitbringen Partizip II
+aufgeräumt|toplamış|aufräumen Partizip II
+eingeladen|davet etmiş|einladen Partizip II
+kennengelernt|tanışmış|kennenlernen Partizip II
+erkannt|tanımış|erkennen Partizip II
+aufgemacht|açmış|aufmachen Partizip II
+hingefallen|düşmüş|hinfallen Partizip II (sein)
+eingestiegen|binmiş|einsteigen Partizip II (sein)
+ausgestiegen|inmiş|aussteigen Partizip II (sein)
+abgeschickt|göndermiş|abschicken Partizip II
+mitgekommen|birlikte gelmiş|mitkommen Partizip II (sein)
+ferngesehen|TV izlemiş|fernsehen Partizip II
+angemeldet|kaydolmuş|sich anmelden Partizip II
+gedauert|sürmüş|dauern Partizip II
+runtergefallen|aşağı düşmüş|runterfallen Partizip II (sein)
+cola|kola|die Cola
+fuhren|gittik (araçla)|fahren Präteritum (wir fuhren)
+trafen|buluştuk|treffen Präteritum
+new|New|New York
+york|York|New York
+prinzessin|prenses|die Prinzessin
+goldenen|altın|golden + -en
+goethe|Goethe|Alman yazar (1749–1832)
+frankfurt|Frankfurt|şehir
+weimar|Weimar|şehir
+stiegen|arttı|steigen Präteritum (sie stiegen)
+deckte|kurdu (sofra)|decken Präteritum
+wussten|biliyorduk|wissen Präteritum
+wüsste|bilseydi|wissen Konjunktiv II
+saßen|oturuyorduk|sitzen Präteritum
+ankamen|vardık|ankommen Präteritum (wir kamen … an)
+dieb|hırsız|der Dieb
+geheiratet|evlenmiş|heiraten Partizip II
+gingen|gittik|gehen Präteritum (wir gingen)
+vorgestellt|tanıtmış; hayal etmiş|vorstellen Partizip II
+dreimal|üç kez|-mal = kez
+portemonnaie|cüzdan|das Portemonnaie
+jahrelang|yıllarca|
+feuer|ateş|das Feuer
+zuvor|daha önce|
+klappen|işe yaramak|es klappt
+tom|Tom|isim
+zurückkommen|geri gelmek|ayrılabilen
+zurückkommst|geri geliyorsun|zurückkommen: du (yan cümlede bitişik)
+renoviert|yenilemiş|renovieren Partizip II (-ieren → ge- yok)
+gelandet|inmiş (uçak)|landen Partizip II (sein)
+italienische|İtalyan|italienisch + -e
+heutige|bugünkü|heutig + -e
+polen|Polonya|ülke
+wasch|yıka!|waschen: du emri
+glückwunsch|tebrik|der Glückwunsch
+weihnachten|Noel|Weihnachten (çoğul)
+besserung|iyileşme|Gute Besserung = geçmiş olsun
+hohes|yüksek|hoch + -es (c düşer)
+tolles|harika|toll + -es
+bedeutet|anlamına geliyor|bedeuten: es bedeutet
+stopp|dur|
+blonde|sarı (saç)|blond + -e
+fließendes|akıcı|fließend + -es
+extra|ekstra|
+dunkle|koyu|dunkel + -e (e düşer)
+gesünder|daha sağlıklı|gesund Komparativ
+kehren|süpürmek|
+kälter|daha soğuk|kalt Komparativ
+größten|en büyük|am größten
+höchsten|en yüksek|hoch → am höchsten
+kältesten|en soğuk|am kältesten (-e- araya)
+bester|en iyi|gut Superlativ + -er
+schönste|en güzel|schön Superlativ + -e
+teuerste|en pahalı|teuer Superlativ + -e
+billigste|en ucuz|billig Superlativ + -e
+modell|model|das Modell
+schnelleren|daha hızlı|schneller + -en
+anzufangen|başlamayı|anfangen zu-mastar
+schwieriger|daha zor|schwierig Komparativ
+näher|daha yakın|nah Komparativ
+wenigsten|en az|am wenigsten
+weinendes|ağlayan|Partizip I + -es
+vorsicht|dikkat|die Vorsicht
+fahrender|hareket eden|Partizip I + -er
+fahrenden|hareket eden|Partizip I + -en
+lachend|gülerek|Partizip I (zarf)
+schweigend|susarak|Partizip I (zarf)
+kommende|gelecek|Partizip I: kommend + -e
+gebrauchtes|kullanılmış|Partizip II + -es
+gestohlene|çalınmış|Partizip II + -e
+verlorene|kaybedilmiş|Partizip II + -e
+gepressten|sıkılmış|Partizip II + -en
+orangensaft|portakal suyu|der Orangensaft
+bezahlter|ücretli|Partizip II + -er
+ausgefüllte|doldurulmuş|Partizip II + -e
+reisende|yolcu|isimleşmiş Partizip I
+reisenden|yolcular|isimleşmiş, çoğul
+angestellter|çalışan|isimleşmiş: ein Angestellter
+vorsitzende|başkan|isimleşmiş Partizip I
+studierenden|öğrenciler|isimleşmiş, çoğul
+singend|şarkı söyleyerek|Partizip I zarf
+völlig|tamamen|
+gelaunt|ruh hâlinde|gut gelaunt = keyifli
+wachsende|büyüyen|Partizip I + -e
+beeindruckt|etkilemiş|beeindrucken Partizip II
+abfährt|kalkıyor|abfahren: er fährt … ab (yan cümlede bitişik)
+abgesagt|iptal edilmiş|absagen Partizip II
+deckst|kuruyorsun (sofra)|decken: du deckst
+entweder|ya|entweder … oder = ya … ya
+anderer|başka|ander + -er; anderer Meinung sein = farklı düşünmek
+meldet|haber veriyor|sich melden: er meldet sich
+vegetarier|vejetaryen|der Vegetarier
+erneut|yeniden|
+london|Londra|şehir
+gestrichen|kaldırılmış, silinmiş|streichen Partizip II
+wohlgefühlt|iyi hissetmiş|sich wohlfühlen Partizip II
+umweg|dolambaçlı yol|der Umweg
+hart|sert; çok (çalışmak)|
+mitkommst|birlikte geliyorsun|mitkommen: du (yan cümlede bitişik)
+tatsache|gerçek, olgu|die Tatsache
+schlimm|kötü|
+aufgibt|pes ediyor|aufgeben: man gibt … auf
+sorg|sağla!|sorgen für: du emri
+bezweifle|şüphe ediyorum|bezweifeln: ich bezweifle
+hauptsache|asıl önemli olan|die Hauptsache
+akzeptieren|kabul etmek|
+zugegeben|itiraf etmiş|zugeben Partizip II
+lotto|loto|das Lotto
+nachsehen|bakmak, kontrol etmek|
+frag|sor!|fragen: du emri
+zurückkommt|geri geliyor|zurückkommen: er (yan cümlede bitişik)
+gespannt|meraklı, heyecanlı|gespannt sein = merakla beklemek
+prüfen|kontrol etmek|
+angaben|bilgiler|die Angabe çoğul
+zweifle|şüphe ediyorum|zweifeln: ich zweifle
+lächelte|gülümsedi|lächeln Präteritum
+heraus|dışarı|
+still|sessiz|
+bekam|aldı|bekommen Präteritum
+anrief|aradı|anrufen Präteritum (rief … an; yan cümlede bitişik)
+pilot|pilot|der Pilot
+anna|Anna|isim
+kehrten|döndüler|zurückkehren Präteritum (kehrten … zurück)
+nötig|gerekli|
+reinkam|içeri girdi|reinkommen Präteritum (yan cümlede bitişik)
+melden|haber vermek|Melden Sie sich = bize ulaşın
+schliefen|uyuyorduk|schlafen Präteritum
+eingebrochen|(eve) zorla girmiş|einbrechen Partizip II
+losfährst|yola çıkıyorsun|losfahren: du (yan cümlede bitişik)
+anfängt|başlıyor|anfangen: er (yan cümlede bitişik)
+währenddessen|bu sırada|zarf
+buffet|açık büfe|das Buffet
+hingesetzt|oturmuş|sich hinsetzen Partizip II
+ausgefüllt|doldurmuş|ausfüllen Partizip II
+blieben|kaldık, kaldılar|bleiben Präteritum
+weitergearbeitet|çalışmaya devam etmiş|weiterarbeiten Partizip II
+durchgefallen|(sınavda) kalmış|durchfallen Partizip II (sein)
+unfreundlich|kaba, soğuk|un- + freundlich
+intensiver|yoğun|intensiv + -er (artikelsiz Gen)
+abzunehmen|kilo vermeyi|abnehmen zu-mastar
+hereinzulassen|içeri bırakmayı|hereinlassen zu-mastar
+frieren|üşümek|
+wozu|ne için|wo + zu
+missverständnisse|yanlış anlamalar|das Missverständnis çoğul
+situation|durum|die Situation
+rein|içeri|herein'in kısası
+ausfiel|iptal oldu|ausfallen Präteritum (yan cümlede bitişik)
+wahr|gerçek, doğru|
+abgebaut|azaltılmış, sökülmüş|abbauen Partizip II
+tränen|gözyaşları|die Träne çoğul
+kamen|geldiler|kommen Präteritum
+weder|ne|weder … noch = ne … ne de
+sowohl|hem|sowohl … als auch = hem … hem de
+noch|hâlâ; daha; ne de|weder … noch
+podcasts|podcast'ler|der Podcast çoğul
+dadurch|bu sayede|dadurch, dass = -mesi sayesinde
+computerspiele|bilgisayar oyunları|das Computerspiel çoğul
+verspäte|gecikiyorum|sich verspäten: ich verspäte mich
+stadtleben|şehir hayatı|das Stadtleben
+abgenommen|kilo vermiş|abnehmen Partizip II
+wodurch|ne sayesinde|wo + durch
+unterschrieben|imzalamış|unterschreiben Partizip II
+anzuschnallen|kemer bağlamayı|anschnallen zu-mastar
+anzuklopfen|kapıyı çalmayı|anklopfen zu-mastar
+nachzudenken|düşünmeyi|nachdenken zu-mastar
+herum|etrafında|herumsitzen = boş boş oturmak
+nickte|başını salladı|nicken Präteritum
+gestartet|başlatmış|starten Partizip II
+ausfällt|iptal oluyor|ausfallen: er (yan cümlede bitişik)
+einverstanden|razı, mutabık|einverstanden sein
+dazwischenkommt|araya giriyor (aksilik)|dazwischenkommen (yan cümlede bitişik)
+vorausgesetzt|… şartıyla|vorausgesetzt, dass
+wenden|başvurmak|sich wenden an + Akk
+brandes|yangının|der Brand Genitiv
+mitmachen|katılmak|
+angenommen|diyelim ki; kabul edilmiş|annehmen Partizip II
+zentral|merkezi|
+beides|ikisi (birden)|
+nachfrage|talep|die Nachfrage
+hinaus|dışarı; ötesine|darüber hinaus = bunun ötesinde
+erkältest|üşütüyorsun|sich erkälten: du erkältest dich
+andernfalls|aksi hâlde|resmi zarf
+mahngebühren|gecikme ücretleri|die Mahngebühr çoğul
+berechnen|hesaplamak, ücret almak|
+spaziergang|yürüyüş|der Spaziergang
+allen|herkes(e)|alle'nin Dativ'i
+japan|Japonya|ülke
+schraubenzieher|tornavida|der Schraubenzieher
+insgesamt|toplamda, genel olarak|
+erstens|birincisi|
+zweitens|ikincisi|
+worten|kelimeler(le)|mit anderen Worten = başka bir deyişle
+ebenso|aynı şekilde|
+erhaltung|koruma, sürdürme|die Erhaltung
+gestiegenen|artmış|steigen Partizip II + -en
+abreiste|ayrıldı (yolculuğa)|abreisen Präteritum (yan cümlede bitişik)
+abreise|ayrılış|die Abreise
+vorliegt|mevcut oluyor, çıkıyor|vorliegen: es liegt vor (yan cümlede bitişik)
+vorliegen|mevcut olmak|das Vorliegen = mevcudiyet
+ergebnisses|sonucun|das Ergebnis Genitiv
+hoher|yüksek|hoch + -er (c düşer)
+dessen|onun (eril/nötr), ki onun|ilgi zamiri Genitiv (der/das): der Mann, dessen Auto …
+deren|onların, onun (dişil)|ilgi zamiri Genitiv (die/çoğul): die Frau, deren Sohn …
+denen|onlara (ki)|ilgi zamiri Dativ çoğul: die Kinder, denen ich helfe
+kollegin|kadın iş arkadaşı|die Kollegin
+gegründet|kurmuş|gründen Partizip II
+toll|harika|
+tolle|harika|toll + -e
+kita|kreş|die Kita (Kindertagesstätte)
+bellt|havlıyor|bellen: er bellt
+verdanke|borçluyum (minnet)|verdanken + Dat
+besichtigt|gezmiş (görmek için)|besichtigen Partizip II
+nachbarin|kadın komşu|die Nachbarin
+aufgewachsen|büyümüş|aufwachsen Partizip II (sein)
+super|süper|
+touristin|kadın turist|die Touristin
+politikerin|kadın politikacı|die Politikerin
+ministerin|kadın bakan|die Ministerin
+geantwortet|cevap vermiş|antworten Partizip II
+heidelberg|Heidelberg|şehir
+thema|konu|das Thema, çoğul Themen
+international|uluslararası|
+wundern|şaşırmak|sich wundern über
+besorgen|temin etmek, halletmek|
+japanisch|Japonca|das Japanisch(e)
+art|tür, tarz|die Art; die Art und Weise = tarz
+weise|şekil, yol; bilge|die Weise
+würde|-ardı|werden Konjunktiv II: würde + mastar
+würdest|-ardın|werden Konjunktiv II
+wärst|olurdun|sein Konjunktiv II (du)
+hättest|olurdu (senin)|haben Konjunktiv II (du)
+flügel|kanatlar|der Flügel (çoğul aynı)
+käme|gelse, gelirdi|kommen Konjunktiv II
+gäbe|olsa (var)|geben Konjunktiv II: es gäbe = olsa
+fände|bulurdu|finden Konjunktiv II
+mitkämst|birlikte gelsen|mitkommen Konjunktiv II (du)
+wär's|olur(du)|wäre es kısaltması
+ginge|gitse|gehen Konjunktiv II: wenn es nach mir ginge = bana kalsa
+gingen|gitsek; gittik|gehen Präteritum / Konjunktiv II
+welt|dünya|die Welt
+bereisen|gezmek (ülke vb.)|
+abgeholt|almış (birini)|abholen Partizip II
+losgefahren|yola çıkmış|losfahren Partizip II (sein)
+wach|uyanık|
+aufgepasst|dikkat etmiş|aufpassen Partizip II
+fall|durum, vaka|der Fall
+schlimmer|daha kötü|schlimm Komparativ
+noten|notlar|die Note çoğul
+anwalt|avukat|der Anwalt
+gefallen|iyilik; hoşuna gitmek|der Gefallen = iyilik; gefallen + Dat
+geliefert|teslim edilmiş|liefern Partizip II
+briefe|mektuplar|der Brief çoğul
+verschickt|gönderilmiş|verschicken Partizip II
+operiert|ameliyat edilmiş|operieren Partizip II
+gefasst|yakalanmış|fassen Partizip II
+wachse|büyürmüş, büyüyor (aktarma)|wachsen Konjunktiv I
+festgenommen|gözaltına alınmış|festnehmen Partizip II
+wurdest|oldun; -ıldın|werden Präteritum (du)
+blitz|yıldırım|der Blitz
+china|Çin|ülke
+importiert|ithal edilmiş|importieren Partizip II
+verschoben|ertelenmiş|verschieben Partizip II
+gefeuert|kovulmuş|feuern Partizip II
+abgegeben|teslim edilmiş, verilmiş|abgeben Partizip II
+bewohnt|içinde oturulan|bewohnen Partizip II
+gespeichert|kaydedilmiş|speichern Partizip II
+eingehalten|uyulmuş|einhalten Partizip II
+vermieden|önlenmiş|vermeiden Partizip II
+gedeckt|kurulmuş (sofra)|decken Partizip II
+fleck|leke|der Fleck
+schrift|yazı|die Schrift
+abzugeben|teslim edilmesi|abgeben zu-mastar
+mitzuführen|yanında taşınması|mitführen zu-mastar
+trinkbar|içilebilir|-bar sıfat
+lesbar|okunabilir|-bar sıfat
+essbar|yenebilir|-bar sıfat
+machbar|yapılabilir|-bar sıfat
+lösbar|çözülebilir|-bar sıfat
+erreichbar|ulaşılabilir|-bar sıfat
+unvorstellbar|hayal edilemez|un- + -bar
+vorhersehbar|öngörülebilir|-bar sıfat
+verliehen|verilmiş (ödül)|verleihen Partizip II
+kämen|gelselerdi; gelecekleri (aktarma)|kommen Konjunktiv II
+gramm|gram|das Gramm
+sei|imiş, olduğu (aktarma); ol!|sein Konjunktiv I; du emri
+könne|-ebilirmiş|können Konjunktiv I
+müsse|-meliymiş|müssen Konjunktiv I
+wolle|istermiş|wollen Konjunktiv I
+solle|-meliymiş (emir aktarma)|sollen Konjunktiv I
+wisse|bilirmiş|wissen Konjunktiv I
+möge|-sın (dilek, rica aktarma)|mögen Konjunktiv I
+abfahre|kalkarmış|abfahren Konjunktiv I
+fortgesetzt|sürdürülmüş|fortsetzen Partizip II
+nebenbei|yan iş olarak, bu arada|
+fitter|daha formda|fit Komparativ
+stellt|koyuyor; soruyor (Frage)|stellen: er stellt
+gestellt|konmuş; sorulmuş|stellen Partizip II
+gestellte|sorulan|gestellt + -e
+verfügung|kullanım, emir|zur Verfügung stehen = hazır olmak
+druck|baskı|der Druck
+benutzung|kullanım|die Benutzung (benutzen)
+einsparung|tasarruf|die Einsparung (einsparen)
+beginn|başlangıç|der Beginn (beginnen)
+baut|inşa ediyor|bauen: er baut
+reformiert|reforme ediyor|reformieren
+steuersystem|vergi sistemi|das Steuersystem
+steuersystems|vergi sisteminin|Genitiv
+wachstum|büyüme|das Wachstum (wachsen)
+teilnahme|katılım|die Teilnahme (teilnehmen)
+einreichung|sunma, başvuru|die Einreichung (einreichen)
+zunahme|artış|die Zunahme (zunehmen)
+abnahme|azalış|die Abnahme (abnehmen)
+unfälle|kazalar|der Unfall çoğul
+unfallzahlen|kaza sayıları|die Unfallzahl çoğul
+vermeidung|önleme|die Vermeidung (vermeiden)
+anleitung|kılavuz|die Anleitung
+einführung|tanıtım, kullanıma giriş|die Einführung (einführen)
+berücksichtigung|dikkate alma|die Berücksichtigung
+verspäteten|gecikmiş|verspätet + -en
+lehrenden|ders veren|Partizip I (lehren) + -en
+protestieren|protesto etmek|
+fließend|akıcı|Partizip I (fließen)
+denkmalschutz|tarihi eser koruma|der Denkmalschutz
+modern|modern|
+komplex|karmaşık|
+einzuhaltenden|uyulması gereken|zu + Partizip I (einhalten)
+verändernde|değişen|Partizip I (sich verändern) + -e
+verspätende|geciken|Partizip I (sich verspäten) + -e
+endet|bitiyor|enden: es endet
+türken|Türkler|der Türke çoğul
+häufigsten|en sık|häufig Superlativ
+aufgeführten|sıralanan|aufführen Partizip II + -en
+punkte|noktalar|der Punkt çoğul
+informiert|bilgilendirilmiş|informieren Partizip II
+elterngeld|ebeveyn parası|das Elterngeld
+jederzeit|her zaman|
+ausdruck|ifade|zum Ausdruck bringen = ifade etmek
+service|hizmet|der Service
+betracht|dikkate alma|in Betracht ziehen = göz önüne almak
+nahmen|aldık|nehmen Präteritum
+abschied|veda|Abschied nehmen = vedalaşmak
+geriet|düştü (duruma)|geraten Präteritum
+seenot|denizde tehlike|die Seenot
+übernimmt|üstleniyor|übernehmen: er übernimmt
+maschine|makine|die Maschine
+betrieb|işletme, faaliyet|in Betrieb nehmen = faaliyete geçirmek
+führen|yürütmek, götürmek|
+führt|yürütüyor|führen: er führt (durchführen)
+abgelegt|vermiş (sınav)|ablegen Partizip II
+mühe|çaba|sich Mühe geben = çaba göstermek
+fakten|gerçekler|das Faktum çoğul
+vorbereitungen|hazırlıklar|die Vorbereitung çoğul
+begangen|işlenmiş (hata/suç)|begehen Partizip II
+ergibt|veriyor (sonuç)|ergeben: es ergibt Sinn
+na|eee, hadi|ünlem (Na ja = neyse)
+arbeitsplatzsicherheit|iş güvencesi|Arbeit + s + Platz + Sicherheit (die)
+unzuverlässigkeit|güvenilmezlik|un + zuverlässig + keit (die)
+schau|bak!|schauen: du emri
+klopft|vuruyor, (kapı) çalınıyor|klopfen: es klopft
+eilt|acele ediyor; acil|eilen: es eilt
+satt|tok; bıkmış|es satt haben = bıkmak
+eilig|aceleci|es eilig haben = acelesi olmak
+wichtigste|en önemli|wichtig Superlativ: das Wichtigste
+fahrerin|kadın sürücü|die Fahrerin
+häuschen|küçük ev|das Häuschen (-chen → das)
+erlebnis|deneyim, yaşantı|das Erlebnis
+politischer|politik|politisch + -er
+alkoholfreies|alkolsüz|alkoholfrei + -es
+unbekannt|bilinmeyen|un + bekannt
+urgroßmutter|büyük büyükanne|die Urgroßmutter
+lieblingsessen|en sevilen yemek|das Lieblingsessen
+geburtstagsfeier|doğum günü partisi|die Geburtstagsfeier
+nervt|sinir bozuyor|nerven: es nervt
+hoffnungsloser|umutsuz|hoffnungslos + -er
+rolle|rol|die Rolle
+anfrage|talep, sorgu|die Anfrage
+gemäß|…e göre, uygun olarak|edat + Dativ (genelde isimden sonra)
+lage|durum|die Lage
+einwände|itirazlar|der Einwand çoğul
+entschied|karar verdi|entscheiden Präteritum
+klärung|açıklığa kavuşturma|die Klärung
+rückruf|geri arama|der Rückruf
+beträgt|tutuyor (miktar)|betragen: es beträgt
+einschließlich|dahil|edat + Gen
+zuzüglich|artı, eklenince|edat + Gen
+abzüglich|düşülünce, hariç|edat + Gen
+umständen|şartlar|der Umstand çoğul Dativ
+geschäftszeiten|mesai saatleri|die Geschäftszeit çoğul
+stellvertreter|vekil, yardımcı|der Stellvertreter
+oberhalb|yukarısında|edat + Gen
+unterhalb|aşağısında|edat + Gen
+gipfels|zirvenin|der Gipfel Genitiv
+hütte|kulübe|die Hütte
+jenseits|ötesinde|edat + Gen
+französisch|Fransızca|
+diesseits|bu yakasında|edat + Gen
+inmitten|ortasında|edat + Gen
+betrogen|aldatmış|betrügen Partizip II
+geirrt|yanılmış|sich irren Partizip II
+zurücktreten|istifa etmek|
+grafik|grafik|die Grafik
+geehrte|sayın|geehrt + -e (Sehr geehrte Frau …)
+vor-|ön-|Vor- und Nachteile = avantaj ve dezavantajlar
+eingehen|değinmek|eingehen auf + Akk
+weiterer|bir diğer|weiter + -er
+finanzierung|finansman|die Finanzierung
+arbeitsplätze|iş yerleri, kadrolar|der Arbeitsplatz çoğul
+bildung|eğitim|die Bildung
+dar|(ayrılan ön ek)|darstellen = göstermek, temsil etmek
+stammen|kaynaklanmak, ait olmak|stammen aus
+zurückgegangen|gerilemiş|zurückgehen Partizip II
+vergleich|karşılaştırma|der Vergleich; im Vergleich zu
+doppelt|iki kat|
+befragten|ankete katılanlar|isimleşmiş Partizip II (befragen)
+drittel|üçte bir|das Drittel
+60-jährigen|60 yaşındakiler|isimleşmiş sıfat
+auffällig|dikkat çekici|
+sanken|düştüler|sinken Präteritum
+daraus|bundan|da + r + aus
+zurückzuführen|…den kaynaklanan|zurückführen auf (sein + zu)
+hierbei|burada, bu konuda|
+internetnutzung|internet kullanımı|die Internetnutzung
+damen|bayanlar|die Dame çoğul (Damen und Herren)
+schmidt|Schmidt|soyadı
+benötige|ihtiyaç duyuyorum|benötigen: ich benötige
+bezugnehmend|atfen, istinaden|bezugnehmend auf + Akk
+zuzusenden|göndermeyi|zusenden zu-mastar
+beschädigt|hasarlı|beschädigen Partizip II
+erstattung|iade|die Erstattung
+kaufpreises|satın alma bedelinin|der Kaufpreis Genitiv
+voraus|önceden|im Voraus = şimdiden
+telefonisch|telefonla|
+besprochen|görüşülmüş|besprechen Partizip II
+unannehmlichkeiten|rahatsızlıklar|die Unannehmlichkeit çoğul
+sicht|görüş açısı|aus meiner Sicht = bana göre
+prinzip|ilke|im Prinzip = prensipte
+nennen|adını söylemek, vermek (örnek)|
+schlage|öneriyorum|vorschlagen: ich schlage … vor
+testen|test etmek|
+mittelweg|orta yol|der Mittelweg
+einig|hemfikir|sich einig sein
+geschmackssache|zevk meselesi|die Geschmackssache
+dran|üzerinde (daran)|Da ist was dran = bunda doğruluk payı var
+daumen|başparmak(lar)|der Daumen; die Daumen drücken = şans dilemek
+brei|lapa|der Brei
+auseinandersetzen|ele almak, uğraşmak|sich auseinandersetzen mit + Dat
+auseinandergesetzt|ele almış|Partizip II
+steppt|step yapıyor|steppen; da steppt der Bär = ortalık şenlik
+fettnäpfchen|yağ kabı|ins Fettnäpfchen treten = pot kırmak
+katzensprung|kedi sıçraması|ein Katzensprung = çok yakın
+kater|erkek kedi; akşamdan kalmalık|der Kater
+linke|sol|link + -e
+leberwurst|ciğer sosisi|die beleidigte Leberwurst spielen = küsmek
+pfeift|ıslık çalıyor|pfeifen
+abschminken|makyaj silmek; unutmak|sich etwas abschminken = hayal etmek
+selben|aynı|derselbe; im selben Boot = aynı gemide
+boot|tekne|das Boot
+ohrwurm|dile dolanan şarkı|der Ohrwurm
+korb|sepet|einen Korb geben = reddetmek
+fix|çabuk; fix und fertig = bitik|
+keks|kurabiye|auf den Keks gehen = sinir bozmak
+zunge|dil|die Zunge
+brett|tahta|das Brett
+holzweg|yanlış yol|auf dem Holzweg sein = yanılmak
+morgenstund|sabah vakti|Morgenstund hat Gold im Mund
+gold|altın|das Gold
+meister|usta|der Meister
+a|A (harf)|
+b|B (harf)|
+stamm|gövde|der Stamm
+köche|aşçılar|der Koch çoğul
+verderben|bozmak|
+kinderspiel|çocuk oyuncağı|das Kinderspiel
+sack|çuval|der Sack
+schlips|kravat|der Schlips
+treten|basmak, adım atmak|
+schlauch|hortum|auf dem Schlauch stehen = takılmak
+ponyhof|midilli çiftliği|kein Ponyhof = toz pembe değil
+höchste|en yüksek|höchste Eisenbahn = çok acil
+eisenbahn|demiryolu|die Eisenbahn
+nagel|çivi|der Nagel
+beziehe|atıfta bulunuyorum|sich beziehen auf
+bezieht|atıfta bulunuyor|sich beziehen auf
+darin|bunda, içinde|bestehen in → darin, dass
+befasst|ele alıyor|sich befassen mit
+neigt|eğilimli|neigen zu
+übertreibungen|abartmalar|die Übertreibung çoğul
+eignet|uygun|sich eignen für
+anfänger|yeni başlayanlar|der Anfänger
+richten|uymak, yöneltmek|sich richten nach
+appelliert|çağrıda bulunuyor|appellieren an
+wirkt|etkiliyor|sich auswirken auf: wirkt sich … aus
+verfügt|sahip|verfügen über
+schlimmste|en kötü|schlimm Superlativ
+taschendieben|yankesiciler|der Taschendieb çoğul Dativ
+belaufen|tutmak (miktar)|sich belaufen auf
+tricks|hile|der Trick Genitiv
+beschuldigt|suçluyor|beschuldigen + Akk + Gen
+intensiv|yoğun|
+besonderes|özel (bir şey)|besonder- isimleşmiş: nichts Besonderes
+perfekt|mükemmel|sıfat
+manche|bazı(ları)|belgisiz zamir, çoğul
+mehrere|birkaç|belgisiz zamir, çoğul
+irgendwer|herhangi biri|belgisiz zamir
+irgendwas|herhangi bir şey|belgisiz zamir (konuşma)
+geh|git!|gehen emir (du)
+sushi|suşi|das Sushi
+peter|Peter|erkek adı
+jener|şu, o|gösterme zamiri (yazı dili)
+dieselbe|aynı(sı)|derselbe dişil
+dasselbe|aynı(sı)|derselbe nötr
+selber|kendisi|= selbst (konuşma)
+spielzeug|oyuncak|das Spielzeug, -e
+tipp|ipucu|der Tipp, -s
+ski|kayak|der Ski, -er; Ski fahren
+spanien|İspanya|das Spanien
+meeting|toplantı|das Meeting, -s
+schuld|suçlu|schuld an + Dat; die Schuld = suç
+firmen|firmalar|die Firma, Firmen
+beteiligt|katılan, payı olan|beteiligt an + Dat
+kaffeehäuser|kahvehaneler|das Kaffeehaus, -häuser
+typisch|tipik, özgü|typisch für + Akk
+mathe|matematik|die Mathe (konuşma) = Mathematik
+vitamin|vitamin|das Vitamin, -e
+c|C|harf

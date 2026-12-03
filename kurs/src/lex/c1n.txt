@@ -1,0 +1,60 @@
+B1|Avusturya Almancası|der Jänner|(çoğulu yok)|ocak (Avusturya; DE: Januar)|Im Jänner ist es in Wien sehr kalt.|Ocakta Viyana'da hava çok soğuk.
+B1|Avusturya Almancası|der Feber|(çoğulu yok)|şubat (Avusturya; DE: Februar)|Im Feber fahren wir Ski.|Şubatta kayak yapıyoruz.
+B1|Avusturya Almancası|der Paradeiser|die Paradeiser|domates (Avusturya; DE: Tomate)|Ein Kilo Paradeiser, bitte.|Bir kilo domates lütfen.
+B1|Avusturya Almancası|der Erdapfel|die Erdäpfel|patates (Avusturya; DE: Kartoffel)|Zum Schnitzel gibt es Erdäpfelsalat.|Şnitzelin yanında patates salatası var.
+B1|Avusturya Almancası|das Schlagobers|(çoğulu yok)|krem şanti (Avusturya; DE: Schlagsahne)|Einen Kaffee mit Schlagobers, bitte.|Krem şantili bir kahve lütfen.
+B1|Avusturya Almancası|die Semmel|die Semmeln|küçük ekmek (Avusturya; DE: Brötchen)|Ich hole frische Semmeln vom Bäcker.|Fırından taze küçük ekmek alıyorum.
+B1|Avusturya Almancası|Servus|(ünlem)|selam / hoşça kal (Avusturya, Bavyera)|Servus, wie geht's?|Selam, nasılsın?
+B1|Avusturya Almancası|Grüß Gott|(kalıp)|merhaba (Avusturya, Güney Almanya)|Grüß Gott, was darf es sein?|Merhaba, ne arzu edersiniz?
+B1|Avusturya Almancası|die Melange|die Melangen|sütlü köpüklü kahve (Viyana)|Eine Melange und ein Stück Torte, bitte.|Bir melanj ve bir dilim pasta lütfen.
+B1|Avusturya Almancası|das Sackerl|die Sackerl|poşet (Avusturya; DE: Tüte)|Brauchen Sie ein Sackerl?|Poşet ister misiniz?
+B1|Avusturya Almancası|der Meldezettel|die Meldezettel|ikamet kayıt formu (Avusturya)|Den Meldezettel bekommen Sie beim Magistrat.|İkamet kayıt formunu belediyeden alırsınız.
+B1|Avusturya Almancası|die Trafik|die Trafiken|tütün-gazete bayii (Avusturya)|In der Trafik kaufe ich eine Fahrkarte.|Bayiden bir bilet alıyorum.
+B1|Avusturya Almancası|der Magistrat|die Magistrate|belediye idaresi (Avusturya)|Ich muss zum Magistrat.|Belediyeye gitmem lazım.
+B1|Avusturya Almancası|das Spital|die Spitäler|hastane (Avusturya, İsviçre)|Sie liegt im Spital.|Hastanede yatıyor.
+B1|Avusturya Almancası|die Ordination|die Ordinationen|muayenehane (Avusturya; DE: Praxis)|Die Ordination ist am Freitag geschlossen.|Muayenehane cuma günü kapalı.
+B1|Avusturya Almancası|die Marille|die Marillen|kayısı (Avusturya; DE: Aprikose)|Marillenknödel sind eine Wiener Spezialität.|Kayısılı köfte bir Viyana lezzeti.
+B1|Avusturya Almancası|die Ribisel|die Ribiseln|frenk üzümü (Avusturya)|Im Garten wachsen Ribiseln.|Bahçede frenk üzümü yetişiyor.
+B1|Avusturya Almancası|der Topfen|(çoğulu yok)|lor peyniri (Avusturya; DE: Quark)|Für die Torte brauche ich Topfen.|Pasta için lor peynirine ihtiyacım var.
+B1|Avusturya Almancası|der Karfiol|(çoğulu nadir)|karnabahar (Avusturya; DE: Blumenkohl)|Heute gibt es Karfiol mit Käse.|Bugün peynirli karnabahar var.
+B1|Avusturya Almancası|die Fisole|die Fisolen|taze fasulye (Avusturya)|Ich koche Fisolen mit Tomaten.|Domatesli taze fasulye pişiriyorum.
+B1|Avusturya Almancası|das Faschierte|(çoğulu yok)|kıyma (Avusturya; DE: Hackfleisch)|Ein halbes Kilo Faschiertes, bitte.|Yarım kilo kıyma lütfen.
+B1|Avusturya Almancası|das Kipferl|die Kipferl|ay çöreği (Avusturya)|Zum Frühstück esse ich ein Kipferl.|Kahvaltıda bir ay çöreği yerim.
+B1|Avusturya Almancası|die Jause|die Jausen|ara öğün (Avusturya)|Um zehn machen wir eine Jause.|Saat onda ara öğün yapıyoruz.
+B1|Avusturya Almancası|das Heurige|die Heurigen|yeni şarap meyhanesi (Viyana)|Am Wochenende gehen wir zum Heurigen.|Hafta sonu bir şarap evine gidiyoruz.
+B1|Avusturya Almancası|der Beisl|die Beisl|meyhane, mahalle lokantası (Viyana)|Im Beisl gibt es gute Hausmannskost.|Mahalle lokantasında güzel ev yemekleri var.
+B1|Avusturya Almancası|das Krügerl|die Krügerl|yarım litre bira (Avusturya)|Ein Krügerl, bitte!|Bir büyük bira lütfen!
+B1|Avusturya Almancası|der Kasten|die Kästen|dolap (Avusturya; DE: Schrank)|Die Teller sind im Kasten.|Tabaklar dolapta.
+B1|Avusturya Almancası|der Sessel (AT)|die Sessel|sandalye (Avusturya; DE: Stuhl)|Nimm dir einen Sessel!|Kendine bir sandalye al!
+B1|Avusturya Almancası|die Stiege|die Stiegen|merdiven (Avusturya; DE: Treppe)|Die Wohnung ist auf Stiege 3.|Daire 3 numaralı merdivende.
+B1|Avusturya Almancası|der Rauchfangkehrer|die Rauchfangkehrer|baca temizleyici (Avusturya)|Der Rauchfangkehrer bringt Glück.|Baca temizleyicisi şans getirir.
+B1|Avusturya Almancası|heuer|(zarf)|bu yıl (Avusturya; DE: dieses Jahr)|Heuer fahren wir nach Italien.|Bu yıl İtalya'ya gidiyoruz.
+B1|Avusturya Almancası|leiwand|(sıfat)|harika (Viyana ağzı)|Das Konzert war leiwand!|Konser harikaydı!
+B1|Avusturya Almancası|der Bim|(çoğulu nadir)|tramvay (Viyana argosu)|Ich fahre mit der Bim zur Arbeit.|İşe tramvayla gidiyorum.
+B1|Avusturya Almancası|der Würstelstand|die Würstelstände|sosis büfesi (Viyana)|Nach dem Konzert essen wir am Würstelstand.|Konserden sonra sosis büfesinde yiyoruz.
+B1|Avusturya Almancası|die Palatschinke|die Palatschinken|krep (Avusturya; DE: Pfannkuchen)|Zum Nachtisch gibt es Palatschinken.|Tatlı olarak krep var.
+B1|Avusturya Almancası|das Schmankerl|die Schmankerl|lezzetli şey; özel ikram|Das ist ein echtes Schmankerl!|Bu gerçek bir lezzet!
+B1|Avusturya Almancası|der Zuckerl|die Zuckerl|şekerleme (Avusturya; DE: Bonbon)|Das Kind möchte ein Zuckerl.|Çocuk bir şeker istiyor.
+B1|Avusturya Almancası|der Kren|(çoğulu yok)|yaban turpu (Avusturya; DE: Meerrettich)|Zum Fleisch gibt es Kren.|Etin yanında yaban turpu var.
+B1|Avusturya Almancası|das Gewand|die Gewänder|giysi (Avusturya; DE: Kleidung)|Ich ziehe mein schönes Gewand an.|Güzel kıyafetimi giyiyorum.
+B1|Avusturya Almancası|die Kassa|die Kassen|kasa (Avusturya; DE: Kasse)|Bitte zahlen Sie an der Kassa.|Lütfen kasada ödeyin.
+B1|Avusturya Almancası|der Polster|die Polster|yastık (Avusturya; DE: Kissen)|Der Polster ist sehr weich.|Yastık çok yumuşak.
+B1|Avusturya Almancası|die Tuchent|die Tuchenten|yorgan (Avusturya)|Im Winter brauche ich eine dicke Tuchent.|Kışın kalın bir yorgana ihtiyacım var.
+B1|Avusturya Almancası|der Bub|die Buben|oğlan (Avusturya; DE: Junge)|Der Bub spielt im Hof.|Oğlan avluda oynuyor.
+B1|Avusturya Almancası|das Mädel|die Mädel|kız (Güney Almanya, Avusturya)|Sie ist ein nettes Mädel.|Sevimli bir kız.
+B1|Avusturya Almancası|angreifen|greift an, griff an, hat angegriffen|dokunmak (Avusturya); saldırmak|Bitte nicht angreifen!|Lütfen dokunmayın!
+B1|Avusturya Almancası|sich ausgehen|geht sich aus, ging sich aus, ist sich ausgegangen|yetmek, yetişmek (Avusturya)|Das geht sich zeitlich nicht aus.|Zaman olarak yetişmiyor.
+B1|Avusturya Almancası|gscheit|(sıfat)|akıllı; doğru dürüst (Avusturya)|Mach das gscheit!|Bunu doğru dürüst yap!
+B1|Avusturya Almancası|der Grant|(çoğulu yok)|huysuzluk (Viyana)|Der Wiener Grant ist berühmt.|Viyanalı huysuzluğu ünlüdür.
+B1|Avusturya Almancası|grantig|(sıfat)|huysuz|Der Kellner ist heute grantig.|Garson bugün huysuz.
+B1|Avusturya Almancası|der Hackler|die Hackler|ağır işçi (Avusturya, argo)|Er ist ein echter Hackler.|Gerçek bir emekçi.
+B1|Avusturya Almancası|die Hacke|die Hacken|iş (Avusturya argosu)|Ich muss morgen früh in die Hacke.|Yarın sabah erken işe gitmem lazım.
+B1|Avusturya Almancası|die Gaude|(çoğulu yok)|eğlence (Avusturya)|Das war eine Gaude!|Çok eğlenceliydi!
+B1|Avusturya Almancası|das Packerl|die Packerl|küçük paket (Avusturya)|Ein Packerl ist für dich gekommen.|Sana bir paket geldi.
+B1|Avusturya Almancası|die Wohnbeihilfe|die Wohnbeihilfen|konut yardımı (Avusturya)|Sie bekommen vielleicht Wohnbeihilfe.|Belki konut yardımı alırsınız.
+B1|Avusturya Almancası|die e-card|die e-cards|sağlık kartı (Avusturya)|Beim Arzt zeigen Sie Ihre e-card.|Doktorda sağlık kartınızı gösterin.
+B1|Avusturya Almancası|die Gemeindewohnung|die Gemeindewohnungen|belediye konutu (Viyana)|Viele Wiener wohnen in einer Gemeindewohnung.|Birçok Viyanalı belediye konutunda oturuyor.
+B1|Avusturya Almancası|der Bezirk|die Bezirke|ilçe (Viyana'da 23 ilçe)|Wir wohnen im siebten Bezirk.|Yedinci ilçede oturuyoruz.
+B1|Avusturya Almancası|die Rot-Weiß-Rot-Karte|die Rot-Weiß-Rot-Karten|Avusturya oturma ve çalışma kartı|Mit der Rot-Weiß-Rot-Karte darf man in Österreich arbeiten.|Kırmızı-Beyaz-Kırmızı Kart ile Avusturya'da çalışılabilir.
+B1|Avusturya Almancası|die Nostrifizierung|die Nostrifizierungen|diploma denkliği (Avusturya)|Für die Pflege braucht man eine Nostrifizierung.|Hemşirelik için diploma denkliği gerekiyor.
+B1|Avusturya Almancası|nostrifizieren|nostrifiziert, nostrifizierte, hat nostrifiziert|denklik vermek|Ihr Diplom muss nostrifiziert werden.|Diplomanızın denkliği alınmalı.

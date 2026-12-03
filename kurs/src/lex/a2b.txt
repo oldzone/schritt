@@ -1,0 +1,107 @@
+A2|Duygular ve karakter|das Gefühl|die Gefühle|duygu, his|Ich habe ein gutes Gefühl.|İçimde iyi bir his var.
+A2|Duygular ve karakter|die Angst|die Ängste|korku|Ich habe Angst vor Hunden.|Köpeklerden korkuyorum.
+A2|Duygular ve karakter|die Freude|die Freuden|sevinç|Das Geschenk hat mir große Freude gemacht.|Hediye beni çok sevindirdi.
+A2|Duygular ve karakter|die Liebe|(çoğulu nadir)|aşk, sevgi|Liebe auf den ersten Blick.|İlk görüşte aşk.
+A2|Duygular ve karakter|der Ärger|(çoğulu yok)|öfke; sorun|Ich hatte heute Ärger mit dem Chef.|Bugün şefle başım derde girdi.
+A2|Duygular ve karakter|die Sorge|die Sorgen|endişe, kaygı|Mach dir keine Sorgen!|Endişelenme!
+A2|Duygular ve karakter|das Glück|(çoğulu yok)|şans; mutluluk|Viel Glück bei der Prüfung!|Sınavda bol şans!
+A2|Duygular ve karakter|das Pech|(çoğulu yok)|şanssızlık|So ein Pech!|Ne şanssızlık!
+A2|Duygular ve karakter|die Lust|(çoğulu nadir)|istek, heves|Hast du Lust auf Kino?|Sinemaya gitmek ister misin?
+A2|Duygular ve karakter|die Laune|die Launen|keyif, ruh hali|Er hat heute gute Laune.|Bugün keyfi yerinde.
+A2|Duygular ve karakter|sich freuen|freut sich, freute sich, hat sich gefreut|sevinmek|Ich freue mich auf das Wochenende.|Hafta sonunu dört gözle bekliyorum.
+A2|Duygular ve karakter|sich ärgern|ärgert sich, ärgerte sich, hat sich geärgert|kızmak, sinirlenmek|Ärgere dich nicht darüber!|Buna sinirlenme!
+A2|Duygular ve karakter|sich fühlen|fühlt sich, fühlte sich, hat sich gefühlt|hissetmek|Ich fühle mich heute nicht gut.|Bugün kendimi iyi hissetmiyorum.
+A2|Duygular ve karakter|lachen|lacht, lachte, hat gelacht|gülmek|Wir haben viel gelacht.|Çok güldük.
+A2|Duygular ve karakter|weinen|weint, weinte, hat geweint|ağlamak|Das Baby weint.|Bebek ağlıyor.
+A2|Duygular ve karakter|lächeln|lächelt, lächelte, hat gelächelt|gülümsemek|Sie lächelt immer.|Hep gülümsüyor.
+A2|Duygular ve karakter|hoffen|hofft, hoffte, hat gehofft|ummak|Ich hoffe, es geht dir gut.|Umarım iyisindir.
+A2|Duygular ve karakter|vermissen|vermisst, vermisste, hat vermisst|özlemek|Ich vermisse meine Familie.|Ailemi özlüyorum.
+A2|Duygular ve karakter|wütend|wütender, am wütendsten|öfkeli|Warum bist du so wütend?|Neden bu kadar öfkelisin?
+A2|Duygular ve karakter|nervös|nervöser, am nervösesten|gergin|Vor der Prüfung bin ich immer nervös.|Sınavdan önce hep gerginim.
+A2|Duygular ve karakter|zufrieden|zufriedener, am zufriedensten|memnun|Ich bin mit dem Ergebnis zufrieden.|Sonuçtan memnunum.
+A2|Duygular ve karakter|überrascht|(sıfat)|şaşırmış|Ich war sehr überrascht.|Çok şaşırdım.
+A2|Duygular ve karakter|enttäuscht|(sıfat)|hayal kırıklığına uğramış|Ich bin enttäuscht von dem Film.|Film beni hayal kırıklığına uğrattı.
+A2|Duygular ve karakter|einsam|einsamer, am einsamsten|yalnız (duygu)|Im Ausland fühlte ich mich oft einsam.|Yurt dışında sık sık yalnız hissettim.
+A2|Duygular ve karakter|verliebt|(sıfat)|âşık|Sie ist verliebt in ihren Nachbarn.|Komşusuna âşık.
+A2|Duygular ve karakter|stolz|stolzer, am stolzesten|gururlu|Ich bin stolz auf dich.|Seninle gurur duyuyorum.
+A2|Duygular ve karakter|ehrlich|ehrlicher, am ehrlichsten|dürüst|Sei ehrlich zu mir!|Bana karşı dürüst ol!
+A2|Duygular ve karakter|höflich|höflicher, am höflichsten|kibar|Er ist immer sehr höflich.|Hep çok kibardır.
+A2|Duygular ve karakter|unhöflich|(sıfat)|kaba|Das war sehr unhöflich.|Bu çok kabaydı.
+A2|Duygular ve karakter|geduldig|geduldiger, am geduldigsten|sabırlı|Lehrer müssen geduldig sein.|Öğretmenler sabırlı olmalı.
+A2|Duygular ve karakter|ungeduldig|(sıfat)|sabırsız|Sei nicht so ungeduldig!|Bu kadar sabırsız olma!
+A2|Duygular ve karakter|fleißig|fleißiger, am fleißigsten|çalışkan|Sie ist eine fleißige Studentin.|Çalışkan bir öğrenci.
+A2|Duygular ve karakter|faul|fauler, am faulsten|tembel|Am Sonntag bin ich gern faul.|Pazar günleri tembellik yapmayı severim.
+A2|Duygular ve karakter|lieb|lieber, am liebsten|sevimli, tatlı; sevgili|Das ist lieb von dir.|Çok tatlısın.
+A2|Duygular ve karakter|neugierig|neugieriger, am neugierigsten|meraklı|Kinder sind sehr neugierig.|Çocuklar çok meraklıdır.
+A2|Duygular ve karakter|schüchtern|schüchterner, am schüchternsten|utangaç|Mein Sohn ist etwas schüchtern.|Oğlum biraz utangaç.
+A2|Duygular ve karakter|ordentlich|ordentlicher, am ordentlichsten|düzenli|Ihr Zimmer ist immer ordentlich.|Odası hep düzenli.
+A2|Duygular ve karakter|witzig|witziger, am witzigsten|esprili|Er erzählt witzige Geschichten.|Esprili hikâyeler anlatıyor.
+A2|Duygular ve karakter|klug|klüger, am klügsten|akıllı|Das war eine kluge Entscheidung.|Bu akıllıca bir karardı.
+A2|Duygular ve karakter|dumm|dümmer, am dümmsten|aptal|Das war eine dumme Idee.|Bu aptalca bir fikirdi.
+A2|Duygular ve karakter|hilfsbereit|(sıfat)|yardımsever|Meine Nachbarin ist sehr hilfsbereit.|Komşum çok yardımsever.
+A2|Duygular ve karakter|zuverlässig|zuverlässiger, am zuverlässigsten|güvenilir|Er ist ein zuverlässiger Kollege.|Güvenilir bir iş arkadaşı.
+A2|Duygular ve karakter|streng|strenger, am strengsten|katı, sert|Unser Lehrer ist sehr streng.|Öğretmenimiz çok katı.
+A2|Duygular ve karakter|ängstlich|ängstlicher, am ängstlichsten|ürkek, korkak|Der Hund ist sehr ängstlich.|Köpek çok ürkek.
+A2|Duygular ve karakter|sympathisch|sympathischer, am sympathischsten|sempatik|Der neue Kollege ist sympathisch.|Yeni iş arkadaşı sempatik.
+A2|Duygular ve karakter|die Beziehung|die Beziehungen|ilişki|Wir haben eine gute Beziehung.|İyi bir ilişkimiz var.
+A2|Duygular ve karakter|der Streit|die Streite|kavga, tartışma|Nach dem Streit haben wir uns versöhnt.|Kavgadan sonra barıştık.
+A2|Duygular ve karakter|streiten|streitet, stritt, hat gestritten|tartışmak, kavga etmek|Die Kinder streiten sich um das Spielzeug.|Çocuklar oyuncak için kavga ediyor.
+A2|Duygular ve karakter|sich verstehen|versteht sich, verstand sich, hat sich verstanden|anlaşmak|Wir verstehen uns sehr gut.|Çok iyi anlaşıyoruz.
+A2|Duygular ve karakter|sich verlieben|verliebt sich, verliebte sich, hat sich verliebt|âşık olmak|Er hat sich in Paris verliebt.|Paris'te âşık oldu.
+A2|Duygular ve karakter|sich trennen|trennt sich, trennte sich, hat sich getrennt|ayrılmak|Sie haben sich letztes Jahr getrennt.|Geçen yıl ayrıldılar.
+A2|Duygular ve karakter|vertrauen|vertraut, vertraute, hat vertraut|güvenmek|Ich vertraue dir.|Sana güveniyorum.
+A2|Duygular ve karakter|die Hochzeit|die Hochzeiten|düğün|Die Hochzeit ist im Juni.|Düğün haziranda.
+A2|Duygular ve karakter|die Ehe|die Ehen|evlilik|Ihre Ehe ist sehr glücklich.|Evlilikleri çok mutlu.
+A2|Duygular ve karakter|der Kuss|die Küsse|öpücük|Gib mir einen Kuss!|Bana bir öpücük ver!
+A2|Duygular ve karakter|küssen|küsst, küsste, hat geküsst|öpmek|Er küsst seine Frau.|Karısını öpüyor.
+A2|Medya ve iletişim|das Fernsehen|(çoğulu yok)|televizyon (yayın)|Was kommt heute im Fernsehen?|Bugün televizyonda ne var?
+A2|Medya ve iletişim|das Programm|die Programme|program|Das Programm beginnt um 20:15 Uhr.|Program 20:15'te başlıyor.
+A2|Medya ve iletişim|die Sendung|die Sendungen|yayın, program|Ich sehe gern Kochsendungen.|Yemek programlarını izlemeyi severim.
+A2|Medya ve iletişim|die Nachrichten|(çoğul)|haberler|Hast du die Nachrichten gehört?|Haberleri duydun mu?
+A2|Medya ve iletişim|das Radio|die Radios|radyo|Im Auto höre ich Radio.|Arabada radyo dinlerim.
+A2|Medya ve iletişim|die Zeitschrift|die Zeitschriften|dergi|Ich lese eine Zeitschrift über Autos.|Arabalarla ilgili bir dergi okuyorum.
+A2|Medya ve iletişim|der Artikel|die Artikel|makale; artikel|Hast du den Artikel gelesen?|Makaleyi okudun mu?
+A2|Medya ve iletişim|die Werbung|(çoğulu nadir)|reklam|Im Fernsehen gibt es zu viel Werbung.|Televizyonda çok fazla reklam var.
+A2|Medya ve iletişim|der Bildschirm|die Bildschirme|ekran|Der Bildschirm ist zu klein.|Ekran çok küçük.
+A2|Medya ve iletişim|die Tastatur|die Tastaturen|klavye|Die Tastatur hat keine Umlaute.|Klavyede umlaut yok.
+A2|Medya ve iletişim|der Laptop|die Laptops|dizüstü bilgisayar|Ich arbeite am Laptop.|Dizüstü bilgisayarda çalışıyorum.
+A2|Medya ve iletişim|das Smartphone|die Smartphones|akıllı telefon|Ohne Smartphone geht heute nichts.|Bugün akıllı telefon olmadan olmaz.
+A2|Medya ve iletişim|die App|die Apps|uygulama|Ich lerne mit einer App Deutsch.|Bir uygulamayla Almanca öğreniyorum.
+A2|Medya ve iletişim|die Webseite|die Webseiten|web sitesi|Die Informationen stehen auf der Webseite.|Bilgiler web sitesinde.
+A2|Medya ve iletişim|das Netz|die Netze|ağ; internet; şebeke|Hier habe ich kein Netz.|Burada çekmiyor.
+A2|Medya ve iletişim|der Akku|die Akkus|şarj, batarya|Mein Akku ist leer.|Şarjım bitti.
+A2|Medya ve iletişim|aufladen|lädt auf, lud auf, hat aufgeladen|şarj etmek|Ich muss mein Handy aufladen.|Telefonumu şarj etmem lazım.
+A2|Medya ve iletişim|herunterladen|lädt herunter, lud herunter, hat heruntergeladen|indirmek|Du kannst die App kostenlos herunterladen.|Uygulamayı ücretsiz indirebilirsin.
+A2|Medya ve iletişim|einschalten|schaltet ein, schaltete ein, hat eingeschaltet|açmak (cihaz)|Schalte bitte den Fernseher ein.|Lütfen televizyonu aç.
+A2|Medya ve iletişim|ausschalten|schaltet aus, schaltete aus, hat ausgeschaltet|kapatmak (cihaz)|Schalte das Licht aus, bevor du gehst.|Çıkmadan önce ışığı kapat.
+A2|Medya ve iletişim|anmachen|macht an, machte an, hat angemacht|açmak (konuşma)|Mach mal das Radio an!|Radyoyu aç bir!
+A2|Medya ve iletişim|ausmachen|macht aus, machte aus, hat ausgemacht|kapatmak; kararlaştırmak|Wir haben einen Termin ausgemacht.|Bir randevu kararlaştırdık.
+A2|Medya ve iletişim|chatten|chattet, chattete, hat gechattet|sohbet etmek (internette)|Ich chatte jeden Abend mit meiner Schwester.|Her akşam kız kardeşimle yazışıyorum.
+A2|Medya ve iletişim|posten|postet, postete, hat gepostet|paylaşmak (sosyal medya)|Sie postet jeden Tag Fotos.|Her gün fotoğraf paylaşıyor.
+A2|Medya ve iletişim|klicken|klickt, klickte, hat geklickt|tıklamak|Klicken Sie auf den Link.|Bağlantıya tıklayın.
+A2|Medya ve iletişim|der Link|die Links|bağlantı|Ich schicke dir den Link.|Sana bağlantıyı gönderiyorum.
+A2|Medya ve iletişim|der Anruf|die Anrufe|telefon araması|Danke für Ihren Anruf.|Aramanız için teşekkürler.
+A2|Medya ve iletişim|der Anrufbeantworter|die Anrufbeantworter|telesekreter|Sprechen Sie bitte auf den Anrufbeantworter.|Lütfen telesekretere mesaj bırakın.
+A2|Medya ve iletişim|die Mailbox|die Mailboxen|sesli mesaj kutusu|Ich habe dir auf die Mailbox gesprochen.|Sana sesli mesaj bıraktım.
+A2|Medya ve iletişim|die Verbindung|die Verbindungen|bağlantı; aktarma|Die Verbindung ist schlecht.|Bağlantı kötü.
+A2|Medya ve iletişim|zurückrufen|ruft zurück, rief zurück, hat zurückgerufen|geri aramak|Kann ich Sie später zurückrufen?|Sizi daha sonra geri arayabilir miyim?
+A2|Medya ve iletişim|erzählen|erzählt, erzählte, hat erzählt|anlatmak|Erzähl mal, wie war der Urlaub?|Anlatsana, tatil nasıldı?
+A2|Medya ve iletişim|berichten|berichtet, berichtete, hat berichtet|haber vermek, rapor etmek|Die Zeitung berichtet über den Unfall.|Gazete kazayı haber yapıyor.
+A2|Medya ve iletişim|sich unterhalten|unterhält sich, unterhielt sich, hat sich unterhalten|sohbet etmek|Wir haben uns lange unterhalten.|Uzun uzun sohbet ettik.
+A2|Medya ve iletişim|das Gespräch|die Gespräche|konuşma, sohbet|Das Gespräch war sehr angenehm.|Konuşma çok hoştu.
+A2|Medya ve iletişim|die Meinung|die Meinungen|görüş, fikir|Meiner Meinung nach hast du recht.|Bence haklısın.
+A2|Medya ve iletişim|meinen|meint, meinte, hat gemeint|kastetmek; düşünmek|Was meinst du damit?|Bununla ne demek istiyorsun?
+A2|Medya ve iletişim|diskutieren|diskutiert, diskutierte, hat diskutiert|tartışmak (fikir)|Wir diskutieren über Politik.|Politika üzerine tartışıyoruz.
+A2|Medya ve iletişim|der Vorschlag|die Vorschläge|öneri|Hast du einen besseren Vorschlag?|Daha iyi bir önerin var mı?
+A2|Medya ve iletişim|vorschlagen|schlägt vor, schlug vor, hat vorgeschlagen|önermek|Ich schlage vor, wir gehen essen.|Yemeğe gitmemizi öneriyorum.
+A2|Medya ve iletişim|einladen|lädt ein, lud ein, hat eingeladen|davet etmek|Ich lade dich zum Essen ein.|Seni yemeğe davet ediyorum.
+A2|Medya ve iletişim|zusagen|sagt zu, sagte zu, hat zugesagt|kabul etmek (davet)|Ich habe für die Party zugesagt.|Partiye geleceğimi söyledim.
+A2|Medya ve iletişim|die Absage|die Absagen|ret, iptal bildirimi|Leider habe ich eine Absage bekommen.|Maalesef ret cevabı aldım.
+A2|Medya ve iletişim|der Gruß|die Grüße|selam|Viele Grüße an deine Familie!|Ailene çok selam!
+A2|Medya ve iletişim|grüßen|grüßt, grüßte, hat gegrüßt|selamlamak|Grüß deine Eltern von mir!|Annenle babana benden selam söyle!
+A2|Medya ve iletişim|der Absender|die Absender|gönderici|Der Absender steht oben links.|Gönderici sol üstte yazıyor.
+A2|Medya ve iletişim|der Empfänger|die Empfänger|alıcı|Schreiben Sie den Empfänger deutlich.|Alıcıyı okunaklı yazın.
+A2|Medya ve iletişim|der Betreff|die Betreffe|konu (e-posta)|Was soll ich in den Betreff schreiben?|Konu kısmına ne yazayım?
+A2|Medya ve iletişim|der Anhang|die Anhänge|ek (e-posta)|Im Anhang finden Sie die Rechnung.|Faturayı ekte bulabilirsiniz.
+A2|Medya ve iletişim|die Briefmarke|die Briefmarken|pul|Ich brauche eine Briefmarke für den Brief.|Mektup için bir pula ihtiyacım var.
+A2|Medya ve iletişim|der Umschlag|die Umschläge|zarf|Steck den Brief in den Umschlag.|Mektubu zarfa koy.

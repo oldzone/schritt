@@ -1,0 +1,78 @@
+C1|Ekonomi ve yönetim (C1)|die Wertschöpfung|(çoğulu nadir)|katma değer yaratımı|Die Wertschöpfung findet zunehmend im Ausland statt.|Katma değer giderek yurt dışında yaratılıyor.
+C1|Ekonomi ve yönetim (C1)|die Wertschöpfungskette|die Wertschöpfungsketten|değer zinciri|Wir analysieren die gesamte Wertschöpfungskette.|Tüm değer zincirini analiz ediyoruz.
+C1|Ekonomi ve yönetim (C1)|die Rentabilität|(çoğulu nadir)|kârlılık|Die Rentabilität des Projekts ist fraglich.|Projenin kârlılığı şüpheli.
+C1|Ekonomi ve yönetim (C1)|die Liquidität|(çoğulu nadir)|likidite|Die Firma hat Liquiditätsprobleme.|Firmanın likidite sorunları var.
+C1|Ekonomi ve yönetim (C1)|die Bonität|(çoğulu nadir)|kredi itibarı|Die Bank prüft Ihre Bonität.|Banka kredi itibarınızı inceliyor.
+C1|Ekonomi ve yönetim (C1)|die Abschreibung|die Abschreibungen|amortisman|Die Abschreibung läuft über fünf Jahre.|Amortisman beş yıla yayılıyor.
+C1|Ekonomi ve yönetim (C1)|die Rücklage|die Rücklagen|yedek akçe, birikim|Wir bilden Rücklagen für schlechte Zeiten.|Kötü günler için birikim yapıyoruz.
+C1|Ekonomi ve yönetim (C1)|der Jahresabschluss|die Jahresabschlüsse|yıl sonu bilançosu|Der Jahresabschluss wird im März veröffentlicht.|Yıl sonu bilançosu martta yayımlanıyor.
+C1|Ekonomi ve yönetim (C1)|das Geschäftsjahr|die Geschäftsjahre|mali yıl|Im letzten Geschäftsjahr stieg der Gewinn.|Geçen mali yılda kâr arttı.
+C1|Ekonomi ve yönetim (C1)|die Prognose|die Prognosen|tahmin|Die Prognose für das nächste Jahr ist positiv.|Gelecek yıl için tahmin olumlu.
+C1|Ekonomi ve yönetim (C1)|die Kennzahl|die Kennzahlen|gösterge, KPI|Wir messen den Erfolg mit Kennzahlen.|Başarıyı göstergelerle ölçüyoruz.
+C1|Ekonomi ve yönetim (C1)|das Controlling|(çoğulu yok)|kontrol, yönetsel denetim|Das Controlling überwacht die Kosten.|Kontrol birimi maliyetleri izliyor.
+C1|Ekonomi ve yönetim (C1)|die Rechenschaft|(çoğulu yok)|hesap verme|Der Vorstand muss Rechenschaft ablegen.|Yönetim kurulu hesap vermeli.
+C1|Ekonomi ve yönetim (C1)|die Compliance|(çoğulu yok)|uyum (mevzuata)|Compliance ist für Banken sehr wichtig.|Mevzuata uyum bankalar için çok önemli.
+C1|Ekonomi ve yönetim (C1)|die Nachhaltigkeitsberichterstattung|(çoğulu nadir)|sürdürülebilirlik raporlaması|Große Firmen müssen eine Nachhaltigkeitsberichterstattung vorlegen.|Büyük firmalar sürdürülebilirlik raporu sunmak zorunda.
+C1|Ekonomi ve yönetim (C1)|vorlegen|legt vor, legte vor, hat vorgelegt|sunmak, ibraz etmek|Bitte legen Sie die Unterlagen vor.|Lütfen belgeleri ibraz edin.
+C1|Ekonomi ve yönetim (C1)|die Übernahme|die Übernahmen|devralma, satın alma|Die Übernahme der Firma ist abgeschlossen.|Firmanın devralınması tamamlandı.
+C1|Ekonomi ve yönetim (C1)|die Umstrukturierung|die Umstrukturierungen|yeniden yapılanma|Die Umstrukturierung kostet viele Stellen.|Yeniden yapılanma birçok kadroya mal oluyor.
+C1|Ekonomi ve yönetim (C1)|die Sanierung|die Sanierungen|iyileştirme, yenileme; kurtarma|Die Sanierung des Unternehmens dauert Jahre.|Şirketin kurtarılması yıllar sürüyor.
+C1|Ekonomi ve yönetim (C1)|der Kostendruck|(çoğulu nadir)|maliyet baskısı|Der Kostendruck in der Branche wächst.|Sektördeki maliyet baskısı artıyor.
+C1|Ekonomi ve yönetim (C1)|die Auslagerung|die Auslagerungen|dış kaynak kullanımı|Die Auslagerung der IT spart Kosten.|BT'nin dış kaynağa verilmesi maliyet tasarrufu sağlıyor.
+C1|Ekonomi ve yönetim (C1)|auslagern|lagert aus, lagerte aus, hat ausgelagert|dış kaynağa vermek|Wir lagern den Support nach Polen aus.|Destek hizmetini Polonya'ya veriyoruz.
+C1|Ekonomi ve yönetim (C1)|der Dienstleister|die Dienstleister|hizmet sağlayıcı|Wir arbeiten mit einem externen Dienstleister.|Harici bir hizmet sağlayıcıyla çalışıyoruz.
+C1|Ekonomi ve yönetim (C1)|die Rahmenbedingungen|(çoğul)|genel koşullar|Die Rahmenbedingungen haben sich verändert.|Genel koşullar değişti.
+C1|Ekonomi ve yönetim (C1)|die Kernkompetenz|die Kernkompetenzen|temel yetkinlik|SAP-Beratung ist unsere Kernkompetenz.|SAP danışmanlığı temel yetkinliğimiz.
+C1|Ekonomi ve yönetim (C1)|das Geschäftsmodell|die Geschäftsmodelle|iş modeli|Das Geschäftsmodell basiert auf Abonnements.|İş modeli aboneliklere dayanıyor.
+C1|Ekonomi ve yönetim (C1)|basieren auf|basiert, basierte, hat basiert|-e dayanmak|Die Entscheidung basiert auf Daten.|Karar verilere dayanıyor.
+C1|Ekonomi ve yönetim (C1)|skalierbar|(sıfat)|ölçeklenebilir|Die Lösung ist leicht skalierbar.|Çözüm kolayca ölçeklenebilir.
+C1|Ekonomi ve yönetim (C1)|die Skalierung|die Skalierungen|ölçeklendirme|Die Skalierung des Systems war eine Herausforderung.|Sistemin ölçeklendirilmesi zordu.
+C1|Ekonomi ve yönetim (C1)|der Wettbewerbsvorteil|die Wettbewerbsvorteile|rekabet avantajı|Schnelligkeit ist ein Wettbewerbsvorteil.|Hız bir rekabet avantajı.
+C1|Ekonomi ve yönetim (C1)|die Marktlücke|die Marktlücken|pazar boşluğu|Er hat eine Marktlücke entdeckt.|Bir pazar boşluğu keşfetti.
+C1|Ekonomi ve yönetim (C1)|die Markteinführung|die Markteinführungen|piyasaya sürme|Die Markteinführung ist für Herbst geplant.|Piyasaya sürme sonbahar için planlanıyor.
+C1|Ekonomi ve yönetim (C1)|die Preisgestaltung|(çoğulu nadir)|fiyatlandırma|Die Preisgestaltung ist transparent.|Fiyatlandırma şeffaf.
+C1|Ekonomi ve yönetim (C1)|die Gewinnspanne|die Gewinnspannen|kâr marjı|Die Gewinnspanne ist gering.|Kâr marjı düşük.
+C1|Ekonomi ve yönetim (C1)|der Umsatzrückgang|die Umsatzrückgänge|ciro düşüşü|Die Firma verzeichnet einen Umsatzrückgang.|Firma ciro düşüşü kaydediyor.
+C1|Ekonomi ve yönetim (C1)|verzeichnen|verzeichnet, verzeichnete, hat verzeichnet|kaydetmek (artış vb.)|Wir verzeichnen ein starkes Wachstum.|Güçlü bir büyüme kaydediyoruz.
+C1|Ekonomi ve yönetim (C1)|die Stagnation|(çoğulu nadir)|durgunluk|Die Wirtschaft befindet sich in einer Stagnation.|Ekonomi durgunluk içinde.
+C1|Ekonomi ve yönetim (C1)|stagnieren|stagniert, stagnierte, hat stagniert|durgunlaşmak|Die Löhne stagnieren seit Jahren.|Ücretler yıllardır yerinde sayıyor.
+C1|Ekonomi ve yönetim (C1)|die Deflation|(çoğulu nadir)|deflasyon|Eine Deflation ist für die Wirtschaft gefährlich.|Deflasyon ekonomi için tehlikeli.
+C1|Ekonomi ve yönetim (C1)|der Leitzins|die Leitzinsen|politika faizi|Die Zentralbank hat den Leitzins erhöht.|Merkez bankası politika faizini artırdı.
+C1|Ekonomi ve yönetim (C1)|die Zentralbank|die Zentralbanken|merkez bankası|Die Europäische Zentralbank sitzt in Frankfurt.|Avrupa Merkez Bankası Frankfurt'ta.
+C1|Ekonomi ve yönetim (C1)|die Geldpolitik|(çoğulu nadir)|para politikası|Die Geldpolitik ist zu locker.|Para politikası çok gevşek.
+C1|Ekonomi ve yönetim (C1)|die Fiskalpolitik|(çoğulu nadir)|maliye politikası|Die Fiskalpolitik soll das Wachstum fördern.|Maliye politikası büyümeyi desteklemeli.
+C1|Ekonomi ve yönetim (C1)|das Konjunkturpaket|die Konjunkturpakete|teşvik paketi|Die Regierung beschloss ein Konjunkturpaket.|Hükümet bir teşvik paketi kabul etti.
+C1|Ekonomi ve yönetim (C1)|der Protektionismus|(çoğulu yok)|korumacılık|Protektionismus schadet dem Welthandel.|Korumacılık dünya ticaretine zarar verir.
+C1|Ekonomi ve yönetim (C1)|der Freihandel|(çoğulu yok)|serbest ticaret|Das Abkommen fördert den Freihandel.|Anlaşma serbest ticareti destekliyor.
+C1|Ekonomi ve yönetim (C1)|der Binnenmarkt|die Binnenmärkte|iç pazar|Der EU-Binnenmarkt erleichtert den Handel.|AB iç pazarı ticareti kolaylaştırıyor.
+C1|Ekonomi ve yönetim (C1)|die Fachkräfteeinwanderung|(çoğulu nadir)|nitelikli göç|Das Gesetz erleichtert die Fachkräfteeinwanderung.|Yasa nitelikli göçü kolaylaştırıyor.
+C1|Ekonomi ve yönetim (C1)|der Arbeitskräftemangel|(çoğulu nadir)|işgücü açığı|Der Arbeitskräftemangel bremst das Wachstum.|İşgücü açığı büyümeyi frenliyor.
+C1|Ekonomi ve yönetim (C1)|die Produktivität|(çoğulu nadir)|verimlilik|Die Produktivität ist gestiegen.|Verimlilik arttı.
+C1|Ekonomi ve yönetim (C1)|die Arbeitsteilung|(çoğulu nadir)|iş bölümü|Eine klare Arbeitsteilung hilft dem Team.|Net bir iş bölümü ekibe yardımcı olur.
+C1|Ekonomi ve yönetim (C1)|die Führungsebene|die Führungsebenen|yönetim kademesi|Auf der Führungsebene gibt es wenige Frauen.|Yönetim kademesinde az kadın var.
+C1|Ekonomi ve yönetim (C1)|die Entscheidungsfindung|(çoğulu nadir)|karar alma|Die Entscheidungsfindung dauert zu lange.|Karar alma çok uzun sürüyor.
+C1|Ekonomi ve yönetim (C1)|der Entscheidungsträger|die Entscheidungsträger|karar verici|Die Entscheidungsträger müssen schnell handeln.|Karar vericiler hızlı hareket etmeli.
+C1|Ekonomi ve yönetim (C1)|der Interessenkonflikt|die Interessenkonflikte|çıkar çatışması|Hier gibt es einen Interessenkonflikt.|Burada bir çıkar çatışması var.
+C1|Ekonomi ve yönetim (C1)|die Interessenvertretung|die Interessenvertretungen|çıkar temsili, lobi|Die Gewerkschaft ist eine Interessenvertretung der Arbeitnehmer.|Sendika çalışanların çıkar temsilcisidir.
+C1|Ekonomi ve yönetim (C1)|die Verhandlungsposition|die Verhandlungspositionen|pazarlık pozisyonu|Wir haben eine starke Verhandlungsposition.|Güçlü bir pazarlık pozisyonumuz var.
+C1|Ekonomi ve yönetim (C1)|das Zugeständnis|die Zugeständnisse|taviz|Beide Seiten müssen Zugeständnisse machen.|Her iki taraf da taviz vermeli.
+C1|Ekonomi ve yönetim (C1)|die Absichtserklärung|die Absichtserklärungen|niyet beyanı|Die Firmen unterzeichneten eine Absichtserklärung.|Firmalar bir niyet beyanı imzaladı.
+C1|Ekonomi ve yönetim (C1)|die Geheimhaltung|(çoğulu nadir)|gizlilik|Der Vertrag enthält eine Geheimhaltungsklausel.|Sözleşme bir gizlilik maddesi içeriyor.
+C1|Ekonomi ve yönetim (C1)|die Vertraulichkeit|(çoğulu nadir)|gizlilik|Wir garantieren absolute Vertraulichkeit.|Mutlak gizliliği garanti ediyoruz.
+C1|Ekonomi ve yönetim (C1)|vertraulich|(sıfat)|gizli|Diese Information ist vertraulich.|Bu bilgi gizli.
+C1|Ekonomi ve yönetim (C1)|die Unternehmensberatung|die Unternehmensberatungen|yönetim danışmanlığı|Er arbeitet bei einer Unternehmensberatung.|Bir yönetim danışmanlığı firmasında çalışıyor.
+C1|Ekonomi ve yönetim (C1)|der Lösungsansatz|die Lösungsansätze|çözüm yaklaşımı|Wir haben drei Lösungsansätze entwickelt.|Üç çözüm yaklaşımı geliştirdik.
+C1|Ekonomi ve yönetim (C1)|die Bestandsaufnahme|die Bestandsaufnahmen|durum tespiti|Zuerst machen wir eine Bestandsaufnahme.|Önce bir durum tespiti yapıyoruz.
+C1|Ekonomi ve yönetim (C1)|die Ist-Analyse|die Ist-Analysen|mevcut durum analizi|Die Ist-Analyse zeigt viele Schwachstellen.|Mevcut durum analizi birçok zayıf nokta gösteriyor.
+C1|Ekonomi ve yönetim (C1)|die Schwachstelle|die Schwachstellen|zayıf nokta|Wir müssen die Schwachstellen beseitigen.|Zayıf noktaları gidermeliyiz.
+C1|Ekonomi ve yönetim (C1)|das Einsparpotenzial|die Einsparpotenziale|tasarruf potansiyeli|Das Einsparpotenzial liegt bei 30 Prozent.|Tasarruf potansiyeli yüzde 30 civarında.
+C1|Ekonomi ve yönetim (C1)|die Kosten-Nutzen-Analyse|die Kosten-Nutzen-Analysen|maliyet-fayda analizi|Eine Kosten-Nutzen-Analyse ist notwendig.|Maliyet-fayda analizi gerekli.
+C1|Ekonomi ve yönetim (C1)|die Risikobewertung|die Risikobewertungen|risk değerlendirmesi|Vor dem Projekt machen wir eine Risikobewertung.|Projeden önce risk değerlendirmesi yapıyoruz.
+C1|Ekonomi ve yönetim (C1)|die Umsetzbarkeit|(çoğulu nadir)|uygulanabilirlik|Die Umsetzbarkeit des Plans ist fraglich.|Planın uygulanabilirliği şüpheli.
+C1|Ekonomi ve yönetim (C1)|die Nachverfolgung|(çoğulu nadir)|takip|Die Nachverfolgung der Aufgaben ist wichtig.|Görevlerin takibi önemli.
+C1|Ekonomi ve yönetim (C1)|die Ressourcenknappheit|(çoğulu nadir)|kaynak kıtlığı|Die Ressourcenknappheit gefährdet das Projekt.|Kaynak kıtlığı projeyi tehlikeye atıyor.
+C1|Ekonomi ve yönetim (C1)|die Arbeitsauslastung|(çoğulu nadir)|iş yükü|Die Arbeitsauslastung im Team ist hoch.|Ekipteki iş yükü yüksek.
+C1|Ekonomi ve yönetim (C1)|die Mitarbeiterbindung|(çoğulu nadir)|çalışan bağlılığı|Gute Arbeitsbedingungen stärken die Mitarbeiterbindung.|İyi çalışma koşulları çalışan bağlılığını güçlendirir.
+C1|Ekonomi ve yönetim (C1)|die Fluktuation|die Fluktuationen|personel devir hızı|Die Fluktuation im Unternehmen ist hoch.|Şirkette personel devir hızı yüksek.
+C1|Ekonomi ve yönetim (C1)|die Personalentwicklung|(çoğulu nadir)|personel gelişimi|Die Firma investiert in Personalentwicklung.|Firma personel gelişimine yatırım yapıyor.
+C1|Ekonomi ve yönetim (C1)|die Nachfolgeregelung|die Nachfolgeregelungen|halef düzenlemesi|Die Nachfolgeregelung im Familienbetrieb ist schwierig.|Aile işletmesinde halef düzenlemesi zor.

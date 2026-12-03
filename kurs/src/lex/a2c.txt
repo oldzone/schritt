@@ -1,0 +1,119 @@
+A2|Resmi işler|das Amt|die Ämter|resmi daire|Ich muss morgen zum Amt.|Yarın resmi daireye gitmem lazım.
+A2|Resmi işler|die Behörde|die Behörden|resmi makam|Die Behörde hat mir einen Brief geschickt.|Resmi makam bana bir mektup gönderdi.
+A2|Resmi işler|der Antrag|die Anträge|başvuru (dilekçe)|Den Antrag können Sie online stellen.|Başvuruyu internetten yapabilirsiniz.
+A2|Resmi işler|beantragen|beantragt, beantragte, hat beantragt|başvurmak (resmi)|Ich beantrage einen neuen Pass.|Yeni pasaport için başvuruyorum.
+A2|Resmi işler|die Anmeldung|die Anmeldungen|kayıt; ikamet kaydı|Für die Anmeldung brauchen Sie den Mietvertrag.|Kayıt için kira sözleşmesi gerekiyor.
+A2|Resmi işler|anmelden|meldet an, meldete an, hat angemeldet|kaydetmek, kaydolmak|Ich habe mich für den Kurs angemeldet.|Kursa kaydoldum.
+A2|Resmi işler|abmelden|meldet ab, meldete ab, hat abgemeldet|kaydı sildirmek|Vor dem Umzug muss man sich abmelden.|Taşınmadan önce kaydı sildirmek gerekir.
+A2|Resmi işler|das Dokument|die Dokumente|belge|Bringen Sie alle Dokumente mit.|Tüm belgeleri getirin.
+A2|Resmi işler|die Unterlagen|(çoğul)|evrak, belgeler|Meine Unterlagen sind vollständig.|Evraklarım eksiksiz.
+A2|Resmi işler|die Bescheinigung|die Bescheinigungen|belge, onay yazısı|Ich brauche eine Bescheinigung vom Arbeitgeber.|İşverenden bir belgeye ihtiyacım var.
+A2|Resmi işler|die Kopie|die Kopien|fotokopi|Machen Sie bitte eine Kopie vom Pass.|Lütfen pasaportun fotokopisini çekin.
+A2|Resmi işler|das Original|die Originale|asıl, orijinal|Bitte zeigen Sie das Original.|Lütfen aslını gösterin.
+A2|Resmi işler|gültig|(sıfat)|geçerli|Der Ausweis ist noch zwei Jahre gültig.|Kimlik iki yıl daha geçerli.
+A2|Resmi işler|ungültig|(sıfat)|geçersiz|Ihr Ticket ist leider ungültig.|Biletiniz maalesef geçersiz.
+A2|Resmi işler|die Gebühr|die Gebühren|harç, ücret|Die Gebühr beträgt 30 Euro.|Harç 30 avro.
+A2|Resmi işler|die Wartenummer|die Wartenummern|sıra numarası|Ziehen Sie bitte eine Wartenummer.|Lütfen sıra numarası alın.
+A2|Resmi işler|die Staatsangehörigkeit|die Staatsangehörigkeiten|vatandaşlık|Welche Staatsangehörigkeit haben Sie?|Hangi ülkenin vatandaşısınız?
+A2|Resmi işler|der Geburtsort|die Geburtsorte|doğum yeri|Geburtsort: Ankara.|Doğum yeri: Ankara.
+A2|Resmi işler|der Wohnort|die Wohnorte|ikamet yeri|Bitte geben Sie Ihren Wohnort an.|Lütfen ikamet yerinizi belirtin.
+A2|Resmi işler|der Familienstand|(çoğulu yok)|medeni durum|Familienstand: verheiratet.|Medeni durum: evli.
+A2|Resmi işler|die Versicherung|die Versicherungen|sigorta|Ich brauche eine Versicherung für das Auto.|Araba için sigortaya ihtiyacım var.
+A2|Resmi işler|versichert|(sıfat)|sigortalı|Sind Sie krankenversichert?|Sağlık sigortanız var mı?
+A2|Resmi işler|die Steuer|die Steuern|vergi|Ich muss Steuern zahlen.|Vergi ödemem lazım.
+A2|Resmi işler|das Konto|die Konten|hesap (banka)|Ich möchte ein Konto eröffnen.|Hesap açmak istiyorum.
+A2|Resmi işler|überweisen|überweist, überwies, hat überwiesen|havale etmek|Ich überweise dir das Geld morgen.|Parayı sana yarın havale ederim.
+A2|Resmi işler|die Überweisung|die Überweisungen|havale|Die Überweisung dauert zwei Tage.|Havale iki gün sürüyor.
+A2|Resmi işler|abheben|hebt ab, hob ab, hat abgehoben|(para) çekmek|Ich hebe 100 Euro ab.|100 avro çekiyorum.
+A2|Resmi işler|der Geldautomat|die Geldautomaten|ATM|Wo ist der nächste Geldautomat?|En yakın ATM nerede?
+A2|Resmi işler|die Geheimzahl|die Geheimzahlen|PIN, şifre|Geben Sie Ihre Geheimzahl ein.|Şifrenizi girin.
+A2|Resmi işler|bar|(zarf)|nakit|Zahlen Sie bar oder mit Karte?|Nakit mi ödüyorsunuz kartla mı?
+A2|Resmi işler|das Bargeld|(çoğulu yok)|nakit para|Ich habe kein Bargeld dabei.|Yanımda nakit yok.
+A2|Resmi işler|die Polizei|(çoğulu yok)|polis (teşkilat)|Rufen Sie sofort die Polizei!|Hemen polisi arayın!
+A2|Resmi işler|die Feuerwehr|die Feuerwehren|itfaiye|Die Feuerwehr kam schnell.|İtfaiye çabuk geldi.
+A2|Resmi işler|der Krankenwagen|die Krankenwagen|ambulans|Wir brauchen einen Krankenwagen!|Bir ambulansa ihtiyacımız var!
+A2|Resmi işler|die Botschaft|die Botschaften|büyükelçilik; mesaj|Das Visum bekommt man bei der Botschaft.|Vize büyükelçilikten alınır.
+A2|Resmi işler|das Konsulat|die Konsulate|konsolosluk|Ich habe einen Termin beim Konsulat.|Konsoloslukta randevum var.
+A2|Resmi işler|verlängern|verlängert, verlängerte, hat verlängert|uzatmak|Ich muss mein Visum verlängern.|Vizemi uzatmam gerekiyor.
+A2|Resmi işler|ausstellen|stellt aus, stellte aus, hat ausgestellt|düzenlemek (belge)|Der Pass wurde 2020 ausgestellt.|Pasaport 2020'de düzenlendi.
+A2|Resmi işler|die Frist|die Fristen|süre, son tarih|Die Frist endet am 31. März.|Süre 31 Mart'ta doluyor.
+A2|Sağlık|die Krankheit|die Krankheiten|hastalık|Die Krankheit ist nicht gefährlich.|Hastalık tehlikeli değil.
+A2|Sağlık|die Verletzung|die Verletzungen|yaralanma|Die Verletzung ist nicht schlimm.|Yaralanma ciddi değil.
+A2|Sağlık|verletzen|verletzt, verletzte, hat verletzt|yaralamak|Ich habe mich beim Sport verletzt.|Sporda sakatlandım.
+A2|Sağlık|der Unfall|die Unfälle|kaza|Gestern gab es einen Unfall auf der Autobahn.|Dün otoyolda bir kaza oldu.
+A2|Sağlık|das Rezept|die Rezepte|reçete; tarif|Für das Medikament brauchen Sie ein Rezept.|Bu ilaç için reçete gerekiyor.
+A2|Sağlık|verschreiben|verschreibt, verschrieb, hat verschrieben|reçete yazmak|Der Arzt hat mir Tabletten verschrieben.|Doktor bana hap yazdı.
+A2|Sağlık|die Krankmeldung|die Krankmeldungen|rapor (hastalık)|Ich schicke dem Chef meine Krankmeldung.|Şefe hastalık raporumu gönderiyorum.
+A2|Sağlık|krankgeschrieben|(sıfat)|raporlu|Ich bin bis Freitag krankgeschrieben.|Cumaya kadar raporluyum.
+A2|Sağlık|der Zahnarzt|die Zahnärzte|diş hekimi|Ich habe Angst vor dem Zahnarzt.|Diş hekiminden korkuyorum.
+A2|Sağlık|der Arzttermin|die Arzttermine|doktor randevusu|Ich brauche einen Termin beim Arzt.|Doktordan randevu almam lazım.
+A2|Sağlık|die Sprechstunde|die Sprechstunden|muayene saatleri|Die Sprechstunde ist von 8 bis 12 Uhr.|Muayene saatleri 8 ile 12 arası.
+A2|Sağlık|das Wartezimmer|die Wartezimmer|bekleme salonu|Nehmen Sie bitte im Wartezimmer Platz.|Lütfen bekleme salonunda oturun.
+A2|Sağlık|die Grippe|die Grippen|grip|Er liegt mit Grippe im Bett.|Gripten yatıyor.
+A2|Sağlık|der Schnupfen|(çoğulu yok)|nezle|Ich habe Schnupfen.|Nezleyim.
+A2|Sağlık|die Allergie|die Allergien|alerji|Ich habe eine Allergie gegen Nüsse.|Fındık fıstığa alerjim var.
+A2|Sağlık|das Pflaster|die Pflaster|yara bandı|Hast du ein Pflaster für mich?|Bana bir yara bandın var mı?
+A2|Sağlık|die Salbe|die Salben|merhem|Diese Salbe hilft gegen Schmerzen.|Bu merhem ağrıya iyi geliyor.
+A2|Sağlık|die Tropfen|(çoğul)|damla|Nehmen Sie zehn Tropfen am Abend.|Akşam on damla alın.
+A2|Sağlık|husten|hustet, hustete, hat gehustet|öksürmek|Das Kind hustet die ganze Nacht.|Çocuk bütün gece öksürüyor.
+A2|Sağlık|niesen|niest, nieste, hat geniest|hapşırmak|Gesundheit! – Danke, ich muss immer niesen.|Çok yaşa! – Teşekkürler, sürekli hapşırıyorum.
+A2|Sağlık|bluten|blutet, blutete, hat geblutet|kanamak|Die Wunde blutet stark.|Yara çok kanıyor.
+A2|Sağlık|das Blut|(çoğulu yok)|kan|Der Arzt nimmt mir Blut ab.|Doktor kanımı alıyor.
+A2|Sağlık|der Magen|die Mägen|mide|Mir tut der Magen weh.|Midem ağrıyor.
+A2|Sağlık|das Herz|die Herzen|kalp|Mein Herz schlägt schnell.|Kalbim hızlı atıyor.
+A2|Sağlık|die Brust|die Brüste|göğüs|Ich habe Schmerzen in der Brust.|Göğsümde ağrı var.
+A2|Sağlık|das Knie|die Knie|diz|Mein Knie tut beim Laufen weh.|Koşarken dizim ağrıyor.
+A2|Sağlık|die Schulter|die Schultern|omuz|Ich habe Schmerzen in der Schulter.|Omzumda ağrı var.
+A2|Sağlık|die Haut|die Häute|cilt, deri|Die Sonne ist schlecht für die Haut.|Güneş cilde zararlı.
+A2|Sağlık|schwanger|(sıfat)|hamile|Sie ist im dritten Monat schwanger.|Üç aylık hamile.
+A2|Sağlık|die Diät|die Diäten|diyet|Ich mache gerade eine Diät.|Şu an diyet yapıyorum.
+A2|Sağlık|abnehmen|nimmt ab, nahm ab, hat abgenommen|kilo vermek; almak (telefon)|Ich habe fünf Kilo abgenommen.|Beş kilo verdim.
+A2|Sağlık|zunehmen|nimmt zu, nahm zu, hat zugenommen|kilo almak; artmak|Im Urlaub habe ich zugenommen.|Tatilde kilo aldım.
+A2|Sağlık|sich ausruhen|ruht sich aus, ruhte sich aus, hat sich ausgeruht|dinlenmek|Du solltest dich ausruhen.|Dinlenmelisin.
+A2|Sağlık|gesund werden|wird gesund, wurde gesund, ist gesund geworden|iyileşmek|Werd schnell wieder gesund!|Çabuk iyileş!
+A2|Sağlık|die Besserung|(çoğulu yok)|iyileşme|Gute Besserung!|Geçmiş olsun!
+A2|Sağlık|schlimm|schlimmer, am schlimmsten|kötü, ciddi|Ist es schlimm?|Ciddi mi?
+A2|Sağlık|gefährlich|gefährlicher, am gefährlichsten|tehlikeli|Rauchen ist gefährlich.|Sigara içmek tehlikelidir.
+A2|Sağlık|ungesund|(sıfat)|sağlıksız|Fast Food ist ungesund.|Fast food sağlıksız.
+A2|Sağlık|rauchen|raucht, rauchte, hat geraucht|sigara içmek|Hier darf man nicht rauchen.|Burada sigara içilmez.
+A2|Sağlık|die Zigarette|die Zigaretten|sigara|Er raucht zwanzig Zigaretten am Tag.|Günde yirmi sigara içiyor.
+A2|Alışveriş ve hizmetler|das Kaufhaus|die Kaufhäuser|büyük mağaza|Im Kaufhaus gibt es alles.|Büyük mağazada her şey var.
+A2|Alışveriş ve hizmetler|das Einkaufszentrum|die Einkaufszentren|alışveriş merkezi|Am Samstag ist das Einkaufszentrum voll.|Cumartesi alışveriş merkezi kalabalık.
+A2|Alışveriş ve hizmetler|die Umkleidekabine|die Umkleidekabinen|kabin (deneme)|Die Umkleidekabinen sind dort hinten.|Deneme kabinleri orada arkada.
+A2|Alışveriş ve hizmetler|umtauschen|tauscht um, tauschte um, hat umgetauscht|değiştirmek (ürün)|Kann ich die Hose umtauschen?|Pantolonu değiştirebilir miyim?
+A2|Alışveriş ve hizmetler|zurückgeben|gibt zurück, gab zurück, hat zurückgegeben|iade etmek|Ich möchte das Handy zurückgeben.|Telefonu iade etmek istiyorum.
+A2|Alışveriş ve hizmetler|der Kassenbon|die Kassenbons|fiş|Haben Sie den Kassenbon noch?|Fişiniz duruyor mu?
+A2|Alışveriş ve hizmetler|die Quittung|die Quittungen|makbuz|Kann ich eine Quittung bekommen?|Makbuz alabilir miyim?
+A2|Alışveriş ve hizmetler|der Rabatt|die Rabatte|indirim|Studenten bekommen zehn Prozent Rabatt.|Öğrenciler yüzde on indirim alıyor.
+A2|Alışveriş ve hizmetler|reduziert|(sıfat)|indirimli|Alle Jacken sind reduziert.|Tüm montlar indirimde.
+A2|Alışveriş ve hizmetler|das Sonderangebot|die Sonderangebote|özel indirim|Kaffee ist heute im Sonderangebot.|Kahve bugün özel indirimde.
+A2|Alışveriş ve hizmetler|die Qualität|die Qualitäten|kalite|Die Qualität ist sehr gut.|Kalite çok iyi.
+A2|Alışveriş ve hizmetler|die Marke|die Marken|marka|Welche Marke ist das?|Bu hangi marka?
+A2|Alışveriş ve hizmetler|das Material|die Materialien|malzeme|Aus welchem Material ist die Tasche?|Çanta hangi malzemeden?
+A2|Alışveriş ve hizmetler|aus Leder|(kalıp)|deriden|Die Schuhe sind aus Leder.|Ayakkabılar deriden.
+A2|Alışveriş ve hizmetler|aus Baumwolle|(kalıp)|pamuktan|Das T-Shirt ist aus Baumwolle.|Tişört pamuktan.
+A2|Alışveriş ve hizmetler|die Lieferung|die Lieferungen|teslimat|Die Lieferung ist kostenlos.|Teslimat ücretsiz.
+A2|Alışveriş ve hizmetler|liefern|liefert, lieferte, hat geliefert|teslim etmek|Wir liefern innerhalb von drei Tagen.|Üç gün içinde teslim ediyoruz.
+A2|Alışveriş ve hizmetler|kostenlos|(sıfat)|ücretsiz|Der Eintritt ist kostenlos.|Giriş ücretsiz.
+A2|Alışveriş ve hizmetler|der Friseur|die Friseure|kuaför, berber|Ich gehe morgen zum Friseur.|Yarın kuaföre gidiyorum.
+A2|Alışveriş ve hizmetler|die Reinigung|die Reinigungen|kuru temizleme; temizlik|Ich bringe den Anzug in die Reinigung.|Takımı kuru temizlemeye götürüyorum.
+A2|Alışveriş ve hizmetler|die Werkstatt|die Werkstätten|tamirhane|Das Auto ist noch in der Werkstatt.|Araba hâlâ tamirhanede.
+A2|Alışveriş ve hizmetler|reparieren|repariert, reparierte, hat repariert|tamir etmek|Können Sie das Fahrrad reparieren?|Bisikleti tamir edebilir misiniz?
+A2|Alışveriş ve hizmetler|die Reparatur|die Reparaturen|tamir|Die Reparatur kostet 200 Euro.|Tamir 200 avro.
+A2|Alışveriş ve hizmetler|funktionieren|funktioniert, funktionierte, hat funktioniert|çalışmak (cihaz)|Die Maschine funktioniert nicht.|Makine çalışmıyor.
+A2|Alışveriş ve hizmetler|der Kundenservice|(çoğulu yok)|müşteri hizmetleri|Rufen Sie den Kundenservice an.|Müşteri hizmetlerini arayın.
+A2|Alışveriş ve hizmetler|die Beschwerde|die Beschwerden|şikâyet|Ich habe eine Beschwerde.|Bir şikâyetim var.
+A2|Alışveriş ve hizmetler|sich beschweren|beschwert sich, beschwerte sich, hat sich beschwert|şikâyet etmek|Er beschwert sich über das Essen.|Yemekten şikâyet ediyor.
+A2|Alışveriş ve hizmetler|die Garantie|die Garantien|garanti|Das Gerät hat zwei Jahre Garantie.|Cihazın iki yıl garantisi var.
+A2|Alışveriş ve hizmetler|das Gerät|die Geräte|cihaz, alet|Das Gerät ist ganz neu.|Cihaz yepyeni.
+A2|Alışveriş ve hizmetler|die Bestellung|die Bestellungen|sipariş|Ihre Bestellung ist unterwegs.|Siparişiniz yolda.
+A2|Alışveriş ve hizmetler|die Öffnungszeiten|(çoğul)|çalışma saatleri|Die Öffnungszeiten stehen an der Tür.|Çalışma saatleri kapıda yazıyor.
+A2|Alışveriş ve hizmetler|ausverkauft|(sıfat)|tükenmiş|Das Konzert ist ausverkauft.|Konser biletleri tükendi.
+A2|Alışveriş ve hizmetler|vorrätig|(sıfat)|stokta|Die Größe ist leider nicht vorrätig.|Bu beden maalesef stokta yok.
+A2|Alışveriş ve hizmetler|der Wochenmarkt|die Wochenmärkte|semt pazarı|Auf dem Wochenmarkt ist das Gemüse frischer.|Semt pazarında sebze daha taze.
+A2|Alışveriş ve hizmetler|die Metzgerei|die Metzgereien|kasap|Fleisch kaufe ich in der Metzgerei.|Eti kasaptan alırım.
+A2|Alışveriş ve hizmetler|die Drogerie|die Drogerien|kozmetik ve temizlik mağazası|Shampoo gibt es in der Drogerie.|Şampuan drogeride var.
+A2|Alışveriş ve hizmetler|das Shampoo|die Shampoos|şampuan|Das Shampoo riecht gut.|Şampuan güzel kokuyor.
+A2|Alışveriş ve hizmetler|die Seife|die Seifen|sabun|Wasch dir die Hände mit Seife.|Ellerini sabunla yıka.
+A2|Alışveriş ve hizmetler|die Zahnbürste|die Zahnbürsten|diş fırçası|Ich habe meine Zahnbürste vergessen.|Diş fırçamı unuttum.
+A2|Alışveriş ve hizmetler|das Handtuch|die Handtücher|havlu|Im Bad liegen frische Handtücher.|Banyoda temiz havlular var.

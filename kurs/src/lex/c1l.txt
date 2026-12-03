@@ -1,0 +1,121 @@
+C1|İleri sıfatlar|abgeklärt|(sıfat)|olgun, dingin|Er wirkt sehr abgeklärt.|Çok olgun görünüyor.
+C1|İleri sıfatlar|abwegig|(sıfat)|akla aykırı, saçma|Die Idee ist nicht so abwegig.|Fikir o kadar da saçma değil.
+C1|İleri sıfatlar|angespannt|(sıfat)|gergin|Die Lage ist angespannt.|Durum gergin.
+C1|İleri sıfatlar|anrüchig|(sıfat)|şüpheli, kötü ünlü|Das Geschäft ist etwas anrüchig.|İş biraz şüpheli.
+C1|İleri sıfatlar|ausufernd|(sıfat)|kontrolsüz büyüyen|Die Kosten sind ausufernd.|Masraflar kontrolsüz büyüyor.
+C1|İleri sıfatlar|bahnbrechend|(sıfat)|çığır açan|Das war eine bahnbrechende Erfindung.|Bu çığır açan bir icattı.
+C1|İleri sıfatlar|behäbig|(sıfat)|ağır, rahat (hareket)|Der Hund ist alt und behäbig.|Köpek yaşlı ve ağır.
+C1|İleri sıfatlar|belanglos|(sıfat)|önemsiz|Das ist völlig belanglos.|Bu tamamen önemsiz.
+C1|İleri sıfatlar|beklemmend|(sıfat)|iç sıkıcı, boğucu|Die Stille war beklemmend.|Sessizlik boğucuydu.
+C1|İleri sıfatlar|berüchtigt|(sıfat)|kötü şöhretli|Das Viertel ist berüchtigt.|Semt kötü şöhretli.
+C1|İleri sıfatlar|bestechend|(sıfat)|etkileyici, büyüleyici|Die Idee ist von bestechender Einfachheit.|Fikir etkileyici derecede basit.
+C1|İleri sıfatlar|betreten|(sıfat)|mahcup, sıkılmış|Nach seiner Bemerkung herrschte betretenes Schweigen.|Sözünden sonra mahcup bir sessizlik oldu.
+C1|İleri sıfatlar|bieder|(sıfat)|sıradan, muhafazakâr|Die Wohnung ist etwas bieder eingerichtet.|Daire biraz sıradan döşenmiş.
+C1|İleri sıfatlar|borniert|(sıfat)|dar kafalı|Er ist ziemlich borniert.|Oldukça dar kafalı.
+C1|İleri sıfatlar|dezent|(sıfat)|ölçülü, sade|Sie trägt dezentes Make-up.|Sade bir makyaj yapıyor.
+C1|İleri sıfatlar|dreist|(sıfat)|yüzsüz, cüretkâr|Das ist eine dreiste Lüge.|Bu yüzsüzce bir yalan.
+C1|İleri sıfatlar|eigennützig|(sıfat)|çıkarcı|Er handelt nur eigennützig.|Sadece çıkarı için hareket ediyor.
+C1|İleri sıfatlar|erhaben|(sıfat)|yüce; üstün|Er fühlt sich über Kritik erhaben.|Kendini eleştirinin üstünde görüyor.
+C1|İleri sıfatlar|exzessiv|(sıfat)|aşırı|Exzessiver Alkoholkonsum ist gefährlich.|Aşırı alkol tüketimi tehlikeli.
+C1|İleri sıfatlar|fatal|(sıfat)|vahim|Das war ein fataler Fehler.|Bu vahim bir hataydı.
+C1|İleri sıfatlar|feinsinnig|(sıfat)|ince zevkli|Er ist ein feinsinniger Beobachter.|İnce zevkli bir gözlemci.
+C1|İleri sıfatlar|gehässig|(sıfat)|kin dolu|Seine Bemerkung war gehässig.|Sözü kin doluydu.
+C1|İleri sıfatlar|gemäßigt|(sıfat)|ılımlı|Die Partei vertritt eine gemäßigte Position.|Parti ılımlı bir pozisyon savunuyor.
+C1|İleri sıfatlar|genügsam|(sıfat)|kanaatkâr|Meine Großeltern waren sehr genügsam.|Büyükannem ve büyükbabam çok kanaatkârdı.
+C1|İleri sıfatlar|gerissen|(sıfat)|kurnaz|Er ist ein gerissener Händler.|Kurnaz bir tüccar.
+C1|İleri sıfatlar|gewieft|(sıfat)|tecrübeli ve kurnaz|Sie ist eine gewiefte Verhandlerin.|Tecrübeli bir pazarlıkçı.
+C1|İleri sıfatlar|glaubhaft|(sıfat)|inandırıcı|Seine Aussage ist glaubhaft.|İfadesi inandırıcı.
+C1|İleri sıfatlar|grotesk|(sıfat)|grotesk, saçma|Die Situation war grotesk.|Durum groteskti.
+C1|İleri sıfatlar|hämisch|(sıfat)|alaycı, hain|Er grinste hämisch.|Alaycı bir şekilde sırıttı.
+C1|İleri sıfatlar|heimtückisch|(sıfat)|sinsi|Die Krankheit ist heimtückisch.|Hastalık sinsi.
+C1|İleri sıfatlar|hochtrabend|(sıfat)|şatafatlı, iddialı (dil)|Er redet immer so hochtrabend.|Hep çok iddialı konuşuyor.
+C1|İleri sıfatlar|idyllisch|(sıfat)|pastoral, huzurlu|Das Dorf liegt idyllisch am See.|Köy gölün kıyısında huzurlu bir yerde.
+C1|İleri sıfatlar|impulsiv|(sıfat)|ani tepkili, dürtüsel|Er reagiert oft impulsiv.|Çoğu zaman dürtüsel tepki veriyor.
+C1|İleri sıfatlar|kauzig|(sıfat)|tuhaf (sevimli)|Unser Nachbar ist ein kauziger alter Mann.|Komşumuz tuhaf, yaşlı bir adam.
+C1|İleri sıfatlar|kleinlich|(sıfat)|mızmız, kılı kırk yaran|Sei nicht so kleinlich!|Bu kadar mızmız olma!
+C1|İleri sıfatlar|kurzweilig|(sıfat)|eğlenceli, sıkmayan|Der Abend war sehr kurzweilig.|Akşam çok eğlenceliydi.
+C1|İleri sıfatlar|lakonisch|(sıfat)|kısa ve kuru|Er antwortete lakonisch.|Kısa ve kuru cevap verdi.
+C1|İleri sıfatlar|langatmig|(sıfat)|uzun soluklu, sıkıcı|Die Rede war langatmig.|Konuşma uzun ve sıkıcıydı.
+C1|İleri sıfatlar|lauwarm|(sıfat)|ılık|Der Kaffee ist nur lauwarm.|Kahve sadece ılık.
+C1|İleri sıfatlar|makellos|(sıfat)|kusursuz|Sein Deutsch ist makellos.|Almancası kusursuz.
+C1|İleri sıfatlar|markant|(sıfat)|belirgin, çarpıcı|Er hat ein markantes Gesicht.|Belirgin bir yüzü var.
+C1|İleri sıfatlar|mürrisch|(sıfat)|somurtkan|Der Verkäufer war mürrisch.|Satıcı somurtkandı.
+C1|İleri sıfatlar|nachtragend|(sıfat)|kindar|Sie ist nicht nachtragend.|Kindar değil.
+C1|İleri sıfatlar|naiv|naiver, am naivsten|saf|Das war naiv von mir.|Bu benim açımdan saflıktı.
+C1|İleri sıfatlar|niederträchtig|(sıfat)|alçak, aşağılık|Das war eine niederträchtige Tat.|Alçakça bir eylemdi.
+C1|İleri sıfatlar|nonchalant|(sıfat)|umursamaz, rahat|Er reagierte ganz nonchalant.|Gayet umursamaz tepki verdi.
+C1|İleri sıfatlar|pedantisch|(sıfat)|aşırı titiz|Unser Chef ist sehr pedantisch.|Şefimiz aşırı titiz.
+C1|İleri sıfatlar|salopp|(sıfat)|rahat, laubali|Er drückt sich salopp aus.|Laubali bir dille konuşuyor.
+C1|İleri sıfatlar|scharfsinnig|(sıfat)|keskin zekâlı|Das ist eine scharfsinnige Analyse.|Bu keskin zekâlı bir analiz.
+C1|İleri sıfatlar|schwerfällig|(sıfat)|hantal|Die Verwaltung ist schwerfällig.|İdare hantal.
+C1|İleri sıfatlar|spitzfindig|(sıfat)|kılı kırk yaran|Das ist eine spitzfindige Unterscheidung.|Bu kılı kırk yaran bir ayrım.
+C1|İleri sıfatlar|standhaft|(sıfat)|sebatkâr, direnen|Sie blieb standhaft.|Direncini korudu.
+C1|İleri sıfatlar|stoisch|(sıfat)|stoacı, sarsılmaz|Er ertrug den Schmerz stoisch.|Acıya sarsılmadan katlandı.
+C1|İleri sıfatlar|unbeholfen|(sıfat)|beceriksiz, sakar|Er ist etwas unbeholfen.|Biraz sakar.
+C1|İleri sıfatlar|unermüdlich|(sıfat)|yorulmak bilmez|Sie arbeitet unermüdlich.|Yorulmak bilmeden çalışıyor.
+C1|İleri sıfatlar|unnachgiebig|(sıfat)|taviz vermez|Die Gewerkschaft bleibt unnachgiebig.|Sendika taviz vermiyor.
+C1|İleri sıfatlar|unverblümt|(sıfat)|dobra|Er sagte mir unverblümt seine Meinung.|Fikrini bana dobra dobra söyledi.
+C1|İleri sıfatlar|verbissen|(sıfat)|hırsla, inatla|Er kämpft verbissen um den Sieg.|Zafer için hırsla savaşıyor.
+C1|İleri sıfatlar|verblüfft|(sıfat)|şaşkın|Alle waren verblüfft.|Herkes şaşkındı.
+C1|İleri sıfatlar|verschroben|(sıfat)|garip, acayip|Er hat verschrobene Ansichten.|Acayip görüşleri var.
+C1|İleri sıfatlar|verwegen|(sıfat)|gözü pek|Das war ein verwegener Plan.|Gözü kara bir plandı.
+C1|İleri sıfatlar|vorlaut|(sıfat)|ukala, araya giren|Das Kind ist sehr vorlaut.|Çocuk çok ukala.
+C1|İleri sıfatlar|weltfremd|(sıfat)|gerçeklerden kopuk|Seine Ideen sind weltfremd.|Fikirleri gerçeklerden kopuk.
+C1|İleri sıfatlar|widerspenstig|(sıfat)|dik başlı|Die Katze ist widerspenstig.|Kedi dik başlı.
+C1|İleri sıfatlar|zerstreut|(sıfat)|dalgın|Der Professor ist oft zerstreut.|Profesör çoğu zaman dalgın.
+C1|İleri sıfatlar|zynisch|(sıfat)|alaycı, kinik|Seine Bemerkung war zynisch.|Sözü alaycıydı.
+C1|İleri sıfatlar|achtlos|(sıfat)|dikkatsiz, umursamaz|Er warf den Müll achtlos weg.|Çöpü umursamazca attı.
+C1|İleri sıfatlar|allgegenwärtig|(sıfat)|her yerde var olan|Smartphones sind allgegenwärtig.|Akıllı telefonlar her yerde.
+C1|İleri sıfatlar|altruistisch|(sıfat)|özgeci|Sie handelt völlig altruistisch.|Tamamen özgecil davranıyor.
+C1|İleri sıfatlar|ausgefallen|(sıfat)|sıra dışı|Sie hat einen ausgefallenen Geschmack.|Sıra dışı bir zevki var.
+C1|İleri sıfatlar|bedächtig|(sıfat)|temkinli, ağır|Er spricht langsam und bedächtig.|Yavaş ve temkinli konuşuyor.
+C1|İleri sıfatlar|beflissen|(sıfat)|hevesli, gayretli|Der Kellner war sehr beflissen.|Garson çok gayretliydi.
+C1|İleri sıfatlar|blauäugig|(sıfat)|saf (naif)|Es wäre blauäugig, ihm zu glauben.|Ona inanmak saflık olur.
+C1|İleri sıfatlar|eigensinnig|(sıfat)|inatçı, bildiğini okuyan|Das Kind ist sehr eigensinnig.|Çocuk çok inatçı.
+C1|İleri sıfatlar|einvernehmlich|(sıfat)|karşılıklı anlaşmayla|Die Trennung erfolgte einvernehmlich.|Ayrılık karşılıklı anlaşmayla oldu.
+C1|İleri sıfatlar|folgerichtig|(sıfat)|tutarlı, mantıklı sonuç|Das ist eine folgerichtige Entscheidung.|Bu mantıklı bir karar.
+C1|İleri sıfatlar|geflissentlich|(sıfat)|kasten, bilerek|Er überhörte die Frage geflissentlich.|Soruyu bilerek duymazdan geldi.
+C1|İleri sıfatlar|grundverschieden|(sıfat)|tamamen farklı|Die Geschwister sind grundverschieden.|Kardeşler tamamen farklı.
+C1|İleri sıfatlar|hinlänglich|(sıfat)|yeterince|Das ist hinlänglich bekannt.|Bu yeterince biliniyor.
+C1|İleri sıfatlar|klammheimlich|(sıfat)|gizlice|Er hat sich klammheimlich davongemacht.|Gizlice sıvıştı.
+C1|İleri sıfatlar|leichtfertig|(sıfat)|düşüncesizce|Man sollte nicht leichtfertig Versprechen machen.|Düşüncesizce söz vermemeli.
+C1|İleri sıfatlar|lückenlos|(sıfat)|eksiksiz|Der Fall wurde lückenlos aufgeklärt.|Olay eksiksiz aydınlatıldı.
+C1|İleri sıfatlar|mustergültig|(sıfat)|örnek, örnek teşkil eden|Ihr Verhalten war mustergültig.|Davranışı örnek niteliğindeydi.
+C1|İleri sıfatlar|naturgemäß|(sıfat/zarf)|doğası gereği|Naturgemäß gibt es Unterschiede.|Doğası gereği farklar var.
+C1|İleri sıfatlar|ohnegleichen|(sıfat)|eşi benzeri olmayan|Das ist eine Frechheit ohnegleichen.|Bu eşi benzeri olmayan bir küstahlık.
+C1|İleri sıfatlar|sachgemäß|(sıfat)|usulüne uygun|Die Geräte müssen sachgemäß entsorgt werden.|Cihazlar usulüne uygun bertaraf edilmeli.
+C1|İleri sıfatlar|schleichend|(sıfat)|sinsi, yavaş ilerleyen|Das ist ein schleichender Prozess.|Bu sinsi ilerleyen bir süreç.
+C1|İleri sıfatlar|seinerzeit|(zarf)|o zamanlar|Seinerzeit war das normal.|O zamanlar bu normaldi.
+C1|İleri sıfatlar|tunlichst|(zarf)|mümkün olduğunca|Vermeiden Sie tunlichst Fehler.|Hatalardan mümkün olduğunca kaçının.
+C1|İleri sıfatlar|vehement|(sıfat)|şiddetle|Er widersprach vehement.|Şiddetle itiraz etti.
+C1|İleri sıfatlar|vorbehaltlos|(sıfat)|çekincesiz|Ich unterstütze den Plan vorbehaltlos.|Planı çekincesiz destekliyorum.
+C1|İleri sıfatlar|wohlweislich|(zarf)|akıllıca, bilerek|Er hat wohlweislich geschwiegen.|Akıllıca sustu.
+C1|İleri sıfatlar|zeitweise|(zarf)|zaman zaman|Es kommt zeitweise zu Störungen.|Zaman zaman aksaklıklar oluyor.
+C1|İleri sıfatlar|zutiefst|(zarf)|derinden|Ich bin zutiefst enttäuscht.|Derinden hayal kırıklığına uğradım.
+C1|İleri zarflar|gleichwohl|(zarf)|yine de|Es war schwer, gleichwohl haben wir es geschafft.|Zordu, yine de başardık.
+C1|İleri zarflar|indessen|(zarf)|bu arada; oysa|Indessen hatte es angefangen zu regnen.|Bu arada yağmur başlamıştı.
+C1|İleri zarflar|erwartungsgemäß|(zarf)|beklendiği gibi|Erwartungsgemäß hat er gewonnen.|Beklendiği gibi kazandı.
+C1|İleri zarflar|schätzungsweise|(zarf)|tahminen|Schätzungsweise 500 Menschen kamen.|Tahminen 500 kişi geldi.
+C1|İleri zarflar|vergleichsweise|(zarf)|nispeten|Die Wohnung ist vergleichsweise günstig.|Daire nispeten uygun.
+C1|İleri zarflar|zusehends|(zarf)|gözle görülür biçimde|Ihr Zustand bessert sich zusehends.|Durumu gözle görülür biçimde iyileşiyor.
+C1|İleri zarflar|gewissermaßen|(zarf)|bir bakıma|Er ist gewissermaßen der Chef.|Bir bakıma o şef.
+C1|İleri zarflar|schlechthin|(zarf)|tam anlamıyla|Er ist der Wiener schlechthin.|O tam anlamıyla bir Viyanalı.
+C1|İleri zarflar|mitunter|(zarf)|bazen|Mitunter ist es schwierig.|Bazen zor oluyor.
+C1|İleri zarflar|fortwährend|(sıfat/zarf)|sürekli|Er unterbricht mich fortwährend.|Sürekli sözümü kesiyor.
+C1|İleri zarflar|unlängst|(zarf)|geçenlerde|Unlängst habe ich ihn getroffen.|Geçenlerde onunla karşılaştım.
+C1|İleri zarflar|alsbald|(zarf)|kısa süre sonra|Alsbald kam die Antwort.|Kısa süre sonra cevap geldi.
+C1|İleri zarflar|ausnahmslos|(zarf)|istisnasız|Alle Teilnehmer haben ausnahmslos bestanden.|Tüm katılımcılar istisnasız geçti.
+C1|İleri zarflar|zudem|(zarf)|ayrıca|Die Wohnung ist groß und zudem günstig.|Daire büyük ve ayrıca ucuz.
+C1|İleri zarflar|vielmehr|(zarf)|daha doğrusu, aksine|Es ist kein Problem, vielmehr eine Chance.|Bu bir sorun değil, aksine bir fırsat.
+C1|İleri zarflar|beispielsweise|(zarf)|örneğin|Beispielsweise kann man mit dem Zug fahren.|Örneğin trenle gidilebilir.
+C1|İleri zarflar|indes|(zarf)|oysa, bu arada|Er indes blieb ruhig.|O ise sakin kaldı.
+C1|İleri zarflar|mithin|(zarf)|dolayısıyla|Er war nicht da, mithin konnte er nichts wissen.|Orada değildi, dolayısıyla bir şey bilemezdi.
+C1|İleri zarflar|insofern als|(bağlaç)|-dığı ölçüde|Das stimmt insofern, als es keine Alternative gibt.|Başka seçenek olmadığı ölçüde bu doğru.
+C1|İleri zarflar|inwiefern|(soru)|ne ölçüde|Inwiefern ist das relevant?|Bu ne ölçüde önemli?
+C1|İleri zarflar|hiermit|(zarf)|işbu, bununla|Hiermit kündige ich meinen Vertrag.|İşbu yazıyla sözleşmemi feshediyorum.
+C1|İleri zarflar|beiliegend|(sıfat)|ekte|Beiliegend finden Sie meinen Lebenslauf.|Ekte özgeçmişimi bulabilirsiniz.
+C1|İleri zarflar|anbei|(zarf)|ekte|Anbei sende ich Ihnen die Unterlagen.|Ekte belgeleri gönderiyorum.
+C1|İleri zarflar|umgehend|(sıfat/zarf)|derhal|Bitte antworten Sie umgehend.|Lütfen derhal cevap verin.
+C1|İleri zarflar|spätestens|(zarf)|en geç|Spätestens am Freitag brauche ich die Antwort.|En geç cuma cevaba ihtiyacım var.
+C1|İleri zarflar|bezugnehmend auf|(kalıp)|-e istinaden|Bezugnehmend auf Ihr Schreiben teile ich mit …|Yazınıza istinaden bildiririm ki …
+C1|İleri zarflar|fristgerecht|(sıfat)|süresi içinde|Die Unterlagen wurden fristgerecht eingereicht.|Belgeler süresi içinde teslim edildi.

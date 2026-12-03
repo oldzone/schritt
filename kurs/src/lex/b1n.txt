@@ -1,0 +1,95 @@
+B1|Resmi işler ve hukuk|das Bürgeramt|die Bürgerämter|nüfus müdürlüğü|Im Bürgeramt melde ich meinen Wohnsitz an.|Nüfus müdürlüğünde ikametimi kaydettiriyorum.
+B1|Resmi işler ve hukuk|der Wohnsitz|die Wohnsitze|ikametgâh|Mein Wohnsitz ist in Wien.|İkametgâhım Viyana'da.
+B1|Resmi işler ve hukuk|die Meldebescheinigung|die Meldebescheinigungen|ikametgâh belgesi|Für das Konto brauche ich eine Meldebescheinigung.|Hesap için ikametgâh belgesine ihtiyacım var.
+B1|Resmi işler ve hukuk|die Ausländerbehörde|die Ausländerbehörden|yabancılar dairesi|Ich habe einen Termin bei der Ausländerbehörde.|Yabancılar dairesinde randevum var.
+B1|Resmi işler ve hukuk|der Aufenthaltstitel|die Aufenthaltstitel|oturma izni belgesi|Der Aufenthaltstitel muss verlängert werden.|Oturma izni uzatılmalı.
+B1|Resmi işler ve hukuk|die Arbeitserlaubnis|die Arbeitserlaubnisse|çalışma izni|Mit der Blauen Karte bekommt man eine Arbeitserlaubnis.|Mavi Kart ile çalışma izni alınır.
+B1|Resmi işler ve hukuk|die Blaue Karte|die Blauen Karten|Mavi Kart (AB)|Ich beantrage die Blaue Karte EU.|AB Mavi Kart'a başvuruyorum.
+B1|Resmi işler ve hukuk|der Nachweis|die Nachweise|kanıt belge|Sie brauchen einen Nachweis über Ihr Einkommen.|Gelirinize dair belge gerekiyor.
+B1|Resmi işler ve hukuk|nachweisen|weist nach, wies nach, hat nachgewiesen|belgelemek, kanıtlamak|Sie müssen Deutschkenntnisse nachweisen.|Almanca bilginizi belgelemelisiniz.
+B1|Resmi işler ve hukuk|beglaubigt|(sıfat)|onaylı (noter)|Wir brauchen eine beglaubigte Kopie.|Onaylı bir kopyaya ihtiyacımız var.
+B1|Resmi işler ve hukuk|beglaubigen|beglaubigt, beglaubigte, hat beglaubigt|onaylamak (resmi)|Lassen Sie das Zeugnis beglaubigen.|Diplomayı onaylatın.
+B1|Resmi işler ve hukuk|der Notar|die Notare|noter|Der Vertrag wird beim Notar unterschrieben.|Sözleşme noterde imzalanıyor.
+B1|Resmi işler ve hukuk|die Vollmacht|die Vollmachten|vekâletname|Mein Bruder hat eine Vollmacht für mich.|Kardeşimin benim adıma vekâletnamesi var.
+B1|Resmi işler ve hukuk|der Bescheid|die Bescheide|resmi karar, bildirim|Ich warte noch auf den Bescheid.|Hâlâ resmi kararı bekliyorum.
+B1|Resmi işler ve hukuk|der Widerspruch|die Widersprüche|itiraz; çelişki|Ich lege Widerspruch gegen den Bescheid ein.|Karara itiraz ediyorum.
+B1|Resmi işler ve hukuk|einreichen|reicht ein, reichte ein, hat eingereicht|sunmak, teslim etmek (evrak)|Reichen Sie die Unterlagen bis Freitag ein.|Evrakları cumaya kadar teslim edin.
+B1|Resmi işler ve hukuk|die Bearbeitungszeit|die Bearbeitungszeiten|işlem süresi|Die Bearbeitungszeit beträgt sechs Wochen.|İşlem süresi altı hafta.
+B1|Resmi işler ve hukuk|der Sachbearbeiter|die Sachbearbeiter|dosya memuru|Der Sachbearbeiter ruft Sie an.|Dosya memuru sizi arayacak.
+B1|Resmi işler ve hukuk|das Aktenzeichen|die Aktenzeichen|dosya numarası|Bitte geben Sie das Aktenzeichen an.|Lütfen dosya numarasını belirtin.
+B1|Resmi işler ve hukuk|die Akte|die Akten|dosya (resmi)|Ihre Akte liegt beim Amt.|Dosyanız dairede.
+B1|Resmi işler ve hukuk|der Personalausweis|die Personalausweise|kimlik kartı|Ich habe meinen Personalausweis verloren.|Kimlik kartımı kaybettim.
+B1|Resmi işler ve hukuk|das Passfoto|die Passfotos|vesikalık fotoğraf|Für den Antrag braucht man zwei Passfotos.|Başvuru için iki vesikalık fotoğraf gerekiyor.
+B1|Resmi işler ve hukuk|die Geburtsurkunde|die Geburtsurkunden|doğum belgesi|Bringen Sie Ihre Geburtsurkunde mit.|Doğum belgenizi getirin.
+B1|Resmi işler ve hukuk|die Heiratsurkunde|die Heiratsurkunden|evlilik cüzdanı|Die Heiratsurkunde muss übersetzt werden.|Evlilik cüzdanının tercüme edilmesi gerekiyor.
+B1|Resmi işler ve hukuk|die Urkunde|die Urkunden|belge, sertifika|Die Urkunde ist auf Türkisch.|Belge Türkçe.
+B1|Resmi işler ve hukuk|übersetzen lassen|lässt übersetzen, ließ übersetzen, hat übersetzen lassen|tercüme ettirmek|Ich lasse das Diplom übersetzen.|Diplomayı tercüme ettiriyorum.
+B1|Resmi işler ve hukuk|der Übersetzer|die Übersetzer|tercüman (yazılı)|Ein vereidigter Übersetzer hat das übersetzt.|Bunu yeminli bir tercüman çevirdi.
+B1|Resmi işler ve hukuk|der Anwalt|die Anwälte|avukat|Ich spreche zuerst mit meinem Anwalt.|Önce avukatımla konuşacağım.
+B1|Resmi işler ve hukuk|die Klage|die Klagen|dava, şikâyet|Er hat Klage gegen die Firma erhoben.|Firmaya dava açtı.
+B1|Resmi işler ve hukuk|klagen|klagt, klagte, hat geklagt|dava açmak; yakınmak|Sie klagt über Rückenschmerzen.|Sırt ağrısından yakınıyor.
+B1|Resmi işler ve hukuk|der Anspruch|die Ansprüche|hak, talep|Sie haben Anspruch auf Elterngeld.|Ebeveyn parası hakkınız var.
+B1|Resmi işler ve hukuk|zustehen|steht zu, stand zu, hat zugestanden|hakkı olmak|Dir stehen 25 Urlaubstage zu.|25 gün izin hakkın var.
+B1|Resmi işler ve hukuk|das Elterngeld|(çoğulu yok)|ebeveyn ödeneği|Das Elterngeld wird zwölf Monate gezahlt.|Ebeveyn ödeneği on iki ay ödeniyor.
+B1|Resmi işler ve hukuk|das Kindergeld|(çoğulu yok)|çocuk parası|Für jedes Kind gibt es Kindergeld.|Her çocuk için çocuk parası veriliyor.
+B1|Resmi işler ve hukuk|die Sozialhilfe|(çoğulu yok)|sosyal yardım|Er lebt von Sozialhilfe.|Sosyal yardımla geçiniyor.
+B1|Resmi işler ve hukuk|das Arbeitslosengeld|(çoğulu yok)|işsizlik ödeneği|Er bekommt Arbeitslosengeld.|İşsizlik ödeneği alıyor.
+B1|Resmi işler ve hukuk|die Vorschrift|die Vorschriften|yönetmelik, kural|Das ist gegen die Vorschriften.|Bu yönetmeliğe aykırı.
+B1|Resmi işler ve hukuk|vorschreiben|schreibt vor, schrieb vor, hat vorgeschrieben|şart koşmak|Das Gesetz schreibt eine Pause vor.|Yasa mola verilmesini şart koşuyor.
+B1|Resmi işler ve hukuk|gesetzlich|(sıfat)|yasal|Das ist gesetzlich verboten.|Bu yasal olarak yasak.
+B1|Resmi işler ve hukuk|legal|(sıfat)|yasal|Ist das überhaupt legal?|Bu yasal mı ki?
+B1|Resmi işler ve hukuk|illegal|(sıfat)|yasa dışı|Schwarzarbeit ist illegal.|Kaçak çalışmak yasa dışı.
+B1|Resmi işler ve hukuk|die Schwarzarbeit|(çoğulu yok)|kaçak çalışma|Schwarzarbeit wird streng bestraft.|Kaçak çalışmanın cezası ağır.
+B1|Resmi işler ve hukuk|bestrafen|bestraft, bestrafte, hat bestraft|cezalandırmak|Der Täter wurde bestraft.|Fail cezalandırıldı.
+B1|Resmi işler ve hukuk|der Täter|die Täter|fail|Die Polizei sucht den Täter.|Polis faili arıyor.
+B1|Resmi işler ve hukuk|das Opfer|die Opfer|kurban; fedakârlık|Die Opfer bekommen Hilfe.|Kurbanlar yardım alıyor.
+B1|Resmi işler ve hukuk|verhaften|verhaftet, verhaftete, hat verhaftet|tutuklamak|Der Mann wurde verhaftet.|Adam tutuklandı.
+B1|Resmi işler ve hukuk|die Untersuchungshaft|(çoğulu nadir)|tutukluluk|Er sitzt in Untersuchungshaft.|Tutuklu.
+B1|Resmi işler ve hukuk|das Urteil|die Urteile|karar, hüküm|Das Urteil fällt nächste Woche.|Karar gelecek hafta çıkıyor.
+B1|Resmi işler ve hukuk|verurteilen|verurteilt, verurteilte, hat verurteilt|mahkûm etmek|Er wurde zu zwei Jahren verurteilt.|İki yıla mahkûm edildi.
+B1|Resmi işler ve hukuk|freisprechen|spricht frei, sprach frei, hat freigesprochen|beraat ettirmek|Das Gericht hat ihn freigesprochen.|Mahkeme onu beraat ettirdi.
+B1|Resmi işler ve hukuk|der Unfallbericht|die Unfallberichte|kaza raporu|Wir füllen zusammen den Unfallbericht aus.|Kaza raporunu birlikte dolduruyoruz.
+B1|Resmi işler ve hukuk|haften|haftet, haftete, hat gehaftet|sorumlu olmak (hukuken)|Eltern haften für ihre Kinder.|Ebeveynler çocuklarından sorumludur.
+B1|Resmi işler ve hukuk|die Einwilligung|die Einwilligungen|rıza, onay|Ohne Ihre Einwilligung geben wir keine Daten weiter.|Rızanız olmadan veri paylaşmayız.
+B1|Resmi işler ve hukuk|weitergeben|gibt weiter, gab weiter, hat weitergegeben|iletmek, aktarmak|Bitte geben Sie die Information weiter.|Lütfen bilgiyi iletin.
+B1|Ofis ve iş yeri|der Ordner|die Ordner|klasör|Die Rechnungen sind im blauen Ordner.|Faturalar mavi klasörde.
+B1|Ofis ve iş yeri|der Kopierer|die Kopierer|fotokopi makinesi|Der Kopierer ist schon wieder kaputt.|Fotokopi makinesi yine bozuk.
+B1|Ofis ve iş yeri|kopieren|kopiert, kopierte, hat kopiert|kopyalamak|Kannst du mir das kopieren?|Bunu benim için kopyalayabilir misin?
+B1|Ofis ve iş yeri|scannen|scannt, scannte, hat gescannt|taramak|Ich scanne die Dokumente ein.|Belgeleri tarıyorum.
+B1|Ofis ve iş yeri|der Bürobedarf|(çoğulu yok)|kırtasiye malzemesi|Wir bestellen Bürobedarf.|Kırtasiye malzemesi sipariş ediyoruz.
+B1|Ofis ve iş yeri|der Besprechungsraum|die Besprechungsräume|toplantı odası|Der Besprechungsraum ist besetzt.|Toplantı odası dolu.
+B1|Ofis ve iş yeri|der Kalender|die Kalender|takvim|Ich trage den Termin in den Kalender ein.|Randevuyu takvime yazıyorum.
+B1|Ofis ve iş yeri|die Rundmail|die Rundmails|toplu e-posta|Der Chef hat eine Rundmail geschickt.|Şef toplu e-posta gönderdi.
+B1|Ofis ve iş yeri|weiterleiten|leitet weiter, leitete weiter, hat weitergeleitet|iletmek (e-posta)|Ich leite dir die E-Mail weiter.|E-postayı sana iletiyorum.
+B1|Ofis ve iş yeri|in Kopie|(kalıp)|bilgi olarak (CC)|Ich setze dich in Kopie.|Seni bilgi olarak ekliyorum.
+B1|Ofis ve iş yeri|die Abwesenheitsnotiz|die Abwesenheitsnotizen|otomatik yanıt|Ich habe eine Abwesenheitsnotiz eingerichtet.|Otomatik yanıt ayarladım.
+B1|Ofis ve iş yeri|der Ansprechpartner|die Ansprechpartner|muhatap kişi|Wer ist mein Ansprechpartner?|Muhatabım kim?
+B1|Ofis ve iş yeri|die Rückfrage|die Rückfragen|soru (geri dönüş)|Bei Rückfragen stehe ich gern zur Verfügung.|Sorularınız için memnuniyetle hazırım.
+B1|Ofis ve iş yeri|zur Verfügung stehen|steht zur Verfügung, stand, hat gestanden|hizmete hazır olmak|Ich stehe Ihnen gern zur Verfügung.|Memnuniyetle hizmetinizdeyim.
+B1|Ofis ve iş yeri|sich melden|meldet sich, meldete sich, hat sich gemeldet|haber vermek, iletişime geçmek|Ich melde mich morgen bei Ihnen.|Yarın size dönerim.
+B1|Ofis ve iş yeri|die Rückmeldung|die Rückmeldungen|geri bildirim|Ich warte auf Ihre Rückmeldung.|Geri bildiriminizi bekliyorum.
+B1|Ofis ve iş yeri|das Feedback|die Feedbacks|geri bildirim|Danke für das Feedback!|Geri bildirim için teşekkürler!
+B1|Ofis ve iş yeri|der Bericht|die Berichte|rapor|Ich schreibe den Bericht bis Freitag.|Raporu cumaya kadar yazıyorum.
+B1|Ofis ve iş yeri|die Übersicht|die Übersichten|genel bakış, özet tablo|Hier ist eine Übersicht über die Kosten.|İşte masrafların genel bir özeti.
+B1|Ofis ve iş yeri|die Liste|die Listen|liste|Steht mein Name auf der Liste?|Adım listede var mı?
+B1|Ofis ve iş yeri|der Entwurf|die Entwürfe|taslak|Ich schicke Ihnen einen ersten Entwurf.|Size ilk taslağı gönderiyorum.
+B1|Ofis ve iş yeri|der Zeitplan|die Zeitpläne|zaman çizelgesi|Wir sind im Zeitplan.|Zaman planına uygun gidiyoruz.
+B1|Ofis ve iş yeri|die Priorität|die Prioritäten|öncelik|Das hat höchste Priorität.|Bunun önceliği en yüksek.
+B1|Ofis ve iş yeri|delegieren|delegiert, delegierte, hat delegiert|devretmek (görev)|Ein guter Chef delegiert Aufgaben.|İyi bir şef görev devreder.
+B1|Ofis ve iş yeri|der Engpass|die Engpässe|darboğaz|Wir haben einen personellen Engpass.|Personel darboğazımız var.
+B1|Ofis ve iş yeri|die Krankheitsvertretung|die Krankheitsvertretungen|hastalık vekâleti|Ich mache die Krankheitsvertretung für meine Kollegin.|İş arkadaşım hastayken ona vekâlet ediyorum.
+B1|Ofis ve iş yeri|der Urlaubsantrag|die Urlaubsanträge|izin dilekçesi|Ich stelle einen Urlaubsantrag.|İzin dilekçesi veriyorum.
+B1|Ofis ve iş yeri|die Dienstzeit|die Dienstzeiten|mesai saati|Während der Dienstzeit bin ich erreichbar.|Mesai saatinde ulaşılabilirim.
+B1|Ofis ve iş yeri|die Gleitzeit|(çoğulu yok)|esnek mesai|Bei uns gibt es Gleitzeit.|Bizde esnek mesai var.
+B1|Ofis ve iş yeri|die Stechuhr|die Stechuhren|kart basma saati|Morgens muss man an der Stechuhr stempeln.|Sabah kart basmak gerekiyor.
+B1|Ofis ve iş yeri|der Betriebsrat|die Betriebsräte|işçi temsilciliği|Der Betriebsrat vertritt die Mitarbeiter.|İşçi temsilciliği çalışanları temsil ediyor.
+B1|Ofis ve iş yeri|die Betriebsfeier|die Betriebsfeiern|şirket partisi|Die Betriebsfeier ist im Dezember.|Şirket partisi aralıkta.
+B1|Ofis ve iş yeri|der Kollegenkreis|die Kollegenkreise|iş arkadaşları çevresi|Im Kollegenkreis duzen wir uns.|İş arkadaşları arasında birbirimize "sen" diyoruz.
+B1|Ofis ve iş yeri|die Einarbeitung|die Einarbeitungen|işe alıştırma|Die Einarbeitung dauert zwei Wochen.|İşe alıştırma iki hafta sürüyor.
+B1|Ofis ve iş yeri|einarbeiten|arbeitet ein, arbeitete ein, hat eingearbeitet|işe alıştırmak|Mein Kollege arbeitet mich ein.|İş arkadaşım beni işe alıştırıyor.
+B1|Ofis ve iş yeri|die Schulung|die Schulungen|eğitim (iç)|Morgen habe ich eine Schulung.|Yarın bir eğitimim var.
+B1|Ofis ve iş yeri|der Workshop|die Workshops|atölye çalışması|Wir organisieren einen Workshop.|Bir atölye çalışması düzenliyoruz.
+B1|Ofis ve iş yeri|die Konferenz|die Konferenzen|konferans|Sie hält einen Vortrag auf der Konferenz.|Konferansta bir sunum yapıyor.
+B1|Ofis ve iş yeri|der Vortrag|die Vorträge|konuşma, sunum|Der Vortrag war sehr interessant.|Konuşma çok ilginçti.
+B1|Ofis ve iş yeri|präsentieren|präsentiert, präsentierte, hat präsentiert|sunmak|Ich präsentiere die Ergebnisse.|Sonuçları sunuyorum.
+B1|Ofis ve iş yeri|die Folie|die Folien|slayt|Auf der nächsten Folie sehen Sie die Zahlen.|Bir sonraki slaytta rakamları görüyorsunuz.

@@ -1,0 +1,83 @@
+B1|Soyut kavramlar|die Absicht|die Absichten|niyet|Das war nicht meine Absicht.|Niyetim bu değildi.
+B1|Soyut kavramlar|die Ahnung|die Ahnungen|fikir, sezgi|Ich habe keine Ahnung.|Hiçbir fikrim yok.
+B1|Soyut kavramlar|die Ansicht|die Ansichten|görüş|Ich bin anderer Ansicht.|Farklı görüşteyim.
+B1|Soyut kavramlar|der Aspekt|die Aspekte|yön, boyut|Wir müssen alle Aspekte berücksichtigen.|Tüm yönleri dikkate almalıyız.
+B1|Soyut kavramlar|berücksichtigen|berücksichtigt, berücksichtigte, hat berücksichtigt|dikkate almak|Bitte berücksichtigen Sie meine Wünsche.|Lütfen isteklerimi dikkate alın.
+B1|Soyut kavramlar|die Aufmerksamkeit|(çoğulu nadir)|dikkat|Danke für Ihre Aufmerksamkeit!|İlginiz için teşekkürler!
+B1|Soyut kavramlar|der Ausdruck|die Ausdrücke|ifade|Das ist ein umgangssprachlicher Ausdruck.|Bu günlük dilde kullanılan bir ifade.
+B1|Soyut kavramlar|ausdrücken|drückt aus, drückte aus, hat ausgedrückt|ifade etmek|Ich kann mich auf Deutsch gut ausdrücken.|Almanca kendimi iyi ifade edebiliyorum.
+B1|Soyut kavramlar|die Bedingung|die Bedingungen|koşul|Unter einer Bedingung: Du hilfst mir.|Bir şartla: bana yardım edersin.
+B1|Soyut kavramlar|das Bedürfnis|die Bedürfnisse|ihtiyaç|Jedes Kind hat andere Bedürfnisse.|Her çocuğun ihtiyaçları farklıdır.
+B1|Soyut kavramlar|der Bereich|die Bereiche|alan|Sie arbeitet im Bereich Marketing.|Pazarlama alanında çalışıyor.
+B1|Soyut kavramlar|die Beschreibung|die Beschreibungen|tarif, betimleme|Die Beschreibung passt nicht zum Foto.|Açıklama fotoğrafa uymuyor.
+B1|Soyut kavramlar|das Bewusstsein|(çoğulu nadir)|bilinç|Das Umweltbewusstsein wächst.|Çevre bilinci artıyor.
+B1|Soyut kavramlar|bewusst|(sıfat)|bilinçli|Er lebt sehr bewusst.|Çok bilinçli yaşıyor.
+B1|Soyut kavramlar|das Ereignis|die Ereignisse|olay|Das war ein wichtiges Ereignis.|Bu önemli bir olaydı.
+B1|Soyut kavramlar|die Fähigkeit|die Fähigkeiten|yetenek|Sie hat besondere Fähigkeiten.|Özel yetenekleri var.
+B1|Soyut kavramlar|fähig|(sıfat)|yetenekli, muktedir|Er ist fähig, das allein zu machen.|Bunu tek başına yapabilecek durumda.
+B1|Soyut kavramlar|der Fall|die Fälle|durum, vaka; hal (dilbilgisi)|Auf jeden Fall komme ich mit.|Her halükârda geliyorum.
+B1|Soyut kavramlar|die Form|die Formen|biçim, şekil|Der Tisch hat eine runde Form.|Masa yuvarlak şekilli.
+B1|Soyut kavramlar|die Funktion|die Funktionen|işlev|Welche Funktion hat dieser Knopf?|Bu düğmenin işlevi ne?
+B1|Soyut kavramlar|die Gewohnheit|die Gewohnheiten|alışkanlık|Das ist eine schlechte Gewohnheit.|Bu kötü bir alışkanlık.
+B1|Soyut kavramlar|die Grundlage|die Grundlagen|temel|Die Grundlagen der Grammatik sind wichtig.|Dilbilgisinin temelleri önemli.
+B1|Soyut kavramlar|grundsätzlich|(sıfat/zarf)|temelde, prensipte|Grundsätzlich bin ich einverstanden.|Prensipte katılıyorum.
+B1|Soyut kavramlar|die Hauptsache|die Hauptsachen|asıl önemli olan|Hauptsache, du bist gesund!|Asıl önemlisi sağlıklı olman!
+B1|Soyut kavramlar|die Hinsicht|die Hinsichten|bakım (açıdan)|In dieser Hinsicht hast du recht.|Bu açıdan haklısın.
+B1|Soyut kavramlar|der Hinweis|die Hinweise|ipucu, uyarı|Danke für den Hinweis!|Uyarın için teşekkürler!
+B1|Soyut kavramlar|das Interesse|die Interessen|ilgi; çıkar|Ich habe großes Interesse an dem Job.|İşle çok ilgileniyorum.
+B1|Soyut kavramlar|der Kontakt|die Kontakte|temas, bağlantı|Wir bleiben in Kontakt!|İletişimde kalalım!
+B1|Soyut kavramlar|die Kontrolle|die Kontrollen|kontrol|Er hat die Kontrolle verloren.|Kontrolü kaybetti.
+B1|Soyut kavramlar|kontrollieren|kontrolliert, kontrollierte, hat kontrolliert|kontrol etmek|Kontrollieren Sie bitte die Rechnung.|Lütfen faturayı kontrol edin.
+B1|Soyut kavramlar|die Kraft|die Kräfte|güç, kuvvet|Ich habe keine Kraft mehr.|Hiç gücüm kalmadı.
+B1|Soyut kavramlar|die Macht|die Mächte|güç, iktidar|Die Partei ist seit zehn Jahren an der Macht.|Parti on yıldır iktidarda.
+B1|Soyut kavramlar|das Maß|die Maße|ölçü|In Maßen ist Schokolade gesund.|Ölçülü yenirse çikolata sağlıklı.
+B1|Soyut kavramlar|die Maßnahme|die Maßnahmen|önlem|Die Regierung plant neue Maßnahmen.|Hükümet yeni önlemler planlıyor.
+B1|Soyut kavramlar|das Mittel|die Mittel|araç, çare; ilaç|Das ist ein gutes Mittel gegen Husten.|Bu öksürüğe iyi gelen bir ilaç.
+B1|Soyut kavramlar|das Motiv|die Motive|güdü, motif|Was war das Motiv für die Tat?|Eylemin güdüsü neydi?
+B1|Soyut kavramlar|die Motivation|(çoğulu nadir)|motivasyon|Mir fehlt die Motivation.|Motivasyonum eksik.
+B1|Soyut kavramlar|die Not|die Nöte|sıkıntı, darlık|In der Not hilft die Familie.|Zor zamanda aile yardım eder.
+B1|Soyut kavramlar|der Punkt|die Punkte|nokta; puan; madde|In diesem Punkt bin ich anderer Meinung.|Bu noktada farklı düşünüyorum.
+B1|Soyut kavramlar|die Rolle|die Rollen|rol|Das spielt keine Rolle.|Bunun önemi yok.
+B1|Soyut kavramlar|der Sinn|die Sinne|anlam; duyu|Das macht keinen Sinn.|Bu mantıklı değil.
+B1|Soyut kavramlar|die Stimmung|die Stimmungen|hava, atmosfer, ruh hali|Die Stimmung auf der Party war super.|Partideki hava süperdi.
+B1|Soyut kavramlar|der Standpunkt|die Standpunkte|bakış açısı|Von meinem Standpunkt aus ist das falsch.|Benim bakış açıma göre bu yanlış.
+B1|Soyut kavramlar|die Tatsache|die Tatsachen|gerçek, olgu|Das ist eine Tatsache.|Bu bir gerçek.
+B1|Soyut kavramlar|tatsächlich|(sıfat/zarf)|gerçekten, fiilen|Hat er das tatsächlich gesagt?|Bunu gerçekten söyledi mi?
+B1|Soyut kavramlar|der Umstand|die Umstände|koşul, durum|Unter diesen Umständen kann ich nicht kommen.|Bu koşullarda gelemem.
+B1|Soyut kavramlar|die Ursache|die Ursachen|neden|Die Ursache des Unfalls ist unklar.|Kazanın nedeni belirsiz.
+B1|Soyut kavramlar|die Wirkung|die Wirkungen|etki|Das Medikament zeigt schnell Wirkung.|İlaç çabuk etki gösteriyor.
+B1|Soyut kavramlar|wirken|wirkt, wirkte, hat gewirkt|etki etmek; görünmek|Er wirkt müde.|Yorgun görünüyor.
+B1|Soyut kavramlar|die Veränderung|die Veränderungen|değişim|Die Veränderung war positiv.|Değişim olumluydu.
+B1|Soyut kavramlar|verändern|verändert, veränderte, hat verändert|değiştirmek|Das Internet hat die Welt verändert.|İnternet dünyayı değiştirdi.
+B1|Soyut kavramlar|das Verhältnis|die Verhältnisse|ilişki; oran|Ich habe ein gutes Verhältnis zu meinen Eltern.|Ailemle iyi bir ilişkim var.
+B1|Soyut kavramlar|das Verständnis|(çoğulu yok)|anlayış|Danke für Ihr Verständnis.|Anlayışınız için teşekkürler.
+B1|Soyut kavramlar|der Versuch|die Versuche|deneme|Das war ein guter Versuch.|İyi bir denemeydi.
+B1|Soyut kavramlar|der Vorgang|die Vorgänge|süreç, işlem|Der Vorgang dauert zehn Minuten.|İşlem on dakika sürüyor.
+B1|Soyut kavramlar|die Wahrheit|die Wahrheiten|gerçek, doğruluk|Sag mir die Wahrheit!|Bana gerçeği söyle!
+B1|Soyut kavramlar|die Weise|die Weisen|tarz, biçim|Auf diese Weise geht es schneller.|Bu şekilde daha hızlı oluyor.
+B1|Soyut kavramlar|der Wille|(çoğulu nadir)|irade|Wo ein Wille ist, ist auch ein Weg.|İsteyen yapar.
+B1|Soyut kavramlar|das Wesen|die Wesen|öz, mizaç; varlık|Sie hat ein freundliches Wesen.|Güler yüzlü bir mizacı var.
+B1|Soyut kavramlar|der Zusammenhang|die Zusammenhänge|bağlam, ilişki|In diesem Zusammenhang möchte ich etwas sagen.|Bu bağlamda bir şey söylemek istiyorum.
+B1|Soyut kavramlar|der Zweck|die Zwecke|amaç|Zu welchem Zweck brauchen Sie das?|Buna ne amaçla ihtiyacınız var?
+B1|Soyut kavramlar|der Zweifel|die Zweifel|şüphe|Ohne Zweifel ist das richtig.|Şüphesiz bu doğru.
+B1|Soyut kavramlar|die Zuverlässigkeit|(çoğulu yok)|güvenilirlik|Zuverlässigkeit ist im Job wichtig.|İşte güvenilirlik önemlidir.
+B1|Soyut kavramlar|die Ebene|die Ebenen|düzey; ova|Auf politischer Ebene wird diskutiert.|Siyasi düzeyde tartışılıyor.
+B1|Soyut kavramlar|der Umfang|die Umfänge|kapsam|Der Umfang der Arbeit ist groß.|İşin kapsamı büyük.
+B1|Soyut kavramlar|das Prinzip|die Prinzipien|ilke|Im Prinzip hast du recht.|Prensipte haklısın.
+B1|Soyut kavramlar|die Struktur|die Strukturen|yapı|Der Text hat eine klare Struktur.|Metnin net bir yapısı var.
+B1|Soyut kavramlar|das System|die Systeme|sistem|Das System funktioniert gut.|Sistem iyi çalışıyor.
+B1|Soyut kavramlar|die Alternative|die Alternativen|alternatif|Gibt es eine Alternative?|Bir alternatif var mı?
+B1|Soyut kavramlar|die Auswahl|(çoğulu nadir)|seçenek yelpazesi|Die Auswahl ist groß.|Seçenek çok.
+B1|Soyut kavramlar|die Mühe|die Mühen|zahmet, emek|Danke für die Mühe!|Zahmetin için teşekkürler!
+B1|Soyut kavramlar|sich Mühe geben|gibt sich Mühe, gab sich Mühe, hat sich Mühe gegeben|çaba göstermek|Er gibt sich viel Mühe.|Çok çaba gösteriyor.
+B1|Soyut kavramlar|der Zufall|die Zufälle|tesadüf|Was für ein Zufall!|Ne tesadüf!
+B1|Soyut kavramlar|das Schicksal|die Schicksale|kader|Das war Schicksal.|Kaderdi.
+B1|Soyut kavramlar|die Zeitverschwendung|(çoğulu nadir)|zaman kaybı|Das ist reine Zeitverschwendung.|Bu tamamen zaman kaybı.
+B1|Soyut kavramlar|die Erwartung|die Erwartungen|beklenti|Das Hotel hat unsere Erwartungen übertroffen.|Otel beklentilerimizi aştı.
+B1|Soyut kavramlar|erwarten|erwartet, erwartete, hat erwartet|beklemek (ummak)|Ich erwarte einen Anruf.|Bir telefon bekliyorum.
+B1|Soyut kavramlar|die Forderung|die Forderungen|talep|Die Forderungen sind unrealistisch.|Talepler gerçekçi değil.
+B1|Soyut kavramlar|fordern|fordert, forderte, hat gefordert|talep etmek|Die Arbeiter fordern mehr Geld.|İşçiler daha fazla para talep ediyor.
+B1|Soyut kavramlar|die Herausforderung|die Herausforderungen|zorluk, meydan okuma|Der neue Job ist eine Herausforderung.|Yeni iş bir meydan okuma.
+B1|Soyut kavramlar|die Schwierigkeit|die Schwierigkeiten|zorluk|Ich habe Schwierigkeiten mit der Aussprache.|Telaffuzda zorlanıyorum.
+B1|Soyut kavramlar|der Vorwurf|die Vorwürfe|suçlama, sitem|Mach dir keine Vorwürfe!|Kendini suçlama!
+B1|Soyut kavramlar|vorwerfen|wirft vor, warf vor, hat vorgeworfen|suçlamak, sitem etmek|Er wirft mir vor, dass ich zu spät komme.|Geç kaldığım için bana sitem ediyor.

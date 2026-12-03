@@ -1,0 +1,153 @@
+B1|Ev ve aletler|der Haushaltsgegenstand|die Haushaltsgegenstände|ev eşyası|Wir spenden alte Haushaltsgegenstände.|Eski ev eşyalarını bağışlıyoruz.
+B1|Ev ve aletler|das Elektrogerät|die Elektrogeräte|elektrikli alet|Alte Elektrogeräte gehören nicht in den Müll.|Eski elektrikli aletler çöpe atılmaz.
+B1|Ev ve aletler|der Wasserkocher|die Wasserkocher|su ısıtıcısı|Der Wasserkocher ist kaputt.|Su ısıtıcısı bozuk.
+B1|Ev ve aletler|die Kaffeemaschine|die Kaffeemaschinen|kahve makinesi|Die Kaffeemaschine macht guten Kaffee.|Kahve makinesi güzel kahve yapıyor.
+B1|Ev ve aletler|der Toaster|die Toaster|ekmek kızartma makinesi|Das Brot ist noch im Toaster.|Ekmek hâlâ kızartma makinesinde.
+B1|Ev ve aletler|der Mixer|die Mixer|blender, mikser|Mit dem Mixer mache ich Smoothies.|Blenderla smoothie yapıyorum.
+B1|Ev ve aletler|der Haartrockner|die Haartrockner|saç kurutma makinesi|Im Hotel gibt es einen Haartrockner.|Otelde saç kurutma makinesi var.
+B1|Ev ve aletler|das Bügeleisen|die Bügeleisen|ütü|Das Bügeleisen ist noch heiß.|Ütü hâlâ sıcak.
+B1|Ev ve aletler|die Matratze|die Matratzen|yatak (şilte)|Die Matratze ist zu weich.|Şilte çok yumuşak.
+B1|Ev ve aletler|die Bettwäsche|(çoğulu yok)|nevresim takımı|Ich wechsle jede Woche die Bettwäsche.|Her hafta nevresimi değiştiriyorum.
+B1|Ev ve aletler|das Dach|die Dächer|çatı|Das Dach muss repariert werden.|Çatının tamir edilmesi gerekiyor.
+B1|Ev ve aletler|der Rauchmelder|die Rauchmelder|duman dedektörü|In jeder Wohnung muss ein Rauchmelder sein.|Her dairede duman dedektörü olmalı.
+B1|Ev ve aletler|der Feuerlöscher|die Feuerlöscher|yangın söndürücü|Der Feuerlöscher hängt im Flur.|Yangın söndürücü koridorda asılı.
+B1|Ev ve aletler|der Hammer|die Hämmer|çekiç|Gib mir bitte den Hammer.|Çekici verir misin lütfen.
+B1|Ev ve aletler|der Nagel|die Nägel|çivi; tırnak|Ich brauche einen Nagel für das Bild.|Resim için bir çiviye ihtiyacım var.
+B1|Ev ve aletler|die Schraube|die Schrauben|vida|Die Schraube ist locker.|Vida gevşek.
+B1|Ev ve aletler|der Schraubenzieher|die Schraubenzieher|tornavida|Wo ist der Schraubenzieher?|Tornavida nerede?
+B1|Ev ve aletler|die Bohrmaschine|die Bohrmaschinen|matkap|Kann ich deine Bohrmaschine leihen?|Matkabını ödünç alabilir miyim?
+B1|Ev ve aletler|die Leiter|die Leitern|merdiven (seyyar)|Ich brauche eine Leiter für die Lampe.|Lamba için bir seyyar merdivene ihtiyacım var.
+B1|Ev ve aletler|die Schere|die Scheren|makas|Die Schere liegt auf dem Tisch.|Makas masanın üstünde.
+B1|Ev ve aletler|das Klebeband|die Klebebänder|bant|Mit Klebeband schließe ich den Karton.|Koliyi bantla kapatıyorum.
+B1|Ev ve aletler|der Kleber|die Kleber|yapıştırıcı|Mit Kleber kann man das reparieren.|Bu yapıştırıcıyla tamir edilebilir.
+B1|Ev ve aletler|die Taschenlampe|die Taschenlampen|el feneri|Bei Stromausfall brauchen wir eine Taschenlampe.|Elektrik kesintisinde el fenerine ihtiyacımız var.
+B1|Ev ve aletler|die Verlängerungsschnur|die Verlängerungsschnüre|uzatma kablosu|Das Kabel ist zu kurz, wir brauchen eine Verlängerungsschnur.|Kablo kısa, uzatma kablosuna ihtiyacımız var.
+B1|Ev ve aletler|die Spüle|die Spülen|evye|Das Geschirr steht in der Spüle.|Bulaşıklar evyede.
+B1|Ev ve aletler|der Gefrierschrank|die Gefrierschränke|dondurucu dolap|Das Eis ist im Gefrierschrank.|Dondurma dondurucuda.
+B1|Ev ve aletler|der Deckel|die Deckel|kapak|Wo ist der Deckel für den Topf?|Tencerenin kapağı nerede?
+B1|Ev ve aletler|das Sieb|die Siebe|süzgeç|Gieß die Nudeln durch das Sieb.|Makarnayı süzgeçten geçir.
+B1|Ev ve aletler|das Schneidebrett|die Schneidebretter|kesme tahtası|Schneide das Gemüse auf dem Schneidebrett.|Sebzeyi kesme tahtasında doğra.
+B1|Ev ve aletler|der Korkenzieher|die Korkenzieher|tirbuşon|Hast du einen Korkenzieher?|Tirbuşonun var mı?
+B1|Ev ve aletler|der Dosenöffner|die Dosenöffner|konserve açacağı|Ohne Dosenöffner bekomme ich die Dose nicht auf.|Konserve açacağı olmadan kutuyu açamıyorum.
+B1|Ev ve aletler|die Wärmflasche|die Wärmflaschen|sıcak su torbası|Bei Bauchschmerzen hilft eine Wärmflasche.|Karın ağrısında sıcak su torbası iyi gelir.
+B1|Ev ve aletler|der Wecker|die Wecker|çalar saat|Der Wecker klingelt um sechs.|Çalar saat altıda çalıyor.
+B1|Ev ve aletler|der Bilderrahmen|die Bilderrahmen|çerçeve|Ich kaufe einen Bilderrahmen für das Foto.|Fotoğraf için bir çerçeve alıyorum.
+B1|Ev ve aletler|der Rasen|die Rasen|çim|Am Samstag mähe ich den Rasen.|Cumartesi çimleri biçiyorum.
+B1|Ev ve aletler|mähen|mäht, mähte, hat gemäht|biçmek|Der Rasen muss gemäht werden.|Çimlerin biçilmesi gerekiyor.
+B1|Ev ve aletler|das Beet|die Beete|tarh (çiçek)|Im Beet wachsen Tomaten.|Tarhta domates yetişiyor.
+B1|Ev ve aletler|die Gießkanne|die Gießkannen|sulama kabı|Die Gießkanne steht auf dem Balkon.|Sulama kabı balkonda.
+B1|Ev ve aletler|der Blumentopf|die Blumentöpfe|saksı|Der Blumentopf ist zerbrochen.|Saksı kırıldı.
+B1|Sağlık ve beden|die Beweglichkeit|(çoğulu yok)|esneklik, hareket kabiliyeti|Yoga verbessert die Beweglichkeit.|Yoga esnekliği artırır.
+B1|Sağlık ve beden|die Körperhaltung|(çoğulu nadir)|duruş|Achte auf deine Körperhaltung!|Duruşuna dikkat et!
+B1|Sağlık ve beden|das Untergewicht|(çoğulu yok)|düşük kilo|Untergewicht ist auch ungesund.|Düşük kilo da sağlıksız.
+B1|Sağlık ve beden|die Mahlzeit|die Mahlzeiten|öğün|Drei Mahlzeiten am Tag sind genug.|Günde üç öğün yeterli.
+B1|Sağlık ve beden|das Fertiggericht|die Fertiggerichte|hazır yemek|Fertiggerichte enthalten viel Salz.|Hazır yemekler çok tuz içerir.
+B1|Sağlık ve beden|der Schlafmangel|(çoğulu yok)|uykusuzluk|Schlafmangel macht müde und gereizt.|Uykusuzluk yorgun ve sinirli yapar.
+B1|Sağlık ve beden|die Meditation|die Meditationen|meditasyon|Meditation hilft gegen Stress.|Meditasyon strese karşı yardımcı olur.
+B1|Sağlık ve beden|das Yoga|(çoğulu yok)|yoga|Ich mache jeden Morgen Yoga.|Her sabah yoga yapıyorum.
+B1|Sağlık ve beden|der Kopfschmerz|die Kopfschmerzen|baş ağrısı|Ich habe starke Kopfschmerzen.|Şiddetli baş ağrım var.
+B1|Sağlık ve beden|die Bauchschmerzen|(çoğul)|karın ağrısı|Das Kind hat Bauchschmerzen.|Çocuğun karnı ağrıyor.
+B1|Sağlık ve beden|die Halsschmerzen|(çoğul)|boğaz ağrısı|Bei Halsschmerzen trinke ich Tee mit Honig.|Boğaz ağrısında ballı çay içerim.
+B1|Sağlık ve beden|die Übelkeit|(çoğulu nadir)|mide bulantısı|Das Medikament kann Übelkeit verursachen.|İlaç mide bulantısına neden olabilir.
+B1|Sağlık ve beden|verursachen|verursacht, verursachte, hat verursacht|neden olmak|Der Sturm hat große Schäden verursacht.|Fırtına büyük hasara neden oldu.
+B1|Sağlık ve beden|die Grippeimpfung|die Grippeimpfungen|grip aşısı|Die Grippeimpfung ist im Herbst.|Grip aşısı sonbaharda.
+B1|Sağlık ve beden|der Verband|die Verbände|sargı; dernek|Der Arzt macht einen Verband um die Hand.|Doktor ele sargı yapıyor.
+B1|Sağlık ve beden|die Entspannung|(çoğulu nadir)|rahatlama|Zur Entspannung höre ich Musik.|Rahatlamak için müzik dinliyorum.
+B1|Sağlık ve beden|die Atemnot|(çoğulu yok)|nefes darlığı|Bei Atemnot rufen Sie sofort einen Arzt.|Nefes darlığında hemen doktor çağırın.
+B1|Sağlık ve beden|das Wohlbefinden|(çoğulu yok)|esenlik, iyi hissetme|Sport fördert das Wohlbefinden.|Spor iyi hissetmeyi destekler.
+B1|Sağlık ve beden|die Heilung|die Heilungen|iyileşme, şifa|Die Heilung dauert sechs Wochen.|İyileşme altı hafta sürüyor.
+B1|Sağlık ve beden|die Behinderung|die Behinderungen|engellilik|Menschen mit Behinderung haben die gleichen Rechte.|Engelli insanlar aynı haklara sahiptir.
+B1|Duygular|die Langeweile|(çoğulu yok)|can sıkıntısı|Aus Langeweile spielt er am Handy.|Can sıkıntısından telefonla oynuyor.
+B1|Duygular|gelangweilt|(sıfat)|canı sıkılmış|Die Schüler sehen gelangweilt aus.|Öğrencilerin canı sıkılmış görünüyor.
+B1|Duygular|erschrocken|(sıfat)|korkmuş, irkilmiş|Sie war ganz erschrocken.|Çok korkmuştu.
+B1|Duygular|erstaunt|(sıfat)|şaşırmış|Ich war erstaunt über die Nachricht.|Habere şaşırdım.
+B1|Duygular|besorgt|(sıfat)|endişeli|Die Eltern sind besorgt.|Ebeveynler endişeli.
+B1|Duygular|zornig|(sıfat)|öfkeli|Er wurde zornig.|Öfkelendi.
+B1|Duygular|froh|froher, am frohesten|memnun, sevinçli|Ich bin froh, dass du da bist.|Burada olduğuna sevindim.
+B1|Duygular|leidtun|tut leid, tat leid, hat leidgetan|üzgün olmak (es tut mir leid)|Es tut mir leid, dass ich zu spät komme.|Geç kaldığım için üzgünüm.
+B1|Duygular|egal|(sıfat)|fark etmez|Das ist mir egal.|Benim için fark etmez.
+B1|Duygular|die Lüge|die Lügen|yalan|Das ist eine Lüge!|Bu bir yalan!
+B1|Duygular|treu|treuer, am treuesten|sadık|Der Hund ist sehr treu.|Köpek çok sadık.
+B1|Duygular|die Ähnlichkeit|die Ähnlichkeiten|benzerlik|Es gibt eine große Ähnlichkeit zwischen den Brüdern.|Kardeşler arasında büyük bir benzerlik var.
+B1|Duygular|beobachten|beobachtet, beobachtete, hat beobachtet|gözlemlemek|Ich beobachte die Vögel im Garten.|Bahçedeki kuşları gözlemliyorum.
+B1|Duygular|der Witz|die Witze|şaka, fıkra|Er erzählt gern Witze.|Fıkra anlatmayı sever.
+B1|Duygular|der Ratschlag|die Ratschläge|öğüt|Danke für deinen Ratschlag.|Öğüdün için teşekkürler.
+B1|Duygular|die Warnung|die Warnungen|uyarı|Er hat die Warnung ignoriert.|Uyarıyı görmezden geldi.
+B1|Duygular|ignorieren|ignoriert, ignorierte, hat ignoriert|görmezden gelmek|Ignorier ihn einfach!|Onu görmezden gel!
+B1|Duygular|flüstern|flüstert, flüsterte, hat geflüstert|fısıldamak|Sie flüstert ihm etwas ins Ohr.|Kulağına bir şey fısıldıyor.
+B1|Duygular|sich beklagen|beklagt sich, beklagte sich, hat sich beklagt|yakınmak|Er beklagt sich über die Arbeit.|İşten yakınıyor.
+B1|Duygular|die Unterhaltung|die Unterhaltungen|sohbet; eğlence|Die Unterhaltung war sehr nett.|Sohbet çok hoştu.
+B1|Duygular|die Beleidigung|die Beleidigungen|hakaret|Das war eine Beleidigung.|Bu bir hakaretti.
+B1|Bağlaçlar ve zarflar|absichtlich|(sıfat/zarf)|kasten|Das hat er absichtlich gemacht.|Bunu kasten yaptı.
+B1|Bağlaçlar ve zarflar|ehemalig|(sıfat)|eski (önceki)|Er ist mein ehemaliger Chef.|O benim eski şefim.
+B1|Bağlaçlar ve zarflar|irgendwann|(zarf)|bir gün, bir ara|Irgendwann möchte ich in Wien leben.|Bir gün Viyana'da yaşamak istiyorum.
+B1|Bağlaçlar ve zarflar|jedenfalls|(zarf)|her halükârda|Jedenfalls rufe ich dich morgen an.|Her halükârda yarın seni ararım.
+B1|Bağlaçlar ve zarflar|angeblich|(sıfat/zarf)|söylendiğine göre|Angeblich ist er krank.|Söylendiğine göre hasta.
+B1|Bağlaçlar ve zarflar|na ja|(ünlem)|eh işte|Na ja, so schlecht war es nicht.|Eh, o kadar da kötü değildi.
+B1|Bağlaçlar ve zarflar|halt|(parçacık)|işte, ne yapalım|Das ist halt so.|Durum bu işte.
+B1|Bağlaçlar ve zarflar|keine Ahnung|(kalıp)|hiçbir fikrim yok|Wo ist Tom? – Keine Ahnung.|Tom nerede? – Hiçbir fikrim yok.
+B1|Bağlaçlar ve zarflar|alles klar|(kalıp)|tamamdır|Alles klar, bis morgen!|Tamamdır, yarın görüşürüz!
+B1|Bağlaçlar ve zarflar|ach so|(ünlem)|haa, anladım|Ach so, jetzt verstehe ich.|Haa, şimdi anladım.
+B1|Bağlaçlar ve zarflar|mal sehen|(kalıp)|bakalım|Mal sehen, ob es klappt.|Bakalım olacak mı.
+B1|Bağlaçlar ve zarflar|sozusagen|(zarf)|tabiri caizse|Er ist sozusagen der Chef.|Tabiri caizse o patron.
+B1|Bağlaçlar ve zarflar|Quatsch|(ünlem)|saçmalık|So ein Quatsch!|Ne saçmalık!
+B1|Bağlaçlar ve zarflar|im Prinzip|(kalıp)|prensipte|Im Prinzip hast du recht.|Prensipte haklısın.
+B1|Bağlaçlar ve zarflar|in der Regel|(kalıp)|genellikle, kural olarak|In der Regel arbeite ich bis 17 Uhr.|Genellikle saat 17'ye kadar çalışırım.
+B1|Bağlaçlar ve zarflar|es kommt darauf an|(kalıp)|duruma bağlı|Kommst du mit? – Es kommt darauf an.|Geliyor musun? – Duruma bağlı.
+B1|Bağlaçlar ve zarflar|keine Sorge|(kalıp)|merak etme|Keine Sorge, ich schaffe das.|Merak etme, hallederim.
+B1|Bağlaçlar ve zarflar|Bescheid sagen|sagt Bescheid, sagte Bescheid, hat Bescheid gesagt|haber vermek|Sag mir Bescheid, wenn du fertig bist.|Bitirince bana haber ver.
+B1|Bağlaçlar ve zarflar|Spaß machen|macht Spaß, machte Spaß, hat Spaß gemacht|eğlenceli olmak|Deutsch lernen macht mir Spaß.|Almanca öğrenmek bana keyif veriyor.
+B1|Bağlaçlar ve zarflar|in Ordnung|(kalıp)|tamam, yolunda|Ist alles in Ordnung?|Her şey yolunda mı?
+B1|Bağlaçlar ve zarflar|nach und nach|(kalıp)|yavaş yavaş|Nach und nach verstehe ich mehr.|Yavaş yavaş daha çok anlıyorum.
+B1|Bağlaçlar ve zarflar|so bald wie möglich|(kalıp)|en kısa sürede|Bitte antworten Sie so bald wie möglich.|Lütfen en kısa sürede cevap verin.
+B1|Bağlaçlar ve zarflar|an deiner Stelle|(kalıp)|senin yerinde olsam|An deiner Stelle würde ich das nicht machen.|Senin yerinde olsam bunu yapmazdım.
+B1|Bağlaçlar ve zarflar|einerseits|(zarf)|bir yandan|Einerseits ist es teuer, andererseits praktisch.|Bir yandan pahalı, öte yandan pratik.
+B1|Bağlaçlar ve zarflar|andererseits|(zarf)|öte yandan|Andererseits hat er recht.|Öte yandan o haklı.
+B1|Bağlaçlar ve zarflar|der Ort|die Orte|yer|Das ist ein schöner Ort zum Leben.|Burası yaşamak için güzel bir yer.
+B1|İş ve okul|die Überstunden|(çoğul)|fazla mesai|Diese Woche habe ich viele Überstunden.|Bu hafta çok fazla mesaim var.
+B1|İş ve okul|die Planung|die Planungen|planlama|Die Planung dauert länger als gedacht.|Planlama düşünüldüğünden uzun sürüyor.
+B1|İş ve okul|die Organisation|die Organisationen|organizasyon, kuruluş|Sie arbeitet für eine internationale Organisation.|Uluslararası bir kuruluşta çalışıyor.
+B1|İş ve okul|die Verwaltung|die Verwaltungen|idare, yönetim|Die Verwaltung ist im ersten Stock.|İdare birinci katta.
+B1|İş ve okul|die Zentrale|die Zentralen|merkez (genel müdürlük)|Die Zentrale der Firma ist in München.|Firmanın merkezi Münih'te.
+B1|İş ve okul|das Lager|die Lager|depo; kamp|Die Ware liegt im Lager.|Mal depoda.
+B1|İş ve okul|der Bestand|die Bestände|stok, mevcut|Der Bestand ist fast leer.|Stok neredeyse boş.
+B1|İş ve okul|die Logistik|(çoğulu nadir)|lojistik|Die Logistik ist ein wachsender Bereich.|Lojistik büyüyen bir alan.
+B1|İş ve okul|der Kundendienst|(çoğulu nadir)|müşteri hizmetleri|Der Kundendienst ist rund um die Uhr erreichbar.|Müşteri hizmetlerine günün her saati ulaşılabilir.
+B1|İş ve okul|die Zahlungsfrist|die Zahlungsfristen|ödeme süresi|Die Zahlungsfrist beträgt 30 Tage.|Ödeme süresi 30 gün.
+B1|İş ve okul|der Bewerber|die Bewerber|aday (iş başvurusu)|Es gibt viele Bewerber für die Stelle.|Pozisyon için çok aday var.
+B1|İş ve okul|der Nebenjob|die Nebenjobs|ek iş|Viele Studenten haben einen Nebenjob.|Birçok öğrencinin ek işi var.
+B1|İş ve okul|die Personalabteilung|die Personalabteilungen|insan kaynakları|Schicken Sie die Bewerbung an die Personalabteilung.|Başvuruyu insan kaynaklarına gönderin.
+B1|İş ve okul|die Lohnerhöhung|die Lohnerhöhungen|ücret artışı|Die Gewerkschaft fordert eine Lohnerhöhung.|Sendika ücret artışı talep ediyor.
+B1|İş ve okul|der Auszubildende|die Auszubildenden|çırak, stajyer (Azubi)|Die Firma sucht Auszubildende.|Firma çırak arıyor.
+B1|İş ve okul|die Berufsschule|die Berufsschulen|meslek okulu|Zweimal pro Woche geht er in die Berufsschule.|Haftada iki kez meslek okuluna gidiyor.
+B1|İş ve okul|der Lehrplan|die Lehrpläne|müfredat|Das steht nicht im Lehrplan.|Bu müfredatta yok.
+B1|İş ve okul|die Lerngruppe|die Lerngruppen|çalışma grubu|Wir lernen in einer Lerngruppe.|Bir çalışma grubunda ders çalışıyoruz.
+B1|İş ve okul|die Konzentration|(çoğulu nadir)|konsantrasyon|Für die Prüfung braucht man Konzentration.|Sınav için konsantrasyon gerekir.
+B1|İş ve okul|das Diplom|die Diplome|diploma|Er hat ein Diplom in Informatik.|Bilgisayar biliminde diploması var.
+B1|İş ve okul|die Abschlussprüfung|die Abschlussprüfungen|bitirme sınavı|Die Abschlussprüfung ist im Juni.|Bitirme sınavı haziranda.
+B1|İş ve okul|die Fortbildung|die Fortbildungen|hizmet içi eğitim|Ich mache eine Fortbildung zum Thema Cloud.|Bulut konusunda bir eğitim alıyorum.
+B1|İş ve okul|die Diskussion|die Diskussionen|tartışma|Die Diskussion war sehr lebhaft.|Tartışma çok canlıydı.
+B1|İş ve okul|lebhaft|lebhafter, am lebhaftesten|canlı, hareketli|Die Kinder sind sehr lebhaft.|Çocuklar çok hareketli.
+B1|İş ve okul|der Misserfolg|die Misserfolge|başarısızlık|Aus Misserfolgen lernt man.|Başarısızlıklardan ders alınır.
+B1|İş ve okul|die Gründung|die Gründungen|kuruluş|Die Gründung der Firma war 1998.|Firmanın kuruluşu 1998'de.
+B1|İş ve okul|die Agentur|die Agenturen|ajans|Er arbeitet bei einer Werbeagentur.|Bir reklam ajansında çalışıyor.
+B1|İş ve okul|die Wartezeit|die Wartezeiten|bekleme süresi|Die Wartezeit beträgt zwei Wochen.|Bekleme süresi iki hafta.
+B1|İş ve okul|einzahlen|zahlt ein, zahlte ein, hat eingezahlt|yatırmak (para)|Ich zahle das Geld auf mein Konto ein.|Parayı hesabıma yatırıyorum.
+B1|İş ve okul|die Renovierung|die Renovierungen|tadilat|Die Renovierung dauert einen Monat.|Tadilat bir ay sürüyor.
+B1|Şehir ve konut|die Fahrprüfung|die Fahrprüfungen|ehliyet sınavı|Ich habe die Fahrprüfung bestanden.|Ehliyet sınavını geçtim.
+B1|Şehir ve konut|der Radfahrer|die Radfahrer|bisikletli|Achtung, Radfahrer!|Dikkat, bisikletli!
+B1|Şehir ve konut|die Landstraße|die Landstraßen|şehirlerarası yol|Auf der Landstraße darf man 100 fahren.|Şehirlerarası yolda 100 ile gidilebilir.
+B1|Şehir ve konut|die Ausfahrt|die Ausfahrten|çıkış (yol, garaj)|Nehmen Sie die nächste Ausfahrt.|Bir sonraki çıkıştan çıkın.
+B1|Şehir ve konut|die Einfahrt|die Einfahrten|giriş (araç)|Bitte die Einfahrt freihalten!|Lütfen girişi boş bırakın!
+B1|Şehir ve konut|das Tempolimit|die Tempolimits|hız sınırı|Auf deutschen Autobahnen gibt es oft kein Tempolimit.|Alman otoyollarında çoğu zaman hız sınırı yok.
+B1|Şehir ve konut|der Motor|die Motoren|motor|Der Motor springt nicht an.|Motor çalışmıyor.
+B1|Şehir ve konut|die Bremse|die Bremsen|fren|Die Bremsen müssen geprüft werden.|Frenlerin kontrol edilmesi lazım.
+B1|Şehir ve konut|der Lastwagen|die Lastwagen|kamyon|Ein Lastwagen blockiert die Straße.|Bir kamyon yolu kapatıyor.
+B1|Şehir ve konut|das Motorrad|die Motorräder|motosiklet|Er fährt mit dem Motorrad zur Arbeit.|İşe motosikletle gidiyor.
+B1|Şehir ve konut|der Roller|die Roller|scooter|In Wien fahren viele mit dem E-Roller.|Viyana'da birçok kişi elektrikli scooterla gidiyor.
+B1|Şehir ve konut|der Sitzplatz|die Sitzplätze|oturacak yer|Im Zug gab es keine freien Sitzplätze.|Trende boş yer yoktu.
+B1|Şehir ve konut|der Gang|die Gänge|koridor; vites; yürüyüş|Ich hätte gern einen Platz am Gang.|Koridor tarafında bir yer istiyorum.
+B1|Şehir ve konut|die Rückfahrt|die Rückfahrten|dönüş yolculuğu|Die Rückfahrt dauerte länger.|Dönüş yolculuğu daha uzun sürdü.
+B1|Şehir ve konut|die Hinfahrt|die Hinfahrten|gidiş yolculuğu|Auf der Hinfahrt habe ich geschlafen.|Gidişte uyudum.
+B1|Şehir ve konut|die Entfernung|die Entfernungen|mesafe|Die Entfernung beträgt 50 Kilometer.|Mesafe 50 kilometre.
+B1|Şehir ve konut|im Ausland|(kalıp)|yurt dışında|Ich habe drei Jahre im Ausland gelebt.|Üç yıl yurt dışında yaşadım.

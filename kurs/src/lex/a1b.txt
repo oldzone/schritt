@@ -1,0 +1,174 @@
+A1|Tanışma ve kişiler|der Name|die Namen|ad, isim|Wie ist Ihr Name?|Adınız nedir?
+A1|Tanışma ve kişiler|der Vorname|die Vornamen|ilk ad|Mein Vorname ist Mahsun.|İlk adım Mahsun.
+A1|Tanışma ve kişiler|der Nachname|die Nachnamen|soyadı|Buchstabieren Sie bitte Ihren Nachnamen.|Soyadınızı harf harf söyler misiniz lütfen.
+A1|Tanışma ve kişiler|die Adresse|die Adressen|adres|Schreiben Sie hier Ihre Adresse.|Adresinizi buraya yazın.
+A1|Tanışma ve kişiler|die Telefonnummer|die Telefonnummern|telefon numarası|Gibst du mir deine Telefonnummer?|Bana telefon numaranı verir misin?
+A1|Tanışma ve kişiler|die E-Mail|die E-Mails|e-posta|Ich schreibe dir eine E-Mail.|Sana bir e-posta yazıyorum.
+A1|Tanışma ve kişiler|das Alter|(çoğulu yok)|yaş|Alter: 32 Jahre.|Yaş: 32.
+A1|Tanışma ve kişiler|der Geburtstag|die Geburtstage|doğum günü|Wann hast du Geburtstag?|Doğum günün ne zaman?
+A1|Tanışma ve kişiler|das Land|die Länder|ülke|Aus welchem Land kommen Sie?|Hangi ülkedensiniz?
+A1|Tanışma ve kişiler|die Stadt|die Städte|şehir|Istanbul ist eine große Stadt.|İstanbul büyük bir şehir.
+A1|Tanışma ve kişiler|die Sprache|die Sprachen|dil|Welche Sprachen sprichst du?|Hangi dilleri konuşuyorsun?
+A1|Tanışma ve kişiler|der Mann|die Männer|adam, erkek; koca|Der Mann dort ist mein Lehrer.|Oradaki adam benim öğretmenim.
+A1|Tanışma ve kişiler|die Frau|die Frauen|kadın; eş, hanım|Das ist meine Frau.|Bu benim eşim.
+A1|Tanışma ve kişiler|das Kind|die Kinder|çocuk|Wir haben zwei Kinder.|İki çocuğumuz var.
+A1|Tanışma ve kişiler|der Junge|die Jungen|erkek çocuk|Der Junge spielt Fußball.|Oğlan futbol oynuyor.
+A1|Tanışma ve kişiler|das Mädchen|die Mädchen|kız çocuk|Das Mädchen heißt Elif.|Kızın adı Elif.
+A1|Tanışma ve kişiler|der Freund|die Freunde|arkadaş; erkek arkadaş|Das ist mein Freund Tom.|Bu arkadaşım Tom.
+A1|Tanışma ve kişiler|die Freundin|die Freundinnen|kız arkadaş|Meine Freundin wohnt in Berlin.|Kız arkadaşım Berlin'de oturuyor.
+A1|Tanışma ve kişiler|der Herr|die Herren|bay, beyefendi|Guten Tag, Herr Müller!|İyi günler, Bay Müller!
+A1|Tanışma ve kişiler|der Nachbar|die Nachbarn|komşu|Unser Nachbar ist sehr nett.|Komşumuz çok kibar.
+A1|Tanışma ve kişiler|heißen|heißt, hieß, hat geheißen|adı … olmak|Ich heiße Anna.|Adım Anna.
+A1|Tanışma ve kişiler|kommen|kommt, kam, ist gekommen|gelmek|Ich komme aus der Türkei.|Türkiye'denim.
+A1|Tanışma ve kişiler|sprechen|spricht, sprach, hat gesprochen|konuşmak|Sprechen Sie Englisch?|İngilizce konuşuyor musunuz?
+A1|Tanışma ve kişiler|buchstabieren|buchstabiert, buchstabierte, hat buchstabiert|harf harf söylemek|Können Sie das bitte buchstabieren?|Bunu harf harf söyleyebilir misiniz?
+A1|Tanışma ve kişiler|verheiratet|(sıfat)|evli|Ich bin seit fünf Jahren verheiratet.|Beş yıldır evliyim.
+A1|Tanışma ve kişiler|ledig|(sıfat)|bekâr|Er ist noch ledig.|O hâlâ bekâr.
+A1|Tanışma ve kişiler|geschieden|(sıfat)|boşanmış|Meine Eltern sind geschieden.|Annemle babam boşanmış.
+A1|Tanışma ve kişiler|kennenlernen|lernt kennen, lernte kennen, hat kennengelernt|tanışmak|Schön, Sie kennenzulernen!|Tanıştığımıza memnun oldum!
+A1|Tanışma ve kişiler|begrüßen|begrüßt, begrüßte, hat begrüßt|selamlamak|Der Chef begrüßt die Gäste.|Şef misafirleri selamlıyor.
+A1|Tanışma ve kişiler|der Gast|die Gäste|misafir|Heute Abend haben wir Gäste.|Bu akşam misafirimiz var.
+A1|Aile|die Familie|die Familien|aile|Meine Familie lebt in Izmir.|Ailem İzmir'de yaşıyor.
+A1|Aile|die Eltern|(sadece çoğul)|anne baba, ebeveyn|Ich besuche meine Eltern am Wochenende.|Hafta sonu annemle babamı ziyaret ediyorum.
+A1|Aile|der Vater|die Väter|baba|Mein Vater ist Ingenieur.|Babam mühendis.
+A1|Aile|die Mutter|die Mütter|anne|Meine Mutter kocht sehr gut.|Annem çok iyi yemek yapar.
+A1|Aile|der Sohn|die Söhne|oğul|Ihr Sohn studiert in Wien.|Oğlu Viyana'da okuyor.
+A1|Aile|die Tochter|die Töchter|kız evlat|Unsere Tochter ist drei Jahre alt.|Kızımız üç yaşında.
+A1|Aile|der Bruder|die Brüder|erkek kardeş|Ich habe einen älteren Bruder.|Bir ağabeyim var.
+A1|Aile|die Schwester|die Schwestern|kız kardeş|Meine Schwester ist Krankenschwester.|Kız kardeşim hemşire.
+A1|Aile|die Geschwister|(sadece çoğul)|kardeşler|Hast du Geschwister?|Kardeşin var mı?
+A1|Aile|der Großvater|die Großväter|dede|Mein Großvater ist 85.|Dedem 85 yaşında.
+A1|Aile|die Großmutter|die Großmütter|büyükanne|Meine Großmutter erzählt gern Geschichten.|Büyükannem hikâye anlatmayı sever.
+A1|Aile|die Großeltern|(sadece çoğul)|büyükanne ve büyükbaba|Die Großeltern wohnen auf dem Land.|Büyükanne ve büyükbaba köyde oturuyor.
+A1|Aile|der Onkel|die Onkel|amca, dayı|Mein Onkel hat ein Restaurant.|Amcamın bir restoranı var.
+A1|Aile|die Tante|die Tanten|hala, teyze|Meine Tante kommt morgen zu Besuch.|Teyzem yarın ziyarete geliyor.
+A1|Aile|der Cousin|die Cousins|kuzen (erkek)|Mein Cousin ist so alt wie ich.|Kuzenim benimle yaşıt.
+A1|Aile|die Cousine|die Cousinen|kuzen (kız)|Meine Cousine heiratet im Sommer.|Kuzenim yazın evleniyor.
+A1|Aile|das Baby|die Babys|bebek|Das Baby schläft gerade.|Bebek şu an uyuyor.
+A1|Aile|der Ehemann|die Ehemänner|koca, eş|Ihr Ehemann arbeitet bei Siemens.|Kocası Siemens'te çalışıyor.
+A1|Aile|die Ehefrau|die Ehefrauen|karı, eş|Seine Ehefrau ist Ärztin.|Karısı doktor.
+A1|Aile|der Partner|die Partner|partner, eş|Kommt dein Partner auch mit?|Partnerin de geliyor mu?
+A1|Aile|heiraten|heiratet, heiratete, hat geheiratet|evlenmek|Wir heiraten im Mai.|Mayısta evleniyoruz.
+A1|Aile|alt|älter, am ältesten|yaşlı; eski|Wie alt bist du?|Kaç yaşındasın?
+A1|Aile|jung|jünger, am jüngsten|genç|Meine Schwester ist jünger als ich.|Kız kardeşim benden küçük.
+A1|Sayılar ve zaman|die Zahl|die Zahlen|sayı|Schreiben Sie die Zahl in Buchstaben.|Sayıyı harflerle yazın.
+A1|Sayılar ve zaman|die Uhr|die Uhren|saat (alet); saat (zaman)|Es ist drei Uhr.|Saat üç.
+A1|Sayılar ve zaman|die Stunde|die Stunden|saat (süre); ders saati|Der Film dauert zwei Stunden.|Film iki saat sürüyor.
+A1|Sayılar ve zaman|die Minute|die Minuten|dakika|Ich bin in fünf Minuten da.|Beş dakikaya oradayım.
+A1|Sayılar ve zaman|die Sekunde|die Sekunden|saniye|Warte eine Sekunde!|Bir saniye bekle!
+A1|Sayılar ve zaman|der Tag|die Tage|gün|Ich arbeite acht Stunden am Tag.|Günde sekiz saat çalışıyorum.
+A1|Sayılar ve zaman|die Woche|die Wochen|hafta|Nächste Woche habe ich Urlaub.|Gelecek hafta iznim var.
+A1|Sayılar ve zaman|der Monat|die Monate|ay|Der Kurs dauert drei Monate.|Kurs üç ay sürüyor.
+A1|Sayılar ve zaman|das Jahr|die Jahre|yıl|Ich lerne seit einem Jahr Deutsch.|Bir yıldır Almanca öğreniyorum.
+A1|Sayılar ve zaman|das Wochenende|die Wochenenden|hafta sonu|Was machst du am Wochenende?|Hafta sonu ne yapıyorsun?
+A1|Sayılar ve zaman|der Morgen|die Morgen|sabah|Am Morgen trinke ich Tee.|Sabah çay içerim.
+A1|Sayılar ve zaman|der Vormittag|die Vormittage|öğleden önce|Am Vormittag bin ich im Büro.|Öğleden önce ofisteyim.
+A1|Sayılar ve zaman|der Mittag|die Mittage|öğle|Zu Mittag esse ich in der Kantine.|Öğlen yemekhanede yerim.
+A1|Sayılar ve zaman|der Nachmittag|die Nachmittage|öğleden sonra|Am Nachmittag gehe ich spazieren.|Öğleden sonra yürüyüşe çıkarım.
+A1|Sayılar ve zaman|der Abend|die Abende|akşam|Guten Abend!|İyi akşamlar!
+A1|Sayılar ve zaman|die Nacht|die Nächte|gece|Gute Nacht!|İyi geceler!
+A1|Sayılar ve zaman|der Montag|die Montage|pazartesi|Am Montag beginnt der Kurs.|Kurs pazartesi başlıyor.
+A1|Sayılar ve zaman|der Dienstag|die Dienstage|salı|Dienstags bin ich beim Kunden.|Salıları müşterideyim.
+A1|Sayılar ve zaman|der Mittwoch|die Mittwoche|çarşamba|Am Mittwoch habe ich einen Termin.|Çarşamba bir randevum var.
+A1|Sayılar ve zaman|der Donnerstag|die Donnerstage|perşembe|Donnerstags gehe ich ins Fitnessstudio.|Perşembeleri spor salonuna giderim.
+A1|Sayılar ve zaman|der Freitag|die Freitage|cuma|Am Freitag gehen wir essen.|Cuma yemeğe çıkıyoruz.
+A1|Sayılar ve zaman|der Samstag|die Samstage|cumartesi|Am Samstag kaufe ich ein.|Cumartesi alışveriş yaparım.
+A1|Sayılar ve zaman|der Sonntag|die Sonntage|pazar|Am Sonntag schlafe ich lange.|Pazar günü geç kalkarım.
+A1|Sayılar ve zaman|der Januar|(çoğulu yok)|ocak|Im Januar ist es sehr kalt.|Ocakta hava çok soğuk.
+A1|Sayılar ve zaman|der Februar|(çoğulu yok)|şubat|Im Februar fahren wir nach Belgien.|Şubatta Belçika'ya gidiyoruz.
+A1|Sayılar ve zaman|der März|(çoğulu yok)|mart|Im März beginnt der Frühling.|Martta bahar başlıyor.
+A1|Sayılar ve zaman|der April|(çoğulu yok)|nisan|Im April regnet es oft.|Nisanda sık yağmur yağar.
+A1|Sayılar ve zaman|der Mai|(çoğulu yok)|mayıs|Mein Geburtstag ist im Mai.|Doğum günüm mayısta.
+A1|Sayılar ve zaman|der Juni|(çoğulu yok)|haziran|Im Juni sind die Tage lang.|Haziranda günler uzundur.
+A1|Sayılar ve zaman|der August|(çoğulu yok)|ağustos|Im August machen viele Urlaub.|Ağustosta birçok kişi tatil yapar.
+A1|Sayılar ve zaman|der September|(çoğulu yok)|eylül|Im September beginnt die Schule.|Okul eylülde başlıyor.
+A1|Sayılar ve zaman|der Oktober|(çoğulu yok)|ekim|Im Oktober fallen die Blätter.|Ekimde yapraklar düşer.
+A1|Sayılar ve zaman|der November|(çoğulu yok)|kasım|Im November ist es oft grau.|Kasımda hava çoğu zaman kapalıdır.
+A1|Sayılar ve zaman|der Dezember|(çoğulu yok)|aralık|Im Dezember fliegen wir nach Italien.|Aralıkta İtalya'ya uçuyoruz.
+A1|Sayılar ve zaman|das Datum|die Daten|tarih (gün)|Welches Datum haben wir heute?|Bugün ayın kaçı?
+A1|Sayılar ve zaman|der Termin|die Termine|randevu|Ich habe morgen einen Termin beim Arzt.|Yarın doktordan randevum var.
+A1|Sayılar ve zaman|spät|später, am spätesten|geç|Es ist schon spät.|Saat çok geç oldu.
+A1|Sayılar ve zaman|früh|früher, am frühesten|erken|Ich stehe früh auf.|Erken kalkarım.
+A1|Sayılar ve zaman|pünktlich|(sıfat)|dakik, zamanında|Der Zug ist pünktlich.|Tren zamanında.
+A1|Sayılar ve zaman|dauern|dauert, dauerte, hat gedauert|sürmek|Wie lange dauert die Fahrt?|Yolculuk ne kadar sürüyor?
+A1|Sayılar ve zaman|zählen|zählt, zählte, hat gezählt|saymak|Das Kind zählt bis zehn.|Çocuk ona kadar sayıyor.
+A1|Şehir ve ulaşım|die Straße|die Straßen|cadde, sokak|In welcher Straße wohnst du?|Hangi sokakta oturuyorsun?
+A1|Şehir ve ulaşım|der Platz|die Plätze|meydan; yer|Ist dieser Platz frei?|Bu yer boş mu?
+A1|Şehir ve ulaşım|der Bahnhof|die Bahnhöfe|tren istasyonu|Wie komme ich zum Bahnhof?|Tren istasyonuna nasıl giderim?
+A1|Şehir ve ulaşım|der Flughafen|die Flughäfen|havalimanı|Der Flughafen ist weit weg.|Havalimanı çok uzakta.
+A1|Şehir ve ulaşım|die Haltestelle|die Haltestellen|durak|Die Haltestelle ist gleich um die Ecke.|Durak hemen köşede.
+A1|Şehir ve ulaşım|der Bus|die Busse|otobüs|Ich fahre mit dem Bus zur Arbeit.|İşe otobüsle giderim.
+A1|Şehir ve ulaşım|der Zug|die Züge|tren|Der Zug nach Köln hat Verspätung.|Köln treni rötarlı.
+A1|Şehir ve ulaşım|die U-Bahn|die U-Bahnen|metro|Die U-Bahn fährt alle fünf Minuten.|Metro beş dakikada bir geliyor.
+A1|Şehir ve ulaşım|die Straßenbahn|die Straßenbahnen|tramvay|Nimm die Straßenbahn Linie 2.|2 numaralı tramvaya bin.
+A1|Şehir ve ulaşım|das Auto|die Autos|araba|Mein Auto ist in der Werkstatt.|Arabam tamirde.
+A1|Şehir ve ulaşım|das Taxi|die Taxis|taksi|Wir nehmen ein Taxi.|Taksiye biniyoruz.
+A1|Şehir ve ulaşım|das Fahrrad|die Fahrräder|bisiklet|Im Sommer fahre ich Fahrrad.|Yazın bisiklete binerim.
+A1|Şehir ve ulaşım|das Flugzeug|die Flugzeuge|uçak|Das Flugzeug landet um zehn.|Uçak saat onda iniyor.
+A1|Şehir ve ulaşım|die Fahrkarte|die Fahrkarten|bilet (ulaşım)|Wo kann ich eine Fahrkarte kaufen?|Nereden bilet alabilirim?
+A1|Şehir ve ulaşım|das Ticket|die Tickets|bilet|Hast du die Tickets schon?|Biletler sende mi?
+A1|Şehir ve ulaşım|das Gleis|die Gleise|peron, ray|Der Zug fährt von Gleis 4 ab.|Tren 4. perondan kalkıyor.
+A1|Şehir ve ulaşım|die Ampel|die Ampeln|trafik ışığı|Fahr bei Rot nicht über die Ampel!|Kırmızıda geçme!
+A1|Şehir ve ulaşım|die Ecke|die Ecken|köşe|Das Café ist an der Ecke.|Kafe köşede.
+A1|Şehir ve ulaşım|die Kreuzung|die Kreuzungen|kavşak|An der Kreuzung gehen Sie rechts.|Kavşakta sağa dönün.
+A1|Şehir ve ulaşım|die Brücke|die Brücken|köprü|Wir gehen über die Brücke.|Köprünün üstünden geçiyoruz.
+A1|Şehir ve ulaşım|die Bank|die Banken|banka|Die Bank öffnet um neun.|Banka dokuzda açılıyor.
+A1|Şehir ve ulaşım|die Post|(çoğulu nadir)|postane; posta|Ich bringe das Paket zur Post.|Paketi postaneye götürüyorum.
+A1|Şehir ve ulaşım|die Apotheke|die Apotheken|eczane|Gibt es hier eine Apotheke?|Burada eczane var mı?
+A1|Şehir ve ulaşım|das Krankenhaus|die Krankenhäuser|hastane|Sie arbeitet im Krankenhaus.|Hastanede çalışıyor.
+A1|Şehir ve ulaşım|die Kirche|die Kirchen|kilise|Die Kirche ist sehr alt.|Kilise çok eski.
+A1|Şehir ve ulaşım|die Moschee|die Moscheen|cami|Neben der Moschee gibt es einen Markt.|Caminin yanında bir pazar var.
+A1|Şehir ve ulaşım|das Museum|die Museen|müze|Das Museum ist montags geschlossen.|Müze pazartesileri kapalı.
+A1|Şehir ve ulaşım|das Kino|die Kinos|sinema|Gehen wir heute ins Kino?|Bugün sinemaya gidelim mi?
+A1|Şehir ve ulaşım|das Hotel|die Hotels|otel|Das Hotel liegt im Zentrum.|Otel merkezde.
+A1|Şehir ve ulaşım|das Zentrum|die Zentren|merkez|Wie weit ist es bis ins Zentrum?|Merkeze ne kadar uzak?
+A1|Şehir ve ulaşım|der Park|die Parks|park|Die Kinder spielen im Park.|Çocuklar parkta oynuyor.
+A1|Şehir ve ulaşım|der Weg|die Wege|yol|Können Sie mir den Weg zeigen?|Bana yolu gösterebilir misiniz?
+A1|Şehir ve ulaşım|fahren|fährt, fuhr, ist gefahren|(araçla) gitmek; sürmek|Ich fahre morgen nach Ankara.|Yarın Ankara'ya gidiyorum.
+A1|Şehir ve ulaşım|gehen|geht, ging, ist gegangen|gitmek, yürümek|Ich gehe zu Fuß.|Yürüyerek gidiyorum.
+A1|Şehir ve ulaşım|fliegen|fliegt, flog, ist geflogen|uçmak, uçakla gitmek|Wir fliegen nach Rom.|Roma'ya uçuyoruz.
+A1|Şehir ve ulaşım|einsteigen|steigt ein, stieg ein, ist eingestiegen|binmek|Bitte schnell einsteigen!|Lütfen çabuk binin!
+A1|Şehir ve ulaşım|aussteigen|steigt aus, stieg aus, ist ausgestiegen|inmek|Wir müssen hier aussteigen.|Burada inmemiz gerekiyor.
+A1|Şehir ve ulaşım|umsteigen|steigt um, stieg um, ist umgestiegen|aktarma yapmak|In Frankfurt muss ich umsteigen.|Frankfurt'ta aktarma yapmam gerekiyor.
+A1|Şehir ve ulaşım|abfahren|fährt ab, fuhr ab, ist abgefahren|(araç) kalkmak|Der Bus fährt um 8 Uhr ab.|Otobüs saat 8'de kalkıyor.
+A1|Şehir ve ulaşım|ankommen|kommt an, kam an, ist angekommen|varmak|Wann kommt der Zug in Wien an?|Tren Viyana'ya ne zaman varıyor?
+A1|Şehir ve ulaşım|links|(zarf)|solda, sola|Die Toilette ist links.|Tuvalet solda.
+A1|Şehir ve ulaşım|rechts|(zarf)|sağda, sağa|Gehen Sie die zweite Straße rechts.|İkinci sokaktan sağa gidin.
+A1|Şehir ve ulaşım|geradeaus|(zarf)|dümdüz|Gehen Sie immer geradeaus.|Hep dümdüz gidin.
+A1|Şehir ve ulaşım|weit|weiter, am weitesten|uzak; geniş|Ist es weit von hier?|Buradan uzak mı?
+A1|Şehir ve ulaşım|nah|näher, am nächsten|yakın|Der Supermarkt ist ganz nah.|Süpermarket çok yakın.
+A1|Alışveriş|der Supermarkt|die Supermärkte|süpermarket|Ich gehe schnell zum Supermarkt.|Hızlıca süpermarkete gidiyorum.
+A1|Alışveriş|der Markt|die Märkte|pazar|Samstags gehe ich auf den Markt.|Cumartesileri pazara giderim.
+A1|Alışveriş|das Geschäft|die Geschäfte|dükkân; iş|Die Geschäfte schließen um 20 Uhr.|Dükkânlar saat 20'de kapanıyor.
+A1|Alışveriş|die Bäckerei|die Bäckereien|fırın|In der Bäckerei kaufe ich Brötchen.|Fırından küçük ekmek alırım.
+A1|Alışveriş|der Preis|die Preise|fiyat|Der Preis ist zu hoch.|Fiyat çok yüksek.
+A1|Alışveriş|das Geld|(çoğulu nadir)|para|Ich habe kein Geld dabei.|Yanımda para yok.
+A1|Alışveriş|der Euro|die Euro|avro|Das kostet zehn Euro.|Bu on avro.
+A1|Alışveriş|der Cent|die Cent|sent|Ein Brötchen kostet 50 Cent.|Bir küçük ekmek 50 sent.
+A1|Alışveriş|die Kasse|die Kassen|kasa|Bitte zahlen Sie an der Kasse.|Lütfen kasada ödeyin.
+A1|Alışveriş|die Rechnung|die Rechnungen|fatura, hesap|Die Rechnung, bitte!|Hesap lütfen!
+A1|Alışveriş|die Karte|die Karten|kart; harita; menü|Kann ich mit Karte zahlen?|Kartla ödeyebilir miyim?
+A1|Alışveriş|die Tüte|die Tüten|poşet|Brauchen Sie eine Tüte?|Poşet ister misiniz?
+A1|Alışveriş|das Kilo|die Kilo|kilo|Ein Kilo Tomaten, bitte.|Bir kilo domates lütfen.
+A1|Alışveriş|das Gramm|die Gramm|gram|Ich nehme 200 Gramm Käse.|200 gram peynir alıyorum.
+A1|Alışveriş|der Liter|die Liter|litre|Ein Liter Milch kostet einen Euro.|Bir litre süt bir avro.
+A1|Alışveriş|die Flasche|die Flaschen|şişe|Eine Flasche Wasser, bitte.|Bir şişe su lütfen.
+A1|Alışveriş|die Dose|die Dosen|kutu, teneke|Kauf bitte zwei Dosen Tomaten.|Lütfen iki kutu domates al.
+A1|Alışveriş|die Packung|die Packungen|paket|Eine Packung Nudeln reicht für vier Personen.|Bir paket makarna dört kişiye yeter.
+A1|Alışveriş|das Stück|die Stücke|parça, adet|Ich nehme ein Stück Kuchen.|Bir dilim pasta alıyorum.
+A1|Alışveriş|das Angebot|die Angebote|teklif; indirimli ürün|Die Äpfel sind heute im Angebot.|Elmalar bugün indirimde.
+A1|Alışveriş|kaufen|kauft, kaufte, hat gekauft|satın almak|Ich kaufe ein neues Handy.|Yeni bir telefon alıyorum.
+A1|Alışveriş|verkaufen|verkauft, verkaufte, hat verkauft|satmak|Er verkauft sein Auto.|Arabasını satıyor.
+A1|Alışveriş|kosten|kostet, kostete, hat gekostet|(fiyatı) tutmak|Was kostet das?|Bu ne kadar?
+A1|Alışveriş|bezahlen|bezahlt, bezahlte, hat bezahlt|ödemek|Ich bezahle bar.|Nakit ödüyorum.
+A1|Alışveriş|zahlen|zahlt, zahlte, hat gezahlt|ödemek|Zusammen oder getrennt zahlen?|Birlikte mi ayrı mı ödeyeceksiniz?
+A1|Alışveriş|einkaufen|kauft ein, kaufte ein, hat eingekauft|alışveriş yapmak|Wir kaufen am Samstag ein.|Cumartesi alışveriş yapıyoruz.
+A1|Alışveriş|brauchen|braucht, brauchte, hat gebraucht|ihtiyacı olmak|Ich brauche einen neuen Pullover.|Yeni bir kazağa ihtiyacım var.
+A1|Alışveriş|suchen|sucht, suchte, hat gesucht|aramak|Ich suche eine Jacke in Größe M.|M beden bir ceket arıyorum.
+A1|Alışveriş|finden|findet, fand, hat gefunden|bulmak; …bulmak (düşünmek)|Ich finde die Hose zu teuer.|Pantolonu çok pahalı buluyorum.
+A1|Alışveriş|nehmen|nimmt, nahm, hat genommen|almak|Ich nehme den roten Pullover.|Kırmızı kazağı alıyorum.
+A1|Alışveriş|teuer|teurer, am teuersten|pahalı|Das Restaurant ist sehr teuer.|Restoran çok pahalı.
+A1|Alışveriş|billig|billiger, am billigsten|ucuz|Die Schuhe waren billig.|Ayakkabılar ucuzdu.
+A1|Alışveriş|günstig|günstiger, am günstigsten|uygun fiyatlı|Hier kann man günstig einkaufen.|Burada uygun fiyata alışveriş yapılabilir.
+A1|Alışveriş|geöffnet|(sıfat)|açık|Die Apotheke ist bis 22 Uhr geöffnet.|Eczane saat 22'ye kadar açık.
+A1|Alışveriş|geschlossen|(sıfat)|kapalı|Sonntags ist alles geschlossen.|Pazar günleri her yer kapalı.

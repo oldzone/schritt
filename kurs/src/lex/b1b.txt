@@ -1,0 +1,89 @@
+B1|Sağlık ve beden|die Behandlung|die Behandlungen|tedavi|Die Behandlung dauert drei Wochen.|Tedavi üç hafta sürüyor.
+B1|Sağlık ve beden|behandeln|behandelt, behandelte, hat behandelt|tedavi etmek; davranmak|Der Arzt behandelt den Patienten.|Doktor hastayı tedavi ediyor.
+B1|Sağlık ve beden|der Patient|die Patienten|hasta (tedavi gören)|Der Patient wartet im Wartezimmer.|Hasta bekleme salonunda bekliyor.
+B1|Sağlık ve beden|die Untersuchung|die Untersuchungen|muayene, tetkik|Die Untersuchung hat nichts ergeben.|Muayenede bir şey çıkmadı.
+B1|Sağlık ve beden|die Diagnose|die Diagnosen|teşhis|Die Diagnose war eine Überraschung.|Teşhis bir sürprizdi.
+B1|Sağlık ve beden|das Symptom|die Symptome|belirti|Welche Symptome haben Sie?|Hangi belirtileriniz var?
+B1|Sağlık ve beden|der Facharzt|die Fachärzte|uzman doktor|Der Hausarzt schickt mich zum Facharzt.|Aile hekimi beni uzmana gönderiyor.
+B1|Sağlık ve beden|der Hausarzt|die Hausärzte|aile hekimi|Mein Hausarzt kennt mich seit Jahren.|Aile hekimim beni yıllardır tanıyor.
+B1|Sağlık ve beden|die Notaufnahme|die Notaufnahmen|acil servis|Wir mussten in die Notaufnahme.|Acil servise gitmek zorunda kaldık.
+B1|Sağlık ve beden|die Operation|die Operationen|ameliyat|Die Operation ist gut verlaufen.|Ameliyat iyi geçti.
+B1|Sağlık ve beden|operieren|operiert, operierte, hat operiert|ameliyat etmek|Er wurde am Knie operiert.|Dizinden ameliyat oldu.
+B1|Sağlık ve beden|die Spritze|die Spritzen|iğne, şırınga|Die Krankenschwester gibt mir eine Spritze.|Hemşire bana iğne yapıyor.
+B1|Sağlık ve beden|die Impfung|die Impfungen|aşı|Die Impfung ist kostenlos.|Aşı ücretsiz.
+B1|Sağlık ve beden|impfen|impft, impfte, hat geimpft|aşılamak|Haben Sie sich gegen Grippe impfen lassen?|Grip aşısı oldunuz mu?
+B1|Sağlık ve beden|die Nebenwirkung|die Nebenwirkungen|yan etki|Das Medikament hat kaum Nebenwirkungen.|İlacın neredeyse hiç yan etkisi yok.
+B1|Sağlık ve beden|die Packungsbeilage|die Packungsbeilagen|prospektüs|Lesen Sie die Packungsbeilage.|Prospektüsü okuyun.
+B1|Sağlık ve beden|der Blutdruck|(çoğulu yok)|tansiyon|Mein Blutdruck ist zu hoch.|Tansiyonum çok yüksek.
+B1|Sağlık ve beden|der Puls|die Pulse|nabız|Die Ärztin misst meinen Puls.|Doktor nabzımı ölçüyor.
+B1|Sağlık ve beden|die Wunde|die Wunden|yara|Die Wunde heilt langsam.|Yara yavaş iyileşiyor.
+B1|Sağlık ve beden|heilen|heilt, heilte, ist geheilt|iyileşmek; iyileştirmek|Der Bruch ist gut geheilt.|Kırık iyi kaynadı.
+B1|Sağlık ve beden|der Bruch|die Brüche|kırık|Auf dem Röntgenbild sieht man einen Bruch.|Röntgende bir kırık görülüyor.
+B1|Sağlık ve beden|das Röntgenbild|die Röntgenbilder|röntgen filmi|Wir machen ein Röntgenbild.|Bir röntgen çekiyoruz.
+B1|Sağlık ve beden|die Entzündung|die Entzündungen|iltihap|Sie hat eine Entzündung im Hals.|Boğazında iltihap var.
+B1|Sağlık ve beden|die Infektion|die Infektionen|enfeksiyon|Die Infektion ist ansteckend.|Enfeksiyon bulaşıcı.
+B1|Sağlık ve beden|ansteckend|(sıfat)|bulaşıcı|Ist die Krankheit ansteckend?|Hastalık bulaşıcı mı?
+B1|Sağlık ve beden|sich anstecken|steckt sich an, steckte sich an, hat sich angesteckt|hastalık kapmak|Ich habe mich bei meinem Sohn angesteckt.|Hastalığı oğlumdan kaptım.
+B1|Sağlık ve beden|der Virus|die Viren|virüs|Das Virus verbreitet sich schnell.|Virüs hızla yayılıyor.
+B1|Sağlık ve beden|die Bakterie|die Bakterien|bakteri|Antibiotika helfen gegen Bakterien.|Antibiyotikler bakterilere karşı etkilidir.
+B1|Sağlık ve beden|das Antibiotikum|die Antibiotika|antibiyotik|Nehmen Sie das Antibiotikum zehn Tage lang.|Antibiyotiği on gün alın.
+B1|Sağlık ve beden|schwindlig|(sıfat)|başı dönen|Mir ist schwindlig.|Başım dönüyor.
+B1|Sağlık ve beden|übel|(sıfat)|midesi bulanan|Mir ist übel.|Midem bulanıyor.
+B1|Sağlık ve beden|sich übergeben|übergibt sich, übergab sich, hat sich übergeben|kusmak|Das Kind hat sich übergeben.|Çocuk kustu.
+B1|Sağlık ve beden|der Durchfall|(çoğulu yok)|ishal|Er hat seit gestern Durchfall.|Dünden beri ishal.
+B1|Sağlık ve beden|die Verstopfung|(çoğulu nadir)|kabızlık|Ballaststoffe helfen gegen Verstopfung.|Lifli gıdalar kabızlığa iyi gelir.
+B1|Sağlık ve beden|der Kreislauf|die Kreisläufe|dolaşım|Ich habe Probleme mit dem Kreislauf.|Dolaşımla ilgili sorunlarım var.
+B1|Sağlık ve beden|in Ohnmacht fallen|fällt in Ohnmacht, fiel, ist gefallen|bayılmak|Sie ist vor Hitze in Ohnmacht gefallen.|Sıcaktan bayıldı.
+B1|Sağlık ve beden|atmen|atmet, atmete, hat geatmet|nefes almak|Atmen Sie tief ein.|Derin nefes alın.
+B1|Sağlık ve beden|der Atem|(çoğulu yok)|nefes|Ich bin außer Atem.|Nefes nefese kaldım.
+B1|Sağlık ve beden|die Lunge|die Lungen|akciğer|Rauchen schadet der Lunge.|Sigara akciğerlere zarar verir.
+B1|Sağlık ve beden|die Niere|die Nieren|böbrek|Trinken Sie viel für die Nieren.|Böbrekleriniz için çok sıvı için.
+B1|Sağlık ve beden|die Leber|die Lebern|karaciğer|Alkohol ist schlecht für die Leber.|Alkol karaciğere zararlı.
+B1|Sağlık ve beden|der Muskel|die Muskeln|kas|Nach dem Training tun mir die Muskeln weh.|Antrenmandan sonra kaslarım ağrıyor.
+B1|Sağlık ve beden|der Knochen|die Knochen|kemik|Milch ist gut für die Knochen.|Süt kemikler için iyidir.
+B1|Sağlık ve beden|das Gehirn|die Gehirne|beyin|Das Gehirn braucht viel Energie.|Beyin çok enerjiye ihtiyaç duyar.
+B1|Sağlık ve beden|die Stirn|die Stirnen|alın|Er hat eine Wunde an der Stirn.|Alnında bir yara var.
+B1|Sağlık ve beden|die Wange|die Wangen|yanak|Sie küsst ihn auf die Wange.|Onu yanağından öpüyor.
+B1|Sağlık ve beden|die Lippe|die Lippen|dudak|Meine Lippen sind trocken.|Dudaklarım kuru.
+B1|Sağlık ve beden|die Zunge|die Zungen|dil (organ)|Zeigen Sie mir bitte die Zunge.|Lütfen dilinizi gösterin.
+B1|Sağlık ve beden|der Nacken|die Nacken|ense|Ich habe einen steifen Nacken.|Ensem tutuldu.
+B1|Sağlık ve beden|das Gelenk|die Gelenke|eklem|Im Winter tun mir die Gelenke weh.|Kışın eklemlerim ağrıyor.
+B1|Sağlık ve beden|der Ellbogen|die Ellbogen|dirsek|Ich habe mir den Ellbogen gestoßen.|Dirseğimi çarptım.
+B1|Sağlık ve beden|das Handgelenk|die Handgelenke|bilek|Sie hat sich das Handgelenk verstaucht.|Bileğini burktu.
+B1|Sağlık ve beden|der Zeh|die Zehen|ayak parmağı|Ich habe mir den Zeh gebrochen.|Ayak parmağımı kırdım.
+B1|Sağlık ve beden|die Ernährung|(çoğulu yok)|beslenme|Eine gesunde Ernährung ist wichtig.|Sağlıklı beslenme önemli.
+B1|Sağlık ve beden|sich ernähren|ernährt sich, ernährte sich, hat sich ernährt|beslenmek|Sie ernährt sich vegetarisch.|Vejetaryen besleniyor.
+B1|Sağlık ve beden|die Kalorie|die Kalorien|kalori|Der Kuchen hat viele Kalorien.|Pastanın kalorisi yüksek.
+B1|Sağlık ve beden|das Vitamin|die Vitamine|vitamin|Obst enthält viele Vitamine.|Meyve çok vitamin içerir.
+B1|Sağlık ve beden|das Gewicht|die Gewichte|ağırlık, kilo|Ich möchte mein Gewicht halten.|Kilomu korumak istiyorum.
+B1|Sağlık ve beden|das Übergewicht|(çoğulu yok)|fazla kilo|Übergewicht ist ein Risiko für das Herz.|Fazla kilo kalp için risktir.
+B1|Sağlık ve beden|der Schlaf|(çoğulu yok)|uyku|Ich brauche acht Stunden Schlaf.|Sekiz saat uykuya ihtiyacım var.
+B1|Sağlık ve beden|die Schlafstörung|die Schlafstörungen|uyku bozukluğu|Stress kann zu Schlafstörungen führen.|Stres uyku bozukluğuna yol açabilir.
+B1|Sağlık ve beden|erschöpft|(sıfat)|bitkin|Nach der Arbeit bin ich völlig erschöpft.|İşten sonra tamamen bitkinim.
+B1|Sağlık ve beden|die Kur|die Kuren|kür, şifa tedavisi|Nach der Operation macht er eine Kur.|Ameliyattan sonra şifa tedavisi yapıyor.
+B1|Sağlık ve beden|die Physiotherapie|(çoğulu nadir)|fizik tedavi|Ich gehe zweimal pro Woche zur Physiotherapie.|Haftada iki kez fizik tedaviye gidiyorum.
+B1|Sağlık ve beden|die Massage|die Massagen|masaj|Eine Massage hilft gegen Rückenschmerzen.|Masaj sırt ağrısına iyi gelir.
+B1|Sağlık ve beden|die Pflege|(çoğulu yok)|bakım|Die Pflege der Eltern ist eine große Aufgabe.|Anne babaya bakmak büyük bir görev.
+B1|Sağlık ve beden|pflegen|pflegt, pflegte, hat gepflegt|bakmak, bakımını yapmak|Sie pflegt ihre kranke Mutter.|Hasta annesine bakıyor.
+B1|Sağlık ve beden|das Pflegeheim|die Pflegeheime|bakımevi|Die Großmutter lebt im Pflegeheim.|Büyükanne bakımevinde yaşıyor.
+B1|Sağlık ve beden|behindert|(sıfat)|engelli|Der Eingang ist für behinderte Menschen geeignet.|Giriş engelliler için uygun.
+B1|Sağlık ve beden|blind|(sıfat)|kör, görme engelli|Er ist seit seiner Geburt blind.|Doğuştan görme engelli.
+B1|Sağlık ve beden|taub|(sıfat)|sağır|Die alte Dame ist fast taub.|Yaşlı hanım neredeyse sağır.
+B1|Sağlık ve beden|die Sucht|die Süchte|bağımlılık|Rauchen ist eine Sucht.|Sigara bir bağımlılıktır.
+B1|Sağlık ve beden|der Alkohol|(çoğulu nadir)|alkol|Er trinkt keinen Alkohol.|Alkol içmiyor.
+B1|Sağlık ve beden|vorbeugen|beugt vor, beugte vor, hat vorgebeugt|önlemek|Sport beugt vielen Krankheiten vor.|Spor birçok hastalığı önler.
+B1|Sağlık ve beden|die Vorsorge|(çoğulu yok)|önleyici bakım, check-up|Gehen Sie regelmäßig zur Vorsorge.|Düzenli olarak check-up yaptırın.
+B1|Sağlık ve beden|regelmäßig|(sıfat)|düzenli|Ich mache regelmäßig Sport.|Düzenli spor yapıyorum.
+B1|Sağlık ve beden|entlassen|entlässt, entließ, hat entlassen|taburcu etmek; işten çıkarmak|Er wurde gestern aus dem Krankenhaus entlassen.|Dün hastaneden taburcu edildi.
+B1|Sağlık ve beden|der Rettungswagen|die Rettungswagen|ambulans|Der Rettungswagen kam nach zehn Minuten.|Ambulans on dakika sonra geldi.
+B1|Sağlık ve beden|die Erste Hilfe|(çoğulu yok)|ilk yardım|Jeder sollte Erste Hilfe leisten können.|Herkes ilk yardım yapabilmeli.
+B1|Sağlık ve beden|bewusstlos|(sıfat)|bilinçsiz, baygın|Der Mann lag bewusstlos auf der Straße.|Adam yolda baygın yatıyordu.
+B1|Sağlık ve beden|lebensgefährlich|(sıfat)|hayati tehlikesi olan|Die Verletzungen sind nicht lebensgefährlich.|Yaralanmalar hayati tehlike taşımıyor.
+B1|Sağlık ve beden|der Stoffwechsel|(çoğulu nadir)|metabolizma|Sport regt den Stoffwechsel an.|Spor metabolizmayı hızlandırır.
+B1|Sağlık ve beden|die Psyche|die Psychen|ruh (psikoloji)|Stress wirkt sich auf die Psyche aus.|Stres ruh sağlığını etkiler.
+B1|Sağlık ve beden|psychisch|(sıfat)|psikolojik|Psychische Gesundheit ist genauso wichtig.|Ruh sağlığı da aynı derecede önemli.
+B1|Sağlık ve beden|körperlich|(sıfat)|fiziksel|Die Arbeit ist körperlich anstrengend.|İş fiziksel olarak yorucu.
+B1|Sağlık ve beden|die Therapie|die Therapien|terapi|Die Therapie hat ihm geholfen.|Terapi ona yardımcı oldu.
+B1|Sağlık ve beden|der Zustand|die Zustände|durum, hal|Sein Zustand hat sich verbessert.|Durumu iyileşti.
+B1|Sağlık ve beden|sich verbessern|verbessert sich, verbesserte sich, hat sich verbessert|iyileşmek, gelişmek|Mein Deutsch hat sich verbessert.|Almancam gelişti.
+B1|Sağlık ve beden|sich verschlechtern|verschlechtert sich, verschlechterte sich, hat sich verschlechtert|kötüleşmek|Das Wetter verschlechtert sich.|Hava kötüleşiyor.

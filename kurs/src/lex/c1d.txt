@@ -1,0 +1,79 @@
+C1|Soyut kavramlar (C1)|die Abgrenzung|die Abgrenzungen|sınırlama, ayrım|Die Abgrenzung zwischen Arbeit und Freizeit fällt schwer.|İş ile boş zaman arasında sınır çizmek zor.
+C1|Soyut kavramlar (C1)|der Anreiz|die Anreize|teşvik|Steuervorteile sind ein Anreiz für Investoren.|Vergi avantajları yatırımcılar için bir teşvik.
+C1|Soyut kavramlar (C1)|die Bandbreite|die Bandbreiten|yelpaze; bant genişliği|Die Bandbreite der Meinungen ist groß.|Görüş yelpazesi geniş.
+C1|Soyut kavramlar (C1)|die Beschaffenheit|(çoğulu nadir)|yapı, nitelik|Die Beschaffenheit des Bodens ist wichtig.|Toprağın yapısı önemli.
+C1|Soyut kavramlar (C1)|das Dilemma|die Dilemmas|ikilem|Wir stecken in einem Dilemma.|Bir ikilemin içindeyiz.
+C1|Soyut kavramlar (C1)|die Diskrepanz|die Diskrepanzen|uyumsuzluk, fark|Es gibt eine Diskrepanz zwischen Theorie und Praxis.|Teori ile pratik arasında bir fark var.
+C1|Soyut kavramlar (C1)|die Divergenz|die Divergenzen|farklılaşma|Die Divergenz der Meinungen ist groß.|Görüşler arasındaki farklılık büyük.
+C1|Soyut kavramlar (C1)|die Dynamik|(çoğulu nadir)|dinamik|Die Dynamik im Team ist gut.|Ekipteki dinamik iyi.
+C1|Soyut kavramlar (C1)|die Eigendynamik|(çoğulu nadir)|kendi ivmesi|Die Debatte entwickelte eine Eigendynamik.|Tartışma kendi ivmesini kazandı.
+C1|Soyut kavramlar (C1)|die Fehlentwicklung|die Fehlentwicklungen|olumsuz gelişme|Wir müssen Fehlentwicklungen korrigieren.|Olumsuz gelişmeleri düzeltmeliyiz.
+C1|Soyut kavramlar (C1)|das Gefälle|die Gefälle|fark, eğim|Es gibt ein starkes Gefälle zwischen Stadt und Land.|Şehir ile kırsal arasında büyük fark var.
+C1|Soyut kavramlar (C1)|das Gegengewicht|die Gegengewichte|karşı ağırlık, denge unsuru|Die Opposition bildet ein Gegengewicht zur Regierung.|Muhalefet hükümete karşı bir denge unsuru.
+C1|Soyut kavramlar (C1)|der Grundsatz|die Grundsätze|ilke|Aus Grundsatz lüge ich nicht.|İlke olarak yalan söylemem.
+C1|Soyut kavramlar (C1)|die Handhabe|(çoğulu nadir)|yasal dayanak|Die Polizei hat keine rechtliche Handhabe.|Polisin yasal bir dayanağı yok.
+C1|Soyut kavramlar (C1)|die Handhabung|(çoğulu nadir)|kullanım, uygulama|Die Handhabung des Geräts ist einfach.|Cihazın kullanımı kolay.
+C1|Soyut kavramlar (C1)|der Handlungsbedarf|(çoğulu yok)|eylem ihtiyacı|Es besteht dringender Handlungsbedarf.|Acil harekete geçme ihtiyacı var.
+C1|Soyut kavramlar (C1)|der Handlungsspielraum|die Handlungsspielräume|hareket alanı|Wir haben wenig Handlungsspielraum.|Hareket alanımız az.
+C1|Soyut kavramlar (C1)|der Impuls|die Impulse|itki, katkı|Der Vortrag gab wichtige Impulse.|Konuşma önemli katkılar sundu.
+C1|Soyut kavramlar (C1)|der Inbegriff|(çoğulu nadir)|simge, timsal|Wien ist der Inbegriff von Gemütlichkeit.|Viyana rahatlığın simgesidir.
+C1|Soyut kavramlar (C1)|die Instanz|die Instanzen|merci; aşama|Das Urteil wurde in zweiter Instanz bestätigt.|Karar ikinci derece mahkemede onaylandı.
+C1|Soyut kavramlar (C1)|die Kehrseite|die Kehrseiten|madalyonun öbür yüzü|Die Kehrseite des Erfolgs ist der Stress.|Başarının öbür yüzü stres.
+C1|Soyut kavramlar (C1)|die Kluft|die Klüfte|uçurum|Die Kluft zwischen Arm und Reich wächst.|Zengin ile yoksul arasındaki uçurum büyüyor.
+C1|Soyut kavramlar (C1)|die Komponente|die Komponenten|bileşen|Das System besteht aus mehreren Komponenten.|Sistem birkaç bileşenden oluşuyor.
+C1|Soyut kavramlar (C1)|der Konsens|(çoğulu nadir)|uzlaşı|Es gibt einen breiten Konsens.|Geniş bir uzlaşı var.
+C1|Soyut kavramlar (C1)|die Konstellation|die Konstellationen|durum, düzen|In dieser Konstellation ist das schwierig.|Bu düzende bu zor.
+C1|Soyut kavramlar (C1)|die Lückenlosigkeit|(çoğulu yok)|eksiksizlik|Die Lückenlosigkeit der Daten ist wichtig.|Verilerin eksiksiz olması önemli.
+C1|Soyut kavramlar (C1)|das Manko|die Mankos|eksiklik|Das einzige Manko ist der Preis.|Tek eksiklik fiyat.
+C1|Soyut kavramlar (C1)|der Missstand|die Missstände|kötü durum, aksaklık|Die Journalisten decken Missstände auf.|Gazeteciler aksaklıkları ortaya çıkarıyor.
+C1|Soyut kavramlar (C1)|die Nachvollziehbarkeit|(çoğulu yok)|anlaşılabilirlik, izlenebilirlik|Die Nachvollziehbarkeit der Entscheidung ist wichtig.|Kararın anlaşılabilir olması önemli.
+C1|Soyut kavramlar (C1)|der Nährboden|die Nährböden|zemin (olumsuz gelişme)|Armut ist ein Nährboden für Extremismus.|Yoksulluk aşırıcılık için bir zemin.
+C1|Soyut kavramlar (C1)|das Paradoxon|die Paradoxa|paradoks|Das ist ein echtes Paradoxon.|Bu gerçek bir paradoks.
+C1|Soyut kavramlar (C1)|die Prämisse|die Prämissen|öncül|Die Prämisse ist falsch.|Öncül yanlış.
+C1|Soyut kavramlar (C1)|die Relevanz|(çoğulu nadir)|önem, ilgililik|Das hat keine Relevanz für uns.|Bunun bizim için önemi yok.
+C1|Soyut kavramlar (C1)|der Rückschlag|die Rückschläge|aksilik, gerileme|Nach einem Rückschlag geht es weiter.|Bir aksilikten sonra devam ediliyor.
+C1|Soyut kavramlar (C1)|der Rückhalt|(çoğulu nadir)|destek, arka|Sie hat großen Rückhalt in der Partei.|Partide büyük desteği var.
+C1|Soyut kavramlar (C1)|der Sachverhalt|die Sachverhalte|durum, olgular|Der Sachverhalt muss geklärt werden.|Durum aydınlatılmalı.
+C1|Soyut kavramlar (C1)|der Spielraum|die Spielräume|serbestlik payı|Es gibt kaum finanziellen Spielraum.|Neredeyse hiç mali hareket alanı yok.
+C1|Soyut kavramlar (C1)|der Stellenwert|die Stellenwerte|önem, yer|Bildung hat einen hohen Stellenwert.|Eğitimin önemi yüksek.
+C1|Soyut kavramlar (C1)|die Tragweite|(çoğulu nadir)|önem, sonuçların genişliği|Die Tragweite der Entscheidung ist enorm.|Kararın etkisi muazzam.
+C1|Soyut kavramlar (C1)|die Triebfeder|die Triebfedern|itici güç|Neugier ist die Triebfeder der Wissenschaft.|Merak bilimin itici gücüdür.
+C1|Soyut kavramlar (C1)|der Umbruch|die Umbrüche|köklü değişim|Die Branche ist im Umbruch.|Sektör köklü bir değişim içinde.
+C1|Soyut kavramlar (C1)|der Umschwung|die Umschwünge|ani değişim|Es gab einen Umschwung in der öffentlichen Meinung.|Kamuoyunda ani bir değişim oldu.
+C1|Soyut kavramlar (C1)|die Unabdingbarkeit|(çoğulu yok)|vazgeçilmezlik|Die Unabdingbarkeit der Reform ist klar.|Reformun vazgeçilmezliği açık.
+C1|Soyut kavramlar (C1)|die Unschärfe|die Unschärfen|belirsizlik|Der Begriff hat eine gewisse Unschärfe.|Kavramın belli bir belirsizliği var.
+C1|Soyut kavramlar (C1)|die Vehemenz|(çoğulu yok)|şiddet, hararet|Er verteidigte seine Meinung mit Vehemenz.|Görüşünü hararetle savundu.
+C1|Soyut kavramlar (C1)|die Verflechtung|die Verflechtungen|iç içe geçme|Die Verflechtung der Märkte ist eng.|Piyasaların iç içe geçmişliği yoğun.
+C1|Soyut kavramlar (C1)|die Vermittlung|die Vermittlungen|aracılık; aktarım|Die Vermittlung von Wissen ist ihre Aufgabe.|Bilgi aktarımı onun görevi.
+C1|Soyut kavramlar (C1)|die Voreingenommenheit|(çoğulu yok)|önyargı|Voreingenommenheit verhindert objektive Urteile.|Önyargı nesnel yargıyı engeller.
+C1|Soyut kavramlar (C1)|der Vorrang|(çoğulu yok)|öncelik|Sicherheit hat Vorrang.|Güvenlik önceliklidir.
+C1|Soyut kavramlar (C1)|der Vorzug|die Vorzüge|üstünlük, avantaj|Die Wohnung hat viele Vorzüge.|Dairenin birçok üstünlüğü var.
+C1|Soyut kavramlar (C1)|der Wendepunkt|die Wendepunkte|dönüm noktası|Das war ein Wendepunkt in meinem Leben.|Bu hayatımda bir dönüm noktasıydı.
+C1|Soyut kavramlar (C1)|die Wende|die Wenden|dönüm; (DDR) yeniden birleşme dönemi|Nach der Wende zog er nach Berlin.|Duvarın yıkılmasından sonra Berlin'e taşındı.
+C1|Soyut kavramlar (C1)|die Widerstandsfähigkeit|(çoğulu yok)|dayanıklılık (resilience)|Die Widerstandsfähigkeit des Systems wurde getestet.|Sistemin dayanıklılığı test edildi.
+C1|Soyut kavramlar (C1)|die Resilienz|(çoğulu yok)|psikolojik dayanıklılık|Resilienz hilft in Krisen.|Psikolojik dayanıklılık krizlerde yardımcı olur.
+C1|Soyut kavramlar (C1)|die Zerrissenheit|(çoğulu yok)|parçalanmışlık, iç çatışma|Man spürt die innere Zerrissenheit der Figur.|Karakterin iç çatışması hissediliyor.
+C1|Soyut kavramlar (C1)|die Zielgerichtetheit|(çoğulu yok)|amaca yöneliklik|Mit Zielgerichtetheit hat sie ihr Studium beendet.|Amacına odaklanarak eğitimini tamamladı.
+C1|Soyut kavramlar (C1)|die Zumutung|die Zumutungen|kabul edilemez yük, haddini aşma|Diese Arbeitszeiten sind eine Zumutung.|Bu çalışma saatleri kabul edilemez.
+C1|Soyut kavramlar (C1)|die Zuspitzung|die Zuspitzungen|tırmanma, keskinleşme|Es kam zu einer Zuspitzung der Krise.|Kriz keskinleşti.
+C1|Soyut kavramlar (C1)|der Zwiespalt|die Zwiespalte|ikilem, çatışma|Ich befinde mich in einem Zwiespalt.|Bir ikilemin içindeyim.
+C1|Soyut kavramlar (C1)|die Zwangslage|die Zwangslagen|çıkmaz|Er befindet sich in einer Zwangslage.|Bir çıkmazın içinde.
+C1|Soyut kavramlar (C1)|der Anlauf|die Anläufe|deneme, girişim|Im zweiten Anlauf hat es geklappt.|İkinci denemede oldu.
+C1|Soyut kavramlar (C1)|der Durchbruch|die Durchbrüche|atılım|Den Forschern gelang ein Durchbruch.|Araştırmacılar bir atılım gerçekleştirdi.
+C1|Soyut kavramlar (C1)|der Einschnitt|die Einschnitte|kesinti, köklü kırılma|Die Pandemie war ein tiefer Einschnitt.|Pandemi derin bir kırılmaydı.
+C1|Soyut kavramlar (C1)|die Einbuße|die Einbußen|kayıp|Die Firmen hatten große Einbußen.|Firmalar büyük kayıplar yaşadı.
+C1|Soyut kavramlar (C1)|das Ermessen|(çoğulu yok)|takdir yetkisi|Das liegt im Ermessen des Richters.|Bu hâkimin takdirinde.
+C1|Soyut kavramlar (C1)|die Gepflogenheit|die Gepflogenheiten|âdet, teamül|Die Gepflogenheiten im Büro sind anders.|Ofisteki teamüller farklı.
+C1|Soyut kavramlar (C1)|das Gefüge|die Gefüge|yapı, düzen|Das soziale Gefüge ist im Wandel.|Sosyal yapı değişiyor.
+C1|Soyut kavramlar (C1)|das Gremium|die Gremien|kurul|Das Gremium entscheidet nächste Woche.|Kurul gelecek hafta karar veriyor.
+C1|Soyut kavramlar (C1)|die Instrumentalisierung|die Instrumentalisierungen|araçsallaştırma|Die Instrumentalisierung der Religion ist gefährlich.|Dinin araçsallaştırılması tehlikeli.
+C1|Soyut kavramlar (C1)|die Konnotation|die Konnotationen|çağrışım|Das Wort hat eine negative Konnotation.|Kelimenin olumsuz bir çağrışımı var.
+C1|Soyut kavramlar (C1)|die Mündigkeit|(çoğulu yok)|olgunluk, reşitlik|Bildung führt zur Mündigkeit.|Eğitim olgunluğa götürür.
+C1|Soyut kavramlar (C1)|die Nuance|die Nuancen|nüans|Die Nuancen der Sprache sind schwer zu lernen.|Dilin nüanslarını öğrenmek zor.
+C1|Soyut kavramlar (C1)|die Prägnanz|(çoğulu yok)|kısa ve öz olma|Die Prägnanz seiner Rede beeindruckte alle.|Konuşmasının kısa ve özlülüğü herkesi etkiledi.
+C1|Soyut kavramlar (C1)|der Stellvertreterkrieg|die Stellvertreterkriege|vekâlet savaşı|Der Konflikt ist ein Stellvertreterkrieg.|Çatışma bir vekâlet savaşı.
+C1|Soyut kavramlar (C1)|die Tragik|(çoğulu yok)|trajedi, dram|Die Tragik der Geschichte berührt mich.|Hikâyenin dramı bana dokunuyor.
+C1|Soyut kavramlar (C1)|die Unverbindlichkeit|(çoğulu yok)|bağlayıcı olmama|Die Unverbindlichkeit der Absprachen ist ein Problem.|Anlaşmaların bağlayıcı olmaması bir sorun.
+C1|Soyut kavramlar (C1)|die Vereinnahmung|die Vereinnahmungen|sahiplenme, el koyma|Die Vereinnahmung des Themas durch Parteien wird kritisiert.|Konunun partilerce sahiplenilmesi eleştiriliyor.
+C1|Soyut kavramlar (C1)|die Verfügbarkeit|(çoğulu nadir)|erişilebilirlik, mevcudiyet|Die Verfügbarkeit des Systems liegt bei 99,9 Prozent.|Sistemin erişilebilirliği yüzde 99,9.
+C1|Soyut kavramlar (C1)|die Wechselbeziehung|die Wechselbeziehungen|karşılıklı ilişki|Es gibt eine Wechselbeziehung zwischen Stress und Krankheit.|Stres ile hastalık arasında karşılıklı ilişki var.

@@ -1,0 +1,85 @@
+C1|İleri sıfatlar|ambivalent|(sıfat)|çelişik duygulu|Ich habe ambivalente Gefühle dazu.|Bu konuda karışık duygularım var.
+C1|İleri sıfatlar|ausgeprägt|(sıfat)|belirgin|Sie hat einen ausgeprägten Sinn für Humor.|Belirgin bir mizah anlayışı var.
+C1|İleri sıfatlar|beiläufig|(sıfat)|geçerken, laf arasında|Er erwähnte es nur beiläufig.|Bunu sadece laf arasında söyledi.
+C1|İleri sıfatlar|beträchtlich|(sıfat)|hatırı sayılır|Die Kosten sind beträchtlich gestiegen.|Masraflar hatırı sayılır ölçüde arttı.
+C1|İleri sıfatlar|brisant|(sıfat)|hassas, patlamaya hazır|Das Thema ist politisch brisant.|Konu siyasi açıdan hassas.
+C1|İleri sıfatlar|dürftig|(sıfat)|yetersiz, cılız|Die Informationen sind dürftig.|Bilgiler yetersiz.
+C1|İleri sıfatlar|eigenwillig|(sıfat)|kendine özgü, inatçı|Sie hat einen eigenwilligen Stil.|Kendine özgü bir tarzı var.
+C1|İleri sıfatlar|eingeschränkt|(sıfat)|sınırlı|Der Zugang ist nur eingeschränkt möglich.|Erişim yalnızca sınırlı olarak mümkün.
+C1|İleri sıfatlar|eklatant|(sıfat)|bariz|Das ist ein eklatanter Fehler.|Bu bariz bir hata.
+C1|İleri sıfatlar|erbittert|(sıfat)|kıyasıya|Es gab einen erbitterten Streit.|Kıyasıya bir kavga oldu.
+C1|İleri sıfatlar|fadenscheinig|(sıfat)|inandırıcı olmayan (bahane)|Das ist eine fadenscheinige Ausrede.|Bu inandırıcı olmayan bir bahane.
+C1|İleri sıfatlar|fragil|(sıfat)|kırılgan|Der Frieden ist fragil.|Barış kırılgan.
+C1|İleri sıfatlar|gängig|(sıfat)|yaygın, geçerli|Das ist eine gängige Praxis.|Bu yaygın bir uygulama.
+C1|İleri sıfatlar|gediegen|(sıfat)|kaliteli, sağlam|Die Möbel sind gediegen.|Mobilyalar kaliteli.
+C1|İleri sıfatlar|gelungen|(sıfat)|başarılı|Das war eine gelungene Feier.|Başarılı bir kutlamaydı.
+C1|İleri sıfatlar|gravierend|(sıfat)|ciddi, ağır|Das sind gravierende Mängel.|Bunlar ciddi eksiklikler.
+C1|İleri sıfatlar|heikel|(sıfat)|nazik, hassas (konu)|Das ist ein heikles Thema.|Bu nazik bir konu.
+C1|İleri sıfatlar|hinfällig|(sıfat)|geçersiz, anlamsız|Damit ist der Plan hinfällig.|Böylece plan geçersiz.
+C1|İleri sıfatlar|immens|(sıfat)|muazzam|Der Druck ist immens.|Baskı muazzam.
+C1|İleri sıfatlar|inhärent|(sıfat)|doğasında olan|Das Risiko ist dem System inhärent.|Risk sistemin doğasında var.
+C1|İleri sıfatlar|kontraproduktiv|(sıfat)|ters etki yapan|Die Maßnahme ist kontraproduktiv.|Önlem ters etki yapıyor.
+C1|İleri sıfatlar|lapidar|(sıfat)|kısa ve öz|Seine Antwort war lapidar.|Cevabı kısa ve özdü.
+C1|İleri sıfatlar|latent|(sıfat)|gizli, örtük|Es gibt eine latente Unzufriedenheit.|Örtük bir memnuniyetsizlik var.
+C1|İleri sıfatlar|maßgebend|(sıfat)|belirleyici|Maßgebend ist das Datum des Eingangs.|Belirleyici olan geliş tarihi.
+C1|İleri sıfatlar|mühsam|mühsamer, am mühsamsten|zahmetli|Die Suche war mühsam.|Arama zahmetliydi.
+C1|İleri sıfatlar|nachhaltig prägen|prägt nachhaltig, prägte, hat geprägt|derinden etkilemek|Das Erlebnis hat ihn nachhaltig geprägt.|Bu deneyim onu kalıcı olarak etkiledi.
+C1|İleri sıfatlar|naheliegend|(sıfat)|akla yakın|Die Lösung ist naheliegend.|Çözüm akla yakın.
+C1|İleri sıfatlar|nennenswert|(sıfat)|kayda değer|Es gab keine nennenswerten Probleme.|Kayda değer bir sorun olmadı.
+C1|İleri sıfatlar|nüchtern betrachten|betrachtet nüchtern, betrachtete, hat betrachtet|soğukkanlılıkla değerlendirmek|Er betrachtet die Lage nüchtern.|Duruma soğukkanlı bakıyor.
+C1|İleri sıfatlar|oberflächlich|(sıfat)|yüzeysel|Die Analyse ist zu oberflächlich.|Analiz çok yüzeysel.
+C1|İleri sıfatlar|offenkundig|(sıfat)|apaçık|Es ist offenkundig, dass er lügt.|Yalan söylediği apaçık.
+C1|İleri sıfatlar|plakativ|(sıfat)|basitleştirici, slogan gibi|Die Darstellung ist sehr plakativ.|Sunum çok basitleştirici.
+C1|İleri sıfatlar|prekär|(sıfat)|güvencesiz|Viele leben in prekären Verhältnissen.|Birçok kişi güvencesiz koşullarda yaşıyor.
+C1|İleri sıfatlar|prägnant|(sıfat)|kısa ve etkili|Fassen Sie es prägnant zusammen.|Kısa ve etkili biçimde özetleyin.
+C1|İleri sıfatlar|rapide|(sıfat)|çok hızlı|Die Zahl steigt rapide.|Sayı çok hızlı artıyor.
+C1|İleri sıfatlar|rasant|(sıfat)|baş döndürücü hızda|Die Entwicklung ist rasant.|Gelişme baş döndürücü hızda.
+C1|İleri sıfatlar|redlich|(sıfat)|dürüst, namuslu|Er hat sich redlich bemüht.|Dürüstçe çaba gösterdi.
+C1|İleri sıfatlar|reibungslos|(sıfat)|sorunsuz|Alles verlief reibungslos.|Her şey sorunsuz geçti.
+C1|İleri sıfatlar|richtungsweisend|(sıfat)|yol gösterici|Das Urteil ist richtungsweisend.|Karar yol gösterici.
+C1|İleri sıfatlar|ruinös|(sıfat)|yıkıcı (mali)|Der Preiskampf ist ruinös.|Fiyat savaşı yıkıcı.
+C1|İleri sıfatlar|schleppend|(sıfat)|ağır aksak|Die Verhandlungen verlaufen schleppend.|Müzakereler ağır aksak ilerliyor.
+C1|İleri sıfatlar|schonungslos|(sıfat)|acımasızca (açık)|Er sagte schonungslos die Wahrheit.|Gerçeği acımasızca söyledi.
+C1|İleri sıfatlar|schwerwiegend|(sıfat)|ciddi, ağır|Das hat schwerwiegende Folgen.|Bunun ağır sonuçları var.
+C1|İleri sıfatlar|stringent|(sıfat)|tutarlı, sıkı|Die Argumentation ist stringent.|Argümantasyon tutarlı.
+C1|İleri sıfatlar|tiefgreifend|(sıfat)|köklü|Es gab tiefgreifende Reformen.|Köklü reformlar yapıldı.
+C1|İleri sıfatlar|treffend|(sıfat)|yerinde, isabetli|Das ist eine treffende Beschreibung.|Bu isabetli bir tanım.
+C1|İleri sıfatlar|überschaubar|(sıfat)|sınırlı, yönetilebilir|Die Risiken sind überschaubar.|Riskler sınırlı.
+C1|İleri sıfatlar|unabdingbar|(sıfat)|vazgeçilmez|Gute Deutschkenntnisse sind unabdingbar.|İyi Almanca bilgisi vazgeçilmez.
+C1|İleri sıfatlar|unerlässlich|(sıfat)|zorunlu, olmazsa olmaz|Eine Anmeldung ist unerlässlich.|Kayıt olmazsa olmaz.
+C1|İleri sıfatlar|unmissverständlich|(sıfat)|açık ve net|Er hat es unmissverständlich gesagt.|Bunu açık ve net söyledi.
+C1|İleri sıfatlar|unumstritten|(sıfat)|tartışmasız|Seine Kompetenz ist unumstritten.|Yetkinliği tartışmasız.
+C1|İleri sıfatlar|unverhältnismäßig|(sıfat)|orantısız|Die Strafe ist unverhältnismäßig.|Ceza orantısız.
+C1|İleri sıfatlar|unweigerlich|(sıfat/zarf)|kaçınılmaz olarak|Das führt unweigerlich zum Streit.|Bu kaçınılmaz olarak kavgaya yol açar.
+C1|İleri sıfatlar|verbreitet|(sıfat)|yaygın|Diese Meinung ist weit verbreitet.|Bu görüş çok yaygın.
+C1|İleri sıfatlar|verfehlt|(sıfat)|yanlış, isabetsiz|Die Politik war verfehlt.|Politika isabetsizdi.
+C1|İleri sıfatlar|verhalten|(sıfat)|ölçülü, temkinli|Die Reaktion war verhalten.|Tepki temkinliydi.
+C1|İleri sıfatlar|vernichtend|(sıfat)|yıkıcı, ağır|Die Kritik war vernichtend.|Eleştiri yerden yere vurdu.
+C1|İleri sıfatlar|versiert|(sıfat)|usta, deneyimli|Sie ist eine versierte Beraterin.|Deneyimli bir danışman.
+C1|İleri sıfatlar|vertretbar|(sıfat)|savunulabilir, kabul edilebilir|Die Kosten sind vertretbar.|Masraflar kabul edilebilir.
+C1|İleri sıfatlar|vielschichtig|(sıfat)|çok katmanlı|Das Problem ist vielschichtig.|Sorun çok katmanlı.
+C1|İleri sıfatlar|vorausschauend|(sıfat)|ileri görüşlü|Wir müssen vorausschauend planen.|İleriyi görerek plan yapmalıyız.
+C1|İleri sıfatlar|wegweisend|(sıfat)|çığır açan|Die Erfindung war wegweisend.|İcat çığır açıcıydı.
+C1|İleri sıfatlar|weitreichend|(sıfat)|geniş kapsamlı|Die Entscheidung hat weitreichende Folgen.|Kararın geniş kapsamlı sonuçları var.
+C1|İleri sıfatlar|zaghaft|(sıfat)|çekingen, ürkek|Es gibt erste zaghafte Fortschritte.|İlk çekingen ilerlemeler var.
+C1|İleri sıfatlar|zermürbend|(sıfat)|yıpratıcı|Das Warten war zermürbend.|Beklemek yıpratıcıydı.
+C1|İleri sıfatlar|zielführend|(sıfat)|amaca uygun|Diese Diskussion ist nicht zielführend.|Bu tartışma amaca hizmet etmiyor.
+C1|İleri sıfatlar|zögerlich|(sıfat)|tereddütlü|Die Regierung reagiert zögerlich.|Hükümet tereddütlü tepki veriyor.
+C1|İleri sıfatlar|zwiespältig|(sıfat)|ikircikli|Ich habe zwiespältige Gefühle.|İkircikli duygularım var.
+C1|İleri sıfatlar|akribisch|(sıfat)|titiz|Sie arbeitet akribisch.|Titizlikle çalışıyor.
+C1|İleri sıfatlar|beharrlich|(sıfat)|ısrarlı, sebatkâr|Er verfolgt beharrlich sein Ziel.|Hedefini sebatla takip ediyor.
+C1|İleri sıfatlar|bemerkenswert|(sıfat)|dikkat çekici|Das ist ein bemerkenswertes Ergebnis.|Bu dikkat çekici bir sonuç.
+C1|İleri sıfatlar|besonnen|(sıfat)|aklı başında, temkinli|Sie reagierte besonnen.|Aklı başında tepki verdi.
+C1|İleri sıfatlar|eigenverantwortlich|(sıfat)|kendi sorumluluğunda|Die Mitarbeiter arbeiten eigenverantwortlich.|Çalışanlar kendi sorumluluklarında çalışıyor.
+C1|İleri sıfatlar|eloquent|(sıfat)|güzel konuşan|Er ist ein eloquenter Redner.|Güzel konuşan bir hatip.
+C1|İleri sıfatlar|engstirnig|(sıfat)|dar görüşlü|Sei nicht so engstirnig!|Bu kadar dar görüşlü olma!
+C1|İleri sıfatlar|aufgeschlossen|(sıfat)|açık fikirli|Sie ist neuen Ideen gegenüber aufgeschlossen.|Yeni fikirlere açık.
+C1|İleri sıfatlar|gewissenhaft|(sıfat)|vicdanlı, özenli|Er erledigt seine Arbeit gewissenhaft.|İşini özenle yapıyor.
+C1|İleri sıfatlar|integer|(sıfat)|dürüst, ilkeli|Er gilt als integerer Politiker.|İlkeli bir politikacı olarak bilinir.
+C1|İleri sıfatlar|souverän|(sıfat)|kendinden emin, egemen|Sie meisterte die Situation souverän.|Durumun üstesinden kendinden emin şekilde geldi.
+C1|İleri sıfatlar|unbeirrt|(sıfat)|şaşmadan|Er geht unbeirrt seinen Weg.|Şaşmadan yoluna devam ediyor.
+C1|İleri sıfatlar|unvoreingenommen|(sıfat)|önyargısız|Ein Richter muss unvoreingenommen sein.|Bir hâkim önyargısız olmalı.
+C1|İleri sıfatlar|voreingenommen|(sıfat)|önyargılı|Er ist voreingenommen gegenüber Ausländern.|Yabancılara karşı önyargılı.
+C1|İleri sıfatlar|wankelmütig|(sıfat)|kararsız, dönek|Er ist sehr wankelmütig.|Çok kararsız.
+C1|İleri sıfatlar|weitsichtig|(sıfat)|ileri görüşlü; hipermetrop|Das war eine weitsichtige Entscheidung.|İleri görüşlü bir karardı.
+C1|İleri sıfatlar|zuvorkommend|(sıfat)|nazik, ilgili|Das Personal war sehr zuvorkommend.|Personel çok nazikti.

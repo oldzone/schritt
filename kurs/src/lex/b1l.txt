@@ -1,0 +1,85 @@
+B1|Bağlaçlar ve zarflar|obwohl|(bağlaç)|-e rağmen (fiil sonda)|Obwohl es regnet, gehen wir spazieren.|Yağmur yağmasına rağmen yürüyüşe çıkıyoruz.
+B1|Bağlaçlar ve zarflar|damit|(bağlaç)|-sın diye|Ich spreche langsam, damit du mich verstehst.|Beni anlayasın diye yavaş konuşuyorum.
+B1|Bağlaçlar ve zarflar|sodass|(bağlaç)|öyle ki, böylece|Es regnete stark, sodass wir zu Hause blieben.|Çok yağmur yağdı, böylece evde kaldık.
+B1|Bağlaçlar ve zarflar|bevor|(bağlaç)|-meden önce|Bevor du gehst, mach das Licht aus.|Gitmeden önce ışığı kapat.
+B1|Bağlaçlar ve zarflar|nachdem|(bağlaç)|-dikten sonra|Nachdem er gegessen hatte, ging er schlafen.|Yemek yedikten sonra uyumaya gitti.
+B1|Bağlaçlar ve zarflar|seitdem|(bağlaç/zarf)|-den beri|Seitdem ich in Wien wohne, spreche ich besser Deutsch.|Viyana'da oturduğumdan beri daha iyi Almanca konuşuyorum.
+B1|Bağlaçlar ve zarflar|sobald|(bağlaç)|-er -mez|Sobald ich Zeit habe, rufe ich dich an.|Vaktim olur olmaz seni ararım.
+B1|Bağlaçlar ve zarflar|solange|(bağlaç)|-dığı sürece|Solange du hier wohnst, musst du helfen.|Burada oturduğun sürece yardım etmelisin.
+B1|Bağlaçlar ve zarflar|falls|(bağlaç)|olur da, şayet|Falls es regnet, bleiben wir zu Hause.|Olur da yağmur yağarsa evde kalırız.
+B1|Bağlaçlar ve zarflar|indem|(bağlaç)|-erek|Man lernt eine Sprache, indem man viel spricht.|Bir dil çok konuşarak öğrenilir.
+B1|Bağlaçlar ve zarflar|ohne dass|(bağlaç)|-meden|Er ging, ohne dass ich es merkte.|Ben fark etmeden gitti.
+B1|Bağlaçlar ve zarflar|statt dass|(bağlaç)|-eceğine|Statt dass er hilft, sieht er fern.|Yardım edeceğine televizyon izliyor.
+B1|Bağlaçlar ve zarflar|um … zu|(bağlaç)|-mek için|Ich lerne Deutsch, um in Wien zu arbeiten.|Viyana'da çalışmak için Almanca öğreniyorum.
+B1|Bağlaçlar ve zarflar|ohne … zu|(bağlaç)|-meden|Er ging, ohne sich zu verabschieden.|Vedalaşmadan gitti.
+B1|Bağlaçlar ve zarflar|anstatt … zu|(bağlaç)|-eceğine|Anstatt zu lernen, spielt er.|Ders çalışacağına oyun oynuyor.
+B1|Bağlaçlar ve zarflar|sowohl … als auch|(bağlaç)|hem … hem de|Ich spreche sowohl Englisch als auch Deutsch.|Hem İngilizce hem de Almanca konuşuyorum.
+B1|Bağlaçlar ve zarflar|weder … noch|(bağlaç)|ne … ne de|Er trinkt weder Kaffee noch Tee.|Ne kahve ne de çay içiyor.
+B1|Bağlaçlar ve zarflar|entweder … oder|(bağlaç)|ya … ya da|Entweder du kommst mit, oder du bleibst hier.|Ya benimle gelirsin ya da burada kalırsın.
+B1|Bağlaçlar ve zarflar|nicht nur … sondern auch|(bağlaç)|sadece … değil, aynı zamanda|Sie ist nicht nur klug, sondern auch nett.|Sadece akıllı değil, aynı zamanda kibar.
+B1|Bağlaçlar ve zarflar|je … desto|(bağlaç)|ne kadar … o kadar|Je mehr ich lerne, desto besser spreche ich.|Ne kadar çok çalışırsam o kadar iyi konuşuyorum.
+B1|Bağlaçlar ve zarflar|zwar … aber|(bağlaç)|gerçi … ama|Das Hotel ist zwar teuer, aber sehr schön.|Otel gerçi pahalı ama çok güzel.
+B1|Bağlaçlar ve zarflar|darum|(zarf)|bu yüzden|Ich war müde, darum bin ich früh ins Bett gegangen.|Yorgundum, bu yüzden erken yattım.
+B1|Bağlaçlar ve zarflar|daher|(zarf)|bu nedenle|Er ist krank, daher kann er nicht kommen.|Hasta, bu nedenle gelemiyor.
+B1|Bağlaçlar ve zarflar|folglich|(zarf)|dolayısıyla|Er hat nicht gelernt, folglich ist er durchgefallen.|Çalışmadı, dolayısıyla kaldı.
+B1|Bağlaçlar ve zarflar|dennoch|(zarf)|yine de|Es war schwierig, dennoch haben wir es geschafft.|Zordu, yine de başardık.
+B1|Bağlaçlar ve zarflar|allerdings|(zarf)|ancak, gerçi|Das Essen war gut, allerdings etwas teuer.|Yemek iyiydi, ancak biraz pahalı.
+B1|Bağlaçlar ve zarflar|jedoch|(zarf)|ancak|Er wollte kommen, jedoch hatte er keine Zeit.|Gelmek istedi, ancak vakti yoktu.
+B1|Bağlaçlar ve zarflar|ebenfalls|(zarf)|aynı şekilde, de|Danke, ebenfalls!|Teşekkürler, size de!
+B1|Bağlaçlar ve zarflar|ebenso|(zarf)|aynı şekilde|Er ist ebenso groß wie sein Vater.|Babası kadar uzun.
+B1|Bağlaçlar ve zarflar|stattdessen|(zarf)|onun yerine|Ich hatte keine Lust auf Kino, stattdessen bin ich spazieren gegangen.|Sinemaya gitmek istemedim, onun yerine yürüyüşe çıktım.
+B1|Bağlaçlar ve zarflar|mittlerweile|(zarf)|artık, bu süre zarfında|Mittlerweile habe ich mich an Wien gewöhnt.|Artık Viyana'ya alıştım.
+B1|Bağlaçlar ve zarflar|anschließend|(zarf)|ardından|Wir essen und anschließend gehen wir ins Kino.|Yemek yiyoruz, ardından sinemaya gidiyoruz.
+B1|Bağlaçlar ve zarflar|zunächst|(zarf)|önce, ilk olarak|Zunächst möchte ich mich vorstellen.|Önce kendimi tanıtmak istiyorum.
+B1|Bağlaçlar ve zarflar|zuvor|(zarf)|önceden|Ich habe ihn nie zuvor gesehen.|Onu daha önce hiç görmedim.
+B1|Bağlaçlar ve zarflar|bisher|(zarf)|şimdiye kadar|Bisher hat alles gut geklappt.|Şimdiye kadar her şey yolunda gitti.
+B1|Bağlaçlar ve zarflar|bislang|(zarf)|şimdiye dek|Bislang gibt es keine Antwort.|Şimdiye dek cevap yok.
+B1|Bağlaçlar ve zarflar|vorhin|(zarf)|az önce|Vorhin hat jemand für dich angerufen.|Az önce biri seni aradı.
+B1|Bağlaçlar ve zarflar|demnächst|(zarf)|yakında|Demnächst ziehen wir um.|Yakında taşınıyoruz.
+B1|Bağlaçlar ve zarflar|künftig|(zarf)|bundan böyle|Künftig arbeite ich von zu Hause.|Bundan böyle evden çalışacağım.
+B1|Bağlaçlar ve zarflar|ab und an|(kalıp)|ara sıra|Ab und an besuchen wir ihn.|Ara sıra onu ziyaret ediyoruz.
+B1|Bağlaçlar ve zarflar|gelegentlich|(zarf)|zaman zaman|Gelegentlich gehe ich ins Theater.|Zaman zaman tiyatroya giderim.
+B1|Bağlaçlar ve zarflar|immer wieder|(kalıp)|tekrar tekrar|Er macht immer wieder den gleichen Fehler.|Tekrar tekrar aynı hatayı yapıyor.
+B1|Bağlaçlar ve zarflar|immer noch|(kalıp)|hâlâ|Ich warte immer noch.|Hâlâ bekliyorum.
+B1|Bağlaçlar ve zarflar|immer mehr|(kalıp)|gittikçe daha çok|Immer mehr Menschen arbeiten im Homeoffice.|Gittikçe daha fazla insan evden çalışıyor.
+B1|Bağlaçlar ve zarflar|möglicherweise|(zarf)|muhtemelen, belki|Möglicherweise komme ich später.|Belki daha geç gelirim.
+B1|Bağlaçlar ve zarflar|vermutlich|(zarf)|tahminen|Vermutlich ist er schon zu Hause.|Tahminen çoktan evdedir.
+B1|Bağlaçlar ve zarflar|offenbar|(zarf)|görünüşe göre|Offenbar hat er es vergessen.|Görünüşe göre unuttu.
+B1|Bağlaçlar ve zarflar|anscheinend|(zarf)|anlaşılan|Anscheinend ist niemand da.|Anlaşılan kimse yok.
+B1|Bağlaçlar ve zarflar|scheinbar|(zarf)|görünüşte|Er ist nur scheinbar ruhig.|Sadece görünüşte sakin.
+B1|Bağlaçlar ve zarflar|sicherlich|(zarf)|kesinlikle|Das ist sicherlich richtig.|Bu kesinlikle doğru.
+B1|Bağlaçlar ve zarflar|keinesfalls|(zarf)|asla, hiçbir şekilde|Das darfst du keinesfalls vergessen.|Bunu asla unutmamalısın.
+B1|Bağlaçlar ve zarflar|auf keinen Fall|(kalıp)|kesinlikle hayır|Das mache ich auf keinen Fall.|Bunu kesinlikle yapmam.
+B1|Bağlaçlar ve zarflar|auf jeden Fall|(kalıp)|her halükârda, kesinlikle|Ich komme auf jeden Fall.|Kesinlikle geliyorum.
+B1|Bağlaçlar ve zarflar|gar nicht|(kalıp)|hiç|Das ist gar nicht schlecht.|Bu hiç fena değil.
+B1|Bağlaçlar ve zarflar|überhaupt|(zarf)|hiç, zaten, genel olarak|Ich habe überhaupt keine Zeit.|Hiç vaktim yok.
+B1|Bağlaçlar ve zarflar|eben|(zarf)|az önce; işte|Er ist eben gegangen.|Az önce gitti.
+B1|Bağlaçlar ve zarflar|gerade eben|(kalıp)|tam az önce|Ich bin gerade eben angekommen.|Tam şimdi geldim.
+B1|Bağlaçlar ve zarflar|mal|(parçacık)|bir (yumuşatma)|Komm mal her!|Buraya bir gel!
+B1|Bağlaçlar ve zarflar|wohl|(zarf)|herhalde|Er ist wohl krank.|Herhalde hasta.
+B1|Bağlaçlar ve zarflar|nämlich|(zarf)|çünkü (açıklama)|Ich kann nicht kommen, ich bin nämlich krank.|Gelemem, çünkü hastayım.
+B1|Bağlaçlar ve zarflar|beziehungsweise|(bağlaç)|veya, daha doğrusu (bzw.)|Er wohnt in Wien beziehungsweise in der Nähe.|Viyana'da, daha doğrusu yakınında oturuyor.
+B1|Bağlaçlar ve zarflar|bzw.|(kısaltma)|veya, daha doğrusu|Die Kosten betragen 10 bzw. 15 Euro.|Masraflar 10 ya da 15 avro.
+B1|Bağlaçlar ve zarflar|z. B.|(kısaltma)|örneğin|Ich mag Obst, z. B. Äpfel.|Meyve severim, örneğin elma.
+B1|Bağlaçlar ve zarflar|usw.|(kısaltma)|vesaire|Wir brauchen Brot, Milch, Eier usw.|Ekmek, süt, yumurta vesaireye ihtiyacımız var.
+B1|Bağlaçlar ve zarflar|d. h.|(kısaltma)|yani|Morgen ist Feiertag, d. h. die Geschäfte sind zu.|Yarın tatil, yani dükkânlar kapalı.
+B1|Bağlaçlar ve zarflar|ca.|(kısaltma)|yaklaşık|Die Fahrt dauert ca. zwei Stunden.|Yolculuk yaklaşık iki saat sürüyor.
+B1|Bağlaçlar ve zarflar|bezüglich|(edat + Gen)|ile ilgili olarak|Bezüglich Ihrer Anfrage melde ich mich morgen.|Talebinizle ilgili yarın döneceğim.
+B1|Bağlaçlar ve zarflar|innerhalb|(edat + Gen)|içinde|Innerhalb einer Woche bekommen Sie Antwort.|Bir hafta içinde cevap alırsınız.
+B1|Bağlaçlar ve zarflar|außerhalb|(edat + Gen)|dışında|Wir wohnen außerhalb der Stadt.|Şehir dışında oturuyoruz.
+B1|Bağlaçlar ve zarflar|aufgrund|(edat + Gen)|nedeniyle|Aufgrund des Wetters fällt das Spiel aus.|Hava nedeniyle maç iptal.
+B1|Bağlaçlar ve zarflar|infolge|(edat + Gen)|sonucunda|Infolge des Unfalls gab es einen Stau.|Kaza sonucunda trafik sıkıştı.
+B1|Bağlaçlar ve zarflar|anstatt|(edat + Gen)|yerine|Anstatt eines Briefes schrieb er eine E-Mail.|Mektup yerine e-posta yazdı.
+B1|Bağlaçlar ve zarflar|gemäß|(edat + Dat)|uyarınca|Gemäß dem Vertrag müssen Sie drei Monate vorher kündigen.|Sözleşme uyarınca üç ay önceden feshetmelisiniz.
+B1|Bağlaçlar ve zarflar|zufolge|(edat + Dat, sonda)|-e göre|Dem Bericht zufolge ist die Zahl gestiegen.|Rapora göre sayı arttı.
+B1|Bağlaçlar ve zarflar|dank|(edat)|sayesinde|Dank deiner Hilfe habe ich es geschafft.|Yardımın sayesinde başardım.
+B1|Bağlaçlar ve zarflar|mithilfe|(edat + Gen)|yardımıyla|Mithilfe einer App lerne ich Vokabeln.|Bir uygulama yardımıyla kelime öğreniyorum.
+B1|Bağlaçlar ve zarflar|inklusive|(edat)|dahil|Der Preis ist inklusive Frühstück.|Fiyata kahvaltı dahil.
+B1|Bağlaçlar ve zarflar|exklusive|(edat)|hariç|Der Preis ist exklusive Mehrwertsteuer.|Fiyata KDV hariç.
+B1|Bağlaçlar ve zarflar|je nach|(kalıp)|-e göre|Je nach Wetter fahren wir ans Meer oder in die Berge.|Havaya göre denize ya da dağa gideriz.
+B1|Bağlaçlar ve zarflar|im Gegenteil|(kalıp)|aksine|Das ist nicht schlecht, im Gegenteil!|Bu kötü değil, aksine!
+B1|Bağlaçlar ve zarflar|im Gegensatz zu|(kalıp)|-in aksine|Im Gegensatz zu mir mag er Sport.|Benim aksime sporu seviyor.
+B1|Bağlaçlar ve zarflar|im Vergleich zu|(kalıp)|-e kıyasla|Im Vergleich zu Istanbul ist Wien ruhig.|İstanbul'a kıyasla Viyana sakin.
+B1|Bağlaçlar ve zarflar|meiner Meinung nach|(kalıp)|bence|Meiner Meinung nach ist das falsch.|Bence bu yanlış.
+B1|Bağlaçlar ve zarflar|einerseits … andererseits|(kalıp)|bir yandan … öte yandan|Einerseits ist die Stadt schön, andererseits ist sie teuer.|Bir yandan şehir güzel, öte yandan pahalı.
+B1|Bağlaçlar ve zarflar|zum Schluss|(kalıp)|son olarak|Zum Schluss möchte ich mich bedanken.|Son olarak teşekkür etmek istiyorum.

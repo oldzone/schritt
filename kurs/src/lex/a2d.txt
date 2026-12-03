@@ -1,0 +1,126 @@
+A2|Eğitim|die Grundschule|die Grundschulen|ilkokul|Meine Tochter geht in die Grundschule.|Kızım ilkokula gidiyor.
+A2|Eğitim|das Gymnasium|die Gymnasien|lise (akademik)|Er besucht ein Gymnasium in Wien.|Viyana'da bir liseye gidiyor.
+A2|Eğitim|der Kindergarten|die Kindergärten|anaokulu|Der Kindergarten schließt um 16 Uhr.|Anaokulu saat 16'da kapanıyor.
+A2|Eğitim|das Abitur|(çoğulu nadir)|lise bitirme sınavı|Nach dem Abitur möchte sie studieren.|Liseyi bitirdikten sonra üniversite okumak istiyor.
+A2|Eğitim|das Studium|die Studien|üniversite eğitimi|Das Studium dauert vier Jahre.|Üniversite dört yıl sürüyor.
+A2|Eğitim|das Fach|die Fächer|ders, branş|Mein Lieblingsfach ist Mathe.|En sevdiğim ders matematik.
+A2|Eğitim|der Unterricht|(çoğulu nadir)|ders (öğretim)|Der Unterricht beginnt um acht.|Ders sekizde başlıyor.
+A2|Eğitim|die Note|die Noten|not|Ich habe eine gute Note bekommen.|İyi bir not aldım.
+A2|Eğitim|das Ergebnis|die Ergebnisse|sonuç|Das Ergebnis der Prüfung kommt nächste Woche.|Sınav sonucu gelecek hafta çıkıyor.
+A2|Eğitim|bestehen|besteht, bestand, hat bestanden|geçmek (sınav)|Ich habe die Prüfung bestanden.|Sınavı geçtim.
+A2|Eğitim|durchfallen|fällt durch, fiel durch, ist durchgefallen|kalmak (sınavdan)|Er ist durch die Fahrprüfung gefallen.|Ehliyet sınavından kaldı.
+A2|Eğitim|das Zertifikat|die Zertifikate|sertifika|Nach dem Kurs bekommen Sie ein Zertifikat.|Kurstan sonra sertifika alırsınız.
+A2|Eğitim|die Grammatik|(çoğulu nadir)|dilbilgisi|Die deutsche Grammatik ist nicht leicht.|Almanca dilbilgisi kolay değil.
+A2|Eğitim|die Übung|die Übungen|alıştırma|Machen Sie die Übung auf Seite 20.|Sayfa 20'deki alıştırmayı yapın.
+A2|Eğitim|die Seite|die Seiten|sayfa; taraf|Öffnet das Buch auf Seite 15.|Kitabı 15. sayfada açın.
+A2|Eğitim|der Text|die Texte|metin|Lesen Sie den Text zweimal.|Metni iki kez okuyun.
+A2|Eğitim|die Bedeutung|die Bedeutungen|anlam|Was ist die Bedeutung dieses Wortes?|Bu kelimenin anlamı ne?
+A2|Eğitim|bedeuten|bedeutet, bedeutete, hat bedeutet|anlamına gelmek|Was bedeutet „Feierabend“?|„Feierabend“ ne demek?
+A2|Eğitim|das Wörterbuch|die Wörterbücher|sözlük|Schlag das Wort im Wörterbuch nach.|Kelimeye sözlükten bak.
+A2|Eğitim|nachschlagen|schlägt nach, schlug nach, hat nachgeschlagen|(kitaptan) bakmak|Ich schlage das Wort nach.|Kelimeye bakıyorum.
+A2|Eğitim|übersetzen|übersetzt, übersetzte, hat übersetzt|çevirmek|Kannst du mir den Brief übersetzen?|Mektubu bana çevirebilir misin?
+A2|Eğitim|die Übersetzung|die Übersetzungen|çeviri|Die Übersetzung ist nicht ganz richtig.|Çeviri tam doğru değil.
+A2|Eğitim|die Aussprache|(çoğulu nadir)|telaffuz|Deine Aussprache ist sehr gut.|Telaffuzun çok iyi.
+A2|Eğitim|aussprechen|spricht aus, sprach aus, hat ausgesprochen|telaffuz etmek|Wie spricht man dieses Wort aus?|Bu kelime nasıl telaffuz edilir?
+A2|Eğitim|die Fremdsprache|die Fremdsprachen|yabancı dil|Ich spreche zwei Fremdsprachen.|İki yabancı dil konuşuyorum.
+A2|Eğitim|die Muttersprache|die Muttersprachen|ana dil|Meine Muttersprache ist Türkisch.|Ana dilim Türkçe.
+A2|Eğitim|der Fehler|die Fehler|hata|Ich mache noch viele Fehler.|Hâlâ çok hata yapıyorum.
+A2|Eğitim|korrigieren|korrigiert, korrigierte, hat korrigiert|düzeltmek|Bitte korrigieren Sie meine Fehler.|Lütfen hatalarımı düzeltin.
+A2|Eğitim|die Tafel|die Tafeln|tahta (yazı)|Der Lehrer schreibt an die Tafel.|Öğretmen tahtaya yazıyor.
+A2|Eğitim|das Semester|die Semester|dönem, yarıyıl|Das Semester beginnt im Oktober.|Dönem ekimde başlıyor.
+A2|Eğitim|die Vorlesung|die Vorlesungen|ders (üniversite)|Die Vorlesung war sehr interessant.|Ders çok ilginçti.
+A2|Eğitim|die Bibliothek|die Bibliotheken|kütüphane|Ich lerne in der Bibliothek.|Kütüphanede ders çalışıyorum.
+A2|Eğitim|ausleihen|leiht aus, lieh aus, hat ausgeliehen|ödünç almak|Ich leihe mir ein Buch aus.|Bir kitap ödünç alıyorum.
+A2|Eğitim|das Wissen|(çoğulu yok)|bilgi (birikim)|Wissen ist Macht.|Bilgi güçtür.
+A2|Eğitim|die Kenntnis|die Kenntnisse|bilgi (beceri)|Ich habe gute Deutschkenntnisse.|İyi Almanca bilgim var.
+A2|Eğitim|das Niveau|die Niveaus|seviye|Welches Niveau hat der Kurs?|Kurs hangi seviyede?
+A2|Eğitim|der Anfänger|die Anfänger|başlangıç seviyesindeki kişi|Der Kurs ist für Anfänger.|Kurs yeni başlayanlar için.
+A2|Eğitim|der Fortgeschrittene|die Fortgeschrittenen|ileri seviyedeki kişi|Dieser Kurs ist für Fortgeschrittene.|Bu kurs ileri seviye için.
+A2|Spor|die Mannschaft|die Mannschaften|takım|Unsere Mannschaft hat gewonnen.|Takımımız kazandı.
+A2|Spor|der Verein|die Vereine|kulüp, dernek|Ich bin Mitglied in einem Sportverein.|Bir spor kulübüne üyeyim.
+A2|Spor|das Mitglied|die Mitglieder|üye|Der Verein hat 200 Mitglieder.|Kulübün 200 üyesi var.
+A2|Spor|das Training|die Trainings|antrenman|Das Training ist zweimal pro Woche.|Antrenman haftada iki kez.
+A2|Spor|trainieren|trainiert, trainierte, hat trainiert|antrenman yapmak|Er trainiert jeden Tag.|Her gün antrenman yapıyor.
+A2|Spor|gewinnen|gewinnt, gewann, hat gewonnen|kazanmak|Wer hat das Spiel gewonnen?|Maçı kim kazandı?
+A2|Spor|verlieren|verliert, verlor, hat verloren|kaybetmek|Wir haben 2:1 verloren.|2-1 kaybettik.
+A2|Spor|das Tor|die Tore|gol; kale; kapı|Er hat zwei Tore geschossen.|İki gol attı.
+A2|Spor|der Spieler|die Spieler|oyuncu|Der Spieler ist verletzt.|Oyuncu sakat.
+A2|Spor|das Stadion|die Stadien|stadyum|Das Stadion war voll.|Stadyum doluydu.
+A2|Spor|der Ball|die Bälle|top|Wirf mir den Ball!|Topu bana at!
+A2|Spor|werfen|wirft, warf, hat geworfen|atmak|Er wirft den Ball sehr weit.|Topu çok uzağa atıyor.
+A2|Spor|springen|springt, sprang, ist gesprungen|zıplamak, atlamak|Die Kinder springen ins Wasser.|Çocuklar suya atlıyor.
+A2|Spor|klettern|klettert, kletterte, ist geklettert|tırmanmak|Am Wochenende gehen wir klettern.|Hafta sonu tırmanmaya gidiyoruz.
+A2|Spor|joggen|joggt, joggte, ist gejoggt|koşu yapmak|Ich jogge jeden Morgen im Park.|Her sabah parkta koşuyorum.
+A2|Spor|Rad fahren|fährt Rad, fuhr Rad, ist Rad gefahren|bisiklete binmek|Im Sommer fahre ich oft Rad.|Yazın sık sık bisiklete binerim.
+A2|Spor|Ski fahren|fährt Ski, fuhr Ski, ist Ski gefahren|kayak yapmak|Im Winter fahren wir in Österreich Ski.|Kışın Avusturya'da kayak yaparız.
+A2|Spor|das Schwimmbad|die Schwimmbäder|yüzme havuzu|Das Schwimmbad ist im Sommer voll.|Havuz yazın kalabalık.
+A2|Spor|die Bewegung|die Bewegungen|hareket|Bewegung ist wichtig für die Gesundheit.|Hareket sağlık için önemli.
+A2|Spor|sich bewegen|bewegt sich, bewegte sich, hat sich bewegt|hareket etmek|Du musst dich mehr bewegen.|Daha çok hareket etmelisin.
+A2|Spor|fit|fitter, am fittesten|formda|Ich möchte fit bleiben.|Formda kalmak istiyorum.
+A2|Spor|der Wettkampf|die Wettkämpfe|yarışma|Am Sonntag hat sie einen Wettkampf.|Pazar günü bir yarışması var.
+A2|Spor|die Meisterschaft|die Meisterschaften|şampiyona|Die Meisterschaft beginnt im Juni.|Şampiyona haziranda başlıyor.
+A2|Spor|der Sieger|die Sieger|kazanan|Der Sieger bekommt einen Pokal.|Kazanan bir kupa alıyor.
+A2|Spor|der Fan|die Fans|taraftar, hayran|Die Fans singen im Stadion.|Taraftarlar stadyumda şarkı söylüyor.
+A2|Spor|anstrengend|anstrengender, am anstrengendsten|yorucu|Das Training war sehr anstrengend.|Antrenman çok yorucuydu.
+A2|Yemek pişirme|die Zutat|die Zutaten|malzeme (yemek)|Für den Kuchen brauchen wir fünf Zutaten.|Kek için beş malzemeye ihtiyacımız var.
+A2|Yemek pişirme|der Topf|die Töpfe|tencere|Stell den Topf auf den Herd.|Tencereyi ocağa koy.
+A2|Yemek pişirme|die Pfanne|die Pfannen|tava|Brate das Fleisch in der Pfanne.|Eti tavada kızart.
+A2|Yemek pişirme|der Ofen|die Öfen|fırın (ev)|Der Kuchen ist im Ofen.|Kek fırında.
+A2|Yemek pişirme|schneiden|schneidet, schnitt, hat geschnitten|kesmek, doğramak|Schneide die Kartoffeln in kleine Stücke.|Patatesleri küçük parçalar halinde doğra.
+A2|Yemek pişirme|braten|brät, briet, hat gebraten|kızartmak|Ich brate die Zwiebeln in Öl.|Soğanları yağda kavuruyorum.
+A2|Yemek pişirme|grillen|grillt, grillte, hat gegrillt|ızgara yapmak|Am Wochenende grillen wir im Garten.|Hafta sonu bahçede mangal yapıyoruz.
+A2|Yemek pişirme|mischen|mischt, mischte, hat gemischt|karıştırmak|Mische das Mehl mit den Eiern.|Unu yumurtalarla karıştır.
+A2|Yemek pişirme|rühren|rührt, rührte, hat gerührt|karıştırmak (kaşıkla)|Rühre die Soße langsam.|Sosu yavaşça karıştır.
+A2|Yemek pişirme|schälen|schält, schälte, hat geschält|soymak|Schäl bitte die Äpfel.|Elmaları soy lütfen.
+A2|Yemek pişirme|würzen|würzt, würzte, hat gewürzt|baharatlamak|Würze das Fleisch mit Salz und Pfeffer.|Eti tuz ve karabiberle baharatla.
+A2|Yemek pişirme|probieren|probiert, probierte, hat probiert|tadına bakmak; denemek|Probier mal die Suppe!|Çorbanın tadına bak!
+A2|Yemek pişirme|das Mehl|(çoğulu nadir)|un|Für das Brot brauchst du ein Kilo Mehl.|Ekmek için bir kilo un lazım.
+A2|Yemek pişirme|das Öl|die Öle|yağ|Ich koche nur mit Olivenöl.|Sadece zeytinyağıyla yemek yapıyorum.
+A2|Yemek pişirme|der Pfeffer|(çoğulu nadir)|karabiber|Gib noch etwas Pfeffer dazu.|Biraz daha karabiber ekle.
+A2|Yemek pişirme|das Gewürz|die Gewürze|baharat|Türkische Küche benutzt viele Gewürze.|Türk mutfağı çok baharat kullanır.
+A2|Yemek pişirme|die Soße|die Soßen|sos|Die Soße ist zu dick.|Sos çok koyu.
+A2|Yemek pişirme|der Knoblauch|(çoğulu yok)|sarımsak|Ich mag keinen Knoblauch.|Sarımsak sevmem.
+A2|Yemek pişirme|die Paprika|die Paprika(s)|biber|Ich fülle die Paprika mit Reis.|Biberleri pirinçle dolduruyorum.
+A2|Yemek pişirme|die Karotte|die Karotten|havuç|Karotten sind gut für die Augen.|Havuç gözlere iyi gelir.
+A2|Yemek pişirme|die Bohne|die Bohnen|fasulye|Heute gibt es grüne Bohnen.|Bugün taze fasulye var.
+A2|Yemek pişirme|die Linse|die Linsen|mercimek|Ich mache eine Linsensuppe.|Mercimek çorbası yapıyorum.
+A2|Yemek pişirme|das Rindfleisch|(çoğulu yok)|dana eti|Das Rindfleisch ist sehr zart.|Dana eti çok yumuşak.
+A2|Yemek pişirme|das Schweinefleisch|(çoğulu yok)|domuz eti|Ich esse kein Schweinefleisch.|Domuz eti yemem.
+A2|Yemek pişirme|das Lammfleisch|(çoğulu yok)|kuzu eti|Zu Ostern gibt es Lammfleisch.|Paskalyada kuzu eti var.
+A2|Yemek pişirme|die Sahne|(çoğulu yok)|krema|Kaffee mit Sahne, bitte.|Kremalı kahve lütfen.
+A2|Yemek pişirme|der Quark|(çoğulu yok)|lor peyniri|Quark mit Kräutern schmeckt gut.|Otlu lor peyniri lezzetli.
+A2|Yemek pişirme|der Honig|(çoğulu nadir)|bal|Zum Frühstück esse ich Brot mit Honig.|Kahvaltıda ballı ekmek yerim.
+A2|Yemek pişirme|die Marmelade|die Marmeladen|reçel|Die Marmelade hat meine Oma gemacht.|Reçeli büyükannem yaptı.
+A2|Yemek pişirme|die Nuss|die Nüsse|ceviz, fındık (kuruyemiş)|Ich esse gern Nüsse.|Kuruyemiş yemeyi severim.
+A2|Yemek pişirme|die Vorspeise|die Vorspeisen|başlangıç yemeği|Als Vorspeise nehme ich eine Suppe.|Başlangıç olarak çorba alıyorum.
+A2|Yemek pişirme|das Hauptgericht|die Hauptgerichte|ana yemek|Als Hauptgericht gibt es Fisch.|Ana yemek balık.
+A2|Yemek pişirme|die Nachspeise|die Nachspeisen|tatlı (yemek sonu)|Möchten Sie eine Nachspeise?|Tatlı ister misiniz?
+A2|Yemek pişirme|das Gericht|die Gerichte|yemek (tabak)|Das ist ein typisch türkisches Gericht.|Bu tipik bir Türk yemeği.
+A2|Yemek pişirme|vegetarisch|(sıfat)|vejetaryen|Haben Sie auch vegetarische Gerichte?|Vejetaryen yemekleriniz de var mı?
+A2|Yemek pişirme|satt|satter, am sattesten|tok|Danke, ich bin satt.|Teşekkürler, doydum.
+A2|Yemek pişirme|roh|(sıfat)|çiğ|Das Fleisch ist noch roh.|Et daha çiğ.
+A2|Yemek pişirme|gekocht|(sıfat)|haşlanmış, pişmiş|Ich esse gern gekochte Eier.|Haşlanmış yumurta yemeyi severim.
+A2|Yemek pişirme|sauer|saurer, am sauersten|ekşi|Die Zitrone ist sauer.|Limon ekşi.
+A2|Yemek pişirme|bitter|bitterer, am bittersten|acı (tat)|Der Kaffee ist sehr bitter.|Kahve çok acı.
+A2|Yemek pişirme|das Trinkgeld|die Trinkgelder|bahşiş|Wie viel Trinkgeld gibt man in Deutschland?|Almanya'da ne kadar bahşiş verilir?
+A2|Yemek pişirme|stimmt so|(kalıp)|üstü kalsın|Das macht 18 Euro. – 20, stimmt so.|18 avro tutuyor. – 20, üstü kalsın.
+A2|Trafik|der Verkehr|(çoğulu yok)|trafik|Am Morgen ist viel Verkehr.|Sabah trafik yoğun.
+A2|Trafik|der Stau|die Staus|trafik sıkışıklığı|Wir stehen im Stau.|Trafikte sıkıştık.
+A2|Trafik|die Autobahn|die Autobahnen|otoyol|Auf der Autobahn darf man schnell fahren.|Otoyolda hızlı gidilebilir.
+A2|Trafik|der Führerschein|die Führerscheine|ehliyet|Ich mache gerade den Führerschein.|Şu an ehliyet alıyorum.
+A2|Trafik|parken|parkt, parkte, hat geparkt|park etmek|Hier dürfen Sie nicht parken.|Buraya park edemezsiniz.
+A2|Trafik|der Parkplatz|die Parkplätze|otopark; park yeri|Ich finde keinen Parkplatz.|Park yeri bulamıyorum.
+A2|Trafik|tanken|tankt, tankte, hat getankt|benzin almak|Ich muss noch tanken.|Daha benzin almam lazım.
+A2|Trafik|die Tankstelle|die Tankstellen|benzin istasyonu|Die nächste Tankstelle ist fünf Kilometer weit.|En yakın benzin istasyonu beş kilometre uzakta.
+A2|Trafik|das Benzin|(çoğulu yok)|benzin|Das Benzin ist teurer geworden.|Benzin pahalandı.
+A2|Trafik|die Geschwindigkeit|die Geschwindigkeiten|hız|Die Geschwindigkeit ist hier auf 50 begrenzt.|Burada hız 50 ile sınırlı.
+A2|Trafik|der Fußgänger|die Fußgänger|yaya|Achten Sie auf die Fußgänger!|Yayalara dikkat edin!
+A2|Trafik|überqueren|überquert, überquerte, hat überquert|karşıdan karşıya geçmek|Überquere die Straße nur bei Grün.|Caddeyi sadece yeşilde geç.
+A2|Trafik|abbiegen|biegt ab, bog ab, ist abgebogen|dönmek (yöne)|Biegen Sie an der Ampel links ab.|Işıklardan sola dönün.
+A2|Trafik|halten|hält, hielt, hat gehalten|durmak; tutmak|Der Bus hält direkt vor dem Haus.|Otobüs evin tam önünde duruyor.
+A2|Trafik|die Linie|die Linien|hat (ulaşım)|Nehmen Sie die Linie 5.|5 numaralı hatta binin.
+A2|Trafik|die Richtung|die Richtungen|yön|In welche Richtung fährt der Bus?|Otobüs hangi yöne gidiyor?
+A2|Trafik|der Fahrgast|die Fahrgäste|yolcu|Die Fahrgäste steigen aus.|Yolcular iniyor.
+A2|Trafik|die Station|die Stationen|durak, istasyon|Steigen Sie an der nächsten Station aus.|Bir sonraki durakta inin.
+A2|Trafik|die Strafe|die Strafen|ceza|Er musste eine Strafe zahlen.|Ceza ödemek zorunda kaldı.
+A2|Trafik|der Strafzettel|die Strafzettel|park cezası|Ich habe einen Strafzettel bekommen.|Park cezası yedim.

@@ -1,0 +1,90 @@
+B2|Bağlaçlar ve zarflar|insofern|(bağlaç/zarf)|bu bakımdan; -dığı ölçüde|Insofern hast du recht.|Bu bakımdan haklısın.
+B2|Bağlaçlar ve zarflar|insoweit|(bağlaç/zarf)|o ölçüde|Insoweit stimme ich zu.|O ölçüde katılıyorum.
+B2|Bağlaçlar ve zarflar|soweit|(bağlaç)|bildiğim kadarıyla, -dığı kadarıyla|Soweit ich weiß, kommt er morgen.|Bildiğim kadarıyla yarın geliyor.
+B2|Bağlaçlar ve zarflar|sofern|(bağlaç)|-mesi koşuluyla|Sofern es nicht regnet, grillen wir.|Yağmur yağmazsa mangal yapıyoruz.
+B2|Bağlaçlar ve zarflar|vorausgesetzt, dass|(bağlaç)|-mesi şartıyla|Wir kommen, vorausgesetzt, dass wir Zeit haben.|Vaktimiz olması şartıyla geliyoruz.
+B2|Bağlaçlar ve zarflar|es sei denn|(bağlaç)|meğer ki, -medikçe|Ich komme, es sei denn, ich bin krank.|Hasta olmadıkça geleceğim.
+B2|Bağlaçlar ve zarflar|wohingegen|(bağlaç)|oysa ki|Er liebt Kaffee, wohingegen sie Tee mag.|O kahveyi sever, oysa kadın çayı sever.
+B2|Bağlaçlar ve zarflar|während (karşıtlık)|(bağlaç)|oysa, iken|Während er arbeitet, liegt sie am Strand.|O çalışırken kadın plajda yatıyor.
+B2|Bağlaçlar ve zarflar|obgleich|(bağlaç)|-e rağmen (yazı dili)|Obgleich er krank war, ging er zur Arbeit.|Hasta olmasına rağmen işe gitti.
+B2|Bağlaçlar ve zarflar|obschon|(bağlaç)|-e rağmen (yazı dili)|Obschon es spät war, rief er an.|Geç olmasına rağmen aradı.
+B2|Bağlaçlar ve zarflar|wenngleich|(bağlaç)|-se de|Das Hotel war schön, wenngleich etwas teuer.|Otel güzeldi, biraz pahalı olsa da.
+B2|Bağlaçlar ve zarflar|selbst wenn|(bağlaç)|-se bile|Selbst wenn es regnet, gehen wir.|Yağmur yağsa bile gidiyoruz.
+B2|Bağlaçlar ve zarflar|auch wenn|(bağlaç)|-se bile|Auch wenn du recht hast, sag es nicht so.|Haklı olsan bile böyle söyleme.
+B2|Bağlaçlar ve zarflar|als ob|(bağlaç)|sanki|Er tut so, als ob er nichts wüsste.|Sanki hiçbir şey bilmiyormuş gibi davranıyor.
+B2|Bağlaçlar ve zarflar|als wenn|(bağlaç)|sanki|Es sieht aus, als wenn es regnen würde.|Sanki yağmur yağacakmış gibi görünüyor.
+B2|Bağlaçlar ve zarflar|zumal|(bağlaç)|hele ki, üstelik|Ich bleibe zu Hause, zumal es regnet.|Evde kalıyorum, hele ki yağmur yağıyor.
+B2|Bağlaçlar ve zarflar|zumal da|(bağlaç)|özellikle de … olduğundan|Er ist müde, zumal da er kaum geschlafen hat.|Yorgun, özellikle de neredeyse hiç uyumadığından.
+B2|Bağlaçlar ve zarflar|da|(bağlaç)|-diğinden (bilinen neden)|Da es regnet, bleiben wir drinnen.|Yağmur yağdığından içeride kalıyoruz.
+B2|Bağlaçlar ve zarflar|indem (araç)|(bağlaç)|-erek|Er verbessert sein Deutsch, indem er Zeitung liest.|Gazete okuyarak Almancasını geliştiriyor.
+B2|Bağlaçlar ve zarflar|dadurch, dass|(bağlaç)|-mesi sayesinde|Dadurch, dass er viel übt, spricht er gut.|Çok pratik yaptığı için iyi konuşuyor.
+B2|Bağlaçlar ve zarflar|dafür, dass|(bağlaç)|-e göre (beklenene kıyasla)|Dafür, dass er erst ein Jahr lernt, spricht er sehr gut.|Daha bir yıldır öğrendiğine göre çok iyi konuşuyor.
+B2|Bağlaçlar ve zarflar|ehe|(bağlaç)|-meden önce (yazı dili)|Ehe du gehst, ruf mich an.|Gitmeden önce beni ara.
+B2|Bağlaçlar ve zarflar|kaum dass|(bağlaç)|-er -mez|Kaum dass er zu Hause war, klingelte das Telefon.|Eve gelir gelmez telefon çaldı.
+B2|Bağlaçlar ve zarflar|sooft|(bağlaç)|her ne zaman|Sooft ich ihn besuche, kocht er.|Ne zaman ziyaret etsem yemek yapıyor.
+B2|Bağlaçlar ve zarflar|je nachdem|(bağlaç)|-e bağlı olarak|Je nachdem, wie das Wetter ist, fahren wir.|Havanın durumuna göre gideceğiz.
+B2|Bağlaçlar ve zarflar|geschweige denn|(bağlaç)|nerede kaldı ki|Er kann kaum laufen, geschweige denn rennen.|Zor yürüyor, koşmak nerede kaldı.
+B2|Bağlaçlar ve zarflar|demzufolge|(zarf)|buna göre, dolayısıyla|Er war krank, demzufolge fehlte er.|Hastaydı, dolayısıyla gelmedi.
+B2|Bağlaçlar ve zarflar|somit|(zarf)|böylece|Die Prüfung ist bestanden, somit hast du das Zertifikat.|Sınav geçildi, böylece sertifikaya sahipsin.
+B2|Bağlaçlar ve zarflar|infolgedessen|(zarf)|bunun sonucunda|Es schneite stark, infolgedessen gab es Staus.|Çok kar yağdı, bunun sonucunda trafik sıkıştı.
+B2|Bağlaçlar ve zarflar|demnach|(zarf)|buna göre|Demnach sind alle Daten korrekt.|Buna göre tüm veriler doğru.
+B2|Bağlaçlar ve zarflar|dementsprechend|(zarf)|buna uygun olarak|Er war müde und dementsprechend schlecht gelaunt.|Yorgundu ve buna uygun olarak huysuzdu.
+B2|Bağlaçlar ve zarflar|nichtsdestotrotz|(zarf)|buna rağmen|Nichtsdestotrotz versuchen wir es.|Buna rağmen deniyoruz.
+B2|Bağlaçlar ve zarflar|nichtsdestoweniger|(zarf)|yine de|Es war teuer, nichtsdestoweniger hat es sich gelohnt.|Pahalıydı, yine de değdi.
+B2|Bağlaçlar ve zarflar|ohnehin|(zarf)|zaten|Ich wollte ohnehin gehen.|Zaten gitmek istiyordum.
+B2|Bağlaçlar ve zarflar|sowieso|(zarf)|nasılsa, zaten|Das weiß ich sowieso.|Bunu zaten biliyorum.
+B2|Bağlaçlar ve zarflar|ohnedies|(zarf)|zaten|Ohnedies ist es zu spät.|Zaten çok geç.
+B2|Bağlaçlar ve zarflar|immerhin|(zarf)|en azından, ne de olsa|Immerhin hat er sich entschuldigt.|En azından özür diledi.
+B2|Bağlaçlar ve zarflar|wenigstens|(zarf)|en azından|Ruf wenigstens an!|En azından ara!
+B2|Bağlaçlar ve zarflar|zumindest|(zarf)|en azından|Zumindest hat er es versucht.|En azından denedi.
+B2|Bağlaçlar ve zarflar|ausgerechnet|(zarf)|tam da, illa ki|Ausgerechnet heute regnet es!|Tam da bugün yağmur yağıyor!
+B2|Bağlaçlar ve zarflar|ausschließlich|(zarf)|yalnızca|Der Parkplatz ist ausschließlich für Kunden.|Otopark yalnızca müşteriler için.
+B2|Bağlaçlar ve zarflar|lediglich|(zarf)|sadece, yalnızca|Es fehlt lediglich eine Unterschrift.|Sadece bir imza eksik.
+B2|Bağlaçlar ve zarflar|bloß|(zarf)|sadece; (soru) acaba|Was ist bloß passiert?|Ne oldu acaba?
+B2|Bağlaçlar ve zarflar|schlichtweg|(zarf)|düpedüz|Das ist schlichtweg falsch.|Bu düpedüz yanlış.
+B2|Bağlaçlar ve zarflar|durchaus|(zarf)|kesinlikle, pekâlâ|Das ist durchaus möglich.|Bu pekâlâ mümkün.
+B2|Bağlaçlar ve zarflar|keineswegs|(zarf)|hiç de değil|Das ist keineswegs selbstverständlich.|Bu hiç de olağan değil.
+B2|Bağlaçlar ve zarflar|weitgehend|(zarf)|büyük ölçüde|Die Arbeiten sind weitgehend abgeschlossen.|Çalışmalar büyük ölçüde tamamlandı.
+B2|Bağlaçlar ve zarflar|größtenteils|(zarf)|büyük kısmıyla|Die Gäste waren größtenteils zufrieden.|Misafirler büyük ölçüde memnundu.
+B2|Bağlaçlar ve zarflar|überwiegend|(zarf)|ağırlıklı olarak|Die Teilnehmer sind überwiegend jung.|Katılımcılar ağırlıklı olarak genç.
+B2|Bağlaçlar ve zarflar|vorwiegend|(zarf)|çoğunlukla|Im Sommer ist es vorwiegend sonnig.|Yazın çoğunlukla güneşli.
+B2|Bağlaçlar ve zarflar|hauptsächlich|(zarf)|esas olarak|Ich arbeite hauptsächlich mit SAP.|Esas olarak SAP ile çalışıyorum.
+B2|Bağlaçlar ve zarflar|insbesondere|(zarf)|özellikle|Insbesondere ältere Menschen sind betroffen.|Özellikle yaşlılar etkileniyor.
+B2|Bağlaçlar ve zarflar|letztendlich|(zarf)|nihayetinde|Letztendlich hat sich alles gelohnt.|Nihayetinde her şey buna değdi.
+B2|Bağlaçlar ve zarflar|letztlich|(zarf)|sonuçta|Letztlich ist das deine Entscheidung.|Sonuçta bu senin kararın.
+B2|Bağlaçlar ve zarflar|im Grunde|(kalıp)|aslında, temelde|Im Grunde hast du recht.|Aslında haklısın.
+B2|Bağlaçlar ve zarflar|im Allgemeinen|(kalıp)|genel olarak|Im Allgemeinen bin ich zufrieden.|Genel olarak memnunum.
+B2|Bağlaçlar ve zarflar|im Übrigen|(kalıp)|bunun dışında, bu arada|Im Übrigen bin ich derselben Meinung.|Bunun dışında ben de aynı fikirdeyim.
+B2|Bağlaçlar ve zarflar|im Laufe|(kalıp + Gen)|süresince|Im Laufe des Tages wird es wärmer.|Gün içinde hava ısınıyor.
+B2|Bağlaçlar ve zarflar|im Hinblick auf|(kalıp)|bakımından, göz önünde tutarak|Im Hinblick auf die Kosten ist das sinnvoll.|Maliyet bakımından bu mantıklı.
+B2|Bağlaçlar ve zarflar|in Bezug auf|(kalıp)|ile ilgili olarak|In Bezug auf Ihre Frage kann ich sagen …|Sorunuzla ilgili olarak şunu söyleyebilirim …
+B2|Bağlaçlar ve zarflar|im Rahmen|(kalıp + Gen)|çerçevesinde|Im Rahmen der Reform wird alles neu geregelt.|Reform çerçevesinde her şey yeniden düzenleniyor.
+B2|Bağlaçlar ve zarflar|im Zuge|(kalıp + Gen)|sürecinde|Im Zuge der Digitalisierung ändert sich viel.|Dijitalleşme sürecinde çok şey değişiyor.
+B2|Bağlaçlar ve zarflar|zugunsten|(edat + Gen)|lehine|Das Gericht entschied zugunsten des Klägers.|Mahkeme davacı lehine karar verdi.
+B2|Bağlaçlar ve zarflar|zuungunsten|(edat + Gen)|aleyhine|Die Entscheidung fiel zuungunsten der Mieter aus.|Karar kiracıların aleyhine çıktı.
+B2|Bağlaçlar ve zarflar|angesichts|(edat + Gen)|karşısında, göz önünde|Angesichts der Lage müssen wir handeln.|Durum karşısında harekete geçmeliyiz.
+B2|Bağlaçlar ve zarflar|anhand|(edat + Gen)|yardımıyla, -e bakarak|Anhand der Daten sieht man den Trend.|Verilere bakarak eğilim görülüyor.
+B2|Bağlaçlar ve zarflar|hinsichtlich|(edat + Gen)|bakımından|Hinsichtlich der Kosten gibt es keine Probleme.|Maliyet bakımından sorun yok.
+B2|Bağlaçlar ve zarflar|ungeachtet|(edat + Gen)|-e bakmaksızın|Ungeachtet der Kritik setzt er den Plan um.|Eleştirilere bakmaksızın planı uyguluyor.
+B2|Bağlaçlar ve zarflar|unweit|(edat + Gen)|yakınında|Das Hotel liegt unweit des Bahnhofs.|Otel istasyonun yakınında.
+B2|Bağlaçlar ve zarflar|abseits|(edat + Gen)|uzağında|Das Dorf liegt abseits der Hauptstraße.|Köy ana yoldan uzakta.
+B2|Bağlaçlar ve zarflar|oberhalb|(edat + Gen)|üst tarafında|Oberhalb des Dorfes steht eine Kirche.|Köyün üst tarafında bir kilise var.
+B2|Bağlaçlar ve zarflar|unterhalb|(edat + Gen)|alt tarafında|Unterhalb der Brücke fließt der Fluss.|Köprünün altından nehir akıyor.
+B2|Bağlaçlar ve zarflar|inmitten|(edat + Gen)|ortasında|Das Haus liegt inmitten eines Waldes.|Ev bir ormanın ortasında.
+B2|Bağlaçlar ve zarflar|jenseits|(edat + Gen)|ötesinde|Jenseits der Grenze spricht man Ungarisch.|Sınırın ötesinde Macarca konuşuluyor.
+B2|Bağlaçlar ve zarflar|diesseits|(edat + Gen)|berisinde|Diesseits des Flusses liegt die Altstadt.|Nehrin bu yakasında eski şehir var.
+B2|Bağlaçlar ve zarflar|entgegen|(edat + Dat)|aksine|Entgegen allen Erwartungen hat er gewonnen.|Tüm beklentilerin aksine kazandı.
+B2|Bağlaçlar ve zarflar|zuliebe|(edat + Dat, sonda)|hatırına|Dir zuliebe komme ich mit.|Senin hatırına geliyorum.
+B2|Bağlaçlar ve zarflar|samt|(edat + Dat)|ile birlikte|Er kam samt Familie.|Ailesiyle birlikte geldi.
+B2|Bağlaçlar ve zarflar|nebst|(edat + Dat)|yanı sıra|Das Haus nebst Garten ist zu verkaufen.|Ev bahçesiyle birlikte satılık.
+B2|Bağlaçlar ve zarflar|binnen|(edat + Dat/Gen)|içinde (süre)|Bitte zahlen Sie binnen einer Woche.|Lütfen bir hafta içinde ödeyin.
+B2|Bağlaçlar ve zarflar|seitens|(edat + Gen)|tarafından|Seitens der Firma gibt es keine Einwände.|Firma tarafından itiraz yok.
+B2|Bağlaçlar ve zarflar|mittels|(edat + Gen)|aracılığıyla|Die Daten werden mittels Software analysiert.|Veriler yazılım aracılığıyla analiz ediliyor.
+B2|Bağlaçlar ve zarflar|anlässlich|(edat + Gen)|vesilesiyle|Anlässlich seines Geburtstags gab es eine Feier.|Doğum günü vesilesiyle bir kutlama yapıldı.
+B2|Bağlaçlar ve zarflar|zwecks|(edat + Gen)|amacıyla|Zwecks Überprüfung brauchen wir Ihre Daten.|Kontrol amacıyla verilerinize ihtiyacımız var.
+B2|Bağlaçlar ve zarflar|gegebenenfalls|(zarf)|gerekirse (ggf.)|Gegebenenfalls rufe ich Sie an.|Gerekirse sizi ararım.
+B2|Bağlaçlar ve zarflar|ggf.|(kısaltma)|gerekirse|Bringen Sie ggf. eine Kopie mit.|Gerekirse bir kopya getirin.
+B2|Bağlaçlar ve zarflar|u. a.|(kısaltma)|diğerlerinin yanı sıra|Wir verkaufen u. a. Bücher und Spiele.|Diğerlerinin yanı sıra kitap ve oyun satıyoruz.
+B2|Bağlaçlar ve zarflar|vgl.|(kısaltma)|karşılaştırınız|Vgl. Seite 20.|Bkz. sayfa 20.
+B2|Bağlaçlar ve zarflar|evtl.|(kısaltma)|belki (eventuell)|Ich komme evtl. später.|Belki daha geç gelirim.
+B2|Bağlaçlar ve zarflar|eventuell|(zarf)|belki, muhtemelen|Eventuell müssen wir den Termin verschieben.|Belki randevuyu ertelememiz gerekecek.

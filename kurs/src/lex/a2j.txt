@@ -1,0 +1,147 @@
+A1|Temel kelimeler|null|(sayı)|sıfır|Es ist null Grad.|Hava sıfır derece.
+A1|Temel kelimeler|dreizehn|(sayı)|on üç|Mein Sohn ist dreizehn.|Oğlum on üç yaşında.
+A1|Temel kelimeler|fünfzehn|(sayı)|on beş|Der Bus kommt in fünfzehn Minuten.|Otobüs on beş dakikaya geliyor.
+A1|Temel kelimeler|vierzig|(sayı)|kırk|Meine Mutter ist vierzig.|Annem kırk yaşında.
+A1|Temel kelimeler|fünfzig|(sayı)|elli|Das kostet fünfzig Euro.|Bu elli avro.
+A1|Temel kelimeler|sechzig|(sayı)|altmış|Eine Stunde hat sechzig Minuten.|Bir saat altmış dakikadır.
+A1|Temel kelimeler|siebzig|(sayı)|yetmiş|Mein Opa ist siebzig.|Dedem yetmiş yaşında.
+A1|Temel kelimeler|achtzig|(sayı)|seksen|Die Oma wird achtzig.|Büyükanne seksen yaşına giriyor.
+A1|Temel kelimeler|neunzig|(sayı)|doksan|Der Film dauert neunzig Minuten.|Film doksan dakika sürüyor.
+A1|Temel kelimeler|vierte|(sıra sayısı)|dördüncü|Das Büro ist im vierten Stock.|Ofis dördüncü katta.
+A1|Temel kelimeler|zweimal|(zarf)|iki kez|Ich war zweimal in Wien.|İki kez Viyana'da bulundum.
+A1|Sayılar ve zaman|der Juli|(çoğulu yok)|temmuz|Im Juli fahren wir ans Meer.|Temmuzda denize gidiyoruz.
+A1|Aile|der Opa|die Opas|dede (konuşma)|Mein Opa erzählt gern Geschichten.|Dedem hikâye anlatmayı sever.
+A1|Aile|die Oma|die Omas|nine (konuşma)|Am Sonntag besuchen wir Oma.|Pazar ninemi ziyaret ediyoruz.
+A1|Ev ve eşyalar|der Backofen|die Backöfen|fırın (mutfak)|Der Kuchen ist im Backofen.|Kek fırında.
+A1|Renkler ve sıfatlar|lila|(sıfat)|mor|Sie trägt eine lila Bluse.|Mor bir bluz giyiyor.
+A1|Temel kelimeler|zu Fuß|(kalıp)|yürüyerek|Ich gehe zu Fuß zur Arbeit.|İşe yürüyerek gidiyorum.
+A1|Temel kelimeler|an|(edat)|-de (kenarında), -e (yanına)|Das Bild hängt an der Wand.|Resim duvarda asılı.
+A1|Yiyecek ve içecek|hungrig|(sıfat)|aç|Die Kinder sind hungrig.|Çocuklar aç.
+A1|Yiyecek ve içecek|durstig|(sıfat)|susamış|Ich bin sehr durstig.|Çok susadım.
+A1|Tanışma ve kişiler|Guten Morgen|(kalıp)|günaydın|Guten Morgen! Gut geschlafen?|Günaydın! İyi uyudun mu?
+A1|Tanışma ve kişiler|Guten Tag|(kalıp)|iyi günler, merhaba|Guten Tag, Frau Schmidt!|İyi günler, Bayan Schmidt!
+A1|Tanışma ve kişiler|Guten Abend|(kalıp)|iyi akşamlar|Guten Abend, meine Damen und Herren!|İyi akşamlar bayanlar ve baylar!
+A1|Tanışma ve kişiler|Gute Nacht|(kalıp)|iyi geceler|Gute Nacht und schlaf gut!|İyi geceler, iyi uykular!
+A1|Tanışma ve kişiler|Auf Wiedersehen|(kalıp)|hoşça kalın|Auf Wiedersehen und danke!|Hoşça kalın, teşekkürler!
+A1|Tanışma ve kişiler|Freut mich|(kalıp)|memnun oldum|Freut mich, Sie kennenzulernen.|Tanıştığımıza memnun oldum.
+A1|Tanışma ve kişiler|Deutschland|(ülke)|Almanya|Ich möchte in Deutschland arbeiten.|Almanya'da çalışmak istiyorum.
+A1|Tanışma ve kişiler|Österreich|(ülke)|Avusturya|Wien ist die Hauptstadt von Österreich.|Viyana Avusturya'nın başkenti.
+A1|Tanışma ve kişiler|die Türkei|(ülke)|Türkiye|Ich komme aus der Türkei.|Türkiye'denim.
+A1|Tanışma ve kişiler|die Schweiz|(ülke)|İsviçre|In der Schweiz spricht man vier Sprachen.|İsviçre'de dört dil konuşulur.
+A1|Tanışma ve kişiler|Deutsch|(dil)|Almanca|Ich lerne seit einem Jahr Deutsch.|Bir yıldır Almanca öğreniyorum.
+A1|Tanışma ve kişiler|Türkisch|(dil)|Türkçe|Meine Muttersprache ist Türkisch.|Ana dilim Türkçe.
+A1|Tanışma ve kişiler|Englisch|(dil)|İngilizce|Sprechen Sie Englisch?|İngilizce konuşuyor musunuz?
+A1|Hava ve doğa|windig|(sıfat)|rüzgârlı|Heute ist es sehr windig.|Bugün hava çok rüzgârlı.
+A2|Hava ve doğa|die Maus|die Mäuse|fare; bilgisayar faresi|Die Katze jagt eine Maus.|Kedi bir fare kovalıyor.
+A2|Hava ve doğa|die Spinne|die Spinnen|örümcek|Ich habe Angst vor Spinnen.|Örümceklerden korkuyorum.
+A2|Sağlık|verletzt|(sıfat)|yaralı|Bei dem Unfall wurde niemand verletzt.|Kazada kimse yaralanmadı.
+A2|İş ve okul|der Kuli|die Kulis|tükenmez kalem (konuşma)|Hast du mal einen Kuli?|Bir tükenmez kalemin var mı?
+A2|Alışveriş ve hizmetler|das Kleingeld|(çoğulu yok)|bozuk para|Ich habe kein Kleingeld.|Bozuk param yok.
+A2|Alışveriş ve hizmetler|der Ausverkauf|die Ausverkäufe|tasfiye satışı|Im Ausverkauf ist alles billiger.|Tasfiye satışında her şey daha ucuz.
+A2|Boş zaman|die Gitarre|die Gitarren|gitar|Er spielt seit Jahren Gitarre.|Yıllardır gitar çalıyor.
+A2|Medya ve iletişim|einloggen|loggt ein, loggte ein, hat eingeloggt|giriş yapmak (hesaba)|Ich kann mich nicht einloggen.|Giriş yapamıyorum.
+A2|Medya ve iletişim|online|(sıfat/zarf)|çevrimiçi|Ich kaufe viel online.|Çok şeyi internetten alıyorum.
+A2|Bağlaçlar ve zarflar|nachher|(zarf)|sonra|Wir sehen uns nachher.|Sonra görüşürüz.
+A2|Spor|der Gewinner|die Gewinner|kazanan|Der Gewinner bekommt 1000 Euro.|Kazanan 1000 avro alıyor.
+A2|Spor|der Verlierer|die Verlierer|kaybeden|Der Verlierer gratuliert dem Gewinner.|Kaybeden kazananı tebrik ediyor.
+A2|Konut ve taşınma|der Hof|die Höfe|avlu; çiftlik|Die Kinder spielen im Hof.|Çocuklar avluda oynuyor.
+A2|Konut ve taşınma|die Nachbarschaft|(çoğulu nadir)|komşuluk, mahalle|In unserer Nachbarschaft wohnen viele Familien.|Mahallemizde birçok aile oturuyor.
+A2|Günlük fiiller|schlafen gehen|geht schlafen, ging schlafen, ist schlafen gegangen|yatmaya gitmek|Ich gehe um elf schlafen.|Saat on birde yatarım.
+A2|Bağlaçlar ve zarflar|normalerweise|(zarf)|normalde|Normalerweise stehe ich um sieben auf.|Normalde yedide kalkarım.
+A2|Yemek pişirme|der Nachtisch|die Nachtische|tatlı (yemek sonu)|Zum Nachtisch gibt es Eis.|Tatlı olarak dondurma var.
+A2|Sağlık|erkältet|(sıfat)|soğuk algınlığı olan|Ich bin erkältet.|Soğuk aldım.
+A2|Şehir ve ulaşım|in der Nähe|(kalıp)|yakında, civarda|Gibt es hier in der Nähe eine Apotheke?|Buralarda bir eczane var mı?
+A2|Bağlaçlar ve zarflar|genauso|(zarf)|aynen öyle|Ich sehe das genauso.|Ben de aynen öyle düşünüyorum.
+A2|Bağlaçlar ve zarflar|am liebsten|(kalıp)|en çok (tercih)|Am liebsten esse ich Pizza.|En çok pizza yemeyi severim.
+A2|Ev ve temizlik|staubsaugen|saugt Staub, saugte Staub, hat Staub gesaugt|elektrik süpürgesi çekmek|Am Samstag sauge ich Staub.|Cumartesi süpürge çekiyorum.
+A2|Ev ve temizlik|abtrocknen|trocknet ab, trocknete ab, hat abgetrocknet|kurulamak|Ich spüle und du trocknest ab.|Ben yıkıyorum, sen kuruluyorsun.
+A2|Ev ve temizlik|wischen|wischt, wischte, hat gewischt|silmek|Ich wische den Boden.|Yeri siliyorum.
+A2|Ev ve temizlik|fegen|fegt, fegte, hat gefegt|süpürmek|Er fegt den Hof.|Avluyu süpürüyor.
+A2|Ev ve temizlik|den Tisch decken|deckt, deckte, hat gedeckt|sofrayı kurmak|Kannst du bitte den Tisch decken?|Sofrayı kurabilir misin lütfen?
+A2|Ev ve temizlik|abräumen|räumt ab, räumte ab, hat abgeräumt|sofrayı toplamak|Nach dem Essen räumen die Kinder ab.|Yemekten sonra çocuklar sofrayı topluyor.
+A2|Ev ve temizlik|der Eimer|die Eimer|kova|Hol bitte einen Eimer Wasser.|Bir kova su getir lütfen.
+A2|Ev ve temizlik|der Besen|die Besen|süpürge (çalı)|Der Besen steht in der Ecke.|Süpürge köşede duruyor.
+A2|Ev ve temizlik|das Putzmittel|die Putzmittel|temizlik malzemesi|Das Putzmittel riecht nach Zitrone.|Temizlik malzemesi limon kokuyor.
+A2|Ev ve temizlik|der Schwamm|die Schwämme|sünger|Ich spüle mit einem Schwamm.|Bulaşığı süngerle yıkıyorum.
+A2|Ev ve temizlik|der Mülleimer|die Mülleimer|çöp kovası|Der Mülleimer steht unter der Spüle.|Çöp kovası evyenin altında.
+A2|Ev ve temizlik|die Mülltrennung|(çoğulu nadir)|çöp ayrıştırma|Mülltrennung ist in Österreich Pflicht.|Avusturya'da çöp ayrıştırma zorunlu.
+A2|Ev ve temizlik|das Werkzeug|die Werkzeuge|alet|Im Keller ist das Werkzeug.|Aletler bodrumda.
+A2|Ev ve temizlik|die Glühbirne|die Glühbirnen|ampul|Die Glühbirne ist kaputt.|Ampul patlamış.
+A2|Ev ve temizlik|das Waschbecken|die Waschbecken|lavabo|Das Waschbecken ist verstopft.|Lavabo tıkalı.
+A2|Ev ve temizlik|die Badewanne|die Badewannen|küvet|Die Kinder baden in der Badewanne.|Çocuklar küvette yıkanıyor.
+A2|Ev ve temizlik|das Bücherregal|die Bücherregale|kitaplık|Das Bücherregal ist voll.|Kitaplık dolu.
+A2|Ev ve temizlik|die Kommode|die Kommoden|şifonyer|Die Socken sind in der Kommode.|Çoraplar şifonyerde.
+A2|Ev ve temizlik|die Tiefkühltruhe|die Tiefkühltruhen|derin dondurucu|Das Fleisch ist in der Tiefkühltruhe.|Et derin dondurucuda.
+A2|Yemek pişirme|der Teig|die Teige|hamur|Der Teig muss eine Stunde ruhen.|Hamurun bir saat dinlenmesi gerekiyor.
+A2|Yemek pişirme|die Reste|(çoğul)|artıklar (yemek)|Die Reste essen wir morgen.|Kalanları yarın yeriz.
+A2|Yemek pişirme|der Essig|die Essige|sirke|Ich mache den Salat mit Essig und Öl.|Salatayı sirke ve yağla yapıyorum.
+A2|Yemek pişirme|der Senf|(çoğulu nadir)|hardal|Würstchen mit Senf, bitte.|Hardallı sosis lütfen.
+A2|Yemek pişirme|die Mandel|die Mandeln|badem|Im Kuchen sind Mandeln.|Kekte badem var.
+A2|Yemek pişirme|die Erbse|die Erbsen|bezelye|Kinder mögen oft keine Erbsen.|Çocuklar çoğu zaman bezelye sevmez.
+A2|Yemek pişirme|das Hackfleisch|(çoğulu yok)|kıyma|Für die Köfte brauche ich Hackfleisch.|Köfte için kıymaya ihtiyacım var.
+A2|Yemek pişirme|gebraten|(sıfat)|kızartılmış|Ich esse gern gebratenen Fisch.|Kızarmış balık yemeyi severim.
+A2|Yemek pişirme|frittiert|(sıfat)|kızgın yağda kızartılmış|Frittiertes Essen ist ungesund.|Kızartma yemek sağlıksız.
+A2|Yemek pişirme|vegan|(sıfat)|vegan|Das Restaurant hat auch vegane Gerichte.|Restoranın vegan yemekleri de var.
+A2|Yemek pişirme|aufwärmen|wärmt auf, wärmte auf, hat aufgewärmt|ısıtmak (yemek)|Ich wärme die Suppe auf.|Çorbayı ısıtıyorum.
+A2|Yemek pişirme|das Besteck|die Bestecke|çatal bıçak takımı|Das Besteck liegt in der Schublade.|Çatal bıçaklar çekmecede.
+A2|Yemek pişirme|die Schüssel|die Schüsseln|kâse|Gib mir bitte die große Schüssel.|Bana büyük kâseyi ver lütfen.
+A2|Yemek pişirme|die Serviette|die Servietten|peçete|Kann ich eine Serviette haben?|Bir peçete alabilir miyim?
+A2|Yemek pişirme|die Schublade|die Schubladen|çekmece|Der Schlüssel ist in der Schublade.|Anahtar çekmecede.
+A2|Görünüş ve giyim|die Sandale|die Sandalen|sandalet|Im Sommer trage ich Sandalen.|Yazın sandalet giyerim.
+A2|Görünüş ve giyim|der Ohrring|die Ohrringe|küpe|Sie trägt goldene Ohrringe.|Altın küpeler takıyor.
+A2|Görünüş ve giyim|die Armbanduhr|die Armbanduhren|kol saati|Ich habe meine Armbanduhr verloren.|Kol saatimi kaybettim.
+A2|Görünüş ve giyim|der Reißverschluss|die Reißverschlüsse|fermuar|Der Reißverschluss ist kaputt.|Fermuar bozuk.
+A2|Görünüş ve giyim|gestreift|(sıfat)|çizgili|Er trägt ein gestreiftes Hemd.|Çizgili bir gömlek giyiyor.
+A2|Görünüş ve giyim|kariert|(sıfat)|kareli|Ich kaufe ein kariertes Heft.|Kareli bir defter alıyorum.
+A2|Hava ve doğa|der Sand|(çoğulu nadir)|kum|Die Kinder spielen im Sand.|Çocuklar kumda oynuyor.
+A2|Hayvanlar|die Gans|die Gänse|kaz|Zu Weihnachten gibt es Gans.|Noel'de kaz yenir.
+A2|Hayvanlar|die Ziege|die Ziegen|keçi|Aus Ziegenmilch macht man Käse.|Keçi sütünden peynir yapılır.
+A2|Hayvanlar|der Esel|die Esel|eşek|Auf der Insel gibt es viele Esel.|Adada çok eşek var.
+A2|Hayvanlar|die Ratte|die Ratten|sıçan|Im Keller habe ich eine Ratte gesehen.|Bodrumda bir sıçan gördüm.
+A2|Hayvanlar|der Hase|die Hasen|tavşan (yabani)|Der Hase läuft über das Feld.|Tavşan tarlanın üzerinden koşuyor.
+A2|Hayvanlar|das Kaninchen|die Kaninchen|tavşan (evcil)|Meine Tochter hat ein Kaninchen.|Kızımın bir tavşanı var.
+A2|Hayvanlar|das Eichhörnchen|die Eichhörnchen|sincap|Im Park gibt es viele Eichhörnchen.|Parkta çok sincap var.
+A2|Hayvanlar|der Hirsch|die Hirsche|geyik|Im Wald lebt ein Hirsch.|Ormanda bir geyik yaşıyor.
+A2|Hayvanlar|der Adler|die Adler|kartal|Der Adler fliegt hoch am Himmel.|Kartal gökyüzünde yüksekte uçuyor.
+A2|Hayvanlar|die Taube|die Tauben|güvercin|Auf dem Platz sind viele Tauben.|Meydanda çok güvercin var.
+A2|Hayvanlar|der Frosch|die Frösche|kurbağa|Im Teich gibt es Frösche.|Gölette kurbağalar var.
+A2|Hayvanlar|die Schildkröte|die Schildkröten|kaplumbağa|Die Schildkröte ist sehr langsam.|Kaplumbağa çok yavaş.
+A2|Hayvanlar|die Fliege|die Fliegen|sinek|In der Küche ist eine Fliege.|Mutfakta bir sinek var.
+A2|Hayvanlar|die Ameise|die Ameisen|karınca|Ameisen arbeiten sehr fleißig.|Karıncalar çok çalışkan.
+A2|Hayvanlar|der Käfig|die Käfige|kafes|Der Vogel sitzt im Käfig.|Kuş kafeste.
+A2|Hayvanlar|das Nest|die Nester|yuva|Im Baum ist ein Vogelnest.|Ağaçta bir kuş yuvası var.
+A2|Spor|der Sportverein|die Sportvereine|spor kulübü|Mein Sohn ist im Sportverein.|Oğlum spor kulübünde.
+A2|Spor|der Trainer|die Trainer|antrenör|Der Trainer ist sehr streng.|Antrenör çok sert.
+A2|Spor|das Turnier|die Turniere|turnuva|Das Turnier dauert eine Woche.|Turnuva bir hafta sürüyor.
+A2|Spor|der Sieg|die Siege|zafer|Das war ein wichtiger Sieg.|Bu önemli bir zaferdi.
+A2|Spor|die Niederlage|die Niederlagen|yenilgi|Nach der Niederlage waren alle traurig.|Yenilgiden sonra herkes üzgündü.
+A2|Spor|unentschieden|(sıfat)|berabere|Das Spiel endete unentschieden.|Maç berabere bitti.
+A2|Spor|der Schiedsrichter|die Schiedsrichter|hakem|Der Schiedsrichter hat ein Tor nicht gegeben.|Hakem bir golü vermedi.
+A2|Spor|segeln|segelt, segelte, ist/hat gesegelt|yelkenli kullanmak|Im Sommer segeln wir auf dem See.|Yazın gölde yelken yapıyoruz.
+A2|Spor|angeln|angelt, angelte, hat geangelt|balık tutmak|Mein Vater angelt gern.|Babam balık tutmayı sever.
+A2|Spor|zelten|zeltet, zeltete, hat gezeltet|kamp yapmak (çadırla)|Wir zelten am See.|Gölde çadır kuruyoruz.
+A2|Boş zaman|die Wanderung|die Wanderungen|doğa yürüyüşü|Die Wanderung dauert vier Stunden.|Doğa yürüyüşü dört saat sürüyor.
+A2|Boş zaman|das Brettspiel|die Brettspiele|kutu oyunu|Am Abend spielen wir ein Brettspiel.|Akşam bir kutu oyunu oynuyoruz.
+A2|Boş zaman|das Rätsel|die Rätsel|bilmece, bulmaca|Opa löst jeden Tag ein Rätsel.|Dede her gün bir bulmaca çözüyor.
+A2|Boş zaman|basteln|bastelt, bastelte, hat gebastelt|el işi yapmak|Die Kinder basteln Laternen.|Çocuklar fener yapıyor.
+A2|Boş zaman|stricken|strickt, strickte, hat gestrickt|örgü örmek|Meine Oma strickt mir einen Pullover.|Büyükannem bana kazak örüyor.
+A2|Boş zaman|die Band|die Bands|müzik grubu|Er spielt in einer Band.|Bir müzik grubunda çalıyor.
+A2|Boş zaman|der Comic|die Comics|çizgi roman|Mein Sohn liest gern Comics.|Oğlum çizgi roman okumayı sever.
+A2|Alışveriş ve hizmetler|die Münze|die Münzen|madeni para|Ich brauche Münzen für den Automaten.|Otomat için madeni paraya ihtiyacım var.
+A2|Alışveriş ve hizmetler|der Schein|die Scheine|kâğıt para; belge|Haben Sie es kleiner? Ich habe nur einen 50-Euro-Schein.|Daha küçüğü var mı? Bende sadece 50 avroluk var.
+A2|Alışveriş ve hizmetler|der Umtausch|die Umtausche|değişim|Umtausch nur mit Kassenbon.|Değişim sadece fişle.
+A2|Alışveriş ve hizmetler|die Rückgabe|die Rückgaben|iade|Die Rückgabe ist innerhalb von 30 Tagen möglich.|İade 30 gün içinde mümkün.
+A2|Alışveriş ve hizmetler|der Laden|die Läden|dükkân|Der Laden an der Ecke hat bis 22 Uhr offen.|Köşedeki dükkân saat 22'ye kadar açık.
+A2|Alışveriş ve hizmetler|das Schaufenster|die Schaufenster|vitrin|Im Schaufenster sehe ich eine schöne Jacke.|Vitrinde güzel bir ceket görüyorum.
+A2|Duygular ve karakter|mutig|mutiger, am mutigsten|cesur|Das war sehr mutig von dir.|Bu senin açından çok cesurcaydı.
+A2|Duygular ve karakter|feige|feiger, am feigsten|korkak|Sei nicht so feige!|Bu kadar korkak olma!
+A2|Duygular ve karakter|der Mut|(çoğulu yok)|cesaret|Dazu braucht man Mut.|Bunun için cesaret gerekir.
+A2|Şehir ve ulaşım|nebenan|(zarf)|yan tarafta|Die Nachbarn nebenan sind sehr nett.|Yandaki komşular çok kibar.
+A2|Şehir ve ulaşım|der Norden|(çoğulu yok)|kuzey|Hamburg liegt im Norden.|Hamburg kuzeyde.
+A2|Şehir ve ulaşım|der Süden|(çoğulu yok)|güney|Im Süden ist es wärmer.|Güneyde hava daha sıcak.
+A2|Şehir ve ulaşım|der Osten|(çoğulu yok)|doğu|Wien liegt im Osten Österreichs.|Viyana Avusturya'nın doğusunda.
+A2|Şehir ve ulaşım|der Westen|(çoğulu yok)|batı|Die Sonne geht im Westen unter.|Güneş batıdan batar.
+A2|Şehir ve ulaşım|nördlich|(sıfat)|kuzeyinde|Das Dorf liegt nördlich von Graz.|Köy Graz'ın kuzeyinde.
+A2|Şehir ve ulaşım|südlich|(sıfat)|güneyinde|Südlich der Alpen ist es sonnig.|Alplerin güneyi güneşli.
+A2|Şehir ve ulaşım|östlich|(sıfat)|doğusunda|Östlich der Stadt gibt es viele Felder.|Şehrin doğusunda çok tarla var.
+A2|Şehir ve ulaşım|westlich|(sıfat)|batısında|Westlich von Wien liegt der Wienerwald.|Viyana'nın batısında Viyana Ormanı var.

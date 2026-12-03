@@ -1,0 +1,105 @@
+A2|Kutlamalar|das Weihnachten|(genelde artikelsiz)|Noel|Frohe Weihnachten!|Mutlu Noeller!
+A2|Kutlamalar|das Ostern|(genelde artikelsiz)|Paskalya|Zu Ostern besuchen wir die Familie.|Paskalyada aileyi ziyaret ediyoruz.
+A2|Kutlamalar|das Silvester|(genelde artikelsiz)|yılbaşı gecesi|Silvester feiern wir mit Freunden.|Yılbaşı gecesini arkadaşlarla kutluyoruz.
+A2|Kutlamalar|das Neujahr|(çoğulu yok)|yeni yıl (1 Ocak)|Prost Neujahr!|Mutlu yıllar!
+A2|Kutlamalar|der Feiertag|die Feiertage|resmi tatil, bayram|Am Feiertag sind die Geschäfte zu.|Bayramda dükkânlar kapalı.
+A2|Kutlamalar|das Jubiläum|die Jubiläen|yıl dönümü|Die Firma feiert ihr 50. Jubiläum.|Firma 50. yıl dönümünü kutluyor.
+A2|Kutlamalar|der Glückwunsch|die Glückwünsche|tebrik|Herzlichen Glückwunsch zum Geburtstag!|Doğum günün kutlu olsun!
+A2|Kutlamalar|gratulieren|gratuliert, gratulierte, hat gratuliert|tebrik etmek|Ich gratuliere dir zur Hochzeit.|Düğününü tebrik ederim.
+A2|Kutlamalar|schenken|schenkt, schenkte, hat geschenkt|hediye etmek|Was schenkst du deiner Mutter?|Annene ne hediye ediyorsun?
+A2|Kutlamalar|die Feier|die Feiern|kutlama|Die Feier findet im Garten statt.|Kutlama bahçede yapılıyor.
+A2|Kutlamalar|stattfinden|findet statt, fand statt, hat stattgefunden|gerçekleşmek|Das Konzert findet im Park statt.|Konser parkta yapılıyor.
+A2|Kutlamalar|die Kerze|die Kerzen|mum|Auf dem Kuchen sind 30 Kerzen.|Pastanın üstünde 30 mum var.
+A2|Kutlamalar|der Luftballon|die Luftballons|balon|Die Kinder spielen mit Luftballons.|Çocuklar balonlarla oynuyor.
+A2|Kutlamalar|anstoßen|stößt an, stieß an, hat angestoßen|kadeh kaldırmak|Lass uns auf das Brautpaar anstoßen!|Gelin ve damat şerefine kadeh kaldıralım!
+A2|Kutlamalar|Prost|(ünlem)|şerefe|Prost! Auf deine Gesundheit!|Şerefe! Sağlığına!
+A2|Kutlamalar|die Braut|die Bräute|gelin|Die Braut trägt ein weißes Kleid.|Gelin beyaz bir elbise giyiyor.
+A2|Kutlamalar|der Bräutigam|die Bräutigame|damat|Der Bräutigam ist sehr nervös.|Damat çok gergin.
+A2|Kutlamalar|der Ramadan|(çoğulu yok)|Ramazan|Im Ramadan essen viele erst nach Sonnenuntergang.|Ramazanda birçok kişi ancak güneş battıktan sonra yer.
+A2|Kutlamalar|das Zuckerfest|die Zuckerfeste|Ramazan Bayramı|Zum Zuckerfest besuchen wir die Verwandten.|Ramazan Bayramı'nda akrabaları ziyaret ederiz.
+A2|Kutlamalar|der Gastgeber|die Gastgeber|ev sahibi (davette)|Der Gastgeber begrüßt alle Gäste.|Ev sahibi tüm misafirleri karşılıyor.
+A2|Kutlamalar|das Konzert|die Konzerte|konser|Wir gehen heute Abend ins Konzert.|Bu akşam konsere gidiyoruz.
+A2|Kutlamalar|das Theater|die Theater|tiyatro|Das Theaterstück war wunderbar.|Tiyatro oyunu harikaydı.
+A2|Kutlamalar|die Ausstellung|die Ausstellungen|sergi|Die Ausstellung ist bis Mai geöffnet.|Sergi mayısa kadar açık.
+A2|Kutlamalar|die Veranstaltung|die Veranstaltungen|etkinlik|Die Veranstaltung beginnt um 19 Uhr.|Etkinlik saat 19'da başlıyor.
+A2|Kutlamalar|der Eintritt|die Eintritte|giriş (ücreti)|Der Eintritt kostet zwölf Euro.|Giriş on iki avro.
+A2|Kutlamalar|die Eintrittskarte|die Eintrittskarten|giriş bileti|Hast du schon Eintrittskarten?|Giriş biletlerin var mı?
+A2|Kutlamalar|der Zirkus|die Zirkusse|sirk|Die Kinder wollen in den Zirkus.|Çocuklar sirke gitmek istiyor.
+A2|Kutlamalar|der Zoo|die Zoos|hayvanat bahçesi|Am Sonntag gehen wir in den Zoo.|Pazar hayvanat bahçesine gidiyoruz.
+A2|Doğa ve çevre|die Natur|(çoğulu yok)|doğa|Ich bin gern in der Natur.|Doğada olmayı severim.
+A2|Doğa ve çevre|die Umwelt|(çoğulu yok)|çevre|Wir müssen die Umwelt schützen.|Çevreyi korumalıyız.
+A2|Doğa ve çevre|schützen|schützt, schützte, hat geschützt|korumak|Die Creme schützt vor der Sonne.|Krem güneşten korur.
+A2|Doğa ve çevre|trennen|trennt, trennte, hat getrennt|ayırmak|Wir trennen Papier und Plastik.|Kâğıt ve plastiği ayırıyoruz.
+A2|Doğa ve çevre|das Plastik|(çoğulu yok)|plastik|Plastik ist schlecht für das Meer.|Plastik deniz için kötü.
+A2|Doğa ve çevre|die Mülltonne|die Mülltonnen|çöp konteyneri|Die gelbe Mülltonne ist für Verpackungen.|Sarı çöp konteyneri ambalajlar için.
+A2|Doğa ve çevre|die Verpackung|die Verpackungen|ambalaj|Die Verpackung ist aus Papier.|Ambalaj kâğıttan.
+A2|Doğa ve çevre|die Energie|die Energien|enerji|Wir sparen Energie.|Enerji tasarrufu yapıyoruz.
+A2|Doğa ve çevre|sparen|spart, sparte, hat gespart|tasarruf etmek, biriktirmek|Ich spare für ein neues Auto.|Yeni bir araba için para biriktiriyorum.
+A2|Doğa ve çevre|der Strom|(çoğulu nadir)|elektrik; akıntı|Der Strom ist ausgefallen.|Elektrik kesildi.
+A2|Doğa ve çevre|das Klima|die Klimas|iklim|Das Klima ändert sich.|İklim değişiyor.
+A2|Doğa ve çevre|die Luft|(çoğulu nadir)|hava (soluk)|Die Luft in der Stadt ist schlecht.|Şehirdeki hava kötü.
+A2|Doğa ve çevre|die Pflanze|die Pflanzen|bitki|Ich gieße die Pflanzen jeden Tag.|Bitkileri her gün suluyorum.
+A2|Doğa ve çevre|gießen|gießt, goss, hat gegossen|sulamak; dökmek|Vergiss nicht, die Blumen zu gießen.|Çiçekleri sulamayı unutma.
+A2|Doğa ve çevre|wachsen|wächst, wuchs, ist gewachsen|büyümek|Die Kinder wachsen schnell.|Çocuklar çabuk büyüyor.
+A2|Doğa ve çevre|das Blatt|die Blätter|yaprak|Im Herbst fallen die Blätter.|Sonbaharda yapraklar düşer.
+A2|Doğa ve çevre|das Gras|die Gräser|çimen|Die Kinder sitzen im Gras.|Çocuklar çimenlerde oturuyor.
+A2|Doğa ve çevre|die Wiese|die Wiesen|çayır|Auf der Wiese stehen Kühe.|Çayırda inekler var.
+A2|Doğa ve çevre|das Feld|die Felder|tarla|Der Bauer arbeitet auf dem Feld.|Çiftçi tarlada çalışıyor.
+A2|Doğa ve çevre|der Bauernhof|die Bauernhöfe|çiftlik|Wir machen Urlaub auf dem Bauernhof.|Çiftlikte tatil yapıyoruz.
+A2|Doğa ve çevre|die Kuh|die Kühe|inek|Die Kuh gibt Milch.|İnek süt verir.
+A2|Doğa ve çevre|das Schwein|die Schweine|domuz|Auf dem Hof gibt es Schweine.|Çiftlikte domuzlar var.
+A2|Doğa ve çevre|das Schaf|die Schafe|koyun|Die Schafe sind auf der Weide.|Koyunlar otlakta.
+A2|Doğa ve çevre|das Huhn|die Hühner|tavuk (hayvan)|Die Hühner legen Eier.|Tavuklar yumurtluyor.
+A2|Doğa ve çevre|das Gewitter|die Gewitter|fırtına (gök gürültülü)|Heute Abend gibt es ein Gewitter.|Bu akşam gök gürültülü fırtına var.
+A2|Doğa ve çevre|der Sturm|die Stürme|fırtına|Der Sturm hat Bäume umgeworfen.|Fırtına ağaçları devirdi.
+A2|Doğa ve çevre|der Nebel|die Nebel|sis|Am Morgen gab es dichten Nebel.|Sabah yoğun sis vardı.
+A2|Doğa ve çevre|die Temperatur|die Temperaturen|sıcaklık|Die Temperatur fällt unter null.|Sıcaklık sıfırın altına düşüyor.
+A2|Doğa ve çevre|der Wetterbericht|die Wetterberichte|hava raporu|Laut Wetterbericht regnet es morgen.|Hava raporuna göre yarın yağmur yağacak.
+A2|Doğa ve çevre|feucht|feuchter, am feuchtesten|nemli|Die Luft ist sehr feucht.|Hava çok nemli.
+A2|Doğa ve çevre|trocken|trockener, am trockensten|kuru|Der Sommer war sehr trocken.|Yaz çok kuru geçti.
+A2|Doğa ve çevre|nass|nasser, am nassesten|ıslak|Meine Schuhe sind ganz nass.|Ayakkabılarım sırılsıklam.
+A2|Doğa ve çevre|kühl|kühler, am kühlsten|serin|Am Abend wird es kühl.|Akşam hava serinliyor.
+A2|Doğa ve çevre|mild|milder, am mildesten|ılıman|Der Winter war mild.|Kış ılıman geçti.
+A2|Doğa ve çevre|der Mond|die Monde|ay (gök cismi)|Heute ist Vollmond.|Bugün dolunay.
+A2|Doğa ve çevre|der Stern|die Sterne|yıldız|Am Himmel sieht man viele Sterne.|Gökyüzünde çok yıldız görünüyor.
+A2|Doğa ve çevre|die Welt|die Welten|dünya|Ich möchte die ganze Welt sehen.|Bütün dünyayı görmek istiyorum.
+A2|Doğa ve çevre|die Erde|(çoğulu nadir)|yeryüzü; toprak|Die Erde dreht sich um die Sonne.|Dünya güneşin etrafında döner.
+A2|Doğa ve çevre|der Stein|die Steine|taş|Das Haus ist aus Stein.|Ev taştan.
+A2|Doğa ve çevre|das Holz|die Hölzer|odun, tahta|Der Tisch ist aus Holz.|Masa ahşaptan.
+A2|Şehir ve ulaşım|das Rathaus|die Rathäuser|belediye binası|Das Rathaus steht am Marktplatz.|Belediye binası pazar meydanında.
+A2|Şehir ve ulaşım|das Schloss|die Schlösser|saray, şato; kilit|Das Schloss Schönbrunn ist sehr berühmt.|Schönbrunn Sarayı çok ünlü.
+A2|Şehir ve ulaşım|der Dom|die Dome|katedral|Der Kölner Dom ist riesig.|Köln Katedrali devasa.
+A2|Şehir ve ulaşım|das Denkmal|die Denkmäler|anıt|Vor dem Denkmal machen viele Touristen Fotos.|Anıtın önünde birçok turist fotoğraf çekiyor.
+A2|Şehir ve ulaşım|die Altstadt|die Altstädte|eski şehir|Die Altstadt ist sehr schön.|Eski şehir çok güzel.
+A2|Şehir ve ulaşım|die Fußgängerzone|die Fußgängerzonen|yaya bölgesi|In der Fußgängerzone gibt es viele Geschäfte.|Yaya bölgesinde çok dükkân var.
+A2|Şehir ve ulaşım|der Spielplatz|die Spielplätze|oyun parkı|Die Kinder sind auf dem Spielplatz.|Çocuklar oyun parkında.
+A2|Şehir ve ulaşım|das Gebäude|die Gebäude|bina|Das Gebäude ist 100 Jahre alt.|Bina 100 yaşında.
+A2|Şehir ve ulaşım|der Turm|die Türme|kule|Vom Turm hat man einen tollen Blick.|Kuleden harika bir manzara var.
+A2|Şehir ve ulaşım|der Hafen|die Häfen|liman|Die Schiffe liegen im Hafen.|Gemiler limanda.
+A2|Şehir ve ulaşım|das Schiff|die Schiffe|gemi|Wir fahren mit dem Schiff nach Rhodos.|Gemiyle Rodos'a gidiyoruz.
+A2|Şehir ve ulaşım|die Fähre|die Fähren|feribot, vapur|Die Fähre fährt jede Stunde.|Vapur her saat kalkıyor.
+A2|Şehir ve ulaşım|der Einwohner|die Einwohner|sakin, nüfus|Die Stadt hat eine Million Einwohner.|Şehrin bir milyon sakini var.
+A2|Şehir ve ulaşım|die Großstadt|die Großstädte|büyükşehir|Ich lebe gern in einer Großstadt.|Büyük şehirde yaşamayı seviyorum.
+A2|Şehir ve ulaşım|die Hauptstadt|die Hauptstädte|başkent|Wien ist die Hauptstadt von Österreich.|Viyana Avusturya'nın başkenti.
+A2|Şehir ve ulaşım|das Viertel|die Viertel|semt; çeyrek|Das ist ein ruhiges Viertel.|Burası sakin bir semt.
+A2|Şehir ve ulaşım|der Bürgersteig|die Bürgersteige|kaldırım|Fahrräder dürfen nicht auf dem Bürgersteig fahren.|Bisikletler kaldırımda gidemez.
+A2|Şehir ve ulaşım|die Unterführung|die Unterführungen|alt geçit|Gehen Sie durch die Unterführung.|Alt geçitten geçin.
+A2|Şehir ve ulaşım|der Eingang|die Eingänge|giriş (kapı)|Der Eingang ist auf der Rückseite.|Giriş arka tarafta.
+A2|Şehir ve ulaşım|der Ausgang|die Ausgänge|çıkış|Wo ist der Ausgang?|Çıkış nerede?
+A2|Şehir ve ulaşım|die Mitte|(çoğulu nadir)|orta|In der Mitte des Platzes steht ein Brunnen.|Meydanın ortasında bir çeşme var.
+A2|Şehir ve ulaşım|der Brunnen|die Brunnen|çeşme; kuyu|Der Brunnen ist sehr alt.|Çeşme çok eski.
+A2|Şehir ve ulaşım|die Gegend|die Gegenden|bölge, yöre|Kennst du dich in der Gegend aus?|Bu civarı biliyor musun?
+A2|Şehir ve ulaşım|sich auskennen|kennt sich aus, kannte sich aus, hat sich ausgekannt|bir yeri iyi bilmek|Ich kenne mich hier nicht aus.|Burayı bilmiyorum.
+A2|Şehir ve ulaşım|sich verlaufen|verläuft sich, verlief sich, hat sich verlaufen|yolunu kaybetmek|Wir haben uns in der Altstadt verlaufen.|Eski şehirde yolumuzu kaybettik.
+A2|Şehir ve ulaşım|entlang|(edat)|boyunca|Gehen Sie die Straße entlang.|Cadde boyunca yürüyün.
+A2|Şehir ve ulaşım|gegenüber|(edat + Dat)|karşısında|Die Bank ist gegenüber dem Bahnhof.|Banka istasyonun karşısında.
+A2|Şehir ve ulaşım|neben|(edat)|yanında|Die Post ist neben der Apotheke.|Postane eczanenin yanında.
+A2|Şehir ve ulaşım|hinter|(edat)|arkasında|Hinter dem Haus ist ein Garten.|Evin arkasında bir bahçe var.
+A2|Şehir ve ulaşım|vor|(edat)|önünde; önce|Wir treffen uns vor dem Kino.|Sinemanın önünde buluşuyoruz.
+A2|Şehir ve ulaşım|zwischen|(edat)|arasında|Das Café ist zwischen der Bank und dem Hotel.|Kafe bankayla otelin arasında.
+A2|Şehir ve ulaşım|über|(edat)|üstünde; üzerinden; hakkında|Über dem Sofa hängt ein Bild.|Kanepenin üstünde bir resim asılı.
+A2|Şehir ve ulaşım|unter|(edat)|altında|Die Katze liegt unter dem Tisch.|Kedi masanın altında yatıyor.
+A2|Şehir ve ulaşım|durch|(edat + Akk)|içinden|Wir gehen durch den Park.|Parkın içinden geçiyoruz.
+A2|Şehir ve ulaşım|gegen|(edat + Akk)|-e karşı; -e doğru|Er ist gegen einen Baum gefahren.|Bir ağaca çarptı.
+A2|Şehir ve ulaşım|bis|(edat)|-e kadar|Wie weit ist es bis zum Bahnhof?|İstasyona kadar ne kadar var?
+A2|Şehir ve ulaşım|ab|(edat)|-den itibaren|Der Zug fährt ab Gleis 3.|Tren 3. perondan kalkıyor.

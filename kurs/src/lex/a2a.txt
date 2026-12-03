@@ -1,0 +1,141 @@
+A2|Konut ve taşınma|das Erdgeschoss|die Erdgeschosse|zemin kat|Die Wohnung liegt im Erdgeschoss.|Daire zemin katta.
+A2|Konut ve taşınma|der Keller|die Keller|bodrum|Die Fahrräder stehen im Keller.|Bisikletler bodrumda.
+A2|Konut ve taşınma|der Flur|die Flure|koridor, hol|Die Schuhe bleiben im Flur.|Ayakkabılar koridorda kalır.
+A2|Konut ve taşınma|die Nebenkosten|(sadece çoğul)|aidat ve yan giderler|Die Miete beträgt 800 Euro plus Nebenkosten.|Kira 800 avro artı yan giderler.
+A2|Konut ve taşınma|die Kaution|die Kautionen|depozito|Die Kaution beträgt drei Monatsmieten.|Depozito üç aylık kira tutarında.
+A2|Konut ve taşınma|der Mietvertrag|die Mietverträge|kira sözleşmesi|Ich habe den Mietvertrag unterschrieben.|Kira sözleşmesini imzaladım.
+A2|Konut ve taşınma|der Mieter|die Mieter|kiracı|Die Mieter müssen die Treppe putzen.|Kiracılar merdiveni temizlemek zorunda.
+A2|Konut ve taşınma|der Hausmeister|die Hausmeister|kapıcı, bina görevlisi|Ruf den Hausmeister, die Heizung ist kaputt.|Kapıcıyı ara, kalorifer bozuk.
+A2|Konut ve taşınma|die Anzeige|die Anzeigen|ilan|Ich habe die Wohnung über eine Anzeige gefunden.|Daireyi bir ilan sayesinde buldum.
+A2|Konut ve taşınma|die Lage|die Lagen|konum|Die Lage der Wohnung ist perfekt.|Dairenin konumu mükemmel.
+A2|Konut ve taşınma|der Quadratmeter|die Quadratmeter|metrekare|Die Wohnung hat 75 Quadratmeter.|Daire 75 metrekare.
+A2|Konut ve taşınma|die Möbel|(sadece çoğul)|mobilya|Wir brauchen neue Möbel.|Yeni mobilyaya ihtiyacımız var.
+A2|Konut ve taşınma|der Sessel|die Sessel|koltuk (tekli)|Der Opa sitzt im Sessel.|Dede koltukta oturuyor.
+A2|Konut ve taşınma|der Schreibtisch|die Schreibtische|çalışma masası|Mein Schreibtisch steht am Fenster.|Çalışma masam pencerenin önünde.
+A2|Konut ve taşınma|der Vorhang|die Vorhänge|perde|Mach bitte die Vorhänge zu.|Lütfen perdeleri kapat.
+A2|Konut ve taşınma|das Kissen|die Kissen|yastık|Auf dem Sofa liegen viele Kissen.|Kanepede çok yastık var.
+A2|Konut ve taşınma|die Decke|die Decken|battaniye; tavan|Mir ist kalt, gib mir eine Decke.|Üşüyorum, bana bir battaniye ver.
+A2|Konut ve taşınma|die Steckdose|die Steckdosen|priz|Wo ist hier eine Steckdose?|Burada priz nerede?
+A2|Konut ve taşınma|der Wasserhahn|die Wasserhähne|musluk|Der Wasserhahn tropft.|Musluk damlıyor.
+A2|Konut ve taşınma|die Spülmaschine|die Spülmaschinen|bulaşık makinesi|Räum bitte die Spülmaschine aus.|Lütfen bulaşık makinesini boşalt.
+A2|Konut ve taşınma|die Mikrowelle|die Mikrowellen|mikrodalga|Ich wärme die Suppe in der Mikrowelle.|Çorbayı mikrodalgada ısıtıyorum.
+A2|Konut ve taşınma|der Staubsauger|die Staubsauger|elektrikli süpürge|Der Staubsauger ist sehr laut.|Süpürge çok gürültülü.
+A2|Konut ve taşınma|die Hausordnung|die Hausordnungen|bina kuralları|Laut Hausordnung ist ab 22 Uhr Ruhe.|Bina kurallarına göre saat 22'den sonra sessizlik var.
+A2|Konut ve taşınma|der Umzug|die Umzüge|taşınma|Der Umzug war sehr anstrengend.|Taşınma çok yorucuydu.
+A2|Konut ve taşınma|einziehen|zieht ein, zog ein, ist eingezogen|(eve) taşınmak|Wir ziehen am ersten März ein.|Bir martta eve taşınıyoruz.
+A2|Konut ve taşınma|vermieten|vermietet, vermietete, hat vermietet|kiraya vermek|Er vermietet seine Wohnung an Studenten.|Dairesini öğrencilere kiraya veriyor.
+A2|Konut ve taşınma|renovieren|renoviert, renovierte, hat renoviert|tadilat yapmak|Wir renovieren das Bad.|Banyoyu yeniliyoruz.
+A2|Konut ve taşınma|einrichten|richtet ein, richtete ein, hat eingerichtet|döşemek; kurmak|Sie hat die Wohnung schön eingerichtet.|Daireyi güzel döşemiş.
+A2|Konut ve taşınma|waschen|wäscht, wusch, hat gewaschen|yıkamak|Ich wasche die Wäsche am Sonntag.|Çamaşırları pazar yıkarım.
+A2|Konut ve taşınma|bügeln|bügelt, bügelte, hat gebügelt|ütülemek|Ich muss noch meine Hemden bügeln.|Daha gömleklerimi ütülemem lazım.
+A2|Konut ve taşınma|spülen|spült, spülte, hat gespült|bulaşık yıkamak; durulamak|Wer spült heute?|Bugün bulaşığı kim yıkıyor?
+A2|Konut ve taşınma|möbliert|(sıfat)|eşyalı|Ich suche eine möblierte Wohnung.|Eşyalı bir daire arıyorum.
+A2|Konut ve taşınma|zentral|zentraler, am zentralsten|merkezi|Die Wohnung liegt sehr zentral.|Daire çok merkezi bir yerde.
+A2|Konut ve taşınma|gemeinsam|(sıfat)|ortak, birlikte|Wir haben eine gemeinsame Küche.|Ortak bir mutfağımız var.
+A2|Konut ve taşınma|die Wohngemeinschaft|die Wohngemeinschaften|paylaşımlı ev (WG)|Ich wohne in einer Wohngemeinschaft.|Paylaşımlı bir evde oturuyorum.
+A2|Konut ve taşınma|der Lärm|(çoğulu yok)|gürültü|Der Lärm von der Straße stört mich.|Sokaktan gelen gürültü beni rahatsız ediyor.
+A2|Konut ve taşınma|stören|stört, störte, hat gestört|rahatsız etmek|Störe ich?|Rahatsız ediyor muyum?
+A2|Konut ve taşınma|der Briefkasten|die Briefkästen|posta kutusu|Im Briefkasten liegt ein Brief.|Posta kutusunda bir mektup var.
+A2|Konut ve taşınma|die Klingel|die Klingeln|zil|Die Klingel funktioniert nicht.|Zil çalışmıyor.
+A2|Konut ve taşınma|klingeln|klingelt, klingelte, hat geklingelt|zili çalmak; çalmak|Es klingelt an der Tür.|Kapı çalıyor.
+A2|Konut ve taşınma|die Terrasse|die Terrassen|teras|Wir grillen auf der Terrasse.|Terasta mangal yapıyoruz.
+A2|Konut ve taşınma|die Garage|die Garagen|garaj|Das Auto steht in der Garage.|Araba garajda.
+A2|Konut ve taşınma|das Hochhaus|die Hochhäuser|gökdelen, yüksek bina|Wir wohnen im zehnten Stock eines Hochhauses.|Yüksek bir binanın onuncu katında oturuyoruz.
+A2|Konut ve taşınma|der Stadtteil|die Stadtteile|semt|In welchem Stadtteil wohnst du?|Hangi semtte oturuyorsun?
+A2|Konut ve taşınma|die Umgebung|die Umgebungen|çevre, yakın civar|In der Umgebung gibt es viele Geschäfte.|Civarda birçok dükkân var.
+A2|İş ve başvuru|die Bewerbung|die Bewerbungen|iş başvurusu|Ich schreibe eine Bewerbung.|Bir iş başvurusu yazıyorum.
+A2|İş ve başvuru|sich bewerben|bewirbt sich, bewarb sich, hat sich beworben|başvurmak|Ich bewerbe mich um die Stelle.|Pozisyona başvuruyorum.
+A2|İş ve başvuru|die Stelle|die Stellen|pozisyon; yer|Die Stelle ist noch frei.|Pozisyon hâlâ boş.
+A2|İş ve başvuru|der Lebenslauf|die Lebensläufe|özgeçmiş|Schicken Sie uns Ihren Lebenslauf.|Bize özgeçmişinizi gönderin.
+A2|İş ve başvuru|das Vorstellungsgespräch|die Vorstellungsgespräche|iş görüşmesi|Morgen habe ich ein Vorstellungsgespräch.|Yarın bir iş görüşmem var.
+A2|İş ve başvuru|die Erfahrung|die Erfahrungen|deneyim|Ich habe fünf Jahre Erfahrung.|Beş yıllık deneyimim var.
+A2|İş ve başvuru|die Ausbildung|die Ausbildungen|mesleki eğitim|Sie macht eine Ausbildung als Köchin.|Aşçılık eğitimi alıyor.
+A2|İş ve başvuru|das Zeugnis|die Zeugnisse|karne; bonservis|Bitte legen Sie Ihre Zeugnisse bei.|Lütfen belgelerinizi ekleyin.
+A2|İş ve başvuru|das Gehalt|die Gehälter|maaş|Das Gehalt ist gut.|Maaş iyi.
+A2|İş ve başvuru|der Lohn|die Löhne|ücret|Der Lohn wird am Monatsende bezahlt.|Ücret ay sonunda ödenir.
+A2|İş ve başvuru|die Arbeitszeit|die Arbeitszeiten|çalışma saati|Die Arbeitszeiten sind flexibel.|Çalışma saatleri esnek.
+A2|İş ve başvuru|die Teilzeit|(çoğulu yok)|yarı zamanlı|Sie arbeitet in Teilzeit.|Yarı zamanlı çalışıyor.
+A2|İş ve başvuru|die Vollzeit|(çoğulu yok)|tam zamanlı|Ich suche eine Stelle in Vollzeit.|Tam zamanlı bir iş arıyorum.
+A2|İş ve başvuru|der Arbeitgeber|die Arbeitgeber|işveren|Mein Arbeitgeber zahlt das Ticket.|İşverenim bileti ödüyor.
+A2|İş ve başvuru|der Arbeitnehmer|die Arbeitnehmer|çalışan, işçi|Arbeitnehmer haben ein Recht auf Urlaub.|Çalışanların izin hakkı vardır.
+A2|İş ve başvuru|der Kunde|die Kunden|müşteri|Der Kunde ist König.|Müşteri her zaman haklıdır.
+A2|İş ve başvuru|die Besprechung|die Besprechungen|toplantı, görüşme|Die Besprechung beginnt um zehn.|Toplantı onda başlıyor.
+A2|İş ve başvuru|das Projekt|die Projekte|proje|Wir arbeiten an einem neuen Projekt.|Yeni bir proje üzerinde çalışıyoruz.
+A2|İş ve başvuru|die Abteilung|die Abteilungen|bölüm, departman|In welcher Abteilung arbeiten Sie?|Hangi bölümde çalışıyorsunuz?
+A2|İş ve başvuru|der Vertrag|die Verträge|sözleşme|Der Vertrag ist befristet.|Sözleşme süreli.
+A2|İş ve başvuru|die Kündigung|die Kündigungen|fesih, işten çıkış|Er hat die Kündigung bekommen.|İşten çıkarıldı.
+A2|İş ve başvuru|kündigen|kündigt, kündigte, hat gekündigt|istifa etmek; feshetmek|Ich habe gestern gekündigt.|Dün istifa ettim.
+A2|İş ve başvuru|arbeitslos|(sıfat)|işsiz|Er ist seit drei Monaten arbeitslos.|Üç aydır işsiz.
+A2|İş ve başvuru|selbstständig|(sıfat)|serbest çalışan|Ich möchte mich selbstständig machen.|Kendi işimi kurmak istiyorum.
+A2|İş ve başvuru|erledigen|erledigt, erledigte, hat erledigt|halletmek|Das erledige ich sofort.|Bunu hemen hallediyorum.
+A2|İş ve başvuru|organisieren|organisiert, organisierte, hat organisiert|düzenlemek, organize etmek|Wer organisiert die Feier?|Kutlamayı kim düzenliyor?
+A2|İş ve başvuru|vorbereiten|bereitet vor, bereitete vor, hat vorbereitet|hazırlamak|Ich bereite die Präsentation vor.|Sunumu hazırlıyorum.
+A2|İş ve başvuru|die Präsentation|die Präsentationen|sunum|Die Präsentation war sehr gut.|Sunum çok iyiydi.
+A2|İş ve başvuru|der Drucker|die Drucker|yazıcı|Der Drucker hat kein Papier mehr.|Yazıcıda kâğıt kalmadı.
+A2|İş ve başvuru|drucken|druckt, druckte, hat gedruckt|yazdırmak|Kannst du das Dokument drucken?|Belgeyi yazdırabilir misin?
+A2|İş ve başvuru|die Datei|die Dateien|dosya (bilgisayar)|Ich schicke dir die Datei per E-Mail.|Dosyayı sana e-postayla gönderiyorum.
+A2|İş ve başvuru|speichern|speichert, speicherte, hat gespeichert|kaydetmek|Vergiss nicht, die Datei zu speichern.|Dosyayı kaydetmeyi unutma.
+A2|İş ve başvuru|das Passwort|die Passwörter|şifre|Ich habe mein Passwort vergessen.|Şifremi unuttum.
+A2|İş ve başvuru|die Kantine|die Kantinen|yemekhane|Mittags essen wir in der Kantine.|Öğlen yemekhanede yiyoruz.
+A2|İş ve başvuru|die Überstunde|die Überstunden|fazla mesai|Diese Woche habe ich viele Überstunden gemacht.|Bu hafta çok fazla mesai yaptım.
+A2|İş ve başvuru|der Feierabend|die Feierabende|mesai bitişi|Um fünf habe ich Feierabend.|Beşte mesaim bitiyor.
+A2|İş ve başvuru|die Dienstreise|die Dienstreisen|iş seyahati|Nächste Woche mache ich eine Dienstreise nach München.|Gelecek hafta Münih'e iş seyahatine gidiyorum.
+A2|İş ve başvuru|absagen|sagt ab, sagte ab, hat abgesagt|iptal etmek|Das Meeting wurde abgesagt.|Toplantı iptal edildi.
+A2|İş ve başvuru|verschieben|verschiebt, verschob, hat verschoben|ertelemek|Können wir den Termin verschieben?|Randevuyu erteleyebilir miyiz?
+A2|İş ve başvuru|vereinbaren|vereinbart, vereinbarte, hat vereinbart|kararlaştırmak|Wir haben einen Termin vereinbart.|Bir randevu kararlaştırdık.
+A2|İş ve başvuru|zuständig|(sıfat)|sorumlu, yetkili|Wer ist dafür zuständig?|Bundan kim sorumlu?
+A2|İş ve başvuru|erreichen|erreicht, erreichte, hat erreicht|ulaşmak|Ich kann ihn telefonisch nicht erreichen.|Ona telefonla ulaşamıyorum.
+A2|İş ve başvuru|die Erlaubnis|die Erlaubnisse|izin|Dafür brauchen Sie eine Erlaubnis.|Bunun için izin gerekir.
+A2|İş ve başvuru|der Praktikant|die Praktikanten|stajyer|Der Praktikant bleibt drei Monate.|Stajyer üç ay kalıyor.
+A2|İş ve başvuru|das Praktikum|die Praktika|staj|Ich mache ein Praktikum bei einer Bank.|Bir bankada staj yapıyorum.
+A2|İş ve başvuru|die Branche|die Branchen|sektör|In welcher Branche arbeitest du?|Hangi sektörde çalışıyorsun?
+A2|İş ve başvuru|die Leistung|die Leistungen|performans; hizmet|Der Chef ist mit meiner Leistung zufrieden.|Şef performansımdan memnun.
+A2|İş ve başvuru|verantwortlich|(sıfat)|sorumlu|Ich bin für das Team verantwortlich.|Ekipten ben sorumluyum.
+A2|İş ve başvuru|das Team|die Teams|ekip|Unser Team besteht aus sechs Personen.|Ekibimiz altı kişiden oluşuyor.
+A2|Seyahat ve tatil|die Unterkunft|die Unterkünfte|konaklama yeri|Wir suchen eine günstige Unterkunft.|Uygun bir konaklama yeri arıyoruz.
+A2|Seyahat ve tatil|die Pension|die Pensionen|pansiyon|Wir übernachten in einer kleinen Pension.|Küçük bir pansiyonda kalıyoruz.
+A2|Seyahat ve tatil|die Jugendherberge|die Jugendherbergen|gençlik hosteli|Die Jugendherberge ist sehr günstig.|Gençlik hosteli çok ucuz.
+A2|Seyahat ve tatil|das Einzelzimmer|die Einzelzimmer|tek kişilik oda|Ich hätte gern ein Einzelzimmer.|Tek kişilik bir oda istiyorum.
+A2|Seyahat ve tatil|das Doppelzimmer|die Doppelzimmer|çift kişilik oda|Das Doppelzimmer kostet 120 Euro.|Çift kişilik oda 120 avro.
+A2|Seyahat ve tatil|die Übernachtung|die Übernachtungen|geceleme, konaklama|Der Preis gilt pro Übernachtung.|Fiyat gecelik.
+A2|Seyahat ve tatil|übernachten|übernachtet, übernachtete, hat übernachtet|gecelemek|Wir übernachten bei Freunden.|Arkadaşlarda kalıyoruz.
+A2|Seyahat ve tatil|die Halbpension|(çoğulu yok)|yarım pansiyon|Das Hotel bietet Halbpension an.|Otel yarım pansiyon sunuyor.
+A2|Seyahat ve tatil|die Rezeption|die Rezeptionen|resepsiyon|Den Schlüssel bekommen Sie an der Rezeption.|Anahtarı resepsiyondan alırsınız.
+A2|Seyahat ve tatil|die Buchung|die Buchungen|rezervasyon|Ich möchte meine Buchung ändern.|Rezervasyonumu değiştirmek istiyorum.
+A2|Seyahat ve tatil|buchen|bucht, buchte, hat gebucht|rezervasyon yapmak|Wir haben den Flug online gebucht.|Uçuşu internetten ayırttık.
+A2|Seyahat ve tatil|der Flug|die Flüge|uçuş|Der Flug dauert drei Stunden.|Uçuş üç saat sürüyor.
+A2|Seyahat ve tatil|die Abfahrt|die Abfahrten|kalkış (kara)|Die Abfahrt ist um 7:15 Uhr.|Kalkış 7:15'te.
+A2|Seyahat ve tatil|die Ankunft|die Ankünfte|varış|Die Ankunft ist für 18 Uhr geplant.|Varış saat 18 için planlanmış.
+A2|Seyahat ve tatil|der Abflug|die Abflüge|kalkış (uçak)|Der Abflug verzögert sich um eine Stunde.|Uçağın kalkışı bir saat gecikiyor.
+A2|Seyahat ve tatil|die Verspätung|die Verspätungen|gecikme, rötar|Der Zug hat zwanzig Minuten Verspätung.|Trenin yirmi dakika rötarı var.
+A2|Seyahat ve tatil|das Gepäck|(çoğulu yok)|bagaj|Wie viel Gepäck darf ich mitnehmen?|Yanıma ne kadar bagaj alabilirim?
+A2|Seyahat ve tatil|der Rucksack|die Rucksäcke|sırt çantası|Ich reise nur mit einem Rucksack.|Sadece bir sırt çantasıyla seyahat ediyorum.
+A2|Seyahat ve tatil|der Ausweis|die Ausweise|kimlik kartı|Zeigen Sie bitte Ihren Ausweis.|Lütfen kimliğinizi gösterin.
+A2|Seyahat ve tatil|das Visum|die Visa|vize|Für die Reise brauche ich ein Visum.|Seyahat için vizeye ihtiyacım var.
+A2|Seyahat ve tatil|die Grenze|die Grenzen|sınır|An der Grenze gab es eine Kontrolle.|Sınırda kontrol vardı.
+A2|Seyahat ve tatil|der Zoll|die Zölle|gümrük|Am Zoll mussten wir lange warten.|Gümrükte uzun süre beklemek zorunda kaldık.
+A2|Seyahat ve tatil|der Reiseführer|die Reiseführer|rehber (kitap/kişi)|Der Reiseführer erklärt die Geschichte der Stadt.|Rehber şehrin tarihini anlatıyor.
+A2|Seyahat ve tatil|die Sehenswürdigkeit|die Sehenswürdigkeiten|görülmeye değer yer|Der Dom ist die wichtigste Sehenswürdigkeit.|Katedral en önemli görülecek yer.
+A2|Seyahat ve tatil|besichtigen|besichtigt, besichtigte, hat besichtigt|gezmek (yer)|Morgen besichtigen wir das Schloss.|Yarın sarayı geziyoruz.
+A2|Seyahat ve tatil|die Stadtrundfahrt|die Stadtrundfahrten|şehir turu (araçla)|Wir machen eine Stadtrundfahrt mit dem Bus.|Otobüsle şehir turu yapıyoruz.
+A2|Seyahat ve tatil|die Führung|die Führungen|rehberli tur|Die Führung beginnt um 11 Uhr.|Rehberli tur saat 11'de başlıyor.
+A2|Seyahat ve tatil|der Tourist|die Touristen|turist|Im Sommer kommen viele Touristen.|Yazın çok turist geliyor.
+A2|Seyahat ve tatil|das Ausland|(çoğulu yok)|yurt dışı|Ich möchte im Ausland arbeiten.|Yurt dışında çalışmak istiyorum.
+A2|Seyahat ve tatil|die Insel|die Inseln|ada|Wir fahren auf eine griechische Insel.|Bir Yunan adasına gidiyoruz.
+A2|Seyahat ve tatil|die Küste|die Küsten|kıyı, sahil|Wir fahren an die Küste.|Sahile gidiyoruz.
+A2|Seyahat ve tatil|die Postkarte|die Postkarten|kartpostal|Ich schicke dir eine Postkarte aus Rom.|Sana Roma'dan kartpostal gönderiyorum.
+A2|Seyahat ve tatil|das Andenken|die Andenken|hatıra (eşya)|Ich kaufe ein Andenken für meine Mutter.|Annem için bir hatıra alıyorum.
+A2|Seyahat ve tatil|der Stadtplan|die Stadtpläne|şehir haritası|Hast du einen Stadtplan?|Şehir haritan var mı?
+A2|Seyahat ve tatil|die Landkarte|die Landkarten|harita|Auf der Landkarte ist das Dorf nicht zu sehen.|Köy haritada görünmüyor.
+A2|Seyahat ve tatil|der Campingplatz|die Campingplätze|kamp alanı|Wir zelten auf einem Campingplatz am See.|Göl kenarındaki bir kamp alanında çadır kuruyoruz.
+A2|Seyahat ve tatil|das Zelt|die Zelte|çadır|Das Zelt ist schnell aufgebaut.|Çadır çabuk kuruluyor.
+A2|Seyahat ve tatil|packen|packt, packte, hat gepackt|toplamak (bavul)|Hast du schon deinen Koffer gepackt?|Bavulunu topladın mı?
+A2|Seyahat ve tatil|sich erholen|erholt sich, erholte sich, hat sich erholt|dinlenmek|Im Urlaub möchte ich mich erholen.|Tatilde dinlenmek istiyorum.
+A2|Seyahat ve tatil|die Erholung|(çoğulu yok)|dinlenme|Ich brauche dringend Erholung.|Acilen dinlenmeye ihtiyacım var.
+A2|Seyahat ve tatil|verpassen|verpasst, verpasste, hat verpasst|kaçırmak|Ich habe den Zug verpasst.|Treni kaçırdım.
+A2|Seyahat ve tatil|landen|landet, landete, ist gelandet|inmek (uçak)|Das Flugzeug ist pünktlich gelandet.|Uçak zamanında indi.
+A2|Seyahat ve tatil|starten|startet, startete, ist gestartet|kalkmak (uçak); başlatmak|Das Flugzeug startet in zehn Minuten.|Uçak on dakika sonra kalkıyor.
+A2|Seyahat ve tatil|die Hin- und Rückfahrt|die Hin- und Rückfahrten|gidiş-dönüş|Eine Hin- und Rückfahrt nach Salzburg, bitte.|Salzburg'a bir gidiş-dönüş lütfen.
+A2|Seyahat ve tatil|die Durchsage|die Durchsagen|anons|Bitte achten Sie auf die Durchsagen.|Lütfen anonslara dikkat edin.
+A2|Seyahat ve tatil|der Schalter|die Schalter|gişe; düğme|Tickets gibt es am Schalter.|Biletler gişede.
+A2|Seyahat ve tatil|der Automat|die Automaten|otomat|Der Fahrkartenautomat nimmt keine Karten.|Bilet otomatı kart kabul etmiyor.

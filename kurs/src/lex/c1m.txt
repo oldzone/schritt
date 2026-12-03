@@ -1,0 +1,104 @@
+C1|Finans ve hukuk (C1)|die Bürgschaft|die Bürgschaften|kefalet|Meine Eltern haben die Bürgschaft übernommen.|Annemle babam kefil oldu.
+C1|Finans ve hukuk (C1)|der Bürge|die Bürgen|kefil|Für den Kredit braucht man einen Bürgen.|Kredi için bir kefil gerekiyor.
+C1|Finans ve hukuk (C1)|die Tilgung|die Tilgungen|anapara ödemesi, itfa|Die Tilgung des Kredits dauert 20 Jahre.|Kredinin geri ödemesi 20 yıl sürüyor.
+C1|Finans ve hukuk (C1)|das Darlehen|die Darlehen|borç, kredi|Die Bank hat uns ein Darlehen gegeben.|Banka bize kredi verdi.
+C1|Finans ve hukuk (C1)|der Gläubiger|die Gläubiger|alacaklı|Die Gläubiger wollen ihr Geld zurück.|Alacaklılar paralarını geri istiyor.
+C1|Finans ve hukuk (C1)|der Schuldner|die Schuldner|borçlu|Der Schuldner kann nicht zahlen.|Borçlu ödeyemiyor.
+C1|Finans ve hukuk (C1)|die Zahlungsunfähigkeit|(çoğulu nadir)|ödeme acizliği|Die Firma meldete Zahlungsunfähigkeit an.|Firma ödeme acizliği bildirdi.
+C1|Finans ve hukuk (C1)|das Eigenkapital|(çoğulu nadir)|öz sermaye|Für den Kredit braucht man 20 Prozent Eigenkapital.|Kredi için yüzde 20 öz sermaye gerekiyor.
+C1|Finans ve hukuk (C1)|das Fremdkapital|(çoğulu nadir)|yabancı sermaye (borç)|Das Unternehmen arbeitet viel mit Fremdkapital.|Şirket çok borçla çalışıyor.
+C1|Finans ve hukuk (C1)|die Konjunkturflaute|die Konjunkturflauten|ekonomik durgunluk|Wegen der Konjunkturflaute stellt niemand ein.|Ekonomik durgunluk yüzünden kimse eleman almıyor.
+C1|Finans ve hukuk (C1)|die Teuerungsrate|die Teuerungsraten|enflasyon oranı|Die Teuerungsrate liegt bei vier Prozent.|Enflasyon oranı yüzde dört.
+C1|Finans ve hukuk (C1)|die Abwertung|die Abwertungen|devalüasyon|Die Abwertung der Lira macht Importe teuer.|Liranın değer kaybı ithalatı pahalılaştırıyor.
+C1|Finans ve hukuk (C1)|die Aufwertung|die Aufwertungen|değer kazanma|Die Aufwertung des Euro belastet den Export.|Avronun değer kazanması ihracatı zorluyor.
+C1|Finans ve hukuk (C1)|das Handelsabkommen|die Handelsabkommen|ticaret anlaşması|Die EU hat ein Handelsabkommen mit Japan.|AB'nin Japonya ile ticaret anlaşması var.
+C1|Finans ve hukuk (C1)|die Marktwirtschaft|(çoğulu nadir)|piyasa ekonomisi|Deutschland hat eine soziale Marktwirtschaft.|Almanya'da sosyal piyasa ekonomisi var.
+C1|Finans ve hukuk (C1)|die Planwirtschaft|(çoğulu nadir)|planlı ekonomi|In der DDR gab es eine Planwirtschaft.|Doğu Almanya'da planlı ekonomi vardı.
+C1|Finans ve hukuk (C1)|der Kapitalismus|(çoğulu yok)|kapitalizm|Der Kapitalismus hat viele Kritiker.|Kapitalizmin çok eleştirmeni var.
+C1|Finans ve hukuk (C1)|der Sozialismus|(çoğulu yok)|sosyalizm|Der Sozialismus ist eine politische Ideologie.|Sosyalizm siyasi bir ideoloji.
+C1|Finans ve hukuk (C1)|die Schattenwirtschaft|(çoğulu nadir)|kayıt dışı ekonomi|Die Schattenwirtschaft ist schwer zu messen.|Kayıt dışı ekonomiyi ölçmek zor.
+C1|Finans ve hukuk (C1)|die Steuerhinterziehung|die Steuerhinterziehungen|vergi kaçırma|Steuerhinterziehung ist eine Straftat.|Vergi kaçırma bir suçtur.
+C1|Finans ve hukuk (C1)|die Geldwäsche|(çoğulu yok)|kara para aklama|Die Bank wird der Geldwäsche verdächtigt.|Banka kara para aklamakla şüpheleniliyor.
+C1|Finans ve hukuk (C1)|die Veruntreuung|die Veruntreuungen|zimmet|Er wurde wegen Veruntreuung angeklagt.|Zimmetten yargılandı.
+C1|Finans ve hukuk (C1)|die Anhörung|die Anhörungen|duruşma, dinleme|Die Anhörung findet nächste Woche statt.|Dinleme gelecek hafta yapılacak.
+C1|Finans ve hukuk (C1)|die Vorladung|die Vorladungen|celp|Er hat eine Vorladung vom Gericht bekommen.|Mahkemeden celp aldı.
+C1|Finans ve hukuk (C1)|die Aussageverweigerung|(çoğulu nadir)|ifade vermeyi reddetme|Er hat das Recht auf Aussageverweigerung.|İfade vermeyi reddetme hakkı var.
+C1|Finans ve hukuk (C1)|die Beschlagnahme|die Beschlagnahmen|el koyma|Die Polizei ordnete die Beschlagnahme an.|Polis el koyma emri verdi.
+C1|Finans ve hukuk (C1)|beschlagnahmen|beschlagnahmt, beschlagnahmte, hat beschlagnahmt|el koymak|Die Ware wurde beschlagnahmt.|Mallara el konuldu.
+C1|Finans ve hukuk (C1)|die Begnadigung|die Begnadigungen|af (bireysel)|Der Präsident lehnte die Begnadigung ab.|Cumhurbaşkanı affı reddetti.
+C1|Finans ve hukuk (C1)|die Amnestie|die Amnestien|genel af|Die Regierung erließ eine Amnestie.|Hükümet genel af çıkardı.
+C1|Finans ve hukuk (C1)|der Ermessensspielraum|die Ermessensspielräume|takdir payı|Die Behörde hat einen Ermessensspielraum.|Makamın takdir payı var.
+C1|Finans ve hukuk (C1)|der Amtsschimmel|(çoğulu yok)|kırtasiyecilik (deyim)|Hier regiert der Amtsschimmel.|Burada kırtasiyecilik hüküm sürüyor.
+C1|Finans ve hukuk (C1)|der Behördengang|die Behördengänge|resmi daire işlemi|Ich habe heute viele Behördengänge.|Bugün resmi dairelerde çok işim var.
+C1|Finans ve hukuk (C1)|der Zuschlag|die Zuschläge|ek ücret; ihale onayı|Die Firma hat den Zuschlag bekommen.|Firma ihaleyi kazandı.
+C1|İletişim ve müzakere|das Fingerspitzengefühl|(çoğulu yok)|incelik, sezgi|Für diese Aufgabe braucht man Fingerspitzengefühl.|Bu görev için incelik gerekir.
+C1|İletişim ve müzakere|die Gesprächsführung|(çoğulu nadir)|görüşme yönetimi|Die Gesprächsführung war professionell.|Görüşme yönetimi profesyoneldi.
+C1|İletişim ve müzakere|die Verhandlungsbasis|(çoğulu nadir)|pazarlık zemini|Der Preis ist Verhandlungsbasis.|Fiyat pazarlığa açık.
+C1|İletişim ve müzakere|die Gegenleistung|die Gegenleistungen|karşılık, mukabil|Was bekomme ich als Gegenleistung?|Karşılığında ne alacağım?
+C1|İletişim ve müzakere|die Deeskalation|die Deeskalationen|gerginliği azaltma|Die Polizei setzt auf Deeskalation.|Polis gerginliği azaltmaya çalışıyor.
+C1|İletişim ve müzakere|das Ultimatum|die Ultimaten|ültimatom|Er hat mir ein Ultimatum gestellt.|Bana ültimatom verdi.
+C1|İletişim ve müzakere|der Vermittler|die Vermittler|arabulucu|Ein Vermittler soll den Streit lösen.|Bir arabulucu anlaşmazlığı çözmeli.
+C1|İletişim ve müzakere|die Gegendarstellung|die Gegendarstellungen|cevap hakkı (basında)|Die Zeitung muss eine Gegendarstellung drucken.|Gazete cevap hakkı metnini basmak zorunda.
+C1|İletişim ve müzakere|die Taktik|die Taktiken|taktik|Das ist eine geschickte Taktik.|Bu akıllıca bir taktik.
+C1|İletişim ve müzakere|die Verschleierung|die Verschleierungen|örtbas etme|Die Verschleierung der Fakten wurde aufgedeckt.|Gerçeklerin örtbas edilmesi ortaya çıkarıldı.
+C1|Duygular (C1)|die Beklommenheit|(çoğulu yok)|içi daralma|Ich spürte eine gewisse Beklommenheit.|İçimde bir daralma hissettim.
+C1|Duygular (C1)|die Melancholie|(çoğulu nadir)|melankoli|Im Herbst überkommt mich oft Melancholie.|Sonbaharda sık sık melankoliye kapılırım.
+C1|Duygular (C1)|die Euphorie|(çoğulu nadir)|coşku|Nach dem Sieg herrschte Euphorie.|Zaferden sonra coşku vardı.
+C1|Duygular (C1)|die Verbitterung|(çoğulu nadir)|acılaşma, küskünlük|Seine Verbitterung ist verständlich.|Küskünlüğü anlaşılır.
+C1|Duygular (C1)|der Groll|(çoğulu yok)|kin|Er hegt einen Groll gegen seinen Bruder.|Kardeşine karşı kin besliyor.
+C1|Duygular (C1)|die Häme|(çoğulu yok)|hainlik, kötü niyetli alay|Die Häme in seiner Stimme war deutlich.|Sesindeki alaycılık belirgindi.
+C1|Duygular (C1)|die Schadenfreude|(çoğulu yok)|başkasının zararına sevinme|Schadenfreude ist die schönste Freude, sagt man.|Derler ki en güzel sevinç başkasının zararına sevinmektir.
+C1|Duygular (C1)|die Missgunst|(çoğulu yok)|çekememezlik|Missgunst vergiftet das Arbeitsklima.|Çekememezlik çalışma ortamını zehirler.
+C1|Duygular (C1)|die Verlegenheit|die Verlegenheiten|mahcubiyet; sıkıntı|Er brachte mich in Verlegenheit.|Beni mahcup etti.
+C1|Duygular (C1)|die Unbefangenheit|(çoğulu yok)|rahatlık, önyargısızlık|Kinder haben eine natürliche Unbefangenheit.|Çocukların doğal bir rahatlığı var.
+C1|Duygular (C1)|die Rührung|(çoğulu yok)|duygulanma|Sie weinte vor Rührung.|Duygulanmaktan ağladı.
+C1|Duygular (C1)|die Ehrfurcht|(çoğulu yok)|derin saygı, huşu|Vor der Natur habe ich große Ehrfurcht.|Doğaya karşı derin bir saygım var.
+C1|Duygular (C1)|die Besessenheit|(çoğulu nadir)|takıntı|Seine Besessenheit vom Erfolg ist ungesund.|Başarı takıntısı sağlıksız.
+C1|Duygular (C1)|die Verdrossenheit|(çoğulu yok)|bezginlik|Die Verdrossenheit der Wähler wächst.|Seçmenlerin bezginliği artıyor.
+C1|Duygular (C1)|die Politikverdrossenheit|(çoğulu yok)|siyasetten bıkkınlık|Die Politikverdrossenheit ist ein Problem für die Demokratie.|Siyasetten bıkkınlık demokrasi için bir sorun.
+C1|Toplum (C1)|die Disruption|die Disruptionen|yıkıcı değişim|Die Digitalisierung führt zu Disruption.|Dijitalleşme yıkıcı değişime yol açıyor.
+C1|Toplum (C1)|der Überwachungsstaat|die Überwachungsstaaten|gözetim devleti|Viele fürchten einen Überwachungsstaat.|Birçok kişi bir gözetim devletinden korkuyor.
+C1|Toplum (C1)|die Datensouveränität|(çoğulu yok)|veri egemenliği|Europa kämpft um Datensouveränität.|Avrupa veri egemenliği için mücadele ediyor.
+C1|Toplum (C1)|die Anonymität|(çoğulu nadir)|anonimlik|Im Internet schützt die Anonymität auch Täter.|İnternette anonimlik failleri de korur.
+C1|Toplum (C1)|die Technikfolgenabschätzung|(çoğulu nadir)|teknoloji etki değerlendirmesi|Die Technikfolgenabschätzung ist eine wissenschaftliche Disziplin.|Teknoloji etki değerlendirmesi bilimsel bir disiplin.
+C1|Toplum (C1)|die Ethikkommission|die Ethikkommissionen|etik kurulu|Die Ethikkommission hat die Studie genehmigt.|Etik kurulu araştırmayı onayladı.
+C1|Toplum (C1)|die Forschungsfreiheit|(çoğulu yok)|araştırma özgürlüğü|Die Forschungsfreiheit ist im Grundgesetz garantiert.|Araştırma özgürlüğü anayasada güvence altında.
+C1|Toplum (C1)|die Wissensgesellschaft|(çoğulu nadir)|bilgi toplumu|In der Wissensgesellschaft ist Bildung entscheidend.|Bilgi toplumunda eğitim belirleyicidir.
+C1|Toplum (C1)|das Expertenwissen|(çoğulu yok)|uzman bilgisi|Dafür braucht man Expertenwissen.|Bunun için uzman bilgisi gerekir.
+C1|Toplum (C1)|die Halbwertszeit|die Halbwertszeiten|yarılanma ömrü|Die Halbwertszeit von Wissen wird kürzer.|Bilginin yarılanma ömrü kısalıyor.
+C1|Edebiyat|die Erzählperspektive|die Erzählperspektiven|anlatı bakış açısı|Die Erzählperspektive wechselt im Roman.|Romanda anlatı bakış açısı değişiyor.
+C1|Edebiyat|der Antagonist|die Antagonisten|kötü karakter, karşıt kahraman|Der Antagonist ist ein reicher Fabrikant.|Karşıt karakter zengin bir fabrikatör.
+C1|Edebiyat|der Spannungsbogen|die Spannungsbögen|gerilim eğrisi|Der Spannungsbogen des Films ist gut aufgebaut.|Filmin gerilim eğrisi iyi kurulmuş.
+C1|Edebiyat|die Rückblende|die Rückblenden|geriye dönüş (flashback)|Der Film arbeitet mit vielen Rückblenden.|Film çok geriye dönüş kullanıyor.
+C1|Edebiyat|das Leitmotiv|die Leitmotive|ana motif|Die Einsamkeit ist das Leitmotiv des Buches.|Yalnızlık kitabın ana motifi.
+C1|Edebiyat|das Stilmittel|die Stilmittel|üslup aracı|Die Metapher ist ein wichtiges Stilmittel.|Metafor önemli bir üslup aracıdır.
+C1|Edebiyat|der Reim|die Reime|kafiye|Das Gedicht hat keinen Reim.|Şiirde kafiye yok.
+C1|Edebiyat|die Strophe|die Strophen|kıta (şiir)|Das Gedicht hat vier Strophen.|Şiirin dört kıtası var.
+C1|Edebiyat|der Vers|die Verse|dize|Lies bitte den letzten Vers.|Lütfen son dizeyi oku.
+C1|Edebiyat|die Lyrik|(çoğulu yok)|şiir sanatı|Rilke ist ein Meister der Lyrik.|Rilke şiir sanatının bir ustası.
+C1|Edebiyat|die Prosa|(çoğulu yok)|düzyazı|Er schreibt Lyrik und Prosa.|Şiir ve düzyazı yazıyor.
+C1|Edebiyat|das Drama|die Dramen|dram; tiyatro eseri|Schiller schrieb viele Dramen.|Schiller çok tiyatro eseri yazdı.
+C1|Edebiyat|die Tragödie|die Tragödien|trajedi|Das Stück ist eine Tragödie.|Oyun bir trajedi.
+C1|Edebiyat|die Komödie|die Komödien|komedi|Wir sehen heute eine Komödie.|Bugün bir komedi izliyoruz.
+C1|Edebiyat|die Satire|die Satiren|hiciv|Die Sendung ist eine politische Satire.|Program siyasi bir hiciv.
+C1|Edebiyat|die Parodie|die Parodien|parodi|Der Film ist eine Parodie auf Horrorfilme.|Film korku filmlerinin bir parodisi.
+C1|Edebiyat|das Pathos|(çoğulu yok)|aşırı duygusallık, coşku|Die Rede war voller Pathos.|Konuşma coşkuyla doluydu.
+C1|Edebiyat|der Kitsch|(çoğulu yok)|kiç, zevksiz şey|Der Film ist reiner Kitsch.|Film tamamen kiç.
+C1|Kalıp ifadeler (C1)|auf Augenhöhe|(kalıp)|eşit düzeyde|Wir verhandeln auf Augenhöhe.|Eşit düzeyde müzakere ediyoruz.
+C1|Kalıp ifadeler (C1)|im Zusammenhang mit|(kalıp)|ile bağlantılı olarak|Im Zusammenhang mit dem Unfall wurde ein Mann befragt.|Kazayla bağlantılı olarak bir adam sorgulandı.
+C1|Kalıp ifadeler (C1)|unter Berücksichtigung|(kalıp + Gen)|dikkate alınarak|Unter Berücksichtigung aller Faktoren entscheiden wir.|Tüm faktörleri dikkate alarak karar veriyoruz.
+C1|Kalıp ifadeler (C1)|mit Rücksicht auf|(kalıp)|göz önünde tutarak|Mit Rücksicht auf die Kinder bleiben wir hier.|Çocukları düşünerek burada kalıyoruz.
+C1|Kalıp ifadeler (C1)|zu Lasten von|(kalıp)|-in aleyhine, sırtından|Das geht zu Lasten der Mitarbeiter.|Bu çalışanların sırtından oluyor.
+C1|Kalıp ifadeler (C1)|etwas auf die Spitze treiben|treibt, trieb, hat getrieben|aşırıya götürmek|Er hat den Streit auf die Spitze getrieben.|Kavgayı aşırıya götürdü.
+C1|Kalıp ifadeler (C1)|den Ton angeben|gibt an, gab an, hat angegeben|söz sahibi olmak|In der Firma gibt der Chef den Ton an.|Firmada söz sahibi şef.
+C1|Kalıp ifadeler (C1)|die Oberhand gewinnen|gewinnt, gewann, hat gewonnen|üstünlük sağlamak|Am Ende gewann die Vernunft die Oberhand.|Sonunda akıl üstün geldi.
+C1|Kalıp ifadeler (C1)|etwas über Bord werfen|wirft, warf, hat geworfen|bir şeyden vazgeçmek|Wir haben den alten Plan über Bord geworfen.|Eski planı çöpe attık.
+C1|Kalıp ifadeler (C1)|die Spreu vom Weizen trennen|trennt, trennte, hat getrennt|iyiyi kötüden ayırmak|Die Prüfung trennt die Spreu vom Weizen.|Sınav iyiyi kötüden ayırıyor.
+C1|Kalıp ifadeler (C1)|sich etwas zu Herzen nehmen|nimmt, nahm, hat genommen|bir şeyi dikkate almak, kalbe almak|Nimm dir die Kritik nicht so zu Herzen.|Eleştiriyi bu kadar kafana takma.
+C1|Kalıp ifadeler (C1)|Hand in Hand gehen|geht, ging, ist gegangen|el ele gitmek|Bildung und Wohlstand gehen Hand in Hand.|Eğitim ve refah el ele gider.
+C1|Kalıp ifadeler (C1)|zu bedenken geben|gibt, gab, hat gegeben|dikkat çekmek (itiraz olarak)|Ich gebe zu bedenken, dass das teuer ist.|Bunun pahalı olduğunu hatırlatırım.
+C1|Kalıp ifadeler (C1)|außer Acht lassen|lässt, ließ, hat gelassen|göz ardı etmek|Man darf die Kosten nicht außer Acht lassen.|Maliyetler göz ardı edilmemeli.
+C1|Kalıp ifadeler (C1)|der Einwand|die Einwände|itiraz|Gibt es Einwände?|İtiraz var mı?
+C1|Kalıp ifadeler (C1)|hinauswollen auf|will hinaus, wollte hinaus, hat hinausgewollt|-i kastetmek, demeye getirmek|Worauf willst du hinaus?|Ne demeye getiriyorsun?
+C1|Kalıp ifadeler (C1)|das Vorfeld|(çoğulu nadir)|ön aşama|Im Vorfeld der Wahl gab es viele Debatten.|Seçim öncesinde çok tartışma oldu.
+C1|Kalıp ifadeler (C1)|die Reihenfolge|die Reihenfolgen|sıra|Bitte beachten Sie die Reihenfolge.|Lütfen sıraya dikkat edin.

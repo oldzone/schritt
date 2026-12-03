@@ -1,0 +1,100 @@
+B2|Karakter sıfatları|gewagt|(sıfat)|cüretkâr, riskli|Das ist ein gewagter Plan.|Bu cüretkâr bir plan.
+B2|Karakter sıfatları|hartnäckig|hartnäckiger, am hartnäckigsten|inatçı, ısrarcı|Der Husten ist sehr hartnäckig.|Öksürük çok inatçı.
+B2|Karakter sıfatları|hinreißend|(sıfat)|büyüleyici|Sie sieht hinreißend aus.|Büyüleyici görünüyor.
+B2|Karakter sıfatları|kindisch|(sıfat)|çocukça|Sein Verhalten ist kindisch.|Davranışı çocukça.
+B2|Karakter sıfatları|lächerlich|(sıfat)|gülünç|Das ist doch lächerlich!|Bu gülünç!
+B2|Karakter sıfatları|leichtsinnig|(sıfat)|düşüncesiz, pervasız|Es war leichtsinnig, ohne Helm zu fahren.|Kasksız sürmek düşüncesizlikti.
+B2|Karakter sıfatları|neidisch|(sıfat)|kıskanç|Er ist neidisch auf seinen Bruder.|Kardeşini kıskanıyor.
+B2|Karakter sıfatları|pingelig|(sıfat)|titiz (aşırı)|Sei nicht so pingelig!|Bu kadar titiz olma!
+B2|Karakter sıfatları|rätselhaft|(sıfat)|esrarengiz|Der Fall ist rätselhaft.|Olay esrarengiz.
+B2|Karakter sıfatları|redselig|(sıfat)|geveze|Mein Nachbar ist sehr redselig.|Komşum çok geveze.
+B2|Karakter sıfatları|schlagfertig|(sıfat)|hazırcevap|Sie ist sehr schlagfertig.|Çok hazırcevap.
+B2|Karakter sıfatları|sensibel|sensibler, am sensibelsten|hassas|Er ist ein sensibler Mensch.|Hassas bir insan.
+B2|Karakter sıfatları|stur|sturer, am sturesten|inatçı, dik kafalı|Sei nicht so stur!|Bu kadar inatçı olma!
+B2|Karakter sıfatları|taktvoll|(sıfat)|incelikli, nazik|Er hat taktvoll reagiert.|Nazikçe tepki verdi.
+B2|Karakter sıfatları|tüchtig|(sıfat)|becerikli, çalışkan|Sie ist eine tüchtige Mitarbeiterin.|Becerikli bir çalışan.
+B2|Karakter sıfatları|unbeschwert|(sıfat)|kaygısız|Wir hatten eine unbeschwerte Kindheit.|Kaygısız bir çocukluğumuz oldu.
+B2|Karakter sıfatları|verlegen|(sıfat)|mahcup|Er lächelte verlegen.|Mahcup bir şekilde gülümsedi.
+B2|Karakter sıfatları|verwöhnt|(sıfat)|şımarık|Das Kind ist sehr verwöhnt.|Çocuk çok şımarık.
+B2|Karakter sıfatları|wählerisch|(sıfat)|seçici|Beim Essen ist er sehr wählerisch.|Yemekte çok seçici.
+B2|Karakter sıfatları|weltoffen|(sıfat)|dünyaya açık|Wien ist eine weltoffene Stadt.|Viyana dünyaya açık bir şehir.
+B2|Karakter sıfatları|abwechslungsreich|(sıfat)|çeşitli, tekdüze olmayan|Meine Arbeit ist abwechslungsreich.|İşim çeşitlilik dolu.
+B2|Karakter sıfatları|begabt|(sıfat)|yetenekli|Sie ist musikalisch sehr begabt.|Müzikte çok yetenekli.
+B2|Karakter sıfatları|beständig|(sıfat)|kalıcı, istikrarlı|Das Wetter bleibt beständig.|Hava istikrarlı kalıyor.
+B2|Karakter sıfatları|entschlossen|(sıfat)|kararlı|Sie ist fest entschlossen.|Kesinlikle kararlı.
+B2|Karakter sıfatları|fehlerfrei|(sıfat)|hatasız|Der Text ist fehlerfrei.|Metin hatasız.
+B2|Karakter sıfatları|feinfühlig|(sıfat)|ince ruhlu|Sie ist sehr feinfühlig.|Çok ince ruhlu.
+B2|Karakter sıfatları|fortschrittlich|(sıfat)|ilerici|Das ist ein fortschrittliches Land.|Bu ilerici bir ülke.
+B2|Karakter sıfatları|gewaltig|(sıfat)|muazzam|Der Unterschied ist gewaltig.|Fark muazzam.
+B2|Karakter sıfatları|harmlos|(sıfat)|zararsız|Der Hund ist harmlos.|Köpek zararsız.
+B2|Karakter sıfatları|herausfordernd|(sıfat)|zorlayıcı|Die Aufgabe ist herausfordernd.|Görev zorlayıcı.
+B2|Karakter sıfatları|hilflos|(sıfat)|çaresiz|Ich fühlte mich hilflos.|Kendimi çaresiz hissettim.
+B2|Karakter sıfatları|kurzsichtig|(sıfat)|miyop; dar görüşlü|Diese Politik ist kurzsichtig.|Bu politika dar görüşlü.
+B2|Karakter sıfatları|lästig|(sıfat)|can sıkıcı|Die Mücken sind lästig.|Sivrisinekler can sıkıcı.
+B2|Karakter sıfatları|leistungsstark|(sıfat)|güçlü, performanslı|Der Computer ist sehr leistungsstark.|Bilgisayar çok güçlü.
+B2|Karakter sıfatları|optimistisch|optimistischer, am optimistischsten|iyimser|Ich bin optimistisch.|İyimserim.
+B2|Karakter sıfatları|pessimistisch|(sıfat)|kötümser|Sei nicht so pessimistisch!|Bu kadar kötümser olma!
+B2|Karakter sıfatları|praktikabel|(sıfat)|uygulanabilir|Die Lösung ist nicht praktikabel.|Çözüm uygulanabilir değil.
+B2|Karakter sıfatları|unverzichtbar|(sıfat)|vazgeçilmez|Das Handy ist für mich unverzichtbar.|Telefon benim için vazgeçilmez.
+B2|Karakter sıfatları|verantwortungsvoll|(sıfat)|sorumluluk sahibi|Er ist ein verantwortungsvoller Vater.|Sorumluluk sahibi bir baba.
+B2|Karakter sıfatları|zielgerichtet|(sıfat)|hedefe yönelik|Wir arbeiten zielgerichtet.|Hedefe yönelik çalışıyoruz.
+B2|Karakter sıfatları|ahnungslos|(sıfat)|habersiz|Er war völlig ahnungslos.|Tamamen habersizdi.
+B2|Karakter sıfatları|anhänglich|(sıfat)|bağlı, yapışkan|Die Katze ist sehr anhänglich.|Kedi çok sokulgan.
+B2|Karakter sıfatları|bodenständig|(sıfat)|ayakları yere basan|Sie ist trotz ihres Erfolgs bodenständig geblieben.|Başarısına rağmen ayakları yere basıyor.
+B2|Karakter sıfatları|eigenartig|(sıfat)|tuhaf|Das ist ein eigenartiger Geruch.|Bu tuhaf bir koku.
+B2|Karakter sıfatları|einfallsreich|(sıfat)|yaratıcı, becerikli|Sie ist sehr einfallsreich.|Çok yaratıcı.
+B2|Karakter sıfatları|eingebildet|(sıfat)|kendini beğenmiş|Er ist ziemlich eingebildet.|Oldukça kendini beğenmiş.
+B2|Karakter sıfatları|empört|(sıfat)|öfkeli, infial içinde|Die Bürger sind empört.|Vatandaşlar öfkeli.
+B2|Karakter sıfatları|ausgebucht|(sıfat)|dolu (rezervasyon)|Das Hotel ist ausgebucht.|Otel dolu.
+B2|Karakter sıfatları|betroffen|(sıfat)|etkilenmiş; üzgün|Viele Familien sind betroffen.|Birçok aile etkilenmiş.
+B2|Karakter sıfatları|indirekt|(sıfat)|dolaylı|Er hat es nur indirekt gesagt.|Bunu sadece dolaylı söyledi.
+B2|Karakter sıfatları|machbar|(sıfat)|yapılabilir|Das ist machbar.|Bu yapılabilir.
+B2|Karakter sıfatları|lösbar|(sıfat)|çözülebilir|Das Problem ist lösbar.|Sorun çözülebilir.
+B2|Karakter sıfatları|unvermeidbar|(sıfat)|kaçınılmaz|Verspätungen sind manchmal unvermeidbar.|Gecikmeler bazen kaçınılmaz.
+B2|Karakter sıfatları|umsetzbar|(sıfat)|uygulanabilir|Der Plan ist leicht umsetzbar.|Plan kolay uygulanabilir.
+B2|Fiiller|abgeben|gibt ab, gab ab, hat abgegeben|teslim etmek, bırakmak|Bitte geben Sie den Test ab.|Lütfen sınav kâğıdını teslim edin.
+B2|Fiiller|so tun, als ob|tut so, tat so, hat so getan|-mış gibi yapmak|Er tut so, als ob er schläft.|Uyuyormuş gibi yapıyor.
+B2|Fiiller|beinahe|(zarf)|neredeyse|Ich hätte beinahe den Zug verpasst.|Neredeyse treni kaçırıyordum.
+B2|Fiiller|die Senkung|die Senkungen|indirim, düşürme|Die Senkung der Steuern wurde beschlossen.|Vergi indirimi kararlaştırıldı.
+B2|Fiiller|die Überprüfung|die Überprüfungen|kontrol|Die Überprüfung dauert zwei Tage.|Kontrol iki gün sürüyor.
+B2|Fiiller|die Inbetriebnahme|die Inbetriebnahmen|devreye alma|Die Inbetriebnahme des neuen Systems ist im März.|Yeni sistemin devreye alınması martta.
+B2|Fiiller|ausreden|redet aus, redete aus, hat ausgeredet|sözünü bitirmek|Lass mich bitte ausreden!|Lütfen sözümü bitirmeme izin ver!
+B2|Fiiller|nachhaken|hakt nach, hakte nach, hat nachgehakt|üstüne gitmek (soruyla)|Der Journalist hakte noch einmal nach.|Gazeteci bir kez daha üstüne gitti.
+B2|Fiiller|die Rücksprache|die Rücksprachen|danışma, görüşme|Nach Rücksprache mit dem Chef sage ich zu.|Şefle görüştükten sonra kabul ediyorum.
+B2|Fiiller|hingegen|(zarf)|buna karşılık|Er mag Kaffee, sie hingegen Tee.|O kahve sever, kadın ise çay.
+B2|Fiiller|ordnungsgemäß|(sıfat)|usulüne uygun|Die Rechnung wurde ordnungsgemäß bezahlt.|Fatura usulüne uygun ödendi.
+B2|Fiiller|erteilen|erteilt, erteilte, hat erteilt|vermek (izin, bilgi)|Die Behörde hat die Genehmigung erteilt.|Makam izni verdi.
+B2|Fiiller|die Genehmigung|die Genehmigungen|izin, ruhsat|Für den Bau braucht man eine Genehmigung.|İnşaat için ruhsat gerekiyor.
+B2|Fiiller|die Beglaubigung|die Beglaubigungen|onay (noter)|Die Beglaubigung kostet zehn Euro.|Onay on avro.
+B2|Fiiller|beanstanden|beanstandet, beanstandete, hat beanstandet|itiraz etmek, kusur bulmak|Der Kunde beanstandet die Lieferung.|Müşteri teslimata itiraz ediyor.
+B2|Fiiller|die Datenschutzerklärung|die Datenschutzerklärungen|gizlilik bildirimi|Lesen Sie die Datenschutzerklärung.|Gizlilik bildirimini okuyun.
+B2|Fiiller|verharmlosen|verharmlost, verharmloste, hat verharmlost|önemsizmiş gibi göstermek|Man darf das Problem nicht verharmlosen.|Sorun hafife alınmamalı.
+B2|Fiiller|zweckmäßig|(sıfat)|amaca uygun|Die Einrichtung ist einfach, aber zweckmäßig.|Döşeme basit ama işlevsel.
+B2|Fiiller|finanzieren|finanziert, finanzierte, hat finanziert|finanse etmek|Wie finanzieren Sie das Studium?|Eğitimi nasıl finanse ediyorsunuz?
+B2|Fiiller|expandieren|expandiert, expandierte, hat expandiert|genişlemek, büyümek|Die Firma expandiert nach Asien.|Firma Asya'ya genişliyor.
+B2|Fiiller|schrumpfen|schrumpft, schrumpfte, ist geschrumpft|küçülmek|Die Wirtschaft ist geschrumpft.|Ekonomi küçüldü.
+B2|Fiiller|der Anleger|die Anleger|yatırımcı|Die Anleger sind nervös.|Yatırımcılar tedirgin.
+B2|Fiiller|der Zinssatz|die Zinssätze|faiz oranı|Der Zinssatz liegt bei drei Prozent.|Faiz oranı yüzde üç.
+B2|Fiiller|die Preissteigerung|die Preissteigerungen|fiyat artışı|Die Preissteigerungen belasten die Familien.|Fiyat artışları aileleri zorluyor.
+B2|Fiiller|der Händler|die Händler|tüccar, satıcı|Der Händler gibt mir Rabatt.|Satıcı bana indirim yapıyor.
+B2|Fiiller|der Hersteller|die Hersteller|üretici|Der Hersteller gibt drei Jahre Garantie.|Üretici üç yıl garanti veriyor.
+B2|Fiiller|die Krise|die Krisen|kriz|Die Krise trifft alle.|Kriz herkesi etkiliyor.
+B2|Fiiller|die Wirtschaftslage|(çoğulu nadir)|ekonomik durum|Die Wirtschaftslage ist angespannt.|Ekonomik durum gergin.
+B2|Fiiller|das Selbstvertrauen|(çoğulu yok)|özgüven|Sie hat viel Selbstvertrauen.|Çok özgüveni var.
+B2|Fiiller|verunsichert|(sıfat)|tedirgin, kafası karışmış|Die Verbraucher sind verunsichert.|Tüketiciler tedirgin.
+B2|Fiiller|gereizt|(sıfat)|sinirli|Er ist heute sehr gereizt.|Bugün çok sinirli.
+B2|Fiiller|skeptisch|(sıfat)|şüpheci|Ich bin skeptisch.|Şüpheliyim.
+B2|Fiiller|die Einschätzung|die Einschätzungen|değerlendirme|Wie ist Ihre Einschätzung der Lage?|Durumla ilgili değerlendirmeniz ne?
+B2|Fiiller|befürworten|befürwortet, befürwortete, hat befürwortet|desteklemek, savunmak|Ich befürworte den Vorschlag.|Öneriyi destekliyorum.
+B2|Fiiller|priorisieren|priorisiert, priorisierte, hat priorisiert|önceliklendirmek|Wir müssen die Aufgaben priorisieren.|Görevleri önceliklendirmeliyiz.
+B2|Fiiller|aufrüsten|rüstet auf, rüstete auf, hat aufgerüstet|yükseltmek (donanım); silahlanmak|Wir rüsten den Server auf.|Sunucuyu yükseltiyoruz.
+B2|Fiiller|einspielen|spielt ein, spielte ein, hat eingespielt|yüklemek (yama); hasılat getirmek|Wir spielen den Patch am Wochenende ein.|Yamayı hafta sonu yüklüyoruz.
+B2|Fiiller|die Wiederherstellung|die Wiederherstellungen|geri yükleme|Die Wiederherstellung der Daten dauerte Stunden.|Verilerin geri yüklenmesi saatler sürdü.
+B2|Fiiller|die Abstimmung|die Abstimmungen|oylama; koordinasyon|Die Abstimmung mit dem Kunden läuft.|Müşteriyle koordinasyon sürüyor.
+B2|Fiiller|der Botschafter|die Botschafter|büyükelçi|Der Botschafter hält eine Rede.|Büyükelçi konuşma yapıyor.
+B2|Fiiller|die Flucht|die Fluchten|kaçış|Die Flucht dauerte Monate.|Kaçış aylarca sürdü.
+B2|Fiiller|die Auswanderung|die Auswanderungen|göç (dışarıya)|Die Auswanderung war eine schwere Entscheidung.|Göç etmek zor bir karardı.
+B2|Fiiller|der Protest|die Proteste|protesto|Es gab heftige Proteste.|Şiddetli protestolar oldu.
+B2|Fiiller|die Kundgebung|die Kundgebungen|miting|Tausende kamen zur Kundgebung.|Mitinge binlerce kişi geldi.
+B2|Fiiller|die Behauptung|die Behauptungen|iddia|Das ist eine unbewiesene Behauptung.|Bu kanıtlanmamış bir iddia.
+B2|Fiiller|die Haftpflicht|(çoğulu nadir)|sorumluluk sigortası|Die Haftpflicht zahlt den Schaden.|Sorumluluk sigortası hasarı ödüyor.

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://oldzone.github.io/schritt/wv/schema.json",
+  "title": "Dilbaz Widget Vocabulary",
+  "$defs": {
+    "level": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1"] },
+    "wordRef": { "type": "string", "pattern": "^(A1|A2|B1|B2|C1):[0-9]+$", "description": "seviye:indeks — kalıcı kimlik" },
+    "word": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "string", "minLength": 1, "description": "kelime (artikelli)" },
+        { "type": "string", "minLength": 1, "description": "Türkçe anlam" },
+        { "type": "string", "description": "okunuş" },
+        { "type": "string", "description": "örnek cümle (boş olabilir)" },
+        { "type": "string", "description": "örnek çevirisi" },
+        { "type": "string", "description": "kategori" },
+        { "type": "array", "items": { "type": "integer", "minimum": 0 }, "maxItems": 3, "description": "ilişkili kelime indeksleri" }
+      ],
+      "minItems": 7, "maxItems": 7
+    },
+    "wordFile": {
+      "type": "object",
+      "required": ["v", "lang", "lv", "n", "w"],
+      "properties": {
+        "v": { "const": 1 },
+        "lang": { "type": "string", "enum": ["de", "en", "fr", "it"] },
+        "lv": { "$ref": "#/$defs/level" },
+        "n": { "type": "integer", "minimum": 1 },
+        "w": { "type": "array", "items": { "$ref": "#/$defs/word" } }
+      }
+    },
+    "appState": {
+      "description": "S.wv — localStorage schritt-v1 içinde",
+      "type": "object",
+      "required": ["lv", "h"],
+      "properties": {
+        "lv": { "$ref": "#/$defs/level" },
+        "h": { "type": "integer", "enum": [1, 2, 3, 4, 6, 8, 12, 24] },
+        "night": { "type": "boolean", "default": true },
+        "seen": { "type": "object", "propertyNames": { "$ref": "#/$defs/wordRef" }, "additionalProperties": { "type": "integer", "description": "unix saniye" } },
+        "from": { "type": "array", "items": { "$ref": "#/$defs/wordRef" }, "maxItems": 200, "description": "widget'tan açılanlar, en yeni sonda" },
+        "synced": { "type": "integer", "description": "son eşitleme, unix saniye" }
+      }
+    },
+    "widgetState": {
+      "description": "Scriptable FileManager.local() dilbaz-wv.json",
+      "type": "object",
+      "required": ["lv", "h", "known"],
+      "properties": {
+        "lv": { "$ref": "#/$defs/level" },
+        "h": { "type": "integer" },
+        "night": { "type": "boolean" },
+        "known": { "type": "array", "items": { "type": "integer", "minimum": 0 }, "uniqueItems": true },
+        "cacheTs": { "type": "integer" }
+      }
+    }
+  }
+}

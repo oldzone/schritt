@@ -1,0 +1,25 @@
+feature,area,priority,original,clone,notes
+Kilit ekranı widget'ı (dikdörtgen),widget,must,yes,yes,Scriptable accessoryRectangular
+Kilit ekranı widget'ı (satır/inline),widget,should,yes,yes,Scriptable accessoryInline
+Kilit ekranı widget'ı (dairesel),widget,could,yes,yes,artikel rengi / sayaç
+Ana ekran widget'ı küçük/orta/büyük,widget,must,yes,yes,Scriptable small/medium/large
+Widget açık/koyu tema,widget,should,yes,partial,kısmi: renkli degrade her iki modda okunur; ayrı tema yok
+Yenileme aralığı seçimi,widget,should,yes,yes,widget parametresi: saat
+Widget'a dokun → kelime kartı,core,must,yes,yes,URL ?lang=de&wv=kelime
+Kelime kartı: anlam + okunuş + örnek,core,must,yes,yes,örnek cümle %43 kelimede
+Sesli okunuş,core,must,yes,yes,say()
+İlişkili kelimeler,core,should,yes,yes,aynı kategoriden 3 kelime
+Öğrendim / tekrar işaretleme,core,must,yes,yes,mevcut SRS (S)
+Widget'ta görülen kelimeler listesi,core,should,no,yes,Widget'tan geçmişi
+Seviye seçimi A1–C1,setup,must,yes,yes,C2 yok (Dilbaz C1)
+Dil seçimi,setup,should,yes,partial,kısmi: yalnızca DE; EN/FR/IT için wv_build.js <dil> + kutucuk koşulu
+Widget kurulum rehberi,setup,must,yes,yes,adım adım + script kopyala
+Quiz / seviye yolu,practice,should,yes,yes,mevcut Oyunlar + Tekrar
+Kelime listesi + arama,practice,should,yes,yes,mevcut Sözlük / Hazine
+Tematik desteler,content,could,yes,yes,Hazine kategorileri
+Çevrimdışı çalışma (widget),widget,should,unknown,yes,Scriptable dosya önbelleği
+Gece kelime değişmesin,widget,could,no,yes,LingLock deseni; 23–07 sabit
+Sınav paketleri IELTS/TOEFL/GRE/SAT,content,skip,yes,no,İngilizceye özgü
+C2 seviyesi,content,skip,yes,no,Dilbaz C1'de bitiyor
+Abonelik / paywall,business,skip,yes,no,Dilbaz ücretsiz
+Native ses kayıtları,content,skip,yes,no,lisanslı; cihaz TTS

@@ -1,0 +1,101 @@
+// Dilbaz · Kelime widget'ı (Scriptable)
+// Kurulum: Scriptable → + → bu metni yapıştır → adını "Dilbaz" yap.
+// Kilit ekranı / ana ekran → widget ekle → Scriptable → Script: Dilbaz.
+// İsteğe bağlı Parametre: "B1,3" (seviye, kaç saatte bir). Boş bırakırsan Dilbaz'daki "Eşitle" ayarı kullanılır.
+// icon-color: purple; icon-glyph: book-open;
+const BASE = "https://oldzone.github.io/schritt/";
+const LANG = "de";
+/*CORE*/
+
+const fm = FileManager.local();
+const DIR = fm.joinPath(fm.documentsDirectory(), "dilbaz");
+if (!fm.fileExists(DIR)) fm.createDirectory(DIR);
+const ST = fm.joinPath(DIR, "state.json");
+const rd = (p, d) => { try { return fm.fileExists(p) ? JSON.parse(fm.readString(p)) : d; } catch (e) { return d; } };
+let st = rd(ST, { lv: "A1", h: 3, night: true, known: {} });
+st.known = st.known || {};
+
+// 1) Dilbaz'dan "Eşitle" ile gelindiyse ayarları kaydet
+const q = args.queryParameters || {};
+let synced = false;
+if (q.lv && WV_LVS.includes(q.lv)) {
+  st.lv = q.lv; st.h = +q.h || st.h; st.night = q.n !== "0";
+  if (q.k !== undefined) st.known[q.lv] = wvDec(q.k || "");
+  fm.writeString(ST, JSON.stringify(st)); synced = true;
+}
+
+// 2) Widget parametresi ("B1,3") öncelikli
+const wp = String(args.widgetParameter || "").split(",").map(s => s.trim().toUpperCase());
+const LV = WV_LVS.includes(wp[0]) ? wp[0] : st.lv;
+const H = [1, 2, 3, 4, 6, 8, 12, 24].includes(+wp[1]) ? +wp[1] : st.h;
+
+// 3) Kelimeler: önbellek 7 gün, internet yoksa eski dosya
+async function words(lv) {
+  const f = fm.joinPath(DIR, `${LANG}_${lv}.json`);
+  const old = fm.fileExists(f) ? fm.modificationDate(f).getTime() : 0;
+  if (Date.now() - old > 7 * 864e5 || synced) {
+    try { const r = new Request(`${BASE}wv/${LANG}_${lv}.json`); r.timeoutInterval = 8; const j = await r.loadJSON(); if (j && j.w && j.w.length) { fm.writeString(f, JSON.stringify(j)); return j; } } catch (e) { }
+  }
+  return rd(f, null);
+}
+const F = await words(LV);
+
+const fam = config.widgetFamily || "medium";
+const W = new ListWidget();
+const now = Date.now();
+
+if (!F) {
+  const t = W.addText(fam.startsWith("accessory") ? "Dilbaz: internetle bir kez aç" : "Dilbaz\nKelimeleri indirmek için bir kez internetle aç.");
+  t.font = Font.mediumSystemFont(12); W.refreshAfterDate = new Date(now + 15 * 60000);
+} else {
+  const slot = wvSlot(now, H, st.night !== false);
+  const known = st.known[LV] || [];
+  const i = wvPick(F.n, LANG, LV, slot, known);
+  const w = F.w[i], art = wvArt(w[0]);
+  W.url = `${BASE}?lang=${LANG}&wv=${LV}:${i}&src=w`;
+  W.refreshAfterDate = new Date(wvNextChange(now, H, st.night !== false));
+  const T = (s, font, op, lines) => { const x = W.addText(s); x.font = font; if (op) x.textOpacity = op; x.lineLimit = lines || 1; x.minimumScaleFactor = 0.6; return x; };
+
+  if (fam === "accessoryInline") {
+    T(`${w[0]} — ${w[1]}`, Font.systemFont(12));
+  } else if (fam === "accessoryRectangular") {
+    W.addAccessoryWidgetBackground = false;
+    T(w[0], Font.boldRoundedSystemFont(16));
+    T(w[1], Font.systemFont(13));
+    T((w[2] ? `/${w[2]}/ · ` : "") + LV, Font.systemFont(11), 0.7);
+  } else if (fam === "accessoryCircular") {
+    W.addAccessoryWidgetBackground = true;
+    const a = T(art || "🔤", Font.boldRoundedSystemFont(art ? 17 : 20)); a.centerAlignText();
+    const l = T(LV, Font.systemFont(10), 0.8); l.centerAlignText();
+  } else {
+    const c = new Color(WV_COL[art]), dark = new Color("#1c1c1e");
+    const g = new LinearGradient(); g.colors = [c, new Color(WV_COL[art], 0.55)]; g.locations = [0, 1];
+    W.backgroundColor = dark; W.backgroundGradient = g; W.setPadding(14, 14, 14, 14);
+    const white = Color.white();
+    const head = T(`${LV} · ${w[5]}`, Font.semiboldSystemFont(10), 0.85); head.textColor = white;
+    W.addSpacer(4);
+    const big = T(w[0], Font.boldRoundedSystemFont(fam === "small" ? 20 : 24), 1, 2); big.textColor = white;
+    const tr = T(w[1], Font.mediumSystemFont(fam === "small" ? 13 : 15), 0.95, 2); tr.textColor = white;
+    if (fam !== "small") {
+      if (w[2]) { const p = T(`/${w[2]}/`, Font.systemFont(11), 0.8); p.textColor = white; }
+      if (w[3]) { W.addSpacer(6); const e = T(w[3], Font.italicSystemFont(12), 0.95, 2); e.textColor = white; }
+      if (fam !== "medium" && w[4]) { const et = T(w[4], Font.systemFont(11), 0.8, 2); et.textColor = white; }
+      if (fam === "large" || fam === "extraLarge") {
+        W.addSpacer(10);
+        const s = T("Sıradaki", Font.semiboldSystemFont(10), 0.75); s.textColor = white;
+        [1, 2].forEach(k => { const n = F.w[wvPick(F.n, LANG, LV, slot, known, k)]; const r = T(`${n[0]} — ${n[1]}`, Font.systemFont(12), 0.9); r.textColor = white; });
+      }
+    }
+    W.addSpacer();
+  }
+}
+
+if (config.runsInWidget) Script.setWidget(W);
+else if (synced) {
+  const al = new Alert(); al.title = "Dilbaz widget'ı eşitlendi ✓";
+  al.message = `Seviye ${st.lv} · ${st.h} saatte bir · ${(st.known[st.lv] || []).length} bilinen kelime atlanacak.`;
+  al.addAction("Dilbaz'a dön"); al.addCancelAction("Kapat");
+  const r = await al.present();
+  if (r === 0) Safari.open(q.ret || BASE);
+} else await W.presentMedium();
+Script.complete();

@@ -3,8 +3,8 @@
   "$id": "https://oldzone.github.io/schritt/wv/schema.json",
   "title": "Dilbaz Widget Vocabulary",
   "$defs": {
-    "level": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1"] },
-    "wordRef": { "type": "string", "pattern": "^(A1|A2|B1|B2|C1):[0-9]+$", "description": "seviye:indeks — kalıcı kimlik" },
+    "level": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "KL"], "description": "KL = kalıplar ve günlük konuşma destesi" },
+    "wordRef": { "type": "string", "pattern": "^(A1|A2|B1|B2|C1|KL):[0-9]+$", "description": "seviye:indeks — kalıcı kimlik" },
     "word": {
       "type": "array",
       "prefixItems": [
@@ -14,9 +14,10 @@
         { "type": "string", "description": "örnek cümle (boş olabilir)" },
         { "type": "string", "description": "örnek çevirisi" },
         { "type": "string", "description": "kategori" },
-        { "type": "array", "items": { "type": "integer", "minimum": 0 }, "maxItems": 3, "description": "ilişkili kelime indeksleri" }
+        { "type": "array", "items": { "type": "integer", "minimum": 0 }, "maxItems": 3, "description": "ilişkili kelime indeksleri" },
+        { "type": "string", "description": "çoğul ya da fiil biçimleri (Almanca Kursu sözlüğünden; boş olabilir)" }
       ],
-      "minItems": 7, "maxItems": 7
+      "minItems": 8, "maxItems": 8
     },
     "wordFile": {
       "type": "object",

@@ -48,6 +48,13 @@ with sync_playwright() as p:
     r=pg.query_selector("[data-wvr]")
     if r: r.click();pg.wait_for_timeout(500);ok(pg.inner_text(".wvcard .word")!=w1 and len(pg.query_selector_all(".sheetbg"))==1,"ilişkili kelime kartı açıldı")
     pg.goto(U+"?lang=de&tab=wv");pg.wait_for_selector("#wvpage",timeout=5000);ok(True,"?tab=wv sayfayı açıyor")
+    # 7b) kalıp destesi + biçimler
+    pg.goto(U+"?lang=de&wv=KL:0&src=w");pg.wait_for_selector(".wvcard",timeout=5000)
+    ok("ein bisschen" in pg.inner_text(".wvcard") and "Kalıp" in pg.inner_text(".wvcard .pill"),"Kalıp destesi kartı: ein bisschen")
+    pg.goto(U+"?lang=de&wv=B1:2043");pg.wait_for_selector(".wvcard",timeout=5000)
+    ok("Biçimler: nostrifiziert" in pg.inner_text(".wvcard"),"Kurs sözlüğünden kelime + fiil biçimleri")
+    pg.goto(U+"?lang=de&tab=wv");pg.wait_for_selector("#wvpage");pg.click('[data-wk="lv"][data-wv="KL"]');pg.wait_for_timeout(600)
+    ok("kalıp ve günlük cümle" in pg.inner_text("#wvpage"),"Deste seçici: Kalıp");pg.screenshot(path="/tmp/wv_kl.png")
     # 8) diğer dilde görünmez
     pg.goto(U+"?lang=en");pg.wait_for_timeout(600);pg.evaluate("tab='bank';render()");pg.wait_for_timeout(300)
     ok(pg.query_selector("#wvt") is None,"İngilizcede kutucuk yok (henüz veri yok)")

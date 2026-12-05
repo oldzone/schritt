@@ -7,5 +7,6 @@ Orijinalden farklı / fazlası: ücretsiz, hesapsız, ödeme duvarı yok; kart d
 Orijinalde olup burada olmayan: sınav paketleri, C2, native ses kayıtları, 1000+ seviyelik ayrı yol (Dilbaz'ın Öğren yolu bunun yerini tutuyor).
 
 Testler: `node src/tests/twv.js` (çekirdek + Scriptable taklidi, 18 kontrol), `python3 src/tests/twv_ui.py` (Playwright, 15 kontrol) — hepsi geçti.
-Bilinen sınırlar: örnek cümle kelimelerin %43'ünde; widget'ın gerçek iPhone'da Scriptable ile denenmesi kullanıcıda.
+5 Ara güncellemesi: Almanca Kursu sözlüğü eklendi → 8.772 kelime (önce 4.550), örnek cümle %86, çoğul/fiil biçimleri; yeni **Kalıp** destesi (1.276: deyimler, isim-fiil kalıpları, fiil+edat, günlük konuşma cümleleri).
+Bilinen sınırlar: widget'ın gerçek iPhone'da Scriptable ile denenmesi kullanıcıda.
 Karar: yayınlanabilir.

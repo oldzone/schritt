@@ -47,6 +47,8 @@ async function run(family, opts = {}) {
     const o = await run(f, { param: 'B1,3' });
     ok(o.set && o.texts.length >= 1 && /\?lang=de&wv=B1:\d+&src=w$/.test(o.url), `${f}: ${o.texts.slice(0, 3).map(x => x.s).join(' | ')}`);
   }
+  const kl = await run('accessoryRectangular', { param: 'KL,3' });
+  ok(/wv=KL:\d+/.test(kl.url), 'kalıp destesi (KL,3): ' + kl.texts.slice(0, 2).map(x => x.s).join(' | '));
   const s = await run(null, { q: { lv: 'A2', h: '6', n: '1', k: C.wvEnc([1, 5]), ret: 'https://oldzone.github.io/schritt/?lang=de&tab=wv' } });
   const st = JSON.parse(fs.readFileSync(path.join(s.dir, 'dilbaz/state.json'), 'utf8'));
   ok(st.lv === 'A2' && st.h === 6 && JSON.stringify(st.known.A2) === '[1,5]' && s.opened && s.opened.includes('tab=wv'), 'eşitleme: ayarlar kaydedildi, Dilbaz\'a dönüldü');

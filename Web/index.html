@@ -9,7 +9,7 @@
 <style>
 :root{--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--blue:#266ed6;color-scheme:light;--ink:#2a1c14;--paper:#f6efe0;--stone:#ece3cf;--terra:#c1442c;--teal:#1f4a46;--line:#cdbf9f}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#171310;color:var(--ink);font:500 16px/1.4 "Alegreya Sans","Gill Sans",sans-serif;user-select:none;-webkit-user-select:none}
+html,body{height:var(--H,100%);margin:0;overflow:hidden;overscroll-behavior:none;background:#171310;color:var(--ink);font:500 16px/1.4 "Alegreya Sans","Gill Sans",sans-serif;user-select:none;-webkit-user-select:none}
 button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}
 button:focus-visible,input:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
 [hidden]{display:none!important}
@@ -19,7 +19,7 @@ svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:
 </head>
 <body data-city="rome">
 <style>
-#start{position:fixed;inset:0;overflow:auto;z-index:40;display:grid;grid-template-rows:auto 1fr auto;background:#171310;color:#fbf5e8;transition:opacity .7s}
+#start{position:fixed;inset:0;height:var(--H,auto);overflow:auto;z-index:40;display:grid;grid-template-rows:auto 1fr auto;background:#171310;color:#fbf5e8;transition:opacity .7s}
 #start.off{opacity:0;pointer-events:none}
 #start header{padding:calc(clamp(18px,4vh,40px) + var(--st)) max(5vw,18px,var(--sl)) clamp(12px,2.4vh,24px);display:flex;flex-wrap:wrap;align-items:end;gap:6px 32px;justify-content:space-between}
 #start h1{margin:0;font:700 clamp(32px,6vw,52px)/1.05 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
@@ -36,7 +36,8 @@ svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:
 .trip [data-v=venice] b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase}
 .trip [data-v=rome]{background-image:url(img/rome.webp);background-position:50% 40%}.trip [data-v=florence]{background-image:url(img/florence.webp);background-position:50% 60%}.trip [data-v=venice]{background-image:url(img/venice.webp);background-position:50% 60%}
 #load{padding:14px max(5vw,18px,var(--sl)) calc(22px + var(--sb));min-height:74px;display:grid;gap:8px;align-content:center}
-#load p{margin:0;color:#d9ccb4}#load{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:16px}#bar{grid-column:1/-1}#lstart{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:12px;background:var(--blue);color:#fff;font-weight:700}body.busy #lstart{display:none}
+#load p{margin:0;color:#d9ccb4}
+#offl{display:grid;gap:7px;padding:0 max(5vw,18px,var(--sl)) calc(16px + var(--sb));text-align:center}#offl button{min-height:44px;border-radius:12px;border:1.5px solid rgba(255,255,255,.28);color:#fbf5e8;font-weight:700}#offl button:disabled{border-color:transparent;color:#a9c7b4}#offl p{margin:0;font-size:14px;color:#b9ab93}#load:has(+#offl){padding-bottom:10px}#load{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:16px}#bar{grid-column:1/-1}#lstart{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:12px;background:var(--blue);color:#fff;font-weight:700}body.busy #lstart{display:none}
 
 #bar{height:6px;border-radius:3px;background:#3d2f24;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--terra);transition:width .25s}
 @media(max-width:640px){#load{grid-template-columns:none!important;row-gap:10px}#lstart{justify-content:center}.trip{grid-template-columns:none;grid-template-rows:repeat(3,minmax(0,1fr))}.trip button::after{background:linear-gradient(90deg,rgba(20,12,8,.78),rgba(20,12,8,.05) 75%)}#start header p{font-size:16px}}
@@ -53,7 +54,7 @@ svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:
   <div id="load"><p id="ltxt">Başlamak için bir şehir seç.</p><button type="button" id="lstart" data-act="lstart"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.500"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/></svg>Konumuma göre aç</button><div id="bar" hidden><i></i></div></div>
 </div>
 <style>
-#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0;cursor:grab}#view:active{cursor:grabbing}
+#view{position:fixed;inset:0;width:100%;height:var(--H,100%);display:block;touch-action:none;outline:0;cursor:grab}#view:active{cursor:grabbing}
 #pins{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden;transition:opacity .3s}
 .pin{position:absolute;left:0;top:0;display:flex;align-items:center;gap:7px;height:38px;padding:3px 12px 3px 3px;border-radius:19px;background:var(--paper);box-shadow:0 2px 8px rgba(20,12,6,.42);pointer-events:auto;will-change:transform;white-space:nowrap}
 .pin::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:7px;margin-left:-6px;background:var(--paper);clip-path:polygon(0 0,100% 0,50% 100%)}
@@ -199,6 +200,7 @@ body.navving #plaque{display:none}
   <div class="row"><label for="sens"><b>Bakış hızı</b></label><input id="sens" type="range" min="40" max="220" step="5" value="100"></div>
   <div class="row"><span>Sürüş</span><div class="seg"><button type="button" data-act="assist" aria-pressed="true">Yola tutun</button><button type="button" data-act="run" data-v="on" aria-pressed="false">Hep hızlı</button><button type="button" data-act="hap" aria-pressed="true">Titreşim</button></div></div>
   <div class="row"><span>Ses ve ekran</span><div class="seg"><button type="button" data-act="sound" data-v="on" aria-pressed="false">Ses</button><button type="button" data-act="pins" aria-pressed="true">Etiketler</button><button type="button" data-act="clean">Ekranı temizle</button></div></div>
+  <p class="src" id="dbg"></p>
   <div id="keys"><kbd>W A S D</kbd> git, <kbd>Shift</kbd> hızlan, sürükleyerek bak, tekerlekle yaklaş. <kbd>V</kbd> Vespa, <kbd>B</kbd> bisiklet, <kbd>Y</kbd> yürü, <kbd>G</kbd> gondol, <kbd>C</kbd> kamera, <kbd>L</kbd> konumum, <kbd>Boşluk</kbd> zil, <kbd>M</kbd> harita, <kbd>T</kbd> tur, <kbd>H</kbd> ekranı temizle.</div>
 </section>
 <section id="map" class="panel" hidden aria-label="Harita">

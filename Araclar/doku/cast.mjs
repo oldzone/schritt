@@ -1,0 +1,2 @@
+process.env.APP='/home/claude/app3'; const {open}=await import('/home/claude/work/lib.mjs'); const {p,close}=await open(240,312,false,1); const ids=['Male_Adult_17','Male_Adult_12','Male_Adult_10','Male_Adult_20','Male_Adult_02','Female_Adult_07','Female_Adult_05','Female_Adult_09'];
+for(const id of ids){ await p.goto(p.url().split('t_char')[0]+'t_char.html'); await p.waitForFunction(()=>window.ok); await p.evaluate(async id=>{ await show([[id,'idle',.3,{hi:1,ry:.35}]],1.42,2.5,.0); },id); await p.screenshot({path:`/tmp/cast_${id}.png`}); } await close();

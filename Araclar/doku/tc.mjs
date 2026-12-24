@@ -1,0 +1,1 @@
+process.env.APP='/home/claude/app3'; const {open}=await import('/home/claude/work/lib.mjs'); const [,,w,h,out,js]=process.argv; const {p,close}=await open(+w,+h,false,1); await p.goto(p.url()+'t_char.html'); await p.waitForFunction(()=>window.ok); console.log(await p.evaluate(js)); await p.screenshot({path:out,type:'jpeg',quality:88}); await close();

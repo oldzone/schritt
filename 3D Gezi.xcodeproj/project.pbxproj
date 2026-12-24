@@ -1,0 +1,265 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		39BD8DBE458A9722EC78CBEE /* GeziApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52A90A7D4D252B01E256D950 /* GeziApp.swift */; };
+		87FBAAD7FD209FA9175DD175 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9CA58A7EC4E9199F8F6C361 /* GameView.swift */; };
+		E9391CCD389A6DE63912C112 /* GameBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6EDF312ED8D3DFE98444899 /* GameBridge.swift */; };
+		79A16E7B2C9833DE792DD654 /* Feeds.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7456F0D4CC5FFC6CEE767941 /* Feeds.swift */; };
+		E5FB2DB25A868F4B4EBE786D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7005717DAC7AB3B2D37900B4 /* Assets.xcassets */; };
+		4DCF61C72EBF3F02BA12590B /* Web in Resources */ = {isa = PBXBuildFile; fileRef = 58FE05878C6E9B4E51E99E67 /* Web */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		77746D6EF5F2B242E3A9D73A /* Gezi3D.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gezi3D.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		52A90A7D4D252B01E256D950 /* GeziApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeziApp.swift; sourceTree = "<group>"; };
+		C9CA58A7EC4E9199F8F6C361 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		E6EDF312ED8D3DFE98444899 /* GameBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameBridge.swift; sourceTree = "<group>"; };
+		7456F0D4CC5FFC6CEE767941 /* Feeds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feeds.swift; sourceTree = "<group>"; };
+		7005717DAC7AB3B2D37900B4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FCDED1873E21FA6C55AB3577 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		58FE05878C6E9B4E51E99E67 /* Web */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Web; sourceTree = "<group>"; };
+		2D310A07CE49CCB97FF0FD26 /* OKU.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = OKU.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3C591AEFB01B3B2C32595D7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3F09C03DA2150B82CB349D91 = {
+			isa = PBXGroup;
+			children = (
+				2D310A07CE49CCB97FF0FD26 /* OKU.md */,
+				95B7C05F58D5FA154F5F5685 /* Gezi3D */,
+				58FE05878C6E9B4E51E99E67 /* Web */,
+				A312239D0015BCB387EF57DC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A312239D0015BCB387EF57DC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				77746D6EF5F2B242E3A9D73A /* Gezi3D.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		95B7C05F58D5FA154F5F5685 /* Gezi3D */ = {
+			isa = PBXGroup;
+			children = (
+				52A90A7D4D252B01E256D950 /* GeziApp.swift */,
+				C9CA58A7EC4E9199F8F6C361 /* GameView.swift */,
+				E6EDF312ED8D3DFE98444899 /* GameBridge.swift */,
+				7456F0D4CC5FFC6CEE767941 /* Feeds.swift */,
+				7005717DAC7AB3B2D37900B4 /* Assets.xcassets */,
+				FCDED1873E21FA6C55AB3577 /* Info.plist */,
+			);
+			path = Gezi3D;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		419F7751E803480A6793C508 /* Gezi3D */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B59E3F79EB6FC915178F27F7 /* Build configuration list for PBXNativeTarget "Gezi3D" */;
+			buildPhases = (
+				449D71C0C35F14DDFED401FA /* Sources */,
+				3C591AEFB01B3B2C32595D7C /* Frameworks */,
+				69152E6AF52AE0CA2BD809D6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Gezi3D;
+			productName = Gezi3D;
+			productReference = 77746D6EF5F2B242E3A9D73A /* Gezi3D.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		681BB9E123CF95592C414374 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					419F7751E803480A6793C508 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 834669230541F04F98F5088C /* Build configuration list for PBXProject "3D Gezi" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				tr,
+			);
+			mainGroup = 3F09C03DA2150B82CB349D91;
+			productRefGroup = A312239D0015BCB387EF57DC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				419F7751E803480A6793C508 /* Gezi3D */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69152E6AF52AE0CA2BD809D6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5FB2DB25A868F4B4EBE786D /* Assets.xcassets in Resources */,
+				4DCF61C72EBF3F02BA12590B /* Web in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		449D71C0C35F14DDFED401FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39BD8DBE458A9722EC78CBEE /* GeziApp.swift in Sources */,
+				87FBAAD7FD209FA9175DD175 /* GameView.swift in Sources */,
+				E9391CCD389A6DE63912C112 /* GameBridge.swift in Sources */,
+				79A16E7B2C9833DE792DD654 /* Feeds.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		724FACBFE4A65BE1C9928F6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		46CA29922FB14792F644FA2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		386A2BB04FF98E9B6CE195C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 4WA75YA6FZ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Gezi3D/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahsunak.gezi3d;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		69FB3F9E1352B95E743420E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 4WA75YA6FZ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Gezi3D/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mahsunak.gezi3d;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		834669230541F04F98F5088C /* Build configuration list for PBXProject "3D Gezi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				724FACBFE4A65BE1C9928F6C /* Debug */,
+				46CA29922FB14792F644FA2C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B59E3F79EB6FC915178F27F7 /* Build configuration list for PBXNativeTarget "Gezi3D" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				386A2BB04FF98E9B6CE195C7 /* Debug */,
+				69FB3F9E1352B95E743420E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 681BB9E123CF95592C414374 /* Project object */;
+}

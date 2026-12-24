@@ -5,6 +5,8 @@ export const send = m => { try { H?.postMessage(m); } catch { } };
 export const on = (t, f) => { L[t] = f; };
 if (native && window.__debug) { const say = (k, a) => send({ t: 'log', m: k + ' ' + a.map(x => (x?.stack ? x.message + ' ' + x.stack : 0) || (typeof x === 'object' ? JSON.stringify(x) : String(x))).join(' ').slice(0, 1500) }); for (const k of ['error', 'warn']) { const f = console[k]; console[k] = (...a) => { f.apply(console, a); say(k, a); }; } addEventListener('error', e => say('hata', [e.message, e.filename, e.lineno])); addEventListener('unhandledrejection', e => say('hata', [e.reason])); }
 window.__native = m => { try { L[m.t]?.(m); } catch (e) { console.error(e); } };
+/** the height really there: a Home Screen page on iPhone reports its height without the status bar */
+export const viewH = () => window.__vh || innerHeight;
 let hap = true; export const setHaptics = v => { hap = v; };
 const VIB = { tick: 8, light: 14, medium: 26, heavy: 45, success: [18, 50, 30], warn: [40, 60, 40], left: [20, 70, 20], right: [20, 60, 20, 60, 20] };
 export const buzz = k => { if (!hap) return; if (native) send({ t: 'hap', k }); else navigator.vibrate?.(VIB[k] || 15); };

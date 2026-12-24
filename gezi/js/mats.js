@@ -121,13 +121,13 @@ const mat2 RT=mat2(.86,.5,-.5,.86); vec2 toW(vec2 n){ return vec2(.86*n.x-.5*n.y
 // ---------------------------------------------------------------- facades
 // aUV: metres along wall / above street; aW: length dm, height dm, building seed, flags (bits 0-2 edge flag, 3-5 kind)
 export function facadeMat(city) {
-  const st = pair('stucco'), br = pair(city === 'venice' ? 'brick' : 'romanbrick'), tr = pair('travertine'), rb = pair('damaged'), bl = pair(city === 'florence' ? 'rubble' : 'blocks'), cv = { rome: 0, florence: 1, venice: 2 }[city];
-  const fa = { fC: { value: tex('facade_c', true, true) }, fN: { value: tex('facade_n', false, true) }, fM: { value: tex('facade_m', false, true) } };
+  const st = pair('stucco'), br = pair(city === 'venice' ? 'brick' : 'romanbrick'), tr = pair('travertine'), rb = pair('damaged'), cv = { rome: 0, florence: 1, venice: 2 }[city];
+  const fa = { fC: { value: tex('facade_c', true, true) }, fN: { value: tex('facade_w', false, true) } }; // an iPhone shader may use 16 textures, light and shadow included: these nine plus seven shared ones
   return surf({
     side: THREE.FrontSide, vertexColors: true, lampY: '(1.0*exp(-pow((vWall.y-3.4)/5.2,2.))+.13)', lamp: 1.0,
-    uniforms: { sC: st.c, sN_: st.n, bC: br.c, bN: br.n, tC: tr.c, tN: tr.n, rC: rb.c, rN: rb.n, kC: bl.c, kN: bl.n, ...fa },
+    uniforms: { sC: st.c, sN_: st.n, bC: br.c, bN: br.n, tC: tr.c, rC: rb.c, rN: rb.n, ...fa },
     vp: `attribute vec2 aUV; attribute vec4 aW; varying vec2 vWall; flat out vec4 vW;`, vm: `vWall=aUV; vW=aW;`,
-    fp: `varying vec2 vWall; flat in vec4 vW; uniform sampler2D sC,sN_,bC,bN,tC,tN,rC,rN,kC,kN,fC,fN,fM;
+    fp: `varying vec2 vWall; flat in vec4 vW; uniform sampler2D sC,sN_,bC,bN,tC,rC,rN,fC,fN;
 ${FACADE_GLSL}
 vec4 G(sampler2D t,vec2 u,vec2 dx,vec2 dy){ return textureGrad(t,u,dx,dy); }
 vec3 room(vec2 uv,vec3 rd,vec2 size,float depth,float sd,bool shop){ // cheap interior mapping: uv in metres in the opening
@@ -157,17 +157,17 @@ vec3 room(vec2 uv,vec3 rd,vec2 size,float depth,float sd,bool shop){ // cheap in
  float stone=0.; 
  if(kind<3){ 
   float gH=y.g; bool rust=h01(seed,5u,5u)<${cv === 1 ? '.34' : cv === 0 ? '.38' : '.10'}&&H>9.; 
-  if(rust&&q.y<gH-.25){ float rw=${cv === 1 ? '.52' : '.46'}; float ry=q.y/rw; float j=floor(ry); float gx=(q.x+mod(j,2.)*.55)/1.1; float ey=min(fract(ry),1.-fract(ry))*rw, ex=min(fract(gx),1.-fract(gx))*1.1; float e=min(ey,${cv === 1 ? 'ex' : '9.'}); float gr=smoothstep(.045,.0,e); stone=${cv === 1 ? '1.' : 'step(.5,h01(seed,6u,2u))'}; vec3 sc=${cv === 1 ? 'mix(texture2D(kC,q/3.2).rgb*1.1,texture2D(tC,q/3.1).rgb*vec3(.72,.66,.58),.45)' : 'texture2D(tC,q/3.1).rgb*.95'}; alb=mix(alb,sc*(.8+.3*big)*(1.-.3*foot),stone); ${cv === 1 ? 'nn=mix(nn,(texture2D(kN,q/3.2).xy*2.-1.)*.8,stone);' : ''} alb*=1.-.62*gr; nn.y+=(fract(ry)<.5?-1.:1.)*smoothstep(.09,.02,ey)*.9; }
+  if(rust&&q.y<gH-.25){ float rw=${cv === 1 ? '.52' : '.46'}; float ry=q.y/rw; float j=floor(ry); float gx=(q.x+mod(j,2.)*.55)/1.1; float ey=min(fract(ry),1.-fract(ry))*rw, ex=min(fract(gx),1.-fract(gx))*1.1; float e=min(ey,${cv === 1 ? 'ex' : '9.'}); float gr=smoothstep(.045,.0,e); stone=${cv === 1 ? '1.' : 'step(.5,h01(seed,6u,2u))'}; vec3 sc=${cv === 1 ? 'texture2D(tC,q/3.1).rgb*vec3(.68,.62,.54)' : 'texture2D(tC,q/3.1).rgb*.95'}; alb=mix(alb,sc*(.8+.3*big)*(1.-.3*foot),stone);  alb*=1.-.62*gr; nn.y+=(fract(ry)<.5?-1.:1.)*smoothstep(.09,.02,ey)*.9; }
   float sc=smoothstep(.17,.15,abs(q.y-gH)); if(H<8.) sc=0.; if(sc>0.){ vec3 s=texture2D(tC,q/3.).rgb*${cv === 1 ? 'vec3(.70,.67,.62)' : cv === 2 ? 'vec3(1.25,1.3,1.34)' : 'vec3(1.12)'}; alb=mix(alb,s,sc); nn.y+=sc*clamp((q.y-gH)*7.,-1.,1.); }
   alb*=1.-.40*smoothstep(-.75,-.16,q.y-gH)*step(q.y,gH-.16)*step(8.,H);
-  if(q.y<.55&&stone<.5){ vec3 s=texture2D(tC,q/2.6).rgb*${cv === 2 ? '1.15' : '.88'}; nn=mix(nn,texture2D(tN,q/2.6).xy*2.-1.,.85); alb=mix(alb,s*(1.-.4*foot),.85); }
+  if(q.y<.55&&stone<.5){ vec3 s=texture2D(tC,q/2.6).rgb*${cv === 2 ? '1.15' : '.88'}; nn*=.45; alb=mix(alb,s*(1.-.4*foot),.85); }
  }
  float gl=0.; vec2 wm=vec2(0.); float ms=0.; vec2 cell=vec2(0.);
  if(y.n>0&&kind<3&&q.y<H-.35){ 
   float cu=q.x/y.bw; int ci=int(floor(cu)); float lx=(fract(cu)-.5)*y.bw; int f=q.y<y.g?-1:int(floor((q.y-y.g)/y.fh)); float vv=f<0?q.y/y.g:fract((q.y-y.g)/y.fh); 
   int mod_=module_(seed,ci,f,y,fl,kind); 
   if(mod_<15&&(f<0||f<y.nf)&&abs(lx)<1.58){ vec2 muv=vec2(lx/3.2+.5,vv); vec2 at=vec2(float(mod_&3)+muv.x,3.-float(mod_>>2)+muv.y)*.25; vec2 sc=vec2(.25/3.2,.25/(f<0?y.g:y.fh)); vec2 gx=dx*sc,gy=dy*sc;
-   vec3 m=G(fM,at,gx,gy).rgb; vec3 c=G(fC,at,gx,gy).rgb; vec4 fn=G(fN,at,gx,gy); ms=m.r; gl=m.g; 
+   vec3 c=G(fC,at,gx,gy).rgb; vec4 fn=G(fN,at,gx,gy); { float v=(fn.a-.251)*1.335; ms=clamp(v*2.2,0.,1.); gl=clamp((v-.56)*2.5,0.,1.); } 
    if(altShut(seed,mod_)&&c.g>c.r*1.25&&c.g>c.b*1.1) c=vec3(c.g*1.25,c.g*.78,c.g*.52);
    float shade=mix(dot(c,vec3(.333))/.6,1.,ms); alb=mix(alb*clamp(shade,.2,1.05),c*(.85+.3*big),ms); fn.y=1.-fn.y; nn=mix(nn+(fn.xy*2.-1.)*1.1,(fn.xy*2.-1.)*1.35,ms); R=mix(R,fn.z,ms);
    if(gl>.05){ float hw=h01(seed,uint(ci+31),uint(f+5)); bool shop=f<0&&(mod_==8||mod_==12||mod_==13);

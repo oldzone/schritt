@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>İtalya sokakları</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#171310">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="3D Gezi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script>window.__site=1</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px);--sl:env(safe-area-inset-left,0px);--sr:env(safe-area-inset-right,0px);--blue:#266ed6;color-scheme:light;--ink:#2a1c14;--paper:#f6efe0;--stone:#ece3cf;--terra:#c1442c;--teal:#1f4a46;--line:#cdbf9f}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#171310;color:var(--ink);font:500 16px/1.4 "Alegreya Sans","Gill Sans",sans-serif;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+[hidden]{display:none!important}
+svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-city="rome">
+<style>
+#start{position:fixed;inset:0;overflow:auto;z-index:40;display:grid;grid-template-rows:auto 1fr auto;background:#171310;color:#fbf5e8;transition:opacity .7s}
+#start.off{opacity:0;pointer-events:none}
+#start header{padding:calc(clamp(18px,4vh,40px) + var(--st)) max(5vw,18px,var(--sl)) clamp(12px,2.4vh,24px);display:flex;flex-wrap:wrap;align-items:end;gap:6px 32px;justify-content:space-between}
+#start h1{margin:0;font:700 clamp(32px,6vw,52px)/1.05 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+#start header p{margin:0;max-width:44ch;font-size:17px;color:#d9ccb4}
+.trip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.trip button{position:relative;overflow:hidden;text-align:left;display:flex;align-items:end;background:#3a2a1f center/cover no-repeat}
+.trip button::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,12,8,.82),rgba(20,12,8,0) 55%);transition:opacity .3s}
+.trip button:hover::after{opacity:.75}
+.trip span{position:relative;z-index:1;padding:clamp(14px,2.4vw,30px);display:grid;gap:4px}
+.trip b{line-height:1;font-size:clamp(26px,4.1vw,60px)}
+.trip small{font-size:16px;color:#f0e4cb}
+.trip [data-v=rome] b{font-family:Cinzel,serif;font-weight:700}
+.trip [data-v=florence] b{font-family:"Cormorant Garamond",serif;font-weight:700}
+.trip [data-v=venice] b{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase}
+.trip [data-v=rome]{background-image:url(img/rome.webp);background-position:50% 40%}.trip [data-v=florence]{background-image:url(img/florence.webp);background-position:50% 60%}.trip [data-v=venice]{background-image:url(img/venice.webp);background-position:50% 60%}
+#load{padding:14px max(5vw,18px,var(--sl)) calc(22px + var(--sb));min-height:74px;display:grid;gap:8px;align-content:center}
+#load p{margin:0;color:#d9ccb4}
+#offl{display:grid;gap:7px;padding:0 max(5vw,18px,var(--sl)) calc(16px + var(--sb));text-align:center}#offl button{min-height:44px;border-radius:12px;border:1.5px solid rgba(255,255,255,.28);color:#fbf5e8;font-weight:700}#offl button:disabled{border-color:transparent;color:#a9c7b4}#offl p{margin:0;font-size:14px;color:#b9ab93}#load:has(+#offl){padding-bottom:10px}#load{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:16px}#bar{grid-column:1/-1}#lstart{display:flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:12px;background:var(--blue);color:#fff;font-weight:700}body.busy #lstart{display:none}
+
+#bar{height:6px;border-radius:3px;background:#3d2f24;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--terra);transition:width .25s}
+@media(max-width:640px){#load{grid-template-columns:none!important;row-gap:10px}#lstart{justify-content:center}.trip{grid-template-columns:none;grid-template-rows:repeat(3,minmax(0,1fr))}.trip button::after{background:linear-gradient(90deg,rgba(20,12,8,.78),rgba(20,12,8,.05) 75%)}#start header p{font-size:16px}}
+@media(max-height:480px){#start header{padding:12px max(5vw,18px) 10px;flex-wrap:nowrap;align-items:center}#start h1{font-size:32px;white-space:nowrap}#start header p{font-size:15px}#load{min-height:52px;padding:8px max(5vw,18px)}}
+</style>
+<div id="start">
+  <header><h1>İtalya sokakları</h1><p>Roma, Vatikan, Floransa ve Venedik, gerçek sokak planlarıyla. Yürü, Vespa’ya bin, damga topla. İtalya’dayken konumunu gösterir, yolu tarif eder.</p><claude-share style="--claude-color:#fbf5e8;--claude-radius:12px"></claude-share></header>
+  <div class="trip">
+    <button type="button" data-act="city" data-v="rome"><span><b>Roma</b><small>Kolezyum, forumlar, meydanlar</small></span></button>
+    <button type="button" data-act="city" data-v="rome" data-spot="vatican"><span><b>Vaticano</b><small>San Pietro, müzeler, bahçeler</small></span></button>
+    <button type="button" data-act="city" data-v="florence"><span><b>Firenze</b><small>Duomo, Ponte Vecchio, Arno</small></span></button>
+    <button type="button" data-act="city" data-v="venice"><span><b lang="it">Venezia</b><small>San Marco, kanallar, gondol</small></span></button>
+  </div>
+  <div id="load"><p id="ltxt">Başlamak için bir şehir seç.</p><button type="button" id="lstart" data-act="lstart"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.500"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/></svg>Konumuma göre aç</button><div id="bar" hidden><i></i></div></div>
+</div>
+<style>
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0;cursor:grab}#view:active{cursor:grabbing}
+#pins{position:fixed;inset:0;z-index:8;pointer-events:none;overflow:hidden;transition:opacity .3s}
+.pin{position:absolute;left:0;top:0;display:flex;align-items:center;gap:7px;height:38px;padding:3px 12px 3px 3px;border-radius:19px;background:var(--paper);box-shadow:0 2px 8px rgba(20,12,6,.42);pointer-events:auto;will-change:transform;white-space:nowrap}
+.pin::after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:7px;margin-left:-6px;background:var(--paper);clip-path:polygon(0 0,100% 0,50% 100%)}
+.pin i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff}.pin svg{width:20px;height:20px}
+.pin span{display:grid;line-height:1.05;text-align:left}.pin b{font-size:14px;max-width:124px;overflow:hidden;text-overflow:ellipsis}.pin small{font-size:12.500px;color:#6c5a45;font-variant-numeric:tabular-nums}
+.pin.s{padding-right:3px;background:var(--c)}.pin.s::after{background:var(--c)}.pin.s span{display:none}.pin.h{opacity:.55}.pin.np{pointer-events:none}.pin.d{z-index:3;background:var(--terra);color:#fff}.pin.d::after{background:var(--terra)}.pin.d small{color:#ffe3d3}
+#hud{position:fixed;inset:0;z-index:10;pointer-events:none;transition:opacity .3s}#hud button,#hud canvas,#hud .touch{pointer-events:auto}
+body.clean #hud,body:not(.live) #hud,body.clean #pins,body:not(.live) #pins{opacity:0}body.clean #hud *,body:not(.live) #hud *,body.clean #pins *,body:not(.live) #pins *{pointer-events:none!important}
+#left{position:absolute;left:calc(14px + var(--sl));top:calc(14px + var(--st));display:grid;gap:8px;justify-items:start;max-width:min(58vw,420px)}
+#plaque{padding:9px 18px 10px;background:#f1ece0 linear-gradient(135deg,#f8f4ea,#e4dcc9);box-shadow:0 2px 10px rgba(20,12,6,.35),inset 0 0 0 1px #fff;border-radius:3px}
+#pl-top{font-size:13px;color:#6c5a45;line-height:1.2}#pl-main{font-size:clamp(17px,2.4vw,25px);line-height:1.12;overflow-wrap:anywhere}#pl-sub{font-size:14px;color:#57493a;line-height:1.25;margin-top:2px}#pl-sub:empty,#pl-top:empty{display:none}
+[data-city=rome] #pl-main{font-family:Cinzel,serif;font-weight:700}
+[data-city=florence] #pl-main{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(20px,2.7vw,29px)}
+[data-city=venice] #plaque{background:#f7f4ec;border:3px solid #17130f;border-radius:0;box-shadow:0 2px 10px rgba(20,12,6,.35)}
+[data-city=venice] #pl-main{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;font-size:clamp(21px,2.9vw,31px)}
+body.navving #plaque{display:none}
+#nav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 12px;align-items:center;width:min(100%,340px);min-width:230px;background:var(--teal);color:#fdf8ec;border-radius:16px;padding:10px 12px 8px;box-shadow:0 3px 14px rgba(20,12,6,.45)}
+#nv-i svg{width:50px;height:50px;stroke-width:2.300;color:#ffc766;display:block}
+#nv-d{font:700 34px/1 "Barlow Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}#nv-t{font-size:16px;font-weight:700;line-height:1.15}#nv-s{font-size:14px;color:#cfe0d8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#nav footer{grid-column:1/-1;display:flex;align-items:center;gap:2px;margin-top:6px;border-top:1px solid rgba(255,255,255,.2);padding-top:4px}#nv-e{flex:1;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+#nav footer button{min-width:44px;height:40px;border-radius:10px;font-weight:700;font-size:15px;padding:0 9px;display:grid;place-items:center}#nav footer button:hover{background:rgba(255,255,255,.12)}#nav [aria-pressed=false] svg .on{display:none}
+#live{display:flex;align-items:center;gap:9px;min-height:38px;padding:0 14px 0 12px;border-radius:19px;background:var(--paper);box-shadow:0 2px 9px rgba(20,12,6,.38);font-size:15px;font-weight:700;text-align:left;line-height:1.15}#live::before{content:"";width:12px;height:12px;flex:none;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px rgba(38,110,214,.22)}#live[data-s=wait]::before{background:#c98a35;box-shadow:0 0 0 4px rgba(201,138,53,.25);animation:pl 1.100s infinite alternate}#live[data-s=off]{background:var(--blue);color:#fff}#live[data-s=off]::before{background:#fff;box-shadow:none}
+@keyframes pl{to{opacity:.35}}
+#job{display:flex;align-items:baseline;gap:10px;padding:7px 14px;border-radius:12px;background:#7c2f1f;color:#fff;box-shadow:0 2px 9px rgba(20,12,6,.38)}#job b{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}#job span{font-size:14px}#job.hot{background:#d42a16}
+#right{position:absolute;right:calc(14px + var(--sr));top:calc(14px + var(--st));display:grid;justify-items:end;gap:10px}
+#clock{background:var(--teal);color:#fdf8ec;border-radius:12px;padding:5px 14px 6px;min-height:44px;text-align:right;box-shadow:0 2px 10px rgba(20,12,6,.35)}
+#c-time{display:block;font:600 30px/1 "Barlow Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}#c-date{font-size:14px;line-height:1.1;color:#cfe0d8}
+#mini{width:112px;height:112px;border-radius:50%;box-shadow:0 2px 10px rgba(20,12,6,.35);cursor:pointer}
+.round{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--paper);box-shadow:0 2px 10px rgba(20,12,6,.38)}.round svg{width:25px;height:25px}.round:active{transform:scale(.94)}
+#locb{color:var(--blue)}#locb[aria-pressed=true]{background:var(--blue);color:#fff}#locb.wait svg{animation:pl .8s infinite alternate}
+#tools{display:grid;gap:9px}
+#dock{position:absolute;left:50%;bottom:calc(14px + var(--sb));transform:translateX(-50%);display:flex;gap:3px;padding:5px;border-radius:18px;background:var(--paper);box-shadow:0 3px 16px rgba(20,12,6,.4)}
+#dock button{min-width:62px;height:54px;padding:4px 8px;border-radius:13px;display:grid;justify-items:center;align-content:center;gap:1px;font-size:13.500px;font-weight:700;line-height:1.1}
+#dock button:hover{background:var(--stone)}#dock [aria-pressed=true],#rideb{background:var(--teal);color:#fff}#dock #rideb:hover{background:#173a36}
+#rides{position:absolute;left:50%;bottom:calc(84px + var(--sb));transform:translateX(-50%);display:flex;gap:4px;padding:6px;border-radius:18px;background:var(--paper);box-shadow:0 3px 18px rgba(20,12,6,.5);z-index:4}
+#rides button{width:82px;height:78px;border-radius:13px;display:grid;justify-items:center;align-content:center;gap:3px;line-height:1.1}#rides svg{width:32px;height:32px}#rides b{font-size:15px}#rides [aria-pressed=true]{background:var(--teal);color:#fff}
+#joy{position:absolute;left:-66px;top:-66px;width:132px;height:132px;border-radius:50%;border:2px solid rgba(255,250,238,.72);background:radial-gradient(circle,rgba(30,20,12,.10) 55%,rgba(30,20,12,.34));pointer-events:none!important;opacity:0;transition:opacity .18s}
+#knob{position:absolute;left:36px;top:36px;width:56px;height:56px;border-radius:50%;background:rgba(255,250,238,.88);box-shadow:0 2px 10px rgba(20,12,6,.45)}#joy.on{opacity:1;transition:none}#joy.fast{border-color:#ffb648;box-shadow:0 0 0 5px rgba(255,182,72,.28)}#joy.fast #knob{background:#ffc766}
+#card{position:absolute;left:calc(14px + var(--sl));bottom:calc(94px + var(--sb));width:min(380px,calc(100vw - 28px));background:var(--paper);border-radius:14px;padding:14px 16px 15px;box-shadow:0 3px 16px rgba(20,12,6,.4)}
+#card h2{margin:0;font:700 25px/1.05 "Cormorant Garamond",Georgia,serif;padding-right:40px}#card em{font-style:normal;color:#7c2f1f;font-size:15px}#card p{margin:6px 0 0;font-size:16px;line-height:1.38}#card #cd-df{color:#2f5a3a;font-weight:700;font-size:15px}#card #cd-a{font-size:14px;color:#6c5a45}
+#card .x{position:absolute;right:4px;top:4px;width:44px;height:44px;display:grid;place-items:center}#cd-go{margin-top:11px;grid-template-columns:1.150fr 1fr 1fr}
+#toast{text-wrap:balance;position:absolute;left:50%;top:30%;transform:translate(-50%,8px);max-width:min(86vw,460px);width:max-content;padding:10px 16px;border-radius:12px;background:rgba(32,22,14,.9);color:#fdf6e6;text-align:center;opacity:0;transition:.3s;pointer-events:none!important;z-index:6}#toast.on{opacity:1;transform:translate(-50%,0)}
+#slam{position:absolute;left:50%;top:44%;width:210px;height:210px;margin:-105px 0 0 -105px;border-radius:50%;display:grid;place-content:center;justify-items:center;gap:5px;text-align:center;padding:26px;color:#5d6470;border:5px double currentColor;background:rgba(246,239,224,.92);transform:rotate(-12deg);pointer-events:none!important;z-index:7}#slam.g,.stamp.g{color:#a5700f}#slam b{font:700 27px/1.02 "Cormorant Garamond",Georgia,serif}#slam small{font-size:14px;font-weight:700}#slam.on{animation:slam 2.300s both}
+@keyframes slam{0%{transform:rotate(4deg) scale(2.600);opacity:0}9%{transform:rotate(-13deg) scale(.94);opacity:1}14%{transform:rotate(-12deg) scale(1)}84%{opacity:1;transform:rotate(-12deg) scale(1)}100%{opacity:0;transform:rotate(-12deg) scale(.92)}}
+@media(pointer:coarse){#card p{font-size:15px;line-height:1.34}#toast{top:53%;font-size:15px;line-height:1.35;max-width:min(84vw,400px)}#keyhint{display:none}}
+@media(pointer:coarse) and (orientation:landscape){#toast{top:calc(30px + var(--st))}#card{max-width:46vw}}
+@media(max-width:640px){#left{max-width:calc(100vw - 138px - var(--sl) - var(--sr))}#dock{gap:1px;padding:4px;bottom:calc(10px + var(--sb))}#dock button{min-width:60px;padding:4px 5px}#mini{width:92px;height:92px}#plaque{padding:8px 13px 9px}#nav{min-width:0;width:100%;padding:9px 9px 5px}#nv-i svg{width:42px;height:42px}#nv-d{font-size:30px}#nav{gap:0 9px}#rides button{width:78px}}
+@media(max-height:480px){#right{gap:7px}#mini{width:78px;height:78px}#tools{grid-auto-flow:column}.round{width:46px;height:46px}#c-date{display:none}#clock{padding:3px 12px}#c-time{font-size:26px}#dock{bottom:calc(6px + var(--sb))}#dock button{height:46px}#card{bottom:calc(64px + var(--sb))}#rides{bottom:calc(66px + var(--sb))}}
+</style>
+<canvas id="view" tabindex="0" aria-label="Üç boyutlu şehir görünümü"></canvas>
+<div id="pins"></div>
+<div id="hud">
+  <div id="left">
+    <div id="plaque" role="status"><div id="pl-top" lang="it"></div><div id="pl-main" lang="it"></div><div id="pl-sub"></div></div>
+    <section id="nav" hidden aria-label="Yol tarifi"><div id="nv-i"></div><div><div id="nv-d"></div><div id="nv-t"></div><div id="nv-s"></div></div>
+      <footer><span id="nv-e"></span><button type="button" data-act="voice" aria-pressed="true" aria-label="Sesli tarif"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="on" d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg></button><button type="button" data-act="unnav">Bitir</button></footer></section>
+    <button type="button" id="live" data-act="live" hidden><span></span></button>
+    <div id="job" hidden><b></b><span></span></div>
+  </div>
+  <div id="right">
+    <button type="button" id="clock" data-act="panel" data-v="#time" aria-label="Saat, hava ve ayarlar"><span id="c-time">15:36</span></button>
+    <canvas id="mini" role="button" aria-label="Haritayı aç"></canvas>
+    <div id="tools">
+      <button type="button" class="round" id="locb" data-act="locate" aria-label="Beni göster" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.500"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 2.500v3M12 18.500v3M2.500 12h3M18.500 12h3"/></svg></button>
+      <button type="button" class="round" data-act="cam" aria-label="Kamerayı değiştir"><svg viewBox="0 0 24 24"><path d="M3 8.500h9.500v8H3zM12.500 11.500 18 8.500v8l-5.500-3M5 5.500h5"/><circle cx="5" cy="5.500" r="1.800"/><circle cx="10.500" cy="5.500" r="1.800"/></svg></button>
+      <button type="button" class="round" data-act="photo" aria-label="Fotoğraf çek"><svg viewBox="0 0 24 24"><path d="M4 7.500h3.500L9 5h6l1.500 2.500H20v11H4z"/><circle cx="12" cy="12.800" r="3.400"/></svg></button>
+      <button type="button" class="round" data-act="bell" id="bellb" aria-label="Zil, korna"><svg viewBox="0 0 24 24"><path d="M5 17h14c-1.800-1.700-2-3.500-2-6.500a5 5 0 0 0-10 0c0 3-.2 4.800-2 6.500zM10 20h4M12 3v2"/></svg></button>
+    </div>
+  </div>
+  <section id="card" class="touch" hidden><button type="button" class="x" data-act="uncard" aria-label="Kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h2 id="cd-n"></h2><em id="cd-it"></em><p id="cd-i"></p><p id="cd-df" hidden></p><p id="cd-a" hidden></p><button type="button" id="cd-in" data-act="enter" hidden>İçine gir</button><div class="acts" id="cd-go" hidden><button type="button" class="go" data-act="cardnav">Yol tarifi</button><button type="button" data-act="cardmaps">Haritalar</button><button type="button" id="cd-ok" data-act="ate">Burada yedim</button></div></section>
+  <div id="joy"><div id="knob"></div><div id="lock" hidden><svg viewBox="0 0 24 24"><circle cx="14" cy="4.500" r="1.800"/><path d="m4 20 4.500-3 1.500-4.500-1-4 5-1.500 2 3.500 3.500 1M10 12.500l4 2.500-.5 6M9 8.500 5.500 10l-.5 3"/></svg></div></div>
+  <canvas id="cmp" aria-hidden="true"></canvas>
+  <div id="pad" aria-label="Hareket düğmeleri">
+    <button type="button" id="b-eye" class="pb wk" aria-label="Yürürken etrafa bak"><svg viewBox="0 0 24 24"><path d="M2.500 12s3.500-6 9.500-6 9.500 6 9.500 6-3.500 6-9.500 6-9.500-6-9.500-6z"/><circle cx="12" cy="12" r="2.800"/></svg></button>
+    <button type="button" id="b-crouch" class="pb wk" aria-label="Eğil"><svg viewBox="0 0 24 24"><circle cx="8.500" cy="6" r="1.900"/><path d="M4.500 20.500h4l1-5-3-2.500 1.500-4 4.500.5 3 3.500h3.500M9.500 15.500l5-.5 1 5.500h3"/></svg></button>
+    <button type="button" id="b-horn" class="pb vh" aria-label="Zil, korna"><svg viewBox="0 0 24 24"><path d="M5 17h14c-1.800-1.700-2-3.500-2-6.500a5 5 0 0 0-10 0c0 3-.2 4.800-2 6.500zM10 20h4M12 3v2"/></svg></button>
+    <button type="button" id="b-run" class="pb" aria-label="Hızlan. Kısa dokunuş kilitler"><svg viewBox="0 0 24 24"><circle cx="14" cy="4.500" r="1.800"/><path d="m4 20 4.500-3 1.500-4.500-1-4 5-1.500 2 3.500 3.500 1M10 12.500l4 2.500-.5 6M9 8.500 5.500 10l-.5 3"/></svg></button>
+    <button type="button" id="b-brake" class="pb vh" aria-label="Fren"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 9v3.500M12 15v.2M4.500 5.500a10 10 0 0 0 0 13M19.500 5.500a10 10 0 0 1 0 13"/></svg></button>
+    <button type="button" id="b-jump" class="pb wk big" aria-label="Zıpla"><svg viewBox="0 0 24 24"><path d="M12 14V4M7.500 8.500 12 4l4.500 4.500M5 19.500c2-2 4.500-3 7-3s5 1 7 3"/></svg></button>
+  </div>
+  <div id="toast" role="status"></div>
+  <div id="slam" hidden></div>
+  <div id="rides" hidden>
+    <button type="button" data-act="mode" data-v="walk"><svg viewBox="0 0 24 24"><circle cx="13" cy="4.200" r="1.700"/><path d="m7 21 3-6.500L9 10l4-2.600 2 3.400 3 1.400M10.200 14.600 14 17l1 4M9 10l-2.600 3"/></svg><b>Yürü</b></button>
+    <button type="button" data-act="mode" data-v="bike"><svg viewBox="0 0 24 24"><circle cx="5.500" cy="16.500" r="3.700"/><circle cx="18.500" cy="16.500" r="3.700"/><path d="m5.500 16.500 3.700-7h6l3.300 7M9.200 9.500l3 7h-6.700M12.200 16.500l3-7-1-3.200h2.400M7.700 7h3"/></svg><b>Bisiklet</b></button>
+    <button type="button" data-act="mode" data-v="vespa" class="nven"><svg viewBox="0 0 24 24"><circle cx="5.500" cy="17.500" r="2.700"/><circle cx="18" cy="17.500" r="2.700"/><path d="M6.800 15 9 5.500H6.500M8.200 17.500h7.100M8.300 14.500c.6 2 2.700 2 4.700 1.500 0-3 1-5 4-5s4 2 4 4.500h-1M12.500 9.500H19"/></svg><b>Vespa</b></button>
+    <button type="button" data-act="mode" data-v="gondola" class="venice" hidden><svg viewBox="0 0 24 24"><path d="M2.500 8.500c.4 5.600 4.300 8 9.500 8s9-2.200 9.500-6.500M2.500 8.500V6M9 13.500V8.500h4.500v5M16 4.500l-3.500 15"/></svg><b>Gondol</b></button>
+  </div>
+  <nav id="dock" aria-label="Gezi">
+    <button type="button" id="rideb" data-act="rides" aria-label="Aracı değiştir"><svg viewBox="0 0 24 24"></svg><span>Bisiklet</span></button>
+    <button type="button" data-act="eat"><svg viewBox="0 0 24 24"><path d="M7 3v6.500M4.500 3v4a2.500 2.500 0 0 0 5 0V3M7 9.500V21M17 13V3c-2.500 1-3.500 4-3.500 7.500 0 1.700 1 2.500 3.500 2.500zM17 13v8"/></svg>Yemek</button>
+    <button type="button" data-act="see"><svg viewBox="0 0 24 24"><path d="m3 6 6-2.500 6 2.500 6-2.500v14.500L15 20.500 9 18l-6 2.500zM9 3.500V18M15 6v14.500"/></svg>Harita</button>
+    <button type="button" data-act="tour" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M7 4.500v15l12-7.500z"/></svg>Tur</button>
+    <button type="button" data-act="panel" data-v="#pass"><svg viewBox="0 0 24 24"><path d="M5 3h12.500A1.500 1.500 0 0 1 19 4.500v15a1.500 1.500 0 0 1-1.500 1.500H5z"/><circle cx="12" cy="10.500" r="3.500"/><path d="M8.500 10.500h7M9 17.500h6"/></svg>Pasaport</button>
+  </nav>
+</div>
+<style>
+.panel{position:fixed;z-index:20;background:var(--paper);box-shadow:0 6px 30px rgba(20,12,6,.5)}
+#time{right:calc(14px + var(--sr));top:calc(78px + var(--st));width:min(360px,calc(100vw - 28px));max-height:calc(100% - 92px - var(--st) - var(--sb));overflow:auto;border-radius:16px;padding:16px 18px 18px;display:grid;gap:14px}
+#time h2,#map h2,#here h2,#pass h2{margin:0;font:700 26px/1.05 "Cormorant Garamond",Georgia,serif}
+.row{display:grid;gap:6px}.row>span{font-weight:700;font-size:15px}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3px;background:var(--stone);border-radius:12px;padding:3px}
+.seg button{min-height:44px;border-radius:9px;font-weight:700;font-size:15px;padding:0 4px}.seg [aria-pressed=true]{background:var(--teal);color:#fff}
+#hour{width:100%;height:44px;margin:0;appearance:none;-webkit-appearance:none;background:none}
+#hour::-webkit-slider-runnable-track{height:16px;border-radius:8px;background:linear-gradient(90deg,#0d1830 0 26%,#c9704a 31%,#8fc0dd 36% 62%,#e08a4a 68%,#3b2f5c 73%,#0d1830 80%)}
+#hour::-moz-range-track{height:16px;border-radius:8px;background:linear-gradient(90deg,#0d1830 0 26%,#c9704a 31%,#8fc0dd 36% 62%,#e08a4a 68%,#3b2f5c 73%,#0d1830 80%)}
+#hour::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-6px;border-radius:50%;background:#fff;border:6px solid var(--terra);box-shadow:0 1px 5px rgba(0,0,0,.4)}
+#hour::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#fff;border:6px solid var(--terra)}
+#map{inset:0;display:grid;grid-template-columns:340px minmax(0,1fr);background:var(--paper)}
+#map aside{overflow:auto;padding:calc(14px + var(--st)) 14px calc(24px + var(--sb)) calc(14px + var(--sl));display:grid;gap:12px;align-content:start}
+#map .top{display:flex;align-items:center;justify-content:space-between}.x{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}.x:hover{background:var(--stone)}
+#places{display:grid;gap:2px}#places h3{margin:12px 0 2px;padding-left:12px;font:700 21px/1.1 "Cormorant Garamond",Georgia,serif}#places h3:first-child{margin-top:2px}.place{position:relative}.place:has(i){padding-left:56px}.place i{position:absolute;left:12px;top:50%;margin-top:-16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff}.place i svg{width:20px;height:20px}.place u{text-decoration:none;color:#5d6470;margin-left:6px}.place u.g{color:#a5700f}
+#filt{display:flex;gap:6px;overflow-x:auto;min-height:44px;padding-bottom:2px;scrollbar-width:none}#filt button{flex:none;min-height:40px;padding:0 13px;border-radius:20px;background:var(--stone);font-weight:700;font-size:15px}#filt [aria-pressed=true]{background:var(--teal);color:#fff}
+.place{text-align:left;padding:8px 12px;border-radius:10px;display:grid;min-height:48px;align-content:center;line-height:1.18}.place b{font-size:17px}.place span{font-size:14px;color:#6c5a45}.place:hover{background:var(--stone)}.place[aria-current=true]{background:#7c2f1f;color:#fff}.place[aria-current=true] span,.place[aria-current=true] u,.place[aria-current=true] u.g{color:#f3d9c8}
+#mapc{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#stage{position:relative;min-height:0}
+#m-pick{position:absolute;left:16px;bottom:16px;width:min(440px,calc(100% - 32px));background:var(--paper);border-radius:14px;padding:14px 16px;box-shadow:0 3px 16px rgba(20,12,6,.4)}#m-pick h3{margin:0;font:700 23px/1.1 "Cormorant Garamond",Georgia,serif}#mp-k{color:#7c2f1f;font-size:15px}#m-pick .x{position:absolute;right:2px;top:2px}#m-pick h3{padding-right:40px}#m-pick p{margin:4px 0 10px;font-size:15px;line-height:1.36}
+.acts{display:grid;grid-template-columns:1.150fr 1fr 1fr;gap:8px}.acts button{padding:0 6px;line-height:1.1}.acts button{min-height:46px;border-radius:11px;font-weight:700;background:var(--stone)}.acts .go{background:var(--terra);color:#fff}#cd-in{display:block;width:100%;min-height:44px;margin-top:9px;border-radius:11px;font-weight:700;background:var(--terra);color:#fff}#cd-in[hidden]{display:none}
+.src{font-size:13px;color:#6c5a45;line-height:1.35}.src a{color:#7c2f1f}
+@media(max-width:760px){#map{grid-template-columns:none;grid-template-rows:minmax(0,54%) minmax(0,1fr)}#map aside{padding-top:10px}#stage{order:-1}#m-pick{left:8px;bottom:8px;width:calc(100% - 16px);padding:11px 13px}#m-pick p{max-height:5.500em;overflow:auto}}
+#keys{font-size:15px;line-height:1.5;color:#57493a}#keys kbd{font:600 14px "Barlow Condensed",sans-serif;background:var(--stone);border-radius:5px;padding:1px 6px}
+@media(pointer:coarse){#keys{display:none}}
+#here,#shot{left:50%;top:50%;transform:translate(-50%,-50%);width:min(430px,calc(100vw - 28px));max-height:calc(100% - 40px - var(--st) - var(--sb));overflow:auto;border-radius:18px;padding:20px 20px 18px;display:grid;gap:13px}
+#here p{margin:0;font-size:16px;line-height:1.4}#here .x,#pass .x,#shot .x{position:absolute;right:8px;top:8px}#pass .x{top:calc(10px + var(--st));right:calc(8px + var(--sr))}#here h2{padding-right:44px}
+.way{display:grid;gap:9px;padding:13px 14px;border-radius:14px;background:var(--stone)}.way b{font-size:18px;line-height:1.2}.way p{font-size:15px!important;color:#57493a}.way select{height:46px;border-radius:11px;border:1px solid var(--line);background:#fff;font:inherit;padding:0 10px;color:inherit;width:100%}.big{min-height:48px;border-radius:12px;font-weight:700;background:var(--teal);color:#fff;padding:0 14px}.big.b{background:var(--blue)}.big.r{background:var(--terra)}.big.q{background:var(--stone);color:var(--ink)}
+#here:not([data-k=outside]):not([data-k=denied]) .if-out,#here:not([data-k=on]):not([data-k=asif]) .if-on,#here:not([data-k=asif]) .if-as{display:none}
+#pass{right:0;top:0;bottom:0;width:min(440px,100vw);overflow:auto;padding:calc(18px + var(--st)) calc(18px + var(--sr)) calc(24px + var(--sb)) 18px;display:grid;gap:15px;align-content:start}
+#ps-x{margin:2px 0 7px;font-size:15px;color:#57493a}#ps-b{height:10px;border-radius:5px;background:var(--stone);overflow:hidden}#ps-b i{display:block;height:100%;background:#c98a1c;border-radius:5px}
+#ps-n{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}#ps-n div{background:var(--stone);border-radius:11px;padding:8px 2px;display:grid}#ps-n b{font:700 25px/1 "Barlow Condensed",sans-serif}#ps-n span{font-size:13.500px}
+#stamps{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px 8px;justify-items:center}.stamp{width:92px;height:92px;border-radius:50%;display:grid;place-content:center;justify-items:center;text-align:center;padding:9px;border:2px dashed var(--line);color:#a2947a;gap:2px}.stamp b{font-size:13px;line-height:1.05}.stamp small{font-size:12px}.stamp.v{border:4px double #5d6470;color:#4a515c;transform:rotate(var(--r))}.stamp.g{border:4px double #a5700f;background:#fbeec6;transform:rotate(var(--r))}.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}#ps-km{margin:0;font-size:15px;color:#57493a;line-height:1.4}
+#sh-i{width:100%;border-radius:6px;display:block;box-shadow:0 2px 14px rgba(20,12,6,.35)}#shot{padding:54px 16px 16px}
+</style>
+<section id="time" class="panel" hidden aria-label="Saat, hava ve ayarlar">
+  <h2>Saat ve hava</h2>
+  <button type="button" class="big" data-act="now">Şu an orada nasılsa öyle yap</button>
+  <div class="row"><label for="hour"><b>Günün saati</b></label><input id="hour" type="range" min="0" max="1439" step="1" value="936"></div>
+  <div class="row"><span>Zaman akışı</span><div class="seg"><button type="button" data-act="speed" data-v="0">Dur</button><button type="button" data-act="speed" data-v="1">Gerçek</button><button type="button" data-act="speed" data-v="60">Dakikada 1 saat</button><button type="button" data-act="speed" data-v="360">Hızlı</button></div></div>
+  <div class="row"><span>Hava</span><div class="seg"><button type="button" data-act="sky" data-v="clear">Açık</button><button type="button" data-act="sky" data-v="cloud">Bulutlu</button><button type="button" data-act="sky" data-v="rain">Yağmur</button></div></div>
+  <div class="row"><span>Görüntü</span><div class="seg"><button type="button" data-act="quality" data-v="low">Akıcı</button><button type="button" data-act="quality" data-v="mid">Dengeli</button><button type="button" data-act="quality" data-v="high">Yüksek</button></div></div>
+  <div class="row"><span>Kare hızı</span><div class="seg"><button type="button" data-act="fps" data-v="30">30, serin</button><button type="button" data-act="fps" data-v="60">60, akıcı</button></div></div>
+  <div class="row"><span>Yol tarifi</span><div class="seg"><button type="button" data-act="alley" aria-pressed="false">Ara sokaklardan götür</button></div></div>
+  <div class="row"><span>Karakter</span><div id="cast"></div></div>
+  <div class="row"><label for="sens"><b>Bakış hızı</b></label><input id="sens" type="range" min="40" max="220" step="5" value="100"></div>
+  <div class="row"><span>Sürüş</span><div class="seg"><button type="button" data-act="assist" aria-pressed="true">Yola tutun</button><button type="button" data-act="run" data-v="on" aria-pressed="false">Hep hızlı</button><button type="button" data-act="hap" aria-pressed="true">Titreşim</button></div></div>
+  <div class="row"><span>Ses ve ekran</span><div class="seg"><button type="button" data-act="sound" data-v="on" aria-pressed="false">Ses</button><button type="button" data-act="pins" aria-pressed="true">Etiketler</button><button type="button" data-act="clean">Ekranı temizle</button></div></div>
+  <p class="src" id="dbg"></p>
+  <div id="keys"><kbd>W A S D</kbd> git, <kbd>Shift</kbd> hızlan, sürükleyerek bak, tekerlekle yaklaş. <kbd>V</kbd> Vespa, <kbd>B</kbd> bisiklet, <kbd>Y</kbd> yürü, <kbd>G</kbd> gondol, <kbd>C</kbd> kamera, <kbd>L</kbd> konumum, <kbd>Boşluk</kbd> zil, <kbd>M</kbd> harita, <kbd>T</kbd> tur, <kbd>H</kbd> ekranı temizle.</div>
+</section>
+<section id="map" class="panel" hidden aria-label="Harita">
+  <aside>
+    <div class="top"><h2>Harita</h2><button type="button" class="x" data-act="close" aria-label="Haritayı kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="seg"><button type="button" data-act="city" data-v="rome">Roma</button><button type="button" data-act="city" data-v="florence">Floransa</button><button type="button" data-act="city" data-v="venice">Venedik</button></div>
+    <div class="seg"><button type="button" data-act="tab" data-v="see">Gezilecek yerler</button><button type="button" data-act="tab" data-v="eat">Yemek yerleri</button></div>
+    <div id="filt" hidden><button type="button" data-act="filt" data-v="" aria-pressed="true">Hepsi</button><button type="button" data-act="filt" data-v="t">Lokanta</button><button type="button" data-act="filt" data-v="z">Pizza</button><button type="button" data-act="filt" data-v="s">Sokak lezzeti</button><button type="button" data-act="filt" data-v="b">Şarap barı</button><button type="button" data-act="filt" data-v="g">Dondurma</button><button type="button" data-act="filt" data-v="k">Kahve</button><button type="button" data-act="filt" data-v="m">Pazar</button><button type="button" data-act="filt" data-v="df">Sütsüz seçenekli</button></div>
+    <div id="places"></div>
+    <button type="button" class="big q" id="osmb" data-act="around">Çevremdeki öbür yerleri getir</button>
+    <p class="src" id="eatnote" hidden>Liste yemek rehberlerinden derlendi. Yılbaşı gecesi ve ertesi gün çoğu yer kapalı ya da yalnızca rezervasyonla açık olur, gitmeden ara. “Sütsüz” notları tarife göredir; garsona “senza lattosio” diye sor.</p>
+    <p class="src">Roma ve Venedik bina planları <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap katkıcıları</a> (ODbL). Floransa sokakları ve Arno: <a href="https://opendata.comune.fi.it" target="_blank" rel="noopener">Comune di Firenze</a> (CC BY 4.0); Floransa binaları bu sokak adalarına göre üretildi. Venedik kapı numaraları: Comune di Venezia. Tepe yükseklikleri ve cepheler yaklaşıktır.</p>
+  </aside>
+  <div id="stage"><canvas id="mapc" aria-label="Şehir haritası, bir yere dokun"></canvas>
+    <div id="m-pick" hidden><button type="button" class="x" data-act="unpick" aria-label="Seçimi kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><h3 id="mp-n"></h3><span id="mp-k" hidden></span><p id="mp-i"></p><div class="acts"><button type="button" class="go" data-act="route">Yol tarifi</button><button type="button" data-act="jump">Işınlan</button><button type="button" data-act="maps">Haritalar</button></div><button type="button" class="big q" id="mp-in" data-act="enter" hidden style="width:100%;margin-top:8px">İçine gir</button><button type="button" class="big q" id="mp-home" data-act="home" hidden style="width:100%;margin-top:8px">Otelim yap</button></div></div>
+</section>
+<section id="here" class="panel" hidden aria-label="Konum">
+  <button type="button" class="x" data-act="close" aria-label="Kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h2 id="hr-t"></h2><p id="hr-p"></p>
+  <div class="way if-out"><b>Sanki oradaymışım gibi yürü</b><p>Durduğun yer şehirdeki bir noktaya bağlanır. Sen burada yürüdükçe orada ilerlersin, telefonu çevirdikçe oraya bakarsın.</p><select id="hr-from" aria-label="Başlangıç yeri"></select><button type="button" class="big b" data-act="asif">Buradan başla</button></div>
+  <div class="way if-out"><b>Provasını izle</b><p>Gerçek GPS gibi zıplayan bir konumla sokakta yürüyüş ve yol tarifi.</p><button type="button" class="big" data-act="rehearse">Provayı başlat</button></div>
+  <div class="row if-as"><span>Bir adımım orada kaç adım olsun?</span><div class="seg"><button type="button" data-act="scale" data-v="1" aria-pressed="true">1</button><button type="button" data-act="scale" data-v="3">3</button><button type="button" data-act="scale" data-v="8">8</button></div></div>
+  <div class="pair if-on"><button type="button" class="big b" data-act="close">Devam et</button><button type="button" class="big q" data-act="locoff">Konumu kapat</button></div>
+</section>
+<section id="pass" class="panel" hidden aria-label="Pasaport">
+  <button type="button" class="x" data-act="close" aria-label="Kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div><h2 id="ps-l"></h2><p id="ps-x"></p><div id="ps-b"><i></i></div></div>
+  <div class="pair"><button type="button" class="big r" data-act="courier">Vespa kuryesi oyna</button><button type="button" class="big" data-act="photo">Fotoğraf çek</button></div>
+  <div class="seg"><button type="button" data-act="pcity" data-v="rome">Roma</button><button type="button" data-act="pcity" data-v="florence">Floransa</button><button type="button" data-act="pcity" data-v="venice">Venedik</button></div>
+  <div id="ps-n"></div>
+  <div id="stamps"></div>
+  <p id="ps-km"></p>
+  <p class="src">Bir yere oyunda varınca gri, gerçekten oradayken altın damga basılır. Haritadaki sarı noktalar sokaklara saklanmış eski paralar.</p>
+</section>
+<section id="shot" class="panel" hidden aria-label="Fotoğraf"><button type="button" class="x" data-act="close" aria-label="Kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><img id="sh-i" alt="Çektiğin fotoğraf"><button type="button" class="big" data-act="share">Paylaş ya da kaydet</button></section>
+<script type="importmap">{"imports":{"three":"./js/three.module.min.js"}}</script>
+<script type="module" src="js/main.js"></script>
+<style>
+#cast{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:2px}#cast button{flex:none;width:70px;border-radius:12px;background:var(--stone);padding:4px 2px 6px;font-size:13px;font-weight:700;display:grid;justify-items:center;gap:2px}#cast img{width:60px;height:78px;object-fit:cover;object-position:50% 0}#cast [aria-pressed=true]{background:var(--teal);color:#fff}#sens{width:100%;height:32px;accent-color:var(--teal)}
+/* playing view: glass over the scene, thumbs own the lower corners */
+#hud{--g:rgba(12,15,18,.50);--gl:rgba(255,255,255,.26)}
+#plaque,[data-city=venice] #plaque{padding:7px 40px 8px 14px;background:linear-gradient(90deg,rgba(12,15,18,.66),rgba(12,15,18,.34) 70%,rgba(12,15,18,0));border:0;border-left:3px solid #ffb648;border-radius:2px;box-shadow:none;color:#fff}
+#pl-top,#pl-sub{color:rgba(255,255,255,.88)}#plaque{text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.round{background:var(--g);color:#fff;border:1.500px solid var(--gl);box-shadow:none}#locb{color:#8fc0ff}#locb[aria-pressed=true]{background:var(--blue);color:#fff}
+#clock{background:var(--g);border:1.500px solid var(--gl);box-shadow:none}#c-date{color:rgba(255,255,255,.85)}
+#mini{width:124px;height:124px;border:2px solid rgba(255,255,255,.75)}
+#dock{background:var(--g);border:1.500px solid var(--gl);box-shadow:none;color:#fff;padding:3px;gap:2px}#dock button{min-width:54px;height:48px;font-size:12.500px;border-radius:14px}#dock button:hover{background:rgba(255,255,255,.12)}#dock [aria-pressed=true],#rideb,#dock #rideb:hover{background:#ffb648;color:#1c1408}
+#cmp{position:absolute;left:50%;top:calc(6px + var(--st));transform:translateX(-50%);width:min(340px,38vw);height:38px;pointer-events:none!important}
+#pad{position:absolute;right:calc(14px + var(--sr));bottom:calc(14px + var(--sb));width:178px;height:178px;pointer-events:none}
+.pb{position:absolute;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--g);color:#fff;border:1.500px solid var(--gl);touch-action:none;transition:transform .08s,background .12s}.pb svg{width:28px;height:28px}.pb.on{transform:scale(.92);background:rgba(255,255,255,.34)}.pb.lock{background:#ffb648;color:#1c1408;border-color:#ffd694}
+.pb.big{width:76px;height:76px}.pb.big svg{width:36px;height:36px}#b-jump{right:0;bottom:44px}#b-run{right:92px;bottom:64px;width:64px;height:64px}#b-crouch{right:66px;bottom:0}#b-eye{right:36px;bottom:128px;width:50px;height:50px}#b-brake{right:0;bottom:44px;width:76px;height:76px}#b-brake svg{width:38px;height:38px}#b-horn{right:36px;bottom:128px;width:50px;height:50px}
+body:not([data-mode=walk]) .wk,body[data-mode=walk] .vh,body[data-mode=gondola] #b-brake{display:none}
+#joy{border-color:rgba(255,255,255,.55);background:radial-gradient(circle,rgba(12,15,18,.12) 55%,rgba(12,15,18,.42))}#knob{background:rgba(255,255,255,.82)}
+#lock{position:absolute;left:43px;top:-66px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--g);color:#fff;border:1.500px solid var(--gl)}#lock.on{background:#ffb648;color:#1c1408}
+#bellb{display:none!important}#toast{background:rgba(12,15,18,.74)}
+.pin{background:rgba(12,15,18,.66);color:#fff;box-shadow:none;border:1px solid rgba(255,255,255,.2)}.pin::after{background:rgba(12,15,18,.66)}.pin small{color:rgba(255,255,255,.82)}
+@media(orientation:portrait){#cmp{width:min(320px,calc(100vw - 40px));top:calc(4px + var(--st))}#left,#right{top:calc(50px + var(--st))}#pad{bottom:calc(92px + var(--sb))}#mini{width:100px;height:100px}#toast{left:calc(14px + var(--sl));top:calc(134px + var(--st));width:calc(100vw - 128px);max-width:none;font-size:14px;padding:9px 13px;text-align:left;transform:translate(0,8px)}#toast.on{transform:none}}
+@media(max-height:480px){#mini{width:96px;height:96px}#dock button{height:42px;min-width:50px}#pad{bottom:calc(8px + var(--sb))}#tools{grid-auto-flow:column}.round{width:44px;height:44px}#right{gap:6px}#clock{min-height:0;padding:2px 12px 3px}}
+.trip{grid-template-columns:repeat(4,minmax(0,1fr))}.trip [data-spot] b{font-family:Cinzel,serif;font-weight:700}.trip [data-spot]{background-image:url(img/vaticano.webp)!important;background-position:50% 50%!important}
+@media(orientation:portrait) and (pointer:coarse){#card:has(#cd-go[hidden]){bottom:auto;top:calc(134px + var(--st));width:calc(100vw - 128px);padding:11px 14px 12px}#card:has(#cd-go[hidden]) h2{font-size:22px}#card:has(#cd-go[hidden]) p{font-size:14px;line-height:1.3}body:has(#card:not([hidden]) #cd-go:not([hidden])) #pad{visibility:hidden}}
+@media(max-width:640px){.trip{grid-template-columns:none;grid-template-rows:repeat(4,minmax(0,1fr))}}
+</style>
+</body>
+</html>
